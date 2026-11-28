@@ -5,13 +5,9 @@ import {
   ChevronDown,
   ChevronUp,
   FileUp,
-  Flame,
-  Gamepad2,
   Loader2,
   RefreshCw,
   ShieldCheck,
-  Sparkles,
-  Trophy,
   Zap,
 } from 'lucide-react';
 import type {
@@ -133,96 +129,11 @@ export function FeedView({
   const nextCheckTopic = topics[0];
   const lowBatteryMode = Boolean(statsData?.stats.lowBatteryMode);
 
-  // Daily 3-Minute Mission: 5 reels + 1 mini-game = Daily Win!
-  const reelGoal = 5;
-  const missionPct = Math.min(
-    100,
-    Math.round(((Math.min(sessionReelsDone, reelGoal) + Math.min(sessionGamesDone, 1) * 2) / (reelGoal + 2)) * 100)
-  );
-
   return (
     <section
       aria-label="German Learning Reel Feed"
       className="max-w-6xl mx-auto px-3 sm:px-6 pt-3 pb-24 md:py-6 space-y-5"
     >
-      {/* Daily 3-Minute Mission Hero Banner (Zero-Overwhelm Dopamine Strip) */}
-      <div className="dr-surface rounded-2xl border p-4 sm:px-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="space-y-1.5 flex-1">
-          <div className="flex items-center gap-2 flex-wrap">
-            <span
-              style={{
-                backgroundColor: 'var(--accent-soft)',
-                color: 'var(--accent)',
-              }}
-              className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold"
-            >
-              <Trophy className="w-3 h-3" aria-hidden="true" />
-              Daily 3-Min Mission
-            </span>
-            {comboCount >= 2 && (
-              <span
-                style={{
-                  backgroundColor: 'var(--hindi-bg)',
-                  color: 'var(--hindi-text)',
-                }}
-                className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold font-mono"
-              >
-                <Flame className="w-3 h-3" aria-hidden="true" />
-                {comboCount}x Streak Combo
-              </span>
-            )}
-            <span style={{ color: 'var(--text-muted)' }} className="text-xs font-mono">
-              {missionPct}% complete
-            </span>
-          </div>
-          <p style={{ color: 'var(--text-primary)' }} className="text-sm font-semibold">
-            {missionPct >= 100
-              ? 'Today’s mission crushed! Everything extra is pure bonus XP.'
-              : `Finish ${Math.max(0, reelGoal - sessionReelsDone)} more reels & 1 quick game — zero guilt, real momentum.`}
-          </p>
-          <div
-            style={{ backgroundColor: 'var(--bg-subtle)' }}
-            className="h-2 rounded-full overflow-hidden max-w-md"
-          >
-            <div
-              style={{
-                width: `${Math.max(6, missionPct)}%`,
-                backgroundColor: missionPct >= 100 ? 'var(--success-text)' : 'var(--accent)',
-              }}
-              className="h-full rounded-full transition-all duration-500"
-            />
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2 shrink-0 flex-wrap">
-          <button
-            type="button"
-            onClick={() => onJumpToTab('arcade')}
-            style={{
-              backgroundColor: 'var(--accent)',
-              color: 'var(--accent-ink)',
-            }}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-xl text-xs font-bold hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer shadow-xs"
-          >
-            <Gamepad2 className="w-4 h-4" aria-hidden="true" />
-            <span>60s der/die/das Blitz</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => onJumpToTab('grammar')}
-            style={{
-              backgroundColor: 'var(--bg-surface-2)',
-              borderColor: 'var(--border-subtle)',
-              color: 'var(--text-primary)',
-            }}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-xl border text-xs font-semibold hover:opacity-85 cursor-pointer"
-          >
-            <Sparkles className="w-3.5 h-3.5" style={{ color: 'var(--hindi-text)' }} aria-hidden="true" />
-            <span>Grammar Lab</span>
-          </button>
-        </div>
-      </div>
-
       {/* Top Filter Row */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <div
@@ -284,7 +195,7 @@ export function FeedView({
             className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border text-xs font-semibold cursor-pointer"
           >
             <RefreshCw className={`w-3.5 h-3.5 ${isLoadingFeed ? 'animate-spin' : ''}`} aria-hidden="true" />
-            <span>New 15-Batch</span>
+            <span>New cards</span>
           </button>
           <span
             style={{ color: 'var(--text-primary)' }}
@@ -362,7 +273,7 @@ export function FeedView({
             <div className="dr-surface rounded-3xl border p-12 text-center space-y-3">
               <Loader2 className="w-6 h-6 animate-spin mx-auto" style={{ color: 'var(--accent)' }} />
               <p style={{ color: 'var(--text-secondary)' }} className="text-sm font-medium">
-                Mixing your adaptive 15-card batch from Postgres...
+                Shuffling your next 15 cards...
               </p>
             </div>
           ) : currentCard ? (
@@ -438,7 +349,7 @@ export function FeedView({
           <div className="dr-surface rounded-2xl border p-5 space-y-3">
             <div className="flex items-center justify-between text-xs">
               <span style={{ color: 'var(--text-primary)' }} className="font-bold">
-                Adaptive Batch Engine
+                This batch
               </span>
               <span style={{ color: 'var(--accent)' }} className="font-mono font-bold">
                 {activeUnit ? `${activeUnit.cefrLevel} · Unit ${activeUnit.unitOrder}` : 'A1.1 · Unit 1'}
@@ -472,7 +383,7 @@ export function FeedView({
                   {bucketBreakdown.srsReview}
                 </p>
                 <p style={{ color: 'var(--success-text)' }} className="text-[11px]">
-                  SM-2 Due
+                  Due for review
                 </p>
               </div>
             </div>
@@ -482,7 +393,7 @@ export function FeedView({
           <div className="dr-surface rounded-2xl border p-5 space-y-4">
             <div className="flex items-center justify-between">
               <h3 style={{ color: 'var(--text-primary)' }} className="font-display text-base font-bold">
-                Postgres Memory Engine
+                Your memory
               </h3>
               <span
                 style={{ color: 'var(--success-text)' }}
@@ -508,7 +419,7 @@ export function FeedView({
                   {statsData?.memorySummary.totalItems.toLocaleString() ?? '0'}
                 </p>
                 <p style={{ color: 'var(--text-muted)' }} className="text-[11px] mt-0.5">
-                  In Database
+                  Words in the app
                 </p>
               </div>
               <div className="dr-surface-2 rounded-xl border py-3 px-2">

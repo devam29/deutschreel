@@ -134,11 +134,11 @@ export function MemoryCheckModal({
                 <div className="flex items-center gap-2 text-[#15803D] font-bold text-base">
                   <Check className="w-5 h-5" aria-hidden="true" />
                   <span>
-                    {result.score}/{result.total} Correct — Unit Fast-Tracked in Postgres!
+                    {result.score}/{result.total} Correct — unit fast-tracked!
                   </span>
                 </div>
                 <p className="text-sm text-[#166534]">
-                  Your muscle memory still holds &ldquo;{topic.title}&rdquo;. All items in this unit are marked <code className="font-mono">fast_tracked</code> (21-day SM-2 interval) and the next unit is unlocked.
+                  Your muscle memory still holds &ldquo;{topic.title}&rdquo;. All words in this unit are marked as known (next check in 3 weeks) and the next unit is unlocked.
                 </p>
               </div>
             ) : (

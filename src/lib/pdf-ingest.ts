@@ -621,7 +621,7 @@ async function extractLocallyFromPdfBytes(
     summary:
       items.length > 0
         ? `Extracted ${items.length} structured German items & ${grammar.length} grammar rules across ${pageCount} pages from ${fileName}.`
-        : `Read ${fileName} (${pageCount} pages), but no selectable text layer was found. Add GEMINI_API_KEY in .env.local to parse scanned pages via Gemini Vision.`,
+        : `Read ${fileName} (${pageCount} pages), but it looks like a scanned image, so no words could be read. A PDF with selectable text works best.`,
   };
 }
 

@@ -44,7 +44,7 @@ const KIND_LABELS: Record<ReelCard['kind'], string> = {
 const BUCKET_META = {
   active: { label: 'Active Unit', style: { color: 'var(--accent)' } },
   'memory-unlock': { label: 'Memory Unlock', style: { color: 'var(--hindi-text)' } },
-  'srs-review': { label: 'SM-2 Review', style: { color: 'var(--success-text)' } },
+  'srs-review': { label: 'Review', style: { color: 'var(--success-text)' } },
 };
 
 export function ReelCardView({

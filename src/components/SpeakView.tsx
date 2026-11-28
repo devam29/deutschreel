@@ -195,11 +195,11 @@ export function SpeakView({
       <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
         <div>
           <p className="text-xs text-[#71717A]">
-            Gemini Voice Coach · Vocabulary constrained to your{' '}
+            Speaking practice · Uses your{' '}
             <span className="font-mono font-semibold text-[#1D4ED8]">
               {unlockedWordCount}
             </span>{' '}
-            unlocked Postgres words · Hinglish rescues OK
+            unlocked words · Hinglish is OK if you get stuck
           </p>
           <h1 className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#18181B]">
             Speak Without Freezing Up

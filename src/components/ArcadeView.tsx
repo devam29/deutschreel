@@ -258,7 +258,7 @@ export function ArcadeView({ onGameEvent, onRefreshStats }: ArcadeViewProps) {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p style={{ color: 'var(--accent)' }} className="text-xs font-bold uppercase tracking-wider">
-            High-Dopamine German Play Studio
+            Quick games
           </p>
           <h1
             style={{ color: 'var(--text-primary)' }}
@@ -368,7 +368,7 @@ export function ArcadeView({ onGameEvent, onRefreshStats }: ArcadeViewProps) {
             <div className="dr-surface rounded-3xl border p-12 text-center">
               <Loader2 className="w-6 h-6 animate-spin mx-auto" style={{ color: 'var(--accent)' }} />
               <p style={{ color: 'var(--text-secondary)' }} className="mt-3 text-sm">
-                Loading Goethe A1/A2 nouns from Postgres...
+                Loading A1/A2 nouns...
               </p>
             </div>
           ) : roundDone ? (
@@ -391,7 +391,7 @@ export function ArcadeView({ onGameEvent, onRefreshStats }: ArcadeViewProps) {
                   60-Second Blitz Complete!
                 </h2>
                 <p style={{ color: 'var(--text-secondary)' }} className="mt-1 text-sm">
-                  Every right answer just strengthened your Postgres SM-2 memory!
+                  Every right answer just made these words stick a little better!
                 </p>
               </div>
               <div className="grid grid-cols-3 gap-3 max-w-md mx-auto">
@@ -564,7 +564,7 @@ export function ArcadeView({ onGameEvent, onRefreshStats }: ArcadeViewProps) {
             <div className="dr-surface rounded-3xl border p-12 text-center">
               <Loader2 className="w-6 h-6 animate-spin mx-auto" style={{ color: 'var(--accent)' }} />
               <p style={{ color: 'var(--text-secondary)' }} className="mt-3 text-sm">
-                Pulling A1.1 → A2.1 revival cards from Postgres...
+                Loading words to revive...
               </p>
             </div>
           ) : (

@@ -69,7 +69,7 @@ export function SyllabusMapView({
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-xs text-[#71717A]">
-            Persistent Postgres Curriculum · A1.1 → A1.2 → A2.1 → A2.2 → B1
+            Your course · A1.1 → A1.2 → A2.1 → A2.2 → B1
           </p>
           <h1 className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#18181B]">
             Your German Rebuild Map
@@ -114,7 +114,7 @@ export function SyllabusMapView({
         <div className="rounded-2xl bg-white border border-[#E5E3DC] p-5 space-y-2.5">
           <div className="flex items-baseline justify-between">
             <span className="text-xs font-medium text-[#71717A]">
-              SM-2 Queue &amp; Grammar
+              Reviews &amp; grammar
             </span>
             <span className="font-mono text-xs text-[#15803D] font-semibold tabular-nums">
               {mem?.dueReviewsCount ?? 0} due now
@@ -145,8 +145,7 @@ export function SyllabusMapView({
             </span>
           </p>
           <p className="text-xs text-[#52525B]">
-            {statsData?.stats.xp.toLocaleString() ?? 0} XP persisted in{' '}
-            {statsData?.dbMode === 'neon' ? 'Neon Postgres' : 'Local Postgres'}.
+            {statsData?.stats.xp.toLocaleString() ?? 0} XP earned so far.
           </p>
         </div>
       </div>
@@ -321,7 +320,7 @@ export function SyllabusMapView({
       {statsData && statsData.importedPacks.length > 0 && (
         <div className="rounded-3xl bg-white border border-[#E5E3DC] p-5 sm:p-6 space-y-3">
           <h2 className="font-display text-lg font-bold text-[#18181B]">
-            Ingested Syllabus PDFs ({statsData.importedPacks.length})
+            Imported PDFs ({statsData.importedPacks.length})
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {statsData.importedPacks.map((pack) => (

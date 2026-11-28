@@ -87,7 +87,7 @@ export function ReadListenView({
       <div className="mb-5 flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="text-xs text-[#71717A]">
-            90% Unlocked Postgres Words + 10% New Context ·{' '}
+            90% words you know + 10% new ·{' '}
             <span className="font-mono font-semibold text-[#1D4ED8]">
               {unlockedWords.length}
             </span>{' '}
@@ -190,7 +190,7 @@ export function ReadListenView({
                     {activeStory.level}
                   </span>{' '}
                   · {activeStory.readTimeLabel}
-                  {activeStory.isCustomAi ? ' · Saved in Postgres' : ''}
+                  {activeStory.isCustomAi ? ' · Saved' : ''}
                 </p>
                 <h2 className="mt-1 font-display text-2xl font-bold text-[#18181B]">
                   {activeStory.germanTitle}

@@ -241,7 +241,7 @@ export function VocabVaultView({ onRefreshStats }: VocabVaultViewProps) {
         <div className="dr-surface rounded-3xl border p-12 text-center">
           <Loader2 className="w-6 h-6 animate-spin mx-auto" style={{ color: 'var(--accent)' }} />
           <p style={{ color: 'var(--text-secondary)' }} className="mt-2 text-sm">
-            Searching Postgres vault...
+            Searching your words...
           </p>
         </div>
       ) : items.length === 0 ? (

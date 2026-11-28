@@ -79,7 +79,7 @@ function buildLocalSpeakFallback(
   } else if (usedHinglish) {
     gentleCorrection = `Ich möchte das auf Deutsch sagen: "${userMessage.replace(/ek/gi, 'ein')}"`;
     hinglishRescueTip =
-      'Awesome job keeping the flow going with Hinglish! Add GEMINI_API_KEY in .env.local for live Gemini voice & dynamic roleplay.';
+      'Awesome job keeping the flow going with Hinglish!';
   }
 
   return {

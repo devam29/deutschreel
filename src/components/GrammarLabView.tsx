@@ -307,7 +307,7 @@ export function GrammarLabView({ onEarnXp }: GrammarLabViewProps) {
 
   return (
     <section
-      aria-label="Complete A1 to B1 Interactive Grammar Studio"
+      aria-label="Grammar from A1 to B1"
       className="max-w-6xl mx-auto px-3 sm:px-6 pt-4 pb-24 md:py-7 space-y-6"
     >
       {/* Header + Bilingual Language Mode Switcher */}

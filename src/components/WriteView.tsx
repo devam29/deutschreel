@@ -74,7 +74,7 @@ export function WriteView({ entries, onSaveEntry }: WriteViewProps) {
     >
       <div>
         <p className="text-xs text-[#71717A]">
-          Daily Micro-Journal · Persisted in Postgres · Compare against Natural &amp; B1 Workplace German
+          Daily mini journal · Compare with natural &amp; B1 workplace German
         </p>
         <h1 className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#18181B]">
           Write 2 Sentences, Sound Natural
@@ -289,7 +289,7 @@ export function WriteView({ entries, onSaveEntry }: WriteViewProps) {
                 Your &ldquo;My German&rdquo; vs &ldquo;B1 Workplace&rdquo; card appears here
               </h3>
               <p className="text-sm text-[#52525B] leading-relaxed">
-                Write 2 honest German sentences on the left. We&rsquo;ll compare them against natural everyday German &amp; B1 office phrasing, explain fixes using Hindi grammar parallels, and save your progress in Postgres.
+                Write 2 honest German sentences on the left. We&rsquo;ll compare them against natural everyday German &amp; B1 office phrasing, explain fixes using Hindi grammar parallels, and save your progress.
               </p>
             </div>
           )}

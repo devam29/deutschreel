@@ -58,7 +58,7 @@ export function SyllabusImportModal({
       return;
     }
     if (file.size > MAX_PDF_BYTES) {
-      setErrorMsg('PDF is larger than 25 MB. For massive textbooks, drop it in ./syllabus_pdfs/ and run `npm run ingest:pdfs`.');
+      setErrorMsg('This PDF is larger than 25 MB. Please split it into smaller files and import them one by one.');
       setSelectedFile(null);
       return;
     }
@@ -85,7 +85,7 @@ export function SyllabusImportModal({
       const data = await res.json();
 
       if (!res.ok) {
-        throw new Error(data.error || 'Could not ingest this PDF right now.');
+        throw new Error(data.error || 'Could not read this PDF right now.');
       }
 
       setResult(data);
@@ -117,13 +117,13 @@ export function SyllabusImportModal({
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-xs font-medium text-[#1D4ED8]">
-              Page-by-Page Syllabus Ingestion → Postgres
+              Add your course material
             </p>
             <h2
               id="syllabus-modal-title"
               className="mt-1 font-display text-xl font-bold text-[#18181B]"
             >
-              Ingest Your A1.1 / A1.2 / A2.1 Course PDF
+              Import a course PDF
             </h2>
           </div>
           <button
@@ -137,7 +137,7 @@ export function SyllabusImportModal({
         </div>
 
         <p className="text-sm text-[#52525B] leading-relaxed">
-          Reads your German textbook page-by-page, extracts vocabulary (with <code className="font-mono">der/die/das</code> &amp; plurals), sentences, and grammar patterns, deduplicates them, adds Hindi bridges, and saves them permanently to Postgres. For full 200-page textbooks, you can also drop PDFs in <code className="font-mono">./syllabus_pdfs/</code> and run <code className="font-mono">npm run ingest:pdfs</code>.
+          Reads your German course PDF page by page and adds its words (with der/die/das and plurals), example sentences and grammar to the app, with Hindi hints where they help.
         </p>
 
         {/* CEFR Level Picker */}
@@ -182,7 +182,7 @@ export function SyllabusImportModal({
               <div className="space-y-0.5">
                 <p className="text-sm font-bold text-[#18181B]">{selectedFile.name}</p>
                 <p className="text-xs font-mono text-[#71717A]">
-                  {(selectedFile.size / 1024).toFixed(0)} KB · Ready to ingest page-by-page
+                  {(selectedFile.size / 1024).toFixed(0)} KB · Ready to import
                 </p>
               </div>
             ) : (
@@ -261,10 +261,10 @@ export function SyllabusImportModal({
               {isExtracting ? (
                 <>
                   <Loader2 className="w-4 h-4 animate-spin" aria-hidden="true" />
-                  <span>Ingesting Into Postgres...</span>
+                  <span>Importing…</span>
                 </>
               ) : (
-                <span>Ingest PDF &amp; Build Hindi Bridges</span>
+                <span>Import PDF</span>
               )}
             </button>
           )}
@@ -273,7 +273,7 @@ export function SyllabusImportModal({
         {importedPacks.length > 0 && (
           <div className="pt-4 border-t border-[#ECEAE4] space-y-2">
             <p className="text-xs font-semibold text-[#71717A]">
-              Ingested Syllabus PDFs ({importedPacks.length})
+              Imported PDFs ({importedPacks.length})
             </p>
             <div className="space-y-1.5">
               {importedPacks.map((pack) => (
