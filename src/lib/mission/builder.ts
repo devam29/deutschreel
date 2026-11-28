@@ -1,6 +1,7 @@
 import type { DbClient } from '@/db/client';
 import { ALL_GRAMMAR_TOPICS, type GrammarTopicFull } from '@/data/grammar-curriculum';
 import { STARTER_CARDS } from '@/data/curriculum';
+import { zurichDate } from '@/lib/zurich-date';
 import type { EarCheckCard } from '@/types';
 import { emptySkipCounts, fold, reviewSkipReason, skipReason, toWordCard, type LexiconRow, type SkipReason } from './quality';
 import type { GrammarDrill, ListenOption, MissionBuildStats, MissionStep, SkipCounts } from './types';
@@ -110,6 +111,18 @@ export function pickDrills(topic: GrammarTopicFull, max = MAX_DRILLS): GrammarDr
     correctIndex: d.correctIndex,
     explanationEn: d.explanationEn,
   }));
+}
+
+/**
+ * Stable shuffle: same seed → same order (no jumping on reload), different
+ * seeds → the right answer lands in different places. The hand-written
+ * listening cards always list the right answer first, so this matters.
+ */
+export function rotateBySeed<T>(items: T[], seed: string): T[] {
+  let h = 0;
+  for (let i = 0; i < seed.length; i++) h = (h * 31 + seed.charCodeAt(i)) >>> 0;
+  const shift = items.length ? h % items.length : 0;
+  return [...items.slice(shift), ...items.slice(0, shift)];
 }
 
 export function estimateMinutes(steps: MissionStep[]): number {
@@ -251,8 +264,10 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   const grammar = pickGrammarTopic(ALL_GRAMMAR_TOPICS, level, mistakesByTopic, recentTopicIds);
 
   // ---- d) Listening: hand-written ear-checks first, then sentences Dev already knows ----
-  let listen: Extract<MissionStep, { kind: 'listen' }> | null =
-    starterListenSteps().find((s) => !usedListen.has(s.sourceId)) ?? null;
+  const starter = starterListenSteps().find((s) => !usedListen.has(s.sourceId)) ?? null;
+  let listen: Extract<MissionStep, { kind: 'listen' }> | null = starter
+    ? { ...starter, options: rotateBySeed(starter.options, `${starter.sourceId}:${zurichDate(now)}`) }
+    : null;
   let listenSource: MissionBuildStats['listenSource'] = listen ? 'starter' : 'none';
   if (!listen) {
     const pool = await db.query<LexiconRow>(
@@ -273,13 +288,12 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
         { id: `opt-${wrong[0].id}`, en: wrong[0].example_sentence_en, isCorrect: false },
         { id: `opt-${wrong[1].id}`, en: wrong[1].example_sentence_en, isCorrect: false },
       ];
-      const shift = target.id % raw.length;
       listen = {
         kind: 'listen',
         sourceId: `item-${target.id}`,
         itemId: target.id,
         audioText: target.example_sentence_de,
-        options: [...raw.slice(shift), ...raw.slice(0, shift)],
+        options: rotateBySeed(raw, `item-${target.id}:${zurichDate(now)}`),
       };
       listenSource = 'lexicon';
     }

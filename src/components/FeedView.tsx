@@ -48,7 +48,7 @@ interface FeedViewProps {
 }
 
 const FILTER_OPTIONS: { id: CefrLevel | 'ALL' | 'PDF'; label: string }[] = [
-  { id: 'ALL', label: 'Adaptive 15-Mix' },
+  { id: 'ALL', label: 'Mixed' },
   { id: 'A1.1', label: 'A1.1' },
   { id: 'A1.2', label: 'A1.2' },
   { id: 'A2.1', label: 'A2.1' },

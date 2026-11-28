@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { exampleContainsWord, formatPlural, reviewSkipReason, skipReason, toWordCard, type LexiconRow } from '../src/lib/mission/quality';
-import { buildMission, estimateMinutes, NEW_PER_DAY, pickGrammarTopic, selectItems } from '../src/lib/mission/builder';
+import { buildMission, estimateMinutes, NEW_PER_DAY, pickGrammarTopic, rotateBySeed, selectItems, starterListenSteps } from '../src/lib/mission/builder';
 import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
 import { ALL_GRAMMAR_TOPICS } from '../src/data/grammar-curriculum';
 import { zurichDate } from '../src/lib/zurich-date';
@@ -109,6 +109,19 @@ test('grammar: prefers the topic with mistakes, else rotates', () => {
   const weak = pickGrammarTopic(ALL_GRAMMAR_TOPICS, 'A1.1', new Map([[a11[3].id, 4]]), []);
   assert.equal(weak?.topic.id, a11[3].id);
   assert.equal(weak?.reason, 'mistakes');
+});
+
+test('listening: the right answer does not always sit in the same place', () => {
+  const starters = starterListenSteps();
+  assert.ok(starters.every((s) => s.options[0].isCorrect), 'hand-written cards list the answer first');
+  const positions = new Set<number>();
+  for (const s of starters) {
+    for (const day of ['2026-11-28', '2026-11-29', '2026-11-30']) {
+      positions.add(rotateBySeed(s.options, `${s.sourceId}:${day}`).findIndex((o) => o.isCorrect));
+    }
+  }
+  assert.ok(positions.size >= 2, `answer positions seen: ${[...positions]}`);
+  assert.deepEqual(rotateBySeed([1, 2, 3], 'same'), rotateBySeed([1, 2, 3], 'same'), 'stable for the same seed');
 });
 
 /* ---------- Full mission on an in-memory database ---------- */
