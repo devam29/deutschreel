@@ -186,3 +186,8 @@ CREATE INDEX IF NOT EXISTS idx_mistakes_item ON mistakes (item_id);
 
 -- Zurich date ('YYYY-MM-DD') of the last day a mission was completed. NULL = never.
 ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS last_streak_date TEXT;
+
+-- ==================== Step 3b: placement check ====================
+-- NULL = not offered yet, 'skipped' = Dev tapped Skip, 'done' = check finished.
+ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS placement_state TEXT;
+ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS placement_result_json JSONB;

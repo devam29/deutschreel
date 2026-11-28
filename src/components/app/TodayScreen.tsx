@@ -2,7 +2,8 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Check, Flame, Target } from 'lucide-react';
+import { Check, Flame, Gauge, Target } from 'lucide-react';
+import { PressButton } from '@/components/ui/PressButton';
 import type { ClientMission } from '@/lib/mission/types';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { Pill } from '@/components/ui/Pill';
@@ -56,7 +57,19 @@ function shortTopic(mission: ClientMission | null): string | null {
 }
 
 export function TodayScreen() {
-  const { statsData } = useAppState();
+  const { statsData, refreshStats } = useAppState();
+  const [skipping, setSkipping] = useState(false);
+  // Offer the level check once: until Dev starts it or taps Skip.
+  const offerPlacement = Boolean(statsData) && !statsData?.stats.placementState && !skipping;
+  const skipPlacement = async () => {
+    setSkipping(true);
+    await fetch('/api/placement', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'skip' }),
+    });
+    void refreshStats();
+  };
   const streak = statsData?.stats.streakDays ?? null;
   const goal = goalProgress(statsData);
   const reviewed = wordsReviewed(statsData);
@@ -132,6 +145,36 @@ export function TodayScreen() {
           {fridayLine(mission, due, reviewed)}
         </p>
       </div>
+
+      {/* One-time offer: level check */}
+      {offerPlacement && (
+        <section
+          aria-labelledby="placement-title"
+          className="flex flex-col gap-3 rounded-[28px] border border-[rgba(143,230,255,0.35)] bg-surface p-5 shadow-[0_6px_0_var(--shadow-deep)]"
+        >
+          <div className="flex items-start gap-3">
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] bg-inner text-cyan" aria-hidden="true">
+              <Gauge className="h-5 w-5" />
+            </span>
+            <div className="flex min-w-0 flex-col gap-1">
+              <h2 id="placement-title" className="text-[18px] font-semibold leading-tight text-ink">
+                Quick level check (5 min)
+              </h2>
+              <p className="text-[14px] leading-snug text-ink-2">
+                You&apos;re rusty A2, not a beginner. Let me find your level, so missions skip what you already know.
+              </p>
+            </div>
+          </div>
+          <div className="grid grid-cols-[1fr_auto] gap-2.5">
+            <PressButton href="/placement" fullWidth>
+              Start check
+            </PressButton>
+            <PressButton variant="secondary" onClick={() => void skipPlacement()}>
+              Skip
+            </PressButton>
+          </div>
+        </section>
+      )}
 
       {/* Today's Mission */}
       <Link

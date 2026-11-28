@@ -4,7 +4,7 @@ import { exampleContainsWord, formatPlural, reviewSkipReason, skipReason, toWord
 import { buildMission, estimateMinutes, NEW_PER_DAY, pickGrammarTopic, rotateBySeed, selectItems, starterListenSteps } from '../src/lib/mission/builder';
 import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
 import { ALL_GRAMMAR_TOPICS } from '../src/data/grammar-curriculum';
-import { zurichDate } from '../src/lib/zurich-date';
+import { learningDate } from '../src/lib/zurich-date';
 import { addItem, addUnit, createTestDb, makeDue } from './helpers/test-db';
 
 const row = (over: Partial<LexiconRow>): LexiconRow => ({
@@ -234,7 +234,7 @@ test('mission flow: saved per day, resumable, idempotent, streak + mistakes', as
     `SELECT streak_days, last_streak_date, xp FROM user_stats WHERE id = 1`
   );
   assert.equal(stats.rows[0].streak_days, 1);
-  assert.equal(stats.rows[0].last_streak_date, zurichDate());
+  assert.equal(stats.rows[0].last_streak_date, learningDate(), 'learning day (ends 03:00)');
   assert.ok(stats.rows[0].xp >= row.xp_earned, 'XP written to user_stats');
 
   const mistakes = await db.query<{ mistake_type: string; count: number }>(`SELECT mistake_type, count FROM mistakes`);

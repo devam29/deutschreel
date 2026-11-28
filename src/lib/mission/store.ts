@@ -313,3 +313,16 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
     summary: row.summary_json,
   };
 }
+
+/**
+ * Throws away today's mission if Dev hasn't answered anything yet, so the next
+ * visit builds a fresh one (used after the level changes). A started or
+ * finished mission is never touched.
+ */
+export async function resetTodayMissionIfUntouched(db: DbClient, now: Date = new Date()): Promise<boolean> {
+  const r = await db.query<{ id: number }>(
+    `DELETE FROM missions WHERE mission_date = $1 AND current_index = 0 AND completed_at IS NULL RETURNING id`,
+    [learningDate(now)]
+  );
+  return r.rows.length > 0;
+}

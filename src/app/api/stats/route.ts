@@ -3,6 +3,7 @@ import { ensureDbReady, getDbMode } from '@/db/client';
 import { hasGeminiKey } from '@/lib/gemini';
 import { effectiveStreak } from '@/lib/streak';
 import { learningDate } from '@/lib/zurich-date';
+import { resetTodayMissionIfUntouched } from '@/lib/mission/store';
 
 /** Streak to show today: 0 if the run is broken (or never started since step 3). */
 function shownStreak(row: { streak_days: number; streak_shields: number; last_streak_date?: string | null }) {
@@ -37,6 +38,7 @@ export async function GET() {
         low_battery_mode: boolean;
         daily_xp_seconds: number;
         last_streak_date: string | null;
+        placement_state: string | null;
       }>('SELECT * FROM user_stats WHERE id = 1'),
 
       db.query<{
@@ -184,6 +186,7 @@ export async function GET() {
         currentUnitId: rawStats.current_unit_id,
         lowBatteryMode: rawStats.low_battery_mode,
         dailyXpSeconds: rawStats.daily_xp_seconds,
+        placementState: rawStats.placement_state ?? null,
       },
       memorySummary: {
         totalItems: Number(summary?.total_items ?? 0),
@@ -293,6 +296,8 @@ export async function PATCH(req: NextRequest) {
         `UPDATE user_stats SET current_active_level = $1, updated_at = NOW() WHERE id = 1`,
         [body.currentActiveLevel]
       );
+      // Today's mission follows the level: rebuild it if it hasn't been started.
+      await resetTodayMissionIfUntouched(db);
     }
 
     if (typeof body.currentUnitId === 'number') {
@@ -324,6 +329,7 @@ export async function PATCH(req: NextRequest) {
       low_battery_mode: boolean;
       daily_xp_seconds: number;
       last_streak_date: string | null;
+      placement_state: string | null;
     }>('SELECT * FROM user_stats WHERE id = 1');
 
     const row = updated.rows[0];
@@ -337,6 +343,7 @@ export async function PATCH(req: NextRequest) {
         currentUnitId: row.current_unit_id,
         lowBatteryMode: row.low_battery_mode,
         dailyXpSeconds: row.daily_xp_seconds,
+        placementState: row.placement_state ?? null,
       },
     });
   } catch (err) {

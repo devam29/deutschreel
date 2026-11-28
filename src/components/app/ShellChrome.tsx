@@ -5,8 +5,8 @@ import { usePathname } from 'next/navigation';
 import { BottomNav } from '@/components/ui/BottomNav';
 import { FridayBubble } from './FridayBubble';
 
-/** Full-screen pages (the mission session) hide the tab bar and Friday's bubble. */
-const FULL_SCREEN = ['/mission'];
+/** Full-screen pages (mission session, level check) hide the tab bar and Friday's bubble. */
+const FULL_SCREEN = ['/mission', '/placement'];
 
 export function ShellChrome({ children }: { children: ReactNode }) {
   const pathname = usePathname() || '/';

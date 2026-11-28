@@ -1,12 +1,15 @@
 'use client';
 
-import { FileUp, Volume2, VolumeX } from 'lucide-react';
+import { useState } from 'react';
+import { FileUp, Gauge, Volume2, VolumeX } from 'lucide-react';
 import { Card } from '@/components/ui/Card';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { PressButton } from '@/components/ui/PressButton';
 import { useAppState } from './AppStateProvider';
 import { PageHeader } from './AppShell';
 import { goalProgress, wordsReviewed } from './progress';
+
+const LEVELS = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1'];
 
 function Stat({ value, label, color }: { value: string; label: string; color: string }) {
   return (
@@ -20,7 +23,23 @@ function Stat({ value, label, color }: { value: string; label: string; color: st
 }
 
 export function MeScreen() {
-  const { statsData, soundMuted, toggleSound, openSyllabusImport } = useAppState();
+  const { statsData, soundMuted, toggleSound, openSyllabusImport, refreshStats } = useAppState();
+  const level = statsData?.stats.currentActiveLevel ?? null;
+  const [savingLevel, setSavingLevel] = useState<string | null>(null);
+  const setLevel = async (L: string) => {
+    if (L === level || savingLevel) return;
+    setSavingLevel(L);
+    try {
+      await fetch('/api/stats', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ currentActiveLevel: L }),
+      });
+      await refreshStats();
+    } finally {
+      setSavingLevel(null);
+    }
+  };
   const fmt = (n: number | null | undefined) => (n === null || n === undefined ? '–' : n.toLocaleString('en-US'));
   const goal = goalProgress(statsData);
   const reviewed = wordsReviewed(statsData);
@@ -47,6 +66,41 @@ export function MeScreen() {
               ? `${fmt(goal.learned)} of ${fmt(goal.total)} items learned (mastered or fast-tracked).`
               : 'Loading…'}
           </p>
+        </Card>
+
+        <Card className="flex flex-col gap-3">
+          <h2 id="level-title" className="text-[18px] font-semibold text-ink">
+            Your level
+          </h2>
+          <div role="radiogroup" aria-labelledby="level-title" className="grid grid-cols-5 gap-1.5">
+            {LEVELS.map((L) => {
+              const active = (savingLevel ?? level) === L;
+              return (
+                <button
+                  key={L}
+                  type="button"
+                  role="radio"
+                  aria-checked={active}
+                  disabled={Boolean(savingLevel)}
+                  onClick={() => void setLevel(L)}
+                  className={`flex min-h-[48px] cursor-pointer items-center justify-center rounded-[14px] text-[14px] font-extrabold transition-transform active:translate-y-[3px] ${
+                    active
+                      ? 'bg-primary text-on-primary shadow-[0_4px_0_var(--primary-shadow)]'
+                      : 'bg-inner text-ink-2 shadow-[0_4px_0_var(--shadow-deep)]'
+                  }`}
+                >
+                  {L}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-[13px] font-semibold text-ink-3">
+            Grammar bites and new words follow this level. If you haven&apos;t started today&apos;s mission, it updates right away.
+          </p>
+          <PressButton href="/placement" variant="secondary" fullWidth>
+            <Gauge className="h-5 w-5 text-cyan" aria-hidden="true" />
+            {statsData?.stats.placementState === 'done' ? 'Redo the level check' : 'Take the level check (5 min)'}
+          </PressButton>
         </Card>
 
         <Card className="flex flex-col gap-1" padded={false}>

@@ -288,6 +288,8 @@ export interface PersistentStatsPayload {
     currentUnitId: number | null;
     lowBatteryMode: boolean;
     dailyXpSeconds: number;
+    /** null = level check not offered yet, 'skipped', 'done'. */
+    placementState?: string | null;
   };
   memorySummary: {
     totalItems: number;
