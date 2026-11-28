@@ -10,6 +10,9 @@
  * `@layer utilities`; `!important` is only needed to beat inline styles.
  *
  * When a screen is rebuilt with the new UI kit, its rules here can go.
+ *
+ * NEW CODE: never use the exact classes listed below (e.g. `bg-white/70`),
+ * or they will be re-coloured too. Use tokens or an rgba() value instead.
  * ================================================================= */
 
 /* ---------- Surfaces ---------- */

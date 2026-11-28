@@ -330,7 +330,7 @@ export function SyllabusMapView({
                 className="rounded-2xl bg-[#FAF9F6] border border-[#ECEAE4] p-4 flex items-start justify-between gap-3"
               >
                 <div className="space-y-1 min-w-0">
-                  <p className="inline-flex items-center gap-1.5 text-sm font-bold text-[#18181B] truncate">
+                  <p className="flex min-w-0 items-center gap-1.5 text-sm font-bold text-[#18181B]">
                     <FileText className="w-4 h-4 text-[#1D4ED8] shrink-0" aria-hidden="true" />
                     <span className="truncate">{pack.fileName}</span>
                   </p>
