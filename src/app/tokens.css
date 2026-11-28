@@ -164,6 +164,24 @@ body {
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
+/* Friday's idle float (disabled by the reduced-motion rule below) */
+@keyframes dr-friday-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+.dr-friday-float {
+  animation: dr-friday-float 3.6s ease-in-out infinite;
+}
+
+/* Bottom sheet entrance */
+@keyframes dr-sheet-in {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.dr-sheet-in {
+  animation: dr-sheet-in 0.22s ease-out;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
