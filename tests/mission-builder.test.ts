@@ -150,7 +150,8 @@ test('buildMission: right counts, order and filters on a real schema', async () 
   for (let i = 0; i < 5; i++) await addItem(db, b1);
 
   const m = await buildMission(db);
-  const reviews = m.steps.filter((s) => s.kind === 'review');
+  const reviews = m.steps.filter((s) => s.kind === 'review' && !s.learn);
+  const repeats = m.steps.filter((s) => s.kind === 'review' && s.learn);
   const news = m.steps.filter((s) => s.kind === 'new');
 
   assert.equal(reviews.length, 20, 'max 20 reviews');
@@ -158,6 +159,7 @@ test('buildMission: right counts, order and filters on a real schema', async () 
   assert.equal(reviews[0].kind === 'review' && reviews[0].word.itemId, dueIds[24], 'most overdue first');
 
   assert.equal(news.length, NEW_PER_DAY);
+  assert.equal(repeats.length, NEW_PER_DAY * 2, 'every new word has 2 learning steps planned');
   assert.deepEqual(
     news.slice(0, 8).map((s) => s.kind === 'new' && s.word.itemId),
     goodA1,
@@ -174,7 +176,7 @@ test('buildMission: right counts, order and filters on a real schema', async () 
   assert.equal(kinds.filter((k) => k === 'grammar-intro').length, 1);
   const drills = kinds.filter((k) => k === 'grammar-drill').length;
   assert.ok(drills >= 1 && drills <= 3, '1-3 drills');
-  assert.equal(kinds[kinds.length - 1], 'listen', 'listening is last');
+  assert.ok(kinds.includes('listen'), 'listening is included');
   assert.equal(m.stats.listenSource, 'starter');
   assert.equal(m.estimatedMinutes, estimateMinutes(m.steps));
 
@@ -193,9 +195,10 @@ test('mission flow: saved per day, resumable, idempotent, streak + mistakes', as
 
   const total = first.steps_json.length;
   let row = first;
-  // Answer step 0 with "again" → mistake row
+  // Answer step 0 (an old review) with "again" → mistake row + 2 repeat steps (a lapse)
   row = await answerStep(db, { missionId: row.id, stepIndex: 0, answer: { kind: 'word', rating: 'again' } });
   assert.equal(row.current_index, 1);
+  assert.equal(row.steps_json.length, total + 2, 'forgotten card adds 2 steps');
   // Repeating the same answer is ignored (no double XP)
   const xpBefore = row.xp_earned;
   row = await answerStep(db, { missionId: row.id, stepIndex: 0, answer: { kind: 'word', rating: 'good' } });
@@ -205,10 +208,11 @@ test('mission flow: saved per day, resumable, idempotent, streak + mistakes', as
   // Reopen mid-mission → continues at the same step
   const resumed = await toClientMission(db, await getOrCreateTodayMission(db));
   assert.equal(resumed.currentIndex, 1);
-  assert.equal(resumed.total, total);
+  assert.equal(resumed.total, total + 2);
 
   // Answer the rest: wrong drill answers on purpose
-  for (let i = 1; i < total; i++) {
+  while (!row.completed_at) {
+    const i = row.current_index;
     const step = row.steps_json[i];
     const answer =
       step.kind === 'review' || step.kind === 'new'
@@ -238,7 +242,7 @@ test('mission flow: saved per day, resumable, idempotent, streak + mistakes', as
   assert.ok(mistakes.rows.some((m) => m.mistake_type !== 'vocab' && m.mistake_type !== 'listening'), 'wrong drill recorded');
 
   // Answering after completion changes nothing
-  const done = await answerStep(db, { missionId: row.id, stepIndex: total - 1, answer: { kind: 'choice', choiceIndex: 0 } });
+  const done = await answerStep(db, { missionId: row.id, stepIndex: row.steps_json.length - 1, answer: { kind: 'choice', choiceIndex: 0 } });
   assert.equal(done.xp_earned, row.xp_earned);
 
   await db.close();

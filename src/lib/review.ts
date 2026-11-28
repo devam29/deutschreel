@@ -104,3 +104,32 @@ export async function applyReview(
 
   return { sm2, xpDelta, unlockedUnitTitle };
 }
+
+/**
+ * A new word enters today's learning steps. No SM-2 progress yet (that happens
+ * when it graduates), but it is no longer "unseen": if Dev stops mid-mission,
+ * it comes back as a review in tomorrow's mission (same 12 h gap sm2.ts uses for "again").
+ * Only touches words that are still unseen.
+ */
+export async function startLearning(db: DbClient, itemId: number): Promise<void> {
+  await db.query(
+    `INSERT INTO user_memory_state (item_id, status, repetitions, interval_days, next_review_at, last_reviewed_at)
+     VALUES ($1, 'learning', 0, 0, NOW() + INTERVAL '12 hours', NOW())
+     ON CONFLICT (item_id) DO UPDATE
+       SET status = 'learning', repetitions = 0, interval_days = 0,
+           next_review_at = NOW() + INTERVAL '12 hours', last_reviewed_at = NOW(), updated_at = NOW()
+       WHERE user_memory_state.status = 'unseen'`,
+    [itemId]
+  );
+}
+
+/** Small XP for a learning step (no SM-2 change). */
+export async function addXp(db: DbClient, xp: number, seconds = 10): Promise<void> {
+  if (xp <= 0) return;
+  await db.query(
+    `UPDATE user_stats
+     SET xp = xp + $1, daily_xp_seconds = daily_xp_seconds + $2, last_active_date = CURRENT_DATE, updated_at = NOW()
+     WHERE id = 1`,
+    [xp, seconds]
+  );
+}

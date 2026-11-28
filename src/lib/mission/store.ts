@@ -1,15 +1,17 @@
 import type { DbClient } from '@/db/client';
-import { applyReview } from '@/lib/review';
+import { addXp, applyReview, startLearning } from '@/lib/review';
 import { mistakeTypeForCategory, recordMistake } from '@/lib/mistakes';
-import { previewIntervals, RATING_QUALITY, ratingAction, type Rating } from '@/lib/sm2-preview';
+import { RATING_QUALITY, ratingAction, type Rating } from '@/lib/sm2-preview';
 import { applyMissionCompletion, effectiveStreak } from '@/lib/streak';
-import { zurichDate } from '@/lib/zurich-date';
+import { learningDate } from '@/lib/zurich-date';
 import { buildMission } from './builder';
+import { appearancesUpTo, decideLearning, isWordStep, previewForStep, reschedule } from './learning';
 import { fridayLineForFinish, fridayLineForStep } from './friday-lines';
 import type { ClientMission, MissionBuildStats, MissionStep, MissionSummary, StepAnswer, StepResult } from './types';
 
 export const COMPLETION_BONUS_XP = 50;
 const CHOICE_XP = 10;
+const LEARN_XP = 5; // a passed repeat card, or meeting a new word
 const RATINGS: Rating[] = ['again', 'hard', 'good', 'easy', 'know'];
 
 interface MissionRow {
@@ -38,7 +40,7 @@ async function loadByDate(db: DbClient, date: string): Promise<MissionRow | null
 
 /** Today's mission (Zurich day). Built and saved the first time it is asked for. */
 export async function getOrCreateTodayMission(db: DbClient, now: Date = new Date()): Promise<MissionRow> {
-  const date = zurichDate(now);
+  const date = learningDate(now);
   const existing = await loadByDate(db, date);
   if (existing) return existing;
 
@@ -70,7 +72,7 @@ export async function answerStep(
   const res = await db.query<MissionRow>(`SELECT * FROM missions WHERE id = $1`, [input.missionId]);
   const row = res.rows[0];
   if (!row) throw new MissionError('Mission not found', 404);
-  if (row.mission_date !== zurichDate(now)) {
+  if (row.mission_date !== learningDate(now)) {
     throw new MissionError('This mission belongs to another day. Reload to get today\'s mission.', 409);
   }
   if (row.completed_at || input.stepIndex !== row.current_index) return row; // stale or repeated tap
@@ -94,17 +96,36 @@ export async function answerStep(
   }
 
   let result: StepResult;
+  let steps = row.steps_json;
+  let results = [...row.results_json];
 
   if ((step.kind === 'review' || step.kind === 'new') && a.kind === 'word') {
-    const review = await applyReview(db, step.word.itemId, {
-      quality: RATING_QUALITY[a.rating],
-      action: ratingAction(a.rating),
-    });
-    if (a.rating === 'again') {
+    // Learning steps (see learning.ts): repeat in this mission, or graduate to normal SM-2.
+    const d = decideLearning(step, a.rating, appearancesUpTo(steps, input.stepIndex));
+    let xp = 0;
+    if (d.graduate || d.lapse) {
+      const review = await applyReview(db, step.word.itemId, {
+        quality: RATING_QUALITY[a.rating],
+        action: ratingAction(a.rating),
+      });
+      xp = review.xpDelta;
+    } else {
+      if (d.startsLearning) await startLearning(db, step.word.itemId);
+      xp = a.rating === 'again' && !d.startsLearning ? 0 : LEARN_XP;
+      await addXp(db, xp);
+    }
+    if (d.mistake) {
       const label = `${step.word.article ? `${step.word.article} ` : ''}${step.word.german}`;
       await recordMistake(db, { itemId: step.word.itemId, type: 'vocab', label });
     }
-    result = { answer: a, correct: a.rating !== 'again', xp: review.xpDelta };
+    ({ steps, results } = reschedule(steps, results, input.stepIndex, d.needs, a.rating));
+    result = {
+      answer: a,
+      correct: a.rating !== 'again',
+      xp,
+      ...(d.graduate ? { graduated: true } : {}),
+      ...(d.lapse ? { lapse: true } : {}),
+    };
   } else if (step.kind === 'grammar-intro') {
     result = { answer: { kind: 'grammar-intro' }, correct: null, xp: 0 };
   } else if ((step.kind === 'grammar-drill' || step.kind === 'listen') && a.kind === 'choice') {
@@ -133,25 +154,24 @@ export async function answerStep(
     throw new MissionError('Answer does not fit this step', 400); // unreachable after validateAnswer
   }
 
-  const results = [...row.results_json];
   results[input.stepIndex] = result;
   const nextIndex = input.stepIndex + 1;
   let xpEarned = row.xp_earned + result.xp;
-  const finished = nextIndex >= row.steps_json.length;
+  const finished = nextIndex >= steps.length; // repeats may have added steps
 
   let summary: MissionSummary | null = null;
   if (finished) {
-    summary = await completeMission(db, row, results, xpEarned);
+    summary = await completeMission(db, { ...row, steps_json: steps }, results, xpEarned);
     xpEarned = summary.xpEarned;
   }
 
-  // The step is already claimed (current_index = nextIndex); store its result.
+  // The step is already claimed (current_index = nextIndex); store its result (+ any new repeat steps).
   await db.query(
     `UPDATE missions
-     SET results_json = $1::jsonb, xp_earned = $2, summary_json = $3::jsonb,
-         completed_at = CASE WHEN $4::boolean THEN NOW() ELSE completed_at END, updated_at = NOW()
-     WHERE id = $5 AND current_index = $6`,
-    [JSON.stringify(results), xpEarned, summary ? JSON.stringify(summary) : null, finished, row.id, nextIndex]
+     SET steps_json = $1::jsonb, results_json = $2::jsonb, xp_earned = $3, summary_json = $4::jsonb,
+         completed_at = CASE WHEN $5::boolean THEN NOW() ELSE completed_at END, updated_at = NOW()
+     WHERE id = $6 AND current_index = $7`,
+    [JSON.stringify(steps), JSON.stringify(results), xpEarned, summary ? JSON.stringify(summary) : null, finished, row.id, nextIndex]
   );
   const updated = await db.query<MissionRow>(`SELECT * FROM missions WHERE id = $1`, [row.id]);
   return updated.rows[0];
@@ -198,16 +218,27 @@ async function completeMission(
     [next.streakDays, next.shields, next.lastStreakDate, COMPLETION_BONUS_XP]
   );
 
+  // A new word counts as learned once it graduated today (or was fast-tracked).
+  // Results saved before step 3b have no `graduated` flag: then "not Again" counts, as before.
+  const graduatedIds = new Set<number>();
+  row.steps_json.forEach((st, i) => {
+    if (isWordStep(st) && results[i]?.graduated) graduatedIds.add(st.word.itemId);
+  });
   const wordsLearned = row.steps_json.filter((st, i) => {
+    if (st.kind !== 'new') return false;
     const r = results[i];
-    return st.kind === 'new' && r?.answer.kind === 'word' && r.answer.rating !== 'again';
+    if (graduatedIds.has(st.word.itemId)) return true;
+    return r?.graduated === undefined && !r?.lapse && r?.answer.kind === 'word' && r.answer.rating !== 'again' &&
+      !row.steps_json.some((x) => x.kind === 'review' && x.learn && x.word.itemId === st.word.itemId);
   }).length;
+  const relearned = results.filter((r) => r?.lapse).length;
+  const repeatsDone = row.steps_json.filter((st, i) => st.kind === 'review' && st.learn && results[i]).length;
   const choices = results.filter((r, i) => {
     const k = row.steps_json[i].kind;
     return r && (k === 'grammar-drill' || k === 'listen');
   });
 
-  const partial = { streakAfter: next.streakDays, wordsLearned, streakChange: next.change };
+  const partial = { streakAfter: next.streakDays, wordsLearned, streakChange: next.change, relearned };
   return {
     xpEarned: xpSoFar + COMPLETION_BONUS_XP,
     completionBonus: COMPLETION_BONUS_XP,
@@ -217,6 +248,8 @@ async function completeMission(
     shieldsAfter: next.shields,
     shieldEarned: next.shieldEarned,
     wordsLearned,
+    relearned,
+    repeatsDone,
     correctChoices: choices.filter((r) => r?.correct).length,
     totalChoices: choices.length,
     fridayLine: fridayLineForFinish(partial),
@@ -252,7 +285,7 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
     if (s.kind === 'review' || s.kind === 'new') {
       return {
         ...s,
-        intervals: previewIntervals(states.get(s.word.itemId), now),
+        intervals: previewForStep(s, states.get(s.word.itemId), appearancesUpTo(steps, i), now),
         friday: fridayLineForStep(s, i, byItem.get(s.word.itemId) ?? 0),
       };
     }
@@ -269,7 +302,8 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
     total: steps.length,
     estimatedMinutes: row.estimated_minutes,
     counts: {
-      reviews: steps.filter((s) => s.kind === 'review').length,
+      reviews: steps.filter((s) => s.kind === 'review' && !s.learn).length,
+      repeats: steps.filter((s) => s.kind === 'review' && s.learn).length,
       newWords: steps.filter((s) => s.kind === 'new').length,
       grammarDrills: steps.filter((s) => s.kind === 'grammar-drill').length,
       listening: steps.filter((s) => s.kind === 'listen').length,

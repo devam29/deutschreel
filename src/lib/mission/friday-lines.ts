@@ -51,6 +51,17 @@ const NEW_LINES = [
   'Picture where you\'d use this in Zürich. It sticks better.',
 ];
 
+const REPEAT_LINES: Record<'new' | 'lapse', [string, string]> = {
+  new: [
+    'Same word, a few cards later. This is how it moves into long-term memory.',
+    'Last check for this one today. Nail it and it graduates.',
+  ],
+  lapse: [
+    'This one slipped. Second chance, right now.',
+    'Again, to make it stick. Then I leave it alone for a while.',
+  ],
+};
+
 const FAST_TRACK_LINE = 'Rusty, not a beginner. If you know it, tap "I know this".';
 
 /** `mistakeCount` = how often this word/topic was already wrong (from the mistakes table). */
@@ -59,6 +70,7 @@ export function fridayLineForStep(step: MissionStep, index: number, mistakeCount
     case 'review':
     case 'new': {
       const w = step.word;
+      if (step.kind === 'review' && step.learn) return REPEAT_LINES[step.learn.origin][step.learn.stage - 1];
       if (mistakeCount >= 2) {
         return `${ordinal(mistakeCount + 1)} round with ${w.article ? `${w.article} ` : ''}${w.german}. I'm keeping score, Dev.`;
       }
@@ -81,11 +93,14 @@ export function fridayLineForStep(step: MissionStep, index: number, mistakeCount
   }
 }
 
-export function fridayLineForFinish(s: Pick<MissionSummary, 'streakAfter' | 'wordsLearned' | 'streakChange'>): string {
+export function fridayLineForFinish(
+  s: Pick<MissionSummary, 'streakAfter' | 'wordsLearned' | 'streakChange'> & { relearned?: number }
+): string {
   if (s.streakChange === 'reset' || s.streakChange === 'first') {
     return `Day 1 of a new streak. ${s.wordsLearned} new words in the bag. Same time tomorrow?`;
   }
   if (s.streakChange === 'shield-saved') return 'A shield saved your streak. Don\'t make me use another one.';
+  if (s.relearned && s.relearned >= 3) return `${s.relearned} old words slipped and we caught them all. That's the real work.`;
   if (s.streakAfter >= 7) return `${s.streakAfter} days in a row. Okay, I'm actually impressed.`;
   return `${s.wordsLearned} new words today. Your landlord will never see it coming.`;
 }

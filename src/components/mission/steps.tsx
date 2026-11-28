@@ -132,7 +132,11 @@ export function WordStep({
           </>
         ) : (
           <p className="text-[14px] font-semibold text-ink-3">
-            {step.kind === 'review' ? 'Do you remember what it means?' : 'New word. Guess first, then show.'}
+            {step.kind === 'new'
+              ? 'New word. Guess first, then show.'
+              : step.learn
+                ? 'You saw this a few cards ago. Still there?'
+                : 'Do you remember what it means?'}
           </p>
         )}
       </StepCard>
@@ -156,7 +160,11 @@ export function WordStep({
               type="button"
               disabled={busy}
               onClick={() => onRate(r)}
-              aria-label={`${RATING_STYLE[r].label}, next review in ${step.intervals?.[r] ?? ''}`}
+              aria-label={`${RATING_STYLE[r].label}, ${
+                step.intervals?.[r] === 'this session' || step.intervals?.[r] === 'tomorrow'
+                  ? `comes back ${step.intervals?.[r]}`
+                  : `next review in ${step.intervals?.[r] ?? ''}`
+              }`}
               className={`flex h-[62px] cursor-pointer flex-col items-center justify-center rounded-[18px] text-[14px] font-extrabold transition-transform active:translate-y-[4px] active:shadow-none disabled:opacity-60 ${RATING_STYLE[r].cls}`}
             >
               {RATING_STYLE[r].label}

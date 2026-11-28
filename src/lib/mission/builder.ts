@@ -1,8 +1,9 @@
 import type { DbClient } from '@/db/client';
 import { ALL_GRAMMAR_TOPICS, type GrammarTopicFull } from '@/data/grammar-curriculum';
 import { STARTER_CARDS } from '@/data/curriculum';
-import { zurichDate } from '@/lib/zurich-date';
+import { learningDate } from '@/lib/zurich-date';
 import type { EarCheckCard } from '@/types';
+import { planNewWordRepeats } from './learning';
 import { emptySkipCounts, fold, reviewSkipReason, skipReason, toWordCard, type LexiconRow, type SkipReason } from './quality';
 import type { GrammarDrill, ListenOption, MissionBuildStats, MissionStep, SkipCounts } from './types';
 
@@ -11,7 +12,11 @@ import type { GrammarDrill, ListenOption, MissionBuildStats, MissionStep, SkipCo
 export const MAX_REVIEWS = 20;
 export const NEW_PER_DAY = 12; // Dev's pace for A2 by mid-Feb
 export const MAX_DRILLS = 3;
-const NEW_LEVEL_ORDER = ['A1.1', 'A1.2', 'A2.1', 'A2.2'];
+/** Words from below Dev's level that he hasn't learned yet ("gaps"), mixed in per mission. */
+export const MAX_GAPS_PER_MISSION = 4;
+export const LEVEL_ORDER = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1'] as const;
+/** A repeat card is quicker than a first look: see it, recall, rate. */
+export const REPEAT_SECONDS = 12;
 
 /** Seconds per step, used for the time estimate shown on Today. */
 export const STEP_SECONDS: Record<MissionStep['kind'], number> = {
@@ -87,7 +92,10 @@ export function pickGrammarTopic(
   const pool = atLevel.length > 0 ? atLevel : topics.filter((t) => t.drills.length > 0);
   if (pool.length === 0) return null;
 
-  const withMistakes = pool
+  // Weak topics may come from Dev's level OR below (e.g. a rusty Dativ for an A2 learner).
+  const rank = (l: string) => LEVEL_ORDER.indexOf(l as (typeof LEVEL_ORDER)[number]);
+  const weakPool = topics.filter((t) => t.drills.length > 0 && rank(t.level) <= rank(level));
+  const withMistakes = (weakPool.length ? weakPool : pool)
     .map((t) => ({ t, n: mistakesByTopic.get(t.id) ?? 0 }))
     .filter((x) => x.n > 0)
     .sort((a, b) => b.n - a.n);
@@ -125,8 +133,29 @@ export function rotateBySeed<T>(items: T[], seed: string): T[] {
   return [...items.slice(shift), ...items.slice(0, shift)];
 }
 
+/** Levels for new words: Dev's level and above (in order), and the "gap" levels below it. */
+export function splitLevels(level: string): { primaryLevels: string[]; gapLevels: string[] } {
+  const idx = Math.max(0, LEVEL_ORDER.indexOf(level as (typeof LEVEL_ORDER)[number]));
+  return { primaryLevels: LEVEL_ORDER.slice(idx), gapLevels: LEVEL_ORDER.slice(0, idx) };
+}
+
+/** Spreads the gap words evenly between the words at Dev's level: m m g m m g … */
+export function mixNewWords<T>(main: T[], gaps: T[]): T[] {
+  if (gaps.length === 0) return main;
+  if (main.length === 0) return gaps;
+  const every = Math.max(1, Math.floor(main.length / gaps.length));
+  const out: T[] = [];
+  let g = 0;
+  main.forEach((m, i) => {
+    out.push(m);
+    if (g < gaps.length && (i + 1) % every === 0) out.push(gaps[g++]);
+  });
+  while (g < gaps.length) out.push(gaps[g++]);
+  return out;
+}
+
 export function estimateMinutes(steps: MissionStep[]): number {
-  const sec = steps.reduce((s, st) => s + STEP_SECONDS[st.kind], 0);
+  const sec = steps.reduce((s, st) => s + (st.kind === 'review' && st.learn ? REPEAT_SECONDS : STEP_SECONDS[st.kind]), 0);
   return Math.max(1, Math.round(sec / 60));
 }
 
@@ -226,37 +255,46 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   );
   for (const k of known.rows) seen.add(fold(k.german_text.trim()));
 
-  // ---- b) New words: A1 first, then A2; page through until 12 good ones ----
-  let newPicked: LexiconRow[] = [];
+  // ---- b) New words: Dev's level first, plus up to 4 "gaps" from below it ----
+  const statsRow = await db.query<{ current_active_level: string }>(
+    `SELECT current_active_level FROM user_stats WHERE id = 1`
+  );
+  const level = statsRow.rows[0]?.current_active_level ?? 'A1.1';
+  const { primaryLevels, gapLevels } = splitLevels(level);
   let newSkipped = emptySkipCounts();
   let newScanned = 0;
   const PAGE = 400;
-  for (let offset = 0; newPicked.length < NEW_PER_DAY; offset += PAGE) {
-    const page = await db.query<LexiconRow>(
-      `SELECT ${ROW_COLUMNS}
-       FROM lexicon_items l
-       JOIN curriculum_units u ON u.id = l.unit_id
-       LEFT JOIN user_memory_state m ON m.item_id = l.id
-       WHERE (m.item_id IS NULL OR m.status = 'unseen')
-         AND l.item_type IN ('word', 'phrase')
-         AND u.cefr_level IN ('A1.1', 'A1.2', 'A2.1', 'A2.2')
-       ORDER BY
-         CASE u.cefr_level WHEN 'A1.1' THEN 1 WHEN 'A1.2' THEN 2 WHEN 'A2.1' THEN 3 ELSE 4 END,
-         u.unit_order ASC, l.frequency_rank ASC, l.id ASC
-       LIMIT ${PAGE} OFFSET ${offset}`
-    );
-    if (page.rows.length === 0) break;
-    const sel = selectItems(page.rows, NEW_PER_DAY - newPicked.length, seen);
-    newPicked = newPicked.concat(sel.picked);
-    newSkipped = addSkips(newSkipped, sel.skipped);
-    newScanned += sel.scanned;
-  }
+  const pickFrom = async (levels: string[], n: number): Promise<LexiconRow[]> => {
+    let picked: LexiconRow[] = [];
+    if (levels.length === 0 || n <= 0) return picked;
+    for (let offset = 0; picked.length < n; offset += PAGE) {
+      const page = await db.query<LexiconRow>(
+        `SELECT ${ROW_COLUMNS}
+         FROM lexicon_items l
+         JOIN curriculum_units u ON u.id = l.unit_id
+         LEFT JOIN user_memory_state m ON m.item_id = l.id
+         WHERE (m.item_id IS NULL OR m.status = 'unseen')
+           AND l.item_type IN ('word', 'phrase')
+           AND u.cefr_level = ANY($1::text[])
+         ORDER BY array_position($1::text[], u.cefr_level), u.unit_order ASC, l.frequency_rank ASC, l.id ASC
+         LIMIT ${PAGE} OFFSET ${offset}`,
+        [levels]
+      );
+      if (page.rows.length === 0) break;
+      const sel = selectItems(page.rows, n - picked.length, seen);
+      picked = picked.concat(sel.picked);
+      newSkipped = addSkips(newSkipped, sel.skipped);
+      newScanned += sel.scanned;
+    }
+    return picked;
+  };
+  const gapPool = await pickFrom(gapLevels, NEW_PER_DAY);
+  const main = await pickFrom(primaryLevels, NEW_PER_DAY - Math.min(MAX_GAPS_PER_MISSION, gapPool.length));
+  // If Dev's level runs out of clean words, fill up with more gaps.
+  const gaps = gapPool.slice(0, Math.max(Math.min(MAX_GAPS_PER_MISSION, gapPool.length), NEW_PER_DAY - main.length));
+  const newPicked = mixNewWords(main, gaps);
 
-  // ---- c) Grammar bite at Dev's level ----
-  const stats = await db.query<{ current_active_level: string }>(
-    `SELECT current_active_level FROM user_stats WHERE id = 1`
-  );
-  const level = stats.rows[0]?.current_active_level ?? 'A1.1';
+  // ---- c) Grammar bite at Dev's level (weak topics from below his level allowed) ----
   const mistakeRows = await db.query<{ topic_id: string; total: string }>(
     `SELECT topic_id, SUM(count)::text AS total FROM mistakes WHERE topic_id IS NOT NULL GROUP BY topic_id`
   );
@@ -266,7 +304,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   // ---- d) Listening: hand-written ear-checks first, then sentences Dev already knows ----
   const starter = starterListenSteps().find((s) => !usedListen.has(s.sourceId)) ?? null;
   let listen: Extract<MissionStep, { kind: 'listen' }> | null = starter
-    ? { ...starter, options: rotateBySeed(starter.options, `${starter.sourceId}:${zurichDate(now)}`) }
+    ? { ...starter, options: rotateBySeed(starter.options, `${starter.sourceId}:${learningDate(now)}`) }
     : null;
   let listenSource: MissionBuildStats['listenSource'] = listen ? 'starter' : 'none';
   if (!listen) {
@@ -293,19 +331,21 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
         sourceId: `item-${target.id}`,
         itemId: target.id,
         audioText: target.example_sentence_de,
-        options: rotateBySeed(raw, `item-${target.id}:${zurichDate(now)}`),
+        options: rotateBySeed(raw, `item-${target.id}:${learningDate(now)}`),
       };
       listenSource = 'lexicon';
     }
   }
 
-  const steps = assembleSteps({
+  const baseSteps = assembleSteps({
     reviews: reviewSel.picked,
     newItems: newPicked,
     topic: grammar?.topic ?? null,
     drills: grammar ? pickDrills(grammar.topic) : [],
     listen,
   });
+  // Every new word gets its two learning-step repeats planned in (see learning.ts).
+  const steps = planNewWordRepeats(baseSteps);
 
   return {
     steps,

@@ -2,13 +2,13 @@ import { NextRequest, NextResponse } from 'next/server';
 import { ensureDbReady, getDbMode } from '@/db/client';
 import { hasGeminiKey } from '@/lib/gemini';
 import { effectiveStreak } from '@/lib/streak';
-import { zurichDate } from '@/lib/zurich-date';
+import { learningDate } from '@/lib/zurich-date';
 
 /** Streak to show today: 0 if the run is broken (or never started since step 3). */
 function shownStreak(row: { streak_days: number; streak_shields: number; last_streak_date?: string | null }) {
   return effectiveStreak(
     { streakDays: row.streak_days, shields: row.streak_shields, lastStreakDate: row.last_streak_date ?? null },
-    zurichDate()
+    learningDate()
   );
 }
 

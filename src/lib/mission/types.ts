@@ -30,8 +30,18 @@ export interface ListenOption {
   isCorrect: boolean;
 }
 
+/**
+ * A repeat of a word inside the same mission (Anki-style learning step).
+ * stage 1 = soon (after 3-5 other cards), stage 2 = later in the mission.
+ * origin 'new' = a word met today, 'lapse' = an old word Dev forgot.
+ */
+export interface LearnInfo {
+  stage: 1 | 2;
+  origin: 'new' | 'lapse';
+}
+
 export type MissionStep =
-  | { kind: 'review'; word: WordCardData }
+  | { kind: 'review'; word: WordCardData; learn?: LearnInfo }
   | { kind: 'new'; word: WordCardData; canFastTrack: boolean }
   | {
       kind: 'grammar-intro';
@@ -62,6 +72,10 @@ export interface StepResult {
   answer: StepAnswer;
   correct: boolean | null;
   xp: number;
+  /** Word left the learning steps with this answer and got a normal SM-2 date. */
+  graduated?: boolean;
+  /** An old review card was forgotten and went back into learning. */
+  lapse?: boolean;
 }
 
 export interface SkipCounts {
@@ -91,6 +105,10 @@ export interface MissionSummary {
   shieldsAfter: number;
   shieldEarned: boolean;
   wordsLearned: number;
+  /** Old words forgotten today and relearned in the mission. */
+  relearned?: number;
+  /** Extra repeat cards answered (learning steps). */
+  repeatsDone?: number;
   correctChoices: number;
   totalChoices: number;
   fridayLine: string;
@@ -105,7 +123,7 @@ export interface ClientMission {
   currentIndex: number;
   total: number;
   estimatedMinutes: number;
-  counts: { reviews: number; newWords: number; grammarDrills: number; listening: number };
+  counts: { reviews: number; newWords: number; grammarDrills: number; listening: number; repeats: number };
   xpEarned: number;
   completed: boolean;
   summary: MissionSummary | null;

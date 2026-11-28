@@ -162,7 +162,9 @@ export function MissionSession() {
       </div>
 
       <p className="relative text-[12px] font-extrabold tracking-[0.08em] text-ink-3">
-        {KICKER[step.kind]}
+        {step.kind === 'review' && step.learn
+          ? `${step.learn.origin === 'lapse' ? 'RELEARN' : 'AGAIN'} · CHECK ${step.learn.stage} OF 2`
+          : KICKER[step.kind]}
         {word ? ` · ${word.level}` : ''}
         {step.kind === 'grammar-drill' ? ` · ${step.topicTitle.split(/[(:]/)[0].trim().toUpperCase()}` : ''}
       </p>

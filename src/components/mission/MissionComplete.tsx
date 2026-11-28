@@ -57,6 +57,7 @@ export function MissionComplete({ summary }: { summary: MissionSummary }) {
       {summary.totalChoices > 0 && (
         <p className="text-[14px] font-semibold text-ink-3">
           Quiz: {summary.correctChoices} of {summary.totalChoices} right
+          {summary.relearned ? ` · ${summary.relearned} forgotten ${summary.relearned === 1 ? 'word' : 'words'} relearned` : ''}
         </p>
       )}
 
