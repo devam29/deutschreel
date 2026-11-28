@@ -23,7 +23,14 @@ export interface LexiconRow {
 export type SkipReason = keyof SkipCounts;
 
 export function emptySkipCounts(): SkipCounts {
-  return { hindiPlaceholder: 0, templateScript: 0, exampleMissingWord: 0, brokenMeaning: 0, duplicate: 0 };
+  return {
+    hindiPlaceholder: 0,
+    templateScript: 0,
+    exampleMissingWord: 0,
+    brokenMeaning: 0,
+    placeholderExample: 0,
+    duplicate: 0,
+  };
 }
 
 const ARTICLE_RE = /^(der|die|das)\s+/i;
@@ -73,11 +80,35 @@ export function isBrokenMeaning(english: string): boolean {
   return false;
 }
 
+/**
+ * Filler text the old import scripts wrote instead of a real example:
+ * "to open — official Goethe example", "From <file>.pdf", "I need the Sg. today.",
+ * and the matching fake German "Ich brauche den … heute." / "Ich lerne der … aus meinem Kurs."
+ */
+export function isPlaceholderExample(de: string, en: string): boolean {
+  if (/official goethe example|^course vocabulary|^from .+\.pdf$|^i need the (sg|pl|pi)\.? today/i.test(en.trim())) return true;
+  if (/^ich (brauche|lerne) (den|die|das|der) .+ (heute|aus meinem kurs)\.?$/i.test(de.trim())) return true;
+  return false;
+}
+
+/** Strict check for NEW words: any problem → skip (step 4 will fix the list). */
 export function skipReason(row: LexiconRow): SkipReason | null {
   if (/[A-Za-z]/.test(row.hindi_devanagari)) return 'hindiPlaceholder';
   if (row.source_pdf === 'expand-to-b1') return 'templateScript';
   if (isBrokenMeaning(row.english_meaning)) return 'brokenMeaning';
+  if (isPlaceholderExample(row.example_sentence_de, row.example_sentence_en)) return 'placeholderExample';
   if (!exampleContainsWord(row.german_text, row.example_sentence_de)) return 'exampleMissingWord';
+  return null;
+}
+
+/**
+ * Lenient check for REVIEWS: Dev is already learning these, and a skipped
+ * review would stay "due" forever. Only truly broken items are skipped;
+ * smaller problems are hidden on the card instead (see toWordCard).
+ */
+export function reviewSkipReason(row: LexiconRow): SkipReason | null {
+  if (row.source_pdf === 'expand-to-b1') return 'templateScript';
+  if (isBrokenMeaning(row.english_meaning)) return 'brokenMeaning';
   return null;
 }
 
@@ -124,6 +155,9 @@ export function toWordCard(row: LexiconRow): WordCardData {
   const article = (m ? m[1].toLowerCase() : null) as WordCardData['article'];
   const hindi = row.hindi_devanagari.trim();
   const german = row.german_text.replace(ARTICLE_RE, '').trim();
+  const exampleOk =
+    !isPlaceholderExample(row.example_sentence_de, row.example_sentence_en) &&
+    exampleContainsWord(row.german_text, row.example_sentence_de);
   return {
     itemId: row.id,
     german,
@@ -131,8 +165,9 @@ export function toWordCard(row: LexiconRow): WordCardData {
     plural: article ? formatPlural(german, row.plural_form) : '',
     english: row.english_meaning.trim(),
     hindi: hindi && !/[A-Za-z]/.test(hindi) ? hindi : null,
-    exampleDe: row.example_sentence_de.trim(),
-    exampleEn: row.example_sentence_en.trim(),
+    // Hide examples that are filler or don't contain the word (reviews are not skipped for this).
+    exampleDe: exampleOk ? row.example_sentence_de.trim() : '',
+    exampleEn: exampleOk ? row.example_sentence_en.trim() : '',
     chNote: chNoteFor(row.german_text),
     level: row.cefr_level,
   };

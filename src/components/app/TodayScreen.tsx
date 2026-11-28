@@ -1,16 +1,20 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { Flame, Target } from 'lucide-react';
+import { Check, Flame, Target } from 'lucide-react';
+import type { ClientMission } from '@/lib/mission/types';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { Pill } from '@/components/ui/Pill';
 import { STARTER_STORIES } from '@/data/curriculum';
 import { useAppState } from './AppStateProvider';
-import { goalProgress, missionPreview, wordsReviewed } from './progress';
+import { goalProgress, wordsReviewed } from './progress';
 
 /* Layout follows the approved mockup board "A+B · Today". */
 
-function fridayLine(due: number | null, reviewed: number | null): string {
+function fridayLine(mission: ClientMission | null, due: number | null, reviewed: number | null): string {
+  if (mission?.completed) return 'Done for today. The bonus reels are all yours, champion.';
+  if (mission && mission.currentIndex > 0) return `You stopped at step ${mission.currentIndex}. I saved your spot. Shall we?`;
   if (due === null || reviewed === null) return 'Moin Dev! Let me look at your notes for a second…';
   if (reviewed === 0) return 'Our first mission together! I will keep it short. Promise.';
   if (due >= 20) return `${due} words are piling up for review. Let's rescue them before they fade.`;
@@ -45,20 +49,54 @@ const BONUS_REELS = [
   },
 ];
 
+/** Short grammar topic name for Today, e.g. "Personal Pronouns". */
+function shortTopic(mission: ClientMission | null): string | null {
+  const intro = mission?.steps.find((s) => s.kind === 'grammar-intro');
+  return intro && intro.kind === 'grammar-intro' ? intro.title.split(/[(:,—]/)[0].trim() : null;
+}
+
 export function TodayScreen() {
   const { statsData } = useAppState();
   const streak = statsData?.stats.streakDays ?? null;
   const goal = goalProgress(statsData);
-  const mission = missionPreview(statsData);
-  const due = statsData ? statsData.memorySummary.dueReviewsCount : null;
   const reviewed = wordsReviewed(statsData);
+  const [mission, setMission] = useState<ClientMission | null>(null);
+  const [missionError, setMissionError] = useState(false);
 
-  const chips = [
-    { top: mission ? String(mission.reviews) : '–', bottom: 'review' },
-    { top: mission ? String(mission.newItems) : '–', bottom: 'new' },
-    { top: '1 bite', bottom: 'grammar' },
-    { top: '1 clip', bottom: 'listen' },
-  ];
+  // Today's mission is built (once per Zurich day) the first time it is requested.
+  useEffect(() => {
+    let alive = true;
+    fetch('/api/mission', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error('mission'))))
+      .then((m: ClientMission) => {
+        if (alive) setMission(m);
+      })
+      .catch(() => {
+        if (alive) setMissionError(true);
+      });
+    return () => {
+      alive = false;
+    };
+  }, []);
+
+  const due = mission ? mission.counts.reviews : statsData ? statsData.memorySummary.dueReviewsCount : null;
+  const started = Boolean(mission && mission.currentIndex > 0 && !mission.completed);
+  const topic = shortTopic(mission);
+
+  const chips = mission
+    ? [
+        { top: String(mission.counts.reviews), bottom: 'review' },
+        { top: String(mission.counts.newWords), bottom: 'new' },
+        { top: `${mission.counts.grammarDrills} Qs`, bottom: 'grammar' },
+        { top: mission.counts.listening ? '1 clip' : '–', bottom: 'listen' },
+      ]
+    : ['review', 'new', 'grammar', 'listen'].map((b) => ({ top: '–', bottom: b }));
+
+  let headline = 'Loading…';
+  if (missionError) headline = 'Tap to open';
+  else if (mission?.completed) headline = 'Mission geschafft!';
+  else if (started && mission) headline = `Continue mission (${mission.currentIndex}/${mission.total})`;
+  else if (mission) headline = `${mission.estimatedMinutes} min · ${mission.total} steps`;
 
   return (
     <div className="flex flex-col gap-5 px-5 pt-7">
@@ -91,43 +129,64 @@ export function TodayScreen() {
           className="rounded-[20px_20px_20px_6px] border border-[color:var(--line)] bg-surface px-3.5 py-3 text-[15px] font-semibold leading-snug text-ink"
         >
           <span className="sr-only">Friday says: </span>
-          {fridayLine(due, reviewed)}
+          {fridayLine(mission, due, reviewed)}
         </p>
       </div>
 
-      {/* Today's Mission (opens the Reels feed until step 3 builds the real mission) */}
+      {/* Today's Mission */}
       <Link
-        href="/practice/reels"
+        href="/mission"
         className="group flex flex-col gap-3.5 rounded-[28px] bg-primary p-5 text-on-primary shadow-[0_5px_0_var(--primary-shadow),0_18px_40px_-12px_rgba(237,200,94,0.25)] transition-[transform,box-shadow] duration-100 active:translate-y-[5px] active:shadow-none"
       >
         <span className="flex items-center justify-between gap-3">
-          <span className="flex flex-col gap-0.5">
+          <span className="flex min-w-0 flex-col gap-0.5">
             <span className="text-[12px] font-extrabold tracking-[0.08em] text-on-primary-muted">
               TODAY&apos;S MISSION
             </span>
-            <span className="font-display text-[26px] font-bold leading-tight">
-              {mission ? `${mission.minutes} min · 4 steps` : 'Loading…'}
-            </span>
+            <span className="font-display text-[26px] font-bold leading-tight">{headline}</span>
+            {topic && !mission?.completed && (
+              <span className="text-[13px] font-bold text-on-primary-muted">Grammar: {topic}</span>
+            )}
           </span>
           <span
             aria-hidden="true"
             className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-on-primary transition-transform group-hover:scale-105"
           >
-            <svg width="22" height="22" viewBox="0 0 24 24">
-              <path d="M8 5l11 7-11 7z" fill="#EDC85E" />
-            </svg>
+            {mission?.completed ? (
+              <Check className="h-6 w-6 text-primary" strokeWidth={3} />
+            ) : (
+              <svg width="22" height="22" viewBox="0 0 24 24">
+                <path d="M8 5l11 7-11 7z" fill="#EDC85E" />
+              </svg>
+            )}
           </span>
         </span>
-        <span className="grid grid-cols-4 gap-1.5 text-center text-[12px] font-extrabold leading-tight">
-          {chips.map((c) => (
-            <span key={c.bottom} className="rounded-[12px] bg-[rgba(255,255,255,0.7)] px-0.5 py-2">
-              {c.top}
-              <br />
-              {c.bottom}
+        {mission?.completed && mission.summary ? (
+          <span className="rounded-[12px] bg-[rgba(255,255,255,0.7)] px-3 py-2 text-center text-[13px] font-extrabold">
+            +{mission.summary.xpEarned} XP · {mission.summary.wordsLearned} new words · streak {mission.summary.streakAfter}
+          </span>
+        ) : (
+          <>
+            {started && mission && (
+              <span className="h-2.5 overflow-hidden rounded-full bg-[rgba(26,16,48,0.15)]" aria-hidden="true">
+                <span
+                  className="block h-full rounded-full bg-on-primary"
+                  style={{ width: `${(mission.currentIndex / mission.total) * 100}%` }}
+                />
+              </span>
+            )}
+            <span className="grid grid-cols-4 gap-1.5 text-center text-[12px] font-extrabold leading-tight">
+              {chips.map((c) => (
+                <span key={c.bottom} className="rounded-[12px] bg-[rgba(255,255,255,0.7)] px-0.5 py-2">
+                  {c.top}
+                  <br />
+                  {c.bottom}
+                </span>
+              ))}
             </span>
-          ))}
-        </span>
-        <span className="sr-only">Start today&apos;s mission</span>
+          </>
+        )}
+        <span className="sr-only">{mission?.completed ? "See today's results" : "Start today's mission"}</span>
       </Link>
 
       {/* Bonus reels */}
@@ -136,7 +195,9 @@ export function TodayScreen() {
           <h2 id="bonus-title" className="text-[18px] font-semibold text-ink">
             Bonus reels
           </h2>
-          <span className="text-[12px] font-bold text-ink-3">best after your mission</span>
+          <span className="text-[12px] font-bold text-ink-3">
+            {mission?.completed ? 'all yours today' : 'best after your mission'}
+          </span>
         </div>
         <ul className="no-scrollbar -mx-5 flex gap-2.5 overflow-x-auto px-5 pb-2">
           {BONUS_REELS.map((r) => (

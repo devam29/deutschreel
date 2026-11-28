@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { exampleContainsWord, formatPlural, skipReason, toWordCard, type LexiconRow } from '../src/lib/mission/quality';
+import { exampleContainsWord, formatPlural, reviewSkipReason, skipReason, toWordCard, type LexiconRow } from '../src/lib/mission/quality';
 import { buildMission, estimateMinutes, NEW_PER_DAY, pickGrammarTopic, selectItems } from '../src/lib/mission/builder';
 import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
 import { ALL_GRAMMAR_TOPICS } from '../src/data/grammar-curriculum';
@@ -52,6 +52,25 @@ test('filter: example must contain the word', () => {
 test('filter: broken meanings ("Sg.", "Course vocabulary: …") are skipped', () => {
   assert.equal(skipReason(row({ german_text: 'der Reis', english_meaning: 'Sg.', hindi_devanagari: '' , example_sentence_de: 'Ich brauche den Reis heute.' })), 'brokenMeaning');
   assert.equal(skipReason(row({ english_meaning: 'Course vocabulary: April' })), 'brokenMeaning');
+});
+
+test('filter: filler examples from old import scripts are skipped for new words', () => {
+  assert.equal(skipReason(row({ example_sentence_en: 'corner — official Goethe example' })), 'placeholderExample');
+  assert.equal(skipReason(row({ example_sentence_en: 'From A1.1_German 1 FS 25 Script .pdf' })), 'placeholderExample');
+  assert.equal(
+    skipReason(row({ german_text: 'der Reis', english_meaning: 'rice', example_sentence_de: 'Ich brauche den Reis heute.', example_sentence_en: 'I need the rice today.' })),
+    'placeholderExample'
+  );
+});
+
+test('reviews are lenient: only truly broken items skipped, bad parts hidden', () => {
+  const placeholderHindi = row({ hindi_devanagari: 'Course word (शब्द)', example_sentence_en: 'x — official Goethe example' });
+  assert.equal(reviewSkipReason(placeholderHindi), null, 'still reviewed');
+  const card = toWordCard(placeholderHindi);
+  assert.equal(card.hindi, null, 'placeholder Hindi hidden');
+  assert.equal(card.exampleDe, '', 'filler example hidden');
+  assert.equal(reviewSkipReason(row({ source_pdf: 'expand-to-b1' })), 'templateScript');
+  assert.equal(reviewSkipReason(row({ english_meaning: 'Sg.' })), 'brokenMeaning');
 });
 
 test('selectItems: takes first N good items, counts every skip reason, no duplicates', () => {

@@ -36,26 +36,3 @@ export function wordsReviewed(stats: PersistentStatsPayload | null): number | nu
   const m = stats.memorySummary;
   return m.learningCount + m.fastTrackedCount + m.masteredCount;
 }
-
-/* ---------- Today's Mission preview (step 3 builds the real mission) ---------- */
-
-/** PLACEHOLDER: planned new items per day until step 3 decides the real number. */
-export const PLANNED_NEW_PER_DAY = 8;
-/** PLACEHOLDER: cap on reviews in one mission, so a backlog can't make it huge. */
-export const MISSION_REVIEW_CAP = 20;
-
-export interface MissionPreview {
-  reviews: number;
-  newItems: number;
-  minutes: number;
-}
-
-export function missionPreview(stats: PersistentStatsPayload | null): MissionPreview | null {
-  if (!stats) return null;
-  const reviews = Math.min(stats.memorySummary.dueReviewsCount, MISSION_REVIEW_CAP);
-  const newItems = Math.min(PLANNED_NEW_PER_DAY, stats.memorySummary.unseenCount);
-  // PLACEHOLDER estimate: ~20s per review, ~45s per new item, 3 min grammar, 2 min listening.
-  const est = reviews * (20 / 60) + newItems * (45 / 60) + 3 + 2;
-  const minutes = Math.max(10, Math.min(20, Math.round(est)));
-  return { reviews, newItems, minutes };
-}

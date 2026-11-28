@@ -69,6 +69,7 @@ export interface SkipCounts {
   templateScript: number;
   exampleMissingWord: number;
   brokenMeaning: number;
+  placeholderExample: number;
   duplicate: number;
 }
 

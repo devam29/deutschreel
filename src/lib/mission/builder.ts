@@ -2,7 +2,7 @@ import type { DbClient } from '@/db/client';
 import { ALL_GRAMMAR_TOPICS, type GrammarTopicFull } from '@/data/grammar-curriculum';
 import { STARTER_CARDS } from '@/data/curriculum';
 import type { EarCheckCard } from '@/types';
-import { emptySkipCounts, fold, skipReason, toWordCard, type LexiconRow } from './quality';
+import { emptySkipCounts, fold, reviewSkipReason, skipReason, toWordCard, type LexiconRow, type SkipReason } from './quality';
 import type { GrammarDrill, ListenOption, MissionBuildStats, MissionStep, SkipCounts } from './types';
 
 /* ==================== Settings ==================== */
@@ -33,14 +33,19 @@ export interface SelectResult {
  * Walks candidates in order and keeps the first `n` good ones.
  * `seenHeadwords` (folded German text) prevents the same word twice.
  */
-export function selectItems(rows: LexiconRow[], n: number, seenHeadwords: Set<string> = new Set()): SelectResult {
+export function selectItems(
+  rows: LexiconRow[],
+  n: number,
+  seenHeadwords: Set<string> = new Set(),
+  check: (row: LexiconRow) => SkipReason | null = skipReason
+): SelectResult {
   const picked: LexiconRow[] = [];
   const skipped = emptySkipCounts();
   let scanned = 0;
   for (const row of rows) {
     if (picked.length >= n) break;
     scanned += 1;
-    const reason = skipReason(row);
+    const reason = check(row);
     if (reason) {
       skipped[reason] += 1;
       continue;
@@ -62,6 +67,7 @@ export function addSkips(a: SkipCounts, b: SkipCounts): SkipCounts {
     templateScript: a.templateScript + b.templateScript,
     exampleMissingWord: a.exampleMissingWord + b.exampleMissingWord,
     brokenMeaning: a.brokenMeaning + b.brokenMeaning,
+    placeholderExample: a.placeholderExample + b.placeholderExample,
     duplicate: a.duplicate + b.duplicate,
   };
 }
@@ -198,7 +204,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
     [nowIso]
   );
   const seen = new Set<string>();
-  const reviewSel = selectItems(dueRows.rows, MAX_REVIEWS, seen);
+  const reviewSel = selectItems(dueRows.rows, MAX_REVIEWS, seen, reviewSkipReason);
 
   // Headwords Dev already studied must not come back as "new".
   const known = await db.query<{ german_text: string }>(

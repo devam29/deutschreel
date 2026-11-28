@@ -1,22 +1,17 @@
 import type { ReactNode } from 'react';
-import { BottomNav } from '@/components/ui/BottomNav';
 import { AppStateProvider } from './AppStateProvider';
-import { FridayBubble } from './FridayBubble';
+import { ShellChrome } from './ShellChrome';
 
 /*
  * The frame around every page: a phone-width column (centred on a laptop),
- * the floating 4-tab nav, and Friday's bubble.
+ * the floating 4-tab nav, and Friday's bubble (see ShellChrome).
  * `overflow-x-clip` stops any too-wide content from making the whole page
  * scroll sideways on a phone (unlike overflow-hidden, sticky headers still work).
  */
 export function AppShell({ children }: { children: ReactNode }) {
   return (
     <AppStateProvider>
-      <div className="relative mx-auto min-h-dvh w-full max-w-[480px] overflow-x-clip">
-        <main className="pb-[calc(env(safe-area-inset-bottom,0px)+176px)]">{children}</main>
-      </div>
-      <FridayBubble />
-      <BottomNav />
+      <ShellChrome>{children}</ShellChrome>
     </AppStateProvider>
   );
 }

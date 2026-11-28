@@ -1,0 +1,202 @@
+'use client';
+
+import { useCallback, useEffect, useState } from 'react';
+import Link from 'next/link';
+import { X } from 'lucide-react';
+import { FridayOrb } from '@/components/ui/FridayOrb';
+import { PressButton } from '@/components/ui/PressButton';
+import { ProgressBar } from '@/components/ui/ProgressBar';
+import { useAppState } from '@/components/app/AppStateProvider';
+import { playSoftNudge, playSuccessChime, playTapClick } from '@/utils/sounds';
+import type { ClientMission, StepAnswer } from '@/lib/mission/types';
+import type { Rating } from '@/lib/sm2-preview';
+import { ChoiceStep, GrammarIntroStep, WordStep } from './steps';
+import { MissionComplete } from './MissionComplete';
+
+const KICKER: Record<string, string> = {
+  review: 'REVIEW',
+  new: 'NEW WORD',
+  'grammar-intro': 'GRAMMAR BITE',
+  'grammar-drill': 'GRAMMAR DRILL',
+  listen: 'LISTENING',
+};
+
+/*
+ * The mission session (mockup board "A+B · Session"): one card at a time.
+ * Every answer is saved on the server right away, so closing the app
+ * mid-mission loses nothing.
+ */
+export function MissionSession() {
+  const { refreshStats } = useAppState();
+  const [mission, setMission] = useState<ClientMission | null>(null);
+  const [viewIndex, setViewIndex] = useState(0); // step on screen (may lag behind while showing feedback)
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const [combo, setCombo] = useState(0);
+
+  const load = useCallback(async () => {
+    setError(null);
+    try {
+      const res = await fetch('/api/mission', { cache: 'no-store' });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Could not load the mission');
+      setMission(data as ClientMission);
+      setViewIndex((data as ClientMission).currentIndex);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Could not load the mission');
+    }
+  }, []);
+
+  useEffect(() => {
+    void load();
+  }, [load]);
+
+  const submit = async (answer: StepAnswer, advance: boolean) => {
+    if (!mission || busy) return null;
+    setBusy(true);
+    try {
+      const res = await fetch('/api/mission/answer', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ missionId: mission.id, stepIndex: viewIndex, answer }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        if (res.status === 409) await load(); // a new day started: load today's mission
+        throw new Error(data.error || 'Could not save your answer');
+      }
+      const next = data as ClientMission;
+      setMission(next);
+      if (advance) setViewIndex(next.currentIndex);
+      if (next.completed) void refreshStats();
+      return next;
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Could not save your answer');
+      return null;
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const onRate = async (r: Rating) => {
+    const ok = await submit({ kind: 'word', rating: r }, true);
+    if (!ok) return;
+    if (r === 'again') {
+      setCombo(0);
+      playSoftNudge();
+    } else {
+      setCombo((c) => c + 1);
+      playTapClick();
+    }
+  };
+
+  const onChoose = async (i: number) => {
+    const next = await submit({ kind: 'choice', choiceIndex: i }, false);
+    const correct = next?.results[viewIndex]?.correct;
+    if (correct === true) {
+      setCombo((c) => c + 1);
+      playSuccessChime();
+    } else if (correct === false) {
+      setCombo(0);
+      playSoftNudge();
+    }
+  };
+
+  if (error && !mission) {
+    return (
+      <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
+        <FridayOrb size="lg" />
+        <p className="text-[16px] font-semibold text-ink">{error}</p>
+        <PressButton onClick={() => void load()}>Try again</PressButton>
+      </div>
+    );
+  }
+  if (!mission) {
+    return (
+      <div className="flex min-h-dvh items-center justify-center" role="status">
+        <FridayOrb size="lg" animated label="Loading your mission" />
+      </div>
+    );
+  }
+
+  if (mission.completed && viewIndex >= mission.total && mission.summary) {
+    return <MissionComplete summary={mission.summary} />;
+  }
+
+  if (mission.total === 0) {
+    return (
+      <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
+        <FridayOrb size="lg" />
+        <p className="text-[16px] font-semibold text-ink">Nothing to do today. Enjoy Zürich!</p>
+        <PressButton href="/">Back to Today</PressButton>
+      </div>
+    );
+  }
+
+  const step = mission.steps[Math.min(viewIndex, mission.total - 1)];
+  const result = mission.results[viewIndex] ?? null;
+  const done = Math.min(mission.currentIndex, mission.total);
+  const word = step.kind === 'review' || step.kind === 'new' ? step.word : null;
+
+  return (
+    <div className="relative flex min-h-dvh flex-col gap-4 px-5 pt-6 pb-8">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-[120px] left-[50px] h-[300px] w-[300px] rounded-full"
+        style={{ background: 'radial-gradient(circle, rgba(255,107,140,0.18), transparent 70%)' }}
+      />
+
+      {/* Top bar: close, progress, combo */}
+      <div className="relative flex items-center gap-3">
+        <Link
+          href="/"
+          aria-label="Close mission (progress is saved)"
+          className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] bg-surface text-ink-3 hover:text-ink"
+        >
+          <X className="h-5 w-5" strokeWidth={2.6} aria-hidden="true" />
+        </Link>
+        <ProgressBar value={(done / mission.total) * 100} label={`Mission progress, ${done} of ${mission.total}`} />
+        <span className="w-[72px] shrink-0 text-right text-[14px] font-extrabold text-streak" aria-live="polite">
+          {combo >= 2 ? `x${combo} combo` : `${done}/${mission.total}`}
+        </span>
+      </div>
+
+      <p className="relative text-[12px] font-extrabold tracking-[0.08em] text-ink-3">
+        {KICKER[step.kind]}
+        {word ? ` · ${word.level}` : ''}
+        {step.kind === 'grammar-drill' ? ` · ${step.topicTitle.split(/[(:]/)[0].trim().toUpperCase()}` : ''}
+      </p>
+
+      <div className="relative" key={viewIndex}>
+        {(step.kind === 'review' || step.kind === 'new') && <WordStep step={step} busy={busy} onRate={(r) => void onRate(r)} />}
+        {step.kind === 'grammar-intro' && (
+          <GrammarIntroStep step={step} busy={busy} onDone={() => void submit({ kind: 'grammar-intro' }, true)} />
+        )}
+        {(step.kind === 'grammar-drill' || step.kind === 'listen') && (
+          <ChoiceStep
+            step={step}
+            result={result}
+            busy={busy}
+            onChoose={(i) => void onChoose(i)}
+            onContinue={() => setViewIndex(mission.currentIndex)}
+          />
+        )}
+      </div>
+
+      {/* Friday's line */}
+      <div className="relative flex items-center gap-2.5">
+        <FridayOrb size="sm" />
+        <p className="text-[13px] leading-snug text-[#E6E3F8]">
+          <span className="sr-only">Friday says: </span>
+          {step.friday}
+        </p>
+      </div>
+
+      {error && (
+        <p role="alert" className="relative rounded-[14px] bg-[rgba(255,155,155,0.12)] p-3 text-[14px] font-bold text-danger">
+          {error}
+        </p>
+      )}
+    </div>
+  );
+}
