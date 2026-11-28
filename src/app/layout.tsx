@@ -3,6 +3,7 @@ import { Fredoka, Noto_Sans_Devanagari, Nunito } from 'next/font/google';
 import './globals.css';
 import './tokens.css';
 import './legacy-dark.css';
+import { AppShell } from '@/components/app/AppShell';
 
 // next/font downloads the fonts at build time and serves them from this app,
 // so there is no request to Google when Dev opens the page.
@@ -50,7 +51,9 @@ export default function RootLayout({
       lang="en"
       className={`${fredoka.variable} ${nunito.variable} ${devanagari.variable}`}
     >
-      <body className="antialiased selection:bg-[#EDC85E]/30">{children}</body>
+      <body className="antialiased selection:bg-[#EDC85E]/30">
+        <AppShell>{children}</AppShell>
+      </body>
     </html>
   );
 }

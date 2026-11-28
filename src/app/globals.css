@@ -5,6 +5,16 @@
  * Colours come from tokens.css. `inline` makes Tailwind read the
  * variables at runtime instead of copying fixed values.
  */
+/*
+ * The whole app is a phone-width column (max 480px), even on a laptop.
+ * Viewport breakpoints (sm:/md:/lg:/xl:) would switch older screens to
+ * wide desktop layouts inside that narrow column, so they are turned off:
+ * every screen always uses its mobile layout.
+ */
+@theme {
+  --breakpoint-*: initial;
+}
+
 @theme inline {
   --font-display: var(--font-fredoka), var(--font-devanagari), system-ui, sans-serif;
   --font-sans: var(--font-nunito), var(--font-devanagari), system-ui, sans-serif;

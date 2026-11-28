@@ -1,5 +1,5 @@
-import { DeutschReelApp } from '@/components/DeutschReelApp';
+import { TodayScreen } from '@/components/app/TodayScreen';
 
-export default function HomePage() {
-  return <DeutschReelApp />;
+export default function TodayPage() {
+  return <TodayScreen />;
 }
