@@ -1,0 +1,213 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { exampleContainsWord, formatPlural, skipReason, toWordCard, type LexiconRow } from '../src/lib/mission/quality';
+import { buildMission, estimateMinutes, NEW_PER_DAY, pickGrammarTopic, selectItems } from '../src/lib/mission/builder';
+import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
+import { ALL_GRAMMAR_TOPICS } from '../src/data/grammar-curriculum';
+import { zurichDate } from '../src/lib/zurich-date';
+import { addItem, addUnit, createTestDb, makeDue } from './helpers/test-db';
+
+const row = (over: Partial<LexiconRow>): LexiconRow => ({
+  id: 1,
+  cefr_level: 'A1.1',
+  item_type: 'word',
+  german_text: 'die Ecke',
+  article_or_pos: 'die (noun)',
+  plural_form: '-n',
+  english_meaning: 'corner',
+  hindi_devanagari: 'कोना',
+  example_sentence_de: 'An der nächsten Ecke links.',
+  example_sentence_en: 'Left at the next corner.',
+  source_pdf: 'A1.1_Goethe_A1_Wortliste.pdf',
+  ...over,
+});
+
+/* ---------- Quality filter ---------- */
+
+test('filter: good item passes', () => {
+  assert.equal(skipReason(row({})), null);
+});
+
+test('filter: Hindi with Latin placeholder text is skipped', () => {
+  assert.equal(skipReason(row({ hindi_devanagari: 'April — संदर्भ में सीखें' })), 'hindiPlaceholder');
+  assert.equal(skipReason(row({ hindi_devanagari: 'Sg. (पाठ्यक्रम शब्द)' })), 'hindiPlaceholder');
+});
+
+test('filter: expand-to-b1 template items are skipped', () => {
+  assert.equal(skipReason(row({ source_pdf: 'expand-to-b1' })), 'templateScript');
+});
+
+test('filter: example must contain the word', () => {
+  // Real broken item from Dev's DB: der Mund with a rubbish-bin example.
+  assert.equal(
+    skipReason(row({ german_text: 'der Mund', example_sentence_de: 'Bring/Wirf sie bitte in den Müll!' })),
+    'exampleMissingWord'
+  );
+  assert.equal(skipReason(row({ example_sentence_de: '' })), 'exampleMissingWord');
+  assert.ok(exampleContainsWord('fahren', 'Er fährt jeden Tag nach Zürich.'), 'stem + umlaut match');
+  assert.ok(exampleContainsWord('der Bruder', 'Mein Bruder wohnt in München.'));
+  assert.ok(exampleContainsWord('wiederholen', 'Können Sie das bitte wiederholen?'));
+});
+
+test('filter: broken meanings ("Sg.", "Course vocabulary: …") are skipped', () => {
+  assert.equal(skipReason(row({ german_text: 'der Reis', english_meaning: 'Sg.', hindi_devanagari: '' , example_sentence_de: 'Ich brauche den Reis heute.' })), 'brokenMeaning');
+  assert.equal(skipReason(row({ english_meaning: 'Course vocabulary: April' })), 'brokenMeaning');
+});
+
+test('selectItems: takes first N good items, counts every skip reason, no duplicates', () => {
+  const rows = [
+    row({ id: 1, hindi_devanagari: 'x placeholder' }),
+    row({ id: 2, source_pdf: 'expand-to-b1' }),
+    row({ id: 3 }),
+    row({ id: 4 }), // duplicate headword "die Ecke"
+    row({ id: 5, german_text: 'der Tisch', example_sentence_de: 'Der Tisch ist neu.' }),
+    row({ id: 6, german_text: 'die Lampe', example_sentence_de: 'Die Lampe ist hell.' }),
+  ];
+  const r = selectItems(rows, 2);
+  assert.deepEqual(r.picked.map((x) => x.id), [3, 5]);
+  assert.equal(r.skipped.hindiPlaceholder, 1);
+  assert.equal(r.skipped.templateScript, 1);
+  assert.equal(r.skipped.duplicate, 1);
+  assert.equal(r.scanned, 5, 'stops scanning once N are found');
+});
+
+test('word card: plural shorthand expanded, Hindi only if real', () => {
+  const c = toWordCard(row({ german_text: 'die Toilette', plural_form: '-n' }));
+  assert.equal(c.article, 'die');
+  assert.equal(c.german, 'Toilette');
+  assert.equal(c.plural, 'die Toiletten');
+  assert.equal(formatPlural('Bruder', '¨-'), 'Plural: ¨-', 'umlaut plurals are shown as stored, never guessed');
+  assert.equal(toWordCard(row({ hindi_devanagari: '' })).hindi, null);
+});
+
+test('grammar: prefers the topic with mistakes, else rotates', () => {
+  const a11 = ALL_GRAMMAR_TOPICS.filter((t) => t.level === 'A1.1');
+  const none = pickGrammarTopic(ALL_GRAMMAR_TOPICS, 'A1.1', new Map(), []);
+  assert.equal(none?.topic.id, a11[0].id);
+  assert.equal(none?.reason, 'rotation');
+  const rotated = pickGrammarTopic(ALL_GRAMMAR_TOPICS, 'A1.1', new Map(), [a11[0].id]);
+  assert.equal(rotated?.topic.id, a11[1].id);
+  const weak = pickGrammarTopic(ALL_GRAMMAR_TOPICS, 'A1.1', new Map([[a11[3].id, 4]]), []);
+  assert.equal(weak?.topic.id, a11[3].id);
+  assert.equal(weak?.reason, 'mistakes');
+});
+
+/* ---------- Full mission on an in-memory database ---------- */
+
+test('buildMission: right counts, order and filters on a real schema', async () => {
+  const db = await createTestDb();
+  const a11 = await addUnit(db, 'A1.1', 1);
+  const a21 = await addUnit(db, 'A2.1', 1);
+  const b1 = await addUnit(db, 'B1', 1);
+
+  // 25 due reviews with different overdue times → max 20, most overdue first
+  const dueIds: number[] = [];
+  for (let i = 0; i < 25; i++) {
+    const id = await addItem(db, a11);
+    await makeDue(db, id, i + 1); // item i is i+1 hours overdue
+    dueIds.push(id);
+  }
+  // Bad new items placed FIRST (lowest frequency rank), so the filter must skip them
+  await addItem(db, a11, { hindi_devanagari: 'Course word (शब्द)', frequency_rank: -5 });
+  await addItem(db, a11, { source_pdf: 'expand-to-b1', frequency_rank: -4 });
+  await addItem(db, a11, { german_text: 'der Mund', example_sentence_de: 'Wirf es in den Müll!', frequency_rank: -3 });
+  // 8 good A1 + 10 good A2 + 5 good B1 new items
+  const goodA1: number[] = [];
+  for (let i = 0; i < 8; i++) goodA1.push(await addItem(db, a11));
+  for (let i = 0; i < 10; i++) await addItem(db, a21);
+  for (let i = 0; i < 5; i++) await addItem(db, b1);
+
+  const m = await buildMission(db);
+  const reviews = m.steps.filter((s) => s.kind === 'review');
+  const news = m.steps.filter((s) => s.kind === 'new');
+
+  assert.equal(reviews.length, 20, 'max 20 reviews');
+  assert.equal(m.stats.reviewsDueTotal, 25);
+  assert.equal(reviews[0].kind === 'review' && reviews[0].word.itemId, dueIds[24], 'most overdue first');
+
+  assert.equal(news.length, NEW_PER_DAY);
+  assert.deepEqual(
+    news.slice(0, 8).map((s) => s.kind === 'new' && s.word.itemId),
+    goodA1,
+    'all A1 items come before A2'
+  );
+  assert.ok(news.slice(0, 8).every((s) => s.kind === 'new' && s.canFastTrack), 'A1 can be fast-tracked');
+  assert.ok(news.slice(8).every((s) => s.kind === 'new' && s.word.level === 'A2.1' && !s.canFastTrack), 'then A2, no B1');
+
+  assert.equal(m.stats.newSkipped.hindiPlaceholder, 1);
+  assert.equal(m.stats.newSkipped.templateScript, 1);
+  assert.equal(m.stats.newSkipped.exampleMissingWord, 1);
+
+  const kinds = m.steps.map((s) => s.kind);
+  assert.equal(kinds.filter((k) => k === 'grammar-intro').length, 1);
+  const drills = kinds.filter((k) => k === 'grammar-drill').length;
+  assert.ok(drills >= 1 && drills <= 3, '1-3 drills');
+  assert.equal(kinds[kinds.length - 1], 'listen', 'listening is last');
+  assert.equal(m.stats.listenSource, 'starter');
+  assert.equal(m.estimatedMinutes, estimateMinutes(m.steps));
+
+  await db.close();
+});
+
+test('mission flow: saved per day, resumable, idempotent, streak + mistakes', async () => {
+  const db = await createTestDb();
+  const unit = await addUnit(db, 'A1.1', 1);
+  for (let i = 0; i < 2; i++) await makeDue(db, await addItem(db, unit), 5);
+  for (let i = 0; i < 14; i++) await addItem(db, unit);
+
+  const first = await getOrCreateTodayMission(db);
+  const again = await getOrCreateTodayMission(db);
+  assert.equal(first.id, again.id, 'one mission per day');
+
+  const total = first.steps_json.length;
+  let row = first;
+  // Answer step 0 with "again" → mistake row
+  row = await answerStep(db, { missionId: row.id, stepIndex: 0, answer: { kind: 'word', rating: 'again' } });
+  assert.equal(row.current_index, 1);
+  // Repeating the same answer is ignored (no double XP)
+  const xpBefore = row.xp_earned;
+  row = await answerStep(db, { missionId: row.id, stepIndex: 0, answer: { kind: 'word', rating: 'good' } });
+  assert.equal(row.current_index, 1);
+  assert.equal(row.xp_earned, xpBefore);
+
+  // Reopen mid-mission → continues at the same step
+  const resumed = await toClientMission(db, await getOrCreateTodayMission(db));
+  assert.equal(resumed.currentIndex, 1);
+  assert.equal(resumed.total, total);
+
+  // Answer the rest: wrong drill answers on purpose
+  for (let i = 1; i < total; i++) {
+    const step = row.steps_json[i];
+    const answer =
+      step.kind === 'review' || step.kind === 'new'
+        ? ({ kind: 'word', rating: step.kind === 'new' && step.canFastTrack && i % 2 ? 'know' : 'good' } as const)
+        : step.kind === 'grammar-intro'
+          ? ({ kind: 'grammar-intro' } as const)
+          : step.kind === 'grammar-drill'
+            ? ({ kind: 'choice', choiceIndex: (step.drill.correctIndex + 1) % step.drill.options.length } as const)
+            : ({ kind: 'choice', choiceIndex: step.options.findIndex((o) => o.isCorrect) } as const);
+    row = await answerStep(db, { missionId: row.id, stepIndex: i, answer });
+  }
+
+  assert.ok(row.completed_at, 'completed');
+  assert.equal(row.summary_json?.streakAfter, 1, 'first real streak day');
+  assert.equal(row.summary_json?.streakChange, 'first');
+  assert.equal(row.summary_json?.wordsLearned, row.steps_json.filter((s) => s.kind === 'new').length);
+
+  const stats = await db.query<{ streak_days: number; last_streak_date: string; xp: number }>(
+    `SELECT streak_days, last_streak_date, xp FROM user_stats WHERE id = 1`
+  );
+  assert.equal(stats.rows[0].streak_days, 1);
+  assert.equal(stats.rows[0].last_streak_date, zurichDate());
+  assert.ok(stats.rows[0].xp >= row.xp_earned, 'XP written to user_stats');
+
+  const mistakes = await db.query<{ mistake_type: string; count: number }>(`SELECT mistake_type, count FROM mistakes`);
+  assert.ok(mistakes.rows.some((m) => m.mistake_type === 'vocab'), '"Again" recorded');
+  assert.ok(mistakes.rows.some((m) => m.mistake_type !== 'vocab' && m.mistake_type !== 'listening'), 'wrong drill recorded');
+
+  // Answering after completion changes nothing
+  const done = await answerStep(db, { missionId: row.id, stepIndex: total - 1, answer: { kind: 'choice', choiceIndex: 0 } });
+  assert.equal(done.xp_earned, row.xp_earned);
+
+  await db.close();
+});

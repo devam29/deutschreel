@@ -1,0 +1,27 @@
+import { NextRequest, NextResponse } from 'next/server';
+import { ensureDbReady } from '@/db/client';
+import { answerStep, MissionError, toClientMission } from '@/lib/mission/store';
+import type { StepAnswer } from '@/lib/mission/types';
+
+// Body: { missionId, stepIndex, answer: { kind: 'word', rating } | { kind: 'choice', choiceIndex } | { kind: 'grammar-intro' } }
+export async function POST(req: NextRequest) {
+  try {
+    const body = (await req.json()) as { missionId?: number; stepIndex?: number; answer?: StepAnswer };
+    const missionId = Number(body.missionId);
+    const stepIndex = Number(body.stepIndex);
+    if (!Number.isInteger(missionId) || !Number.isInteger(stepIndex) || !body.answer) {
+      return NextResponse.json({ error: 'missionId, stepIndex and answer are required' }, { status: 400 });
+    }
+    const db = await ensureDbReady();
+    const row = await answerStep(db, { missionId, stepIndex, answer: body.answer });
+    return NextResponse.json(await toClientMission(db, row));
+  } catch (err) {
+    if (err instanceof MissionError) {
+      return NextResponse.json({ error: err.message }, { status: err.status });
+    }
+    return NextResponse.json(
+      { error: err instanceof Error ? err.message : 'Failed to save answer' },
+      { status: 500 }
+    );
+  }
+}

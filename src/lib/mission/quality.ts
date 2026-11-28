@@ -1,0 +1,139 @@
+import type { SkipCounts, WordCardData } from './types';
+
+/*
+ * Quality filter for words in a mission (step 4 will rebuild the word list;
+ * until then we simply skip broken items). Each item gets ONE skip reason,
+ * checked in this order.
+ */
+
+export interface LexiconRow {
+  id: number;
+  cefr_level: string;
+  item_type: string;
+  german_text: string;
+  article_or_pos: string;
+  plural_form: string;
+  english_meaning: string;
+  hindi_devanagari: string;
+  example_sentence_de: string;
+  example_sentence_en: string;
+  source_pdf: string | null;
+}
+
+export type SkipReason = keyof SkipCounts;
+
+export function emptySkipCounts(): SkipCounts {
+  return { hindiPlaceholder: 0, templateScript: 0, exampleMissingWord: 0, brokenMeaning: 0, duplicate: 0 };
+}
+
+const ARTICLE_RE = /^(der|die|das)\s+/i;
+
+/** Fold umlauts/ß and lowercase, so "Brüder" matches "bruder". */
+export function fold(s: string): string {
+  return s
+    .toLowerCase()
+    .replace(/ä/g, 'a')
+    .replace(/ö/g, 'o')
+    .replace(/ü/g, 'u')
+    .replace(/ß/g, 'ss');
+}
+
+/**
+ * Does the example sentence actually contain the word? Uses a simple stem
+ * (drop -en / -n / -e) so "fahren" matches "fährt" and "Ecke" matches "Ecken".
+ * Strict on purpose: irregular forms (sein → ist) and split verbs
+ * (anrufen → rufe … an) do not match and are skipped.
+ */
+export function exampleContainsWord(german: string, example: string): boolean {
+  if (!example.trim()) return false;
+  const head = german
+    .replace(ARTICLE_RE, '')
+    .replace(/^sich\s+/i, '')
+    .replace(/[()!?.,;:"'„“]/g, ' ')
+    .trim();
+  const tokens = head.split(/[\s/]+/).filter((t) => t.length >= 2);
+  if (tokens.length === 0) return false;
+  const longest = tokens.reduce((a, b) => (b.length > a.length ? b : a));
+  let stem = fold(longest);
+  for (const suffix of ['en', 'n', 'e']) {
+    if (stem.endsWith(suffix) && stem.length - suffix.length >= 3) {
+      stem = stem.slice(0, -suffix.length);
+      break;
+    }
+  }
+  return fold(example).includes(stem);
+}
+
+/** Abbreviations or stubs that are not real meanings ("Sg.", "Course vocabulary: April"). */
+export function isBrokenMeaning(english: string): boolean {
+  const e = english.trim();
+  if (e.length < 2) return true;
+  if (/^(sg|pl|m|f|n|nom|akk|dat|gen)\.?$/i.test(e)) return true;
+  if (/^course vocabulary/i.test(e)) return true;
+  return false;
+}
+
+export function skipReason(row: LexiconRow): SkipReason | null {
+  if (/[A-Za-z]/.test(row.hindi_devanagari)) return 'hindiPlaceholder';
+  if (row.source_pdf === 'expand-to-b1') return 'templateScript';
+  if (isBrokenMeaning(row.english_meaning)) return 'brokenMeaning';
+  if (!exampleContainsWord(row.german_text, row.example_sentence_de)) return 'exampleMissingWord';
+  return null;
+}
+
+/* ---------- CH (Swiss) notes ---------- */
+
+const CH_WORDS: Record<string, string> = {
+  fahrrad: 'In Switzerland people say das Velo.',
+  fahrkarte: 'In Switzerland: das Billett (SBB uses it everywhere).',
+  'straßenbahn': 'In Zürich it is simply das Tram (neuter in CH!).',
+  krankenhaus: 'In Switzerland: das Spital.',
+  'bürgersteig': 'In Switzerland: das Trottoir.',
+  parken: 'In Switzerland: parkieren.',
+  'brötchen': 'In Zürich bakeries: das Brötli or das Weggli.',
+  handy: 'Older Swiss people may still say das Natel.',
+  'frühstück': 'Swiss German dialect: Zmorge.',
+  grillen: 'In Switzerland: grillieren.',
+};
+
+export function chNoteFor(german: string): string | null {
+  const head = german.replace(ARTICLE_RE, '').trim().toLowerCase();
+  if (CH_WORDS[head]) return CH_WORDS[head];
+  if (/ß/.test(german)) return 'Swiss spelling never uses ß: write "ss" instead.';
+  return null;
+}
+
+/* ---------- Row → card ---------- */
+
+/**
+ * Plural for display. Simple suffix shorthand is expanded ("-en" on
+ * "Toilette" → "die Toiletten"); anything with an umlaut mark or unusual
+ * form is shown as stored, because guessing would teach a wrong word.
+ */
+export function formatPlural(word: string, plural: string): string {
+  const p = plural.trim();
+  if (!p || p === '-' || /^(–|—)$/.test(p)) return '';
+  const m = p.match(/^-(e|en|n|er|s|nen)$/);
+  if (m) return `die ${word}${m[1]}`;
+  if (/^die\s+/i.test(p)) return p;
+  return `Plural: ${p}`;
+}
+
+export function toWordCard(row: LexiconRow): WordCardData {
+  const m = row.german_text.trim().match(ARTICLE_RE);
+  const article = (m ? m[1].toLowerCase() : null) as WordCardData['article'];
+  const hindi = row.hindi_devanagari.trim();
+  const german = row.german_text.replace(ARTICLE_RE, '').trim();
+  return {
+    itemId: row.id,
+    german,
+    article,
+    plural: article ? formatPlural(german, row.plural_form) : '',
+    english: row.english_meaning.trim(),
+    hindi: hindi && !/[A-Za-z]/.test(hindi) ? hindi : null,
+    exampleDe: row.example_sentence_de.trim(),
+    exampleEn: row.example_sentence_en.trim(),
+    chNote: chNoteFor(row.german_text),
+    level: row.cefr_level,
+  };
+}

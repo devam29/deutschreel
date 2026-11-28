@@ -27,6 +27,7 @@
     "src/**/*.ts",
     "src/**/*.tsx",
     "scripts/**/*.ts",
+    "tests/**/*.ts",
     ".next/types/**/*.ts"
   ],
   "exclude": [

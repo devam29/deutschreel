@@ -1,6 +1,16 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { ensureDbReady, getDbMode } from '@/db/client';
 import { hasGeminiKey } from '@/lib/gemini';
+import { effectiveStreak } from '@/lib/streak';
+import { zurichDate } from '@/lib/zurich-date';
+
+/** Streak to show today: 0 if the run is broken (or never started since step 3). */
+function shownStreak(row: { streak_days: number; streak_shields: number; last_streak_date?: string | null }) {
+  return effectiveStreak(
+    { streakDays: row.streak_days, shields: row.streak_shields, lastStreakDate: row.last_streak_date ?? null },
+    zurichDate()
+  );
+}
 
 export async function GET() {
   try {
@@ -26,6 +36,7 @@ export async function GET() {
         current_unit_id: number | null;
         low_battery_mode: boolean;
         daily_xp_seconds: number;
+        last_streak_date: string | null;
       }>('SELECT * FROM user_stats WHERE id = 1'),
 
       db.query<{
@@ -167,7 +178,7 @@ export async function GET() {
       hasGeminiKey: hasGeminiKey(),
       stats: {
         xp: rawStats.xp,
-        streakDays: rawStats.streak_days,
+        streakDays: shownStreak(rawStats),
         streakShields: rawStats.streak_shields,
         currentActiveLevel: rawStats.current_active_level,
         currentUnitId: rawStats.current_unit_id,
@@ -312,6 +323,7 @@ export async function PATCH(req: NextRequest) {
       current_unit_id: number | null;
       low_battery_mode: boolean;
       daily_xp_seconds: number;
+      last_streak_date: string | null;
     }>('SELECT * FROM user_stats WHERE id = 1');
 
     const row = updated.rows[0];
@@ -319,7 +331,7 @@ export async function PATCH(req: NextRequest) {
       ok: true,
       stats: {
         xp: row.xp,
-        streakDays: row.streak_days,
+        streakDays: shownStreak(row),
         streakShields: row.streak_shields,
         currentActiveLevel: row.current_active_level,
         currentUnitId: row.current_unit_id,

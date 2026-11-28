@@ -11,7 +11,8 @@
     "db:seed": "tsx src/db/seed.ts",
     "ingest:pdfs": "tsx scripts/ingest-pdfs.ts",
     "expand:b1": "tsx scripts/expand-to-b1.ts",
-    "enrich:lexicon": "tsx scripts/enrich-lexicon.ts"
+    "enrich:lexicon": "tsx scripts/enrich-lexicon.ts",
+    "test": "tsx --test tests/*.test.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.2.17",

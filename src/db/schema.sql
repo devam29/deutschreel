@@ -148,3 +148,41 @@ CREATE TABLE IF NOT EXISTS pdf_ingestion_logs (
   summary TEXT NOT NULL DEFAULT '',
   created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+
+-- ==================== Step 3: Today's Mission, streak, mistakes ====================
+
+-- One mission per calendar day in Europe/Zurich ('YYYY-MM-DD' text, no timezone surprises).
+CREATE TABLE IF NOT EXISTS missions (
+  id SERIAL PRIMARY KEY,
+  mission_date TEXT NOT NULL UNIQUE,
+  steps_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  results_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  current_index INTEGER NOT NULL DEFAULT 0,
+  estimated_minutes INTEGER NOT NULL DEFAULT 10,
+  build_stats_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+  xp_earned INTEGER NOT NULL DEFAULT 0,
+  summary_json JSONB,
+  completed_at TIMESTAMPTZ,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+-- Every "Again" and every wrong drill / listening answer. Foundation for Friday (step 5).
+-- mistake_key is unique per (item or topic) + type, e.g. 'item:42:vocab' or 'topic:g-a12-dativ:case'.
+CREATE TABLE IF NOT EXISTS mistakes (
+  id SERIAL PRIMARY KEY,
+  mistake_key TEXT NOT NULL UNIQUE,
+  item_id INTEGER REFERENCES lexicon_items(id) ON DELETE CASCADE,
+  topic_id TEXT,
+  mistake_type TEXT NOT NULL,
+  label TEXT NOT NULL DEFAULT '',
+  count INTEGER NOT NULL DEFAULT 1,
+  first_seen TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  last_seen TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_mistakes_topic ON mistakes (topic_id);
+CREATE INDEX IF NOT EXISTS idx_mistakes_item ON mistakes (item_id);
+
+-- Zurich date ('YYYY-MM-DD') of the last day a mission was completed. NULL = never.
+ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS last_streak_date TEXT;
