@@ -1,9 +1,36 @@
 @import "tailwindcss";
 
-@theme {
-  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
-  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+/*
+ * Fonts come from next/font in layout.tsx (as CSS variables).
+ * Colours come from tokens.css. `inline` makes Tailwind read the
+ * variables at runtime instead of copying fixed values.
+ */
+@theme inline {
+  --font-display: var(--font-fredoka), var(--font-devanagari), system-ui, sans-serif;
+  --font-sans: var(--font-nunito), var(--font-devanagari), system-ui, sans-serif;
+  --font-hindi: var(--font-devanagari), var(--font-nunito), system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --color-canvas: var(--bg);
+  --color-surface: var(--surface);
+  --color-inner: var(--surface-inner);
+  --color-deep: var(--shadow-deep);
+  --color-ink: var(--text);
+  --color-ink-2: var(--text-2);
+  --color-ink-3: var(--text-3);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-shadow: var(--primary-shadow);
+  --color-on-primary: var(--on-primary);
+  --color-on-primary-muted: var(--on-primary-muted);
+  --color-friday-1: var(--friday-1);
+  --color-friday-2: var(--friday-2);
+  --color-cyan: var(--cyan);
+  --color-streak: var(--streak);
+  --color-ch: var(--ch);
+  --color-der: var(--der);
+  --color-die: var(--die);
+  --color-das: var(--das);
 }
 
 @layer base {
@@ -15,6 +42,11 @@
   h1, h2, h3, .font-display {
     font-family: var(--font-display);
     text-wrap: balance;
+  }
+
+  /* Any Hindi text marked lang="hi" uses Noto Sans Devanagari */
+  [lang="hi"], .font-hindi {
+    font-family: var(--font-hindi);
   }
 
   .tabular-nums {

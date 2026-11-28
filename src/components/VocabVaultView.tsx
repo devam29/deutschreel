@@ -199,7 +199,7 @@ export function VocabVaultView({ onRefreshStats }: VocabVaultViewProps) {
                 style={
                   g === 'ALL'
                     ? gender === 'ALL'
-                      ? { backgroundColor: 'var(--accent)', color: '#FFFFFF', borderColor: 'var(--accent)' }
+                      ? { backgroundColor: 'var(--accent)', color: 'var(--accent-ink)', borderColor: 'var(--accent)' }
                       : { backgroundColor: 'var(--bg-surface-2)', color: 'var(--text-secondary)', borderColor: 'var(--border-subtle)' }
                     : gender === g
                       ? { boxShadow: '0 0 0 2px currentColor' }

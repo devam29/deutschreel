@@ -421,7 +421,7 @@ export function ArcadeView({ onGameEvent, onRefreshStats }: ArcadeViewProps) {
                   startBlitz();
                 }}
                 style={{ backgroundColor: 'var(--accent)' }}
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-white text-sm font-bold cursor-pointer"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-[color:var(--accent-ink)] text-sm font-bold cursor-pointer"
               >
                 <RotateCcw className="w-4 h-4" />
                 <span>Play Another 60s Round</span>

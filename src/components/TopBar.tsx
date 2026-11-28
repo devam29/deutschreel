@@ -1,19 +1,15 @@
 'use client';
 
 import {
-  BatteryLow,
   Database,
   FileUp,
   Flame,
-  Moon,
-  Mountain,
   ShieldCheck,
   Sparkles,
-  Sun,
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import type { AppTheme, NavTab } from '@/types';
+import type { NavTab } from '@/types';
 
 interface TopBarProps {
   activeTab: NavTab;
@@ -21,8 +17,6 @@ interface TopBarProps {
   onOpenSyllabusModal: () => void;
   lowBatteryMode: boolean;
   onToggleLowBattery: () => void;
-  theme: AppTheme;
-  onChangeTheme: (theme: AppTheme) => void;
   soundMuted: boolean;
   onToggleSound: () => void;
   comboCount: number;
@@ -44,20 +38,10 @@ const NAV_ITEMS: { id: NavTab; label: string }[] = [
   { id: 'map', label: 'Map' },
 ];
 
-const THEMES: { id: AppTheme; label: string; Icon: typeof Sun }[] = [
-  { id: 'editorial', label: 'Editorial', Icon: Sun },
-  { id: 'midnight', label: 'Midnight', Icon: Moon },
-  { id: 'alpine', label: 'Alpine', Icon: Mountain },
-];
-
 export function TopBar({
   activeTab,
   onSelectTab,
   onOpenSyllabusModal,
-  lowBatteryMode,
-  onToggleLowBattery,
-  theme,
-  onChangeTheme,
   soundMuted,
   onToggleSound,
   comboCount,
@@ -123,43 +107,6 @@ export function TopBar({
           </nav>
 
           <div className="flex items-center gap-1.5 lg:gap-2 shrink-0">
-            {/* 3-Theme Switcher */}
-            <div
-              role="group"
-              aria-label="Theme switcher"
-              style={{
-                backgroundColor: 'var(--bg-subtle)',
-                borderColor: 'var(--border-subtle)',
-              }}
-              className="flex items-center p-1 rounded-xl border"
-            >
-              {THEMES.map(({ id, label, Icon }) => {
-                const active = theme === id;
-                return (
-                  <button
-                    key={id}
-                    type="button"
-                    data-testid={`theme-btn-${id}`}
-                    onClick={() => onChangeTheme(id)}
-                    title={`${label} theme`}
-                    aria-label={`Switch to ${label} theme`}
-                    aria-pressed={active}
-                    style={
-                      active
-                        ? {
-                            backgroundColor: 'var(--bg-surface)',
-                            color: 'var(--accent)',
-                          }
-                        : { color: 'var(--text-muted)' }
-                    }
-                    className="w-8 h-8 rounded-lg flex items-center justify-center transition-all cursor-pointer"
-                  >
-                    <Icon className="w-4 h-4" aria-hidden="true" />
-                  </button>
-                );
-              })}
-            </div>
-
             <button
               type="button"
               onClick={onToggleSound}
@@ -213,58 +160,6 @@ export function TopBar({
           </button>
 
           <div className="flex items-center gap-1.5">
-            {THEMES.map(({ id, label, Icon }) => {
-              const active = theme === id;
-              return (
-                <button
-                  key={id}
-                  type="button"
-                  onClick={() => onChangeTheme(id)}
-                  aria-label={`Switch to ${label} theme`}
-                  style={
-                    active
-                      ? {
-                          backgroundColor: 'var(--accent-soft)',
-                          color: 'var(--accent)',
-                          borderColor: 'var(--accent-border)',
-                        }
-                      : {
-                          backgroundColor: 'var(--bg-surface)',
-                          color: 'var(--text-muted)',
-                          borderColor: 'var(--border-subtle)',
-                        }
-                  }
-                  className="w-8 h-8 rounded-lg border flex items-center justify-center cursor-pointer"
-                >
-                  <Icon className="w-3.5 h-3.5" aria-hidden="true" />
-                </button>
-              );
-            })}
-
-            <button
-              type="button"
-              onClick={onToggleLowBattery}
-              aria-pressed={lowBatteryMode}
-              aria-label="Toggle Low Energy mode"
-              style={
-                lowBatteryMode
-                  ? {
-                      backgroundColor: 'var(--accent)',
-                      color: '#FFFFFF',
-                      borderColor: 'var(--accent)',
-                    }
-                  : {
-                      backgroundColor: 'var(--bg-surface)',
-                      color: 'var(--text-secondary)',
-                      borderColor: 'var(--border-subtle)',
-                    }
-              }
-              className="inline-flex items-center gap-1 px-2.5 h-8 rounded-lg border text-xs font-semibold cursor-pointer"
-            >
-              <BatteryLow className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>{lowBatteryMode ? '90s' : 'Chill'}</span>
-            </button>
-
             <button
               type="button"
               onClick={onOpenSyllabusModal}
@@ -335,31 +230,6 @@ export function TopBar({
             </span>
           </div>
 
-          <button
-            type="button"
-            onClick={onToggleLowBattery}
-            aria-pressed={lowBatteryMode}
-            data-testid="low-battery-toggle"
-            style={
-              lowBatteryMode
-                ? {
-                    backgroundColor: 'var(--accent)',
-                    color: '#FFFFFF',
-                    borderColor: 'var(--accent)',
-                  }
-                : {
-                    backgroundColor: 'var(--bg-surface)',
-                    color: 'var(--text-primary)',
-                    borderColor: 'var(--border-subtle)',
-                  }
-            }
-            className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all whitespace-nowrap shrink-0 cursor-pointer border"
-          >
-            <BatteryLow className="w-4 h-4" aria-hidden="true" />
-            <span>
-              Low Energy (Audio + 1-Tap Tiles): {lowBatteryMode ? 'Active' : 'Off'}
-            </span>
-          </button>
         </div>
       </div>
     </>

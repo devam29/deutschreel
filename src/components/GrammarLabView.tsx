@@ -229,7 +229,7 @@ function tokenStyle(role: AnimatedToken['role']) {
   if (role === 'verb') {
     return {
       backgroundColor: 'var(--accent)',
-      color: '#FFFFFF',
+      color: 'var(--accent-ink)',
       borderColor: 'var(--accent)',
     };
   }
@@ -387,7 +387,7 @@ export function GrammarLabView({ onEarnXp }: GrammarLabViewProps) {
                 }}
                 style={
                   active
-                    ? { backgroundColor: 'var(--accent)', color: '#FFFFFF', borderColor: 'var(--accent)' }
+                    ? { backgroundColor: 'var(--accent)', color: 'var(--accent-ink)', borderColor: 'var(--accent)' }
                     : {
                         backgroundColor: 'var(--bg-surface-2)',
                         color: 'var(--text-secondary)',
@@ -486,7 +486,7 @@ export function GrammarLabView({ onEarnXp }: GrammarLabViewProps) {
             <button
               type="button"
               onClick={() => void playGermanAudio(currentState.audio, 0.75)}
-              style={{ backgroundColor: 'var(--accent)', color: '#FFFFFF' }}
+              style={{ backgroundColor: 'var(--accent)', color: 'var(--accent-ink)' }}
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold cursor-pointer"
             >
               <Volume2 className="w-4 h-4" />
@@ -541,7 +541,7 @@ export function GrammarLabView({ onEarnXp }: GrammarLabViewProps) {
                 onClick={() => setCategoryFilter(cat)}
                 style={
                   active
-                    ? { backgroundColor: 'var(--accent)', color: '#FFFFFF', borderColor: 'var(--accent)' }
+                    ? { backgroundColor: 'var(--accent)', color: 'var(--accent-ink)', borderColor: 'var(--accent)' }
                     : {
                         backgroundColor: 'var(--bg-surface)',
                         color: 'var(--text-secondary)',

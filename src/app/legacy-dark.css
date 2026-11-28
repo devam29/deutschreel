@@ -1,0 +1,163 @@
+/* ==================== LEGACY → DARK OVERRIDES ====================
+ * Several older Practice screens (Speak, Read, Write, Path map and the
+ * two modals) hard-code LIGHT Tailwind colours such as `bg-white` or
+ * `text-[#18181B]`. This file re-maps those exact classes onto the dark
+ * design tokens, so the screens are readable without touching their logic.
+ *
+ * `[class~="x"]` matches the exact class token "x" only, so
+ * `bg-[#1D4ED8]` (a solid button) and `bg-[#1D4ED8]/10` (a faint tint)
+ * can be handled separately. Rules are unlayered, so they beat Tailwind's
+ * `@layer utilities`; `!important` is only needed to beat inline styles.
+ *
+ * When a screen is rebuilt with the new UI kit, its rules here can go.
+ * ================================================================= */
+
+/* ---------- Surfaces ---------- */
+[class~="bg-white"],
+[class~="bg-white/80"],
+[class~="bg-white/75"],
+[class~="bg-white/70"] {
+  background-color: var(--surface) !important;
+}
+
+[class~="bg-[#FAF9F6]"],
+[class~="bg-[#F4F3EE]"],
+[class~="bg-[#F3F2EE]"],
+[class~="bg-[#F7F6F2]"],
+[class~="bg-[#F4F4F5]"],
+[class~="bg-[#ECEAE4]"],
+[class~="bg-[#ECEAE4]/80"],
+[class~="bg-[#E7E5DF]"],
+[class~="bg-[#E5E3DC]"] {
+  background-color: var(--surface-inner) !important;
+}
+
+[class~="hover:bg-[#FAF9F6]"]:hover,
+[class~="hover:bg-[#F4F3EE]"]:hover,
+[class~="hover:bg-[#F3F2EE]"]:hover,
+[class~="hover:bg-[#ECEAE4]"]:hover {
+  background-color: var(--bg-subtle) !important;
+}
+
+/* ---------- Borders ---------- */
+[class~="border-[#E5E3DC]"],
+[class~="border-[#ECEAE4]"],
+[class~="border-[#E4E2DC]"],
+[class~="border-[#D6D3CD]"],
+[class~="border-[#F1EFE9]"],
+[class~="divide-[#F1EFE9]"] > * + * {
+  border-color: var(--line) !important;
+}
+
+[class~="border-[#A1A1AA]"] {
+  border-color: var(--line-strong) !important;
+}
+
+/* ---------- Text ---------- */
+[class~="text-[#18181B]"],
+[class~="text-[#27272A]"],
+[class~="text-[#3F3F46]"] {
+  color: var(--text) !important;
+}
+
+[class~="text-[#52525B]"] {
+  color: var(--text-2) !important;
+}
+
+[class~="text-[#71717A]"],
+[class~="text-[#A1A1AA]"] {
+  color: var(--text-3) !important;
+}
+
+/* Blue "link / info" text → cyan accent (12:1 on surface) */
+[class~="text-[#1D4ED8]"],
+[class~="text-[#1E3A8A]"] {
+  color: var(--cyan) !important;
+}
+
+[class~="text-[#B91C1C]"] {
+  color: var(--danger) !important;
+}
+
+/* ---------- Primary buttons (were solid blue or near-black) ---------- */
+[class~="bg-[#1D4ED8]"],
+[class~="bg-[#18181B]"],
+[class~="bg-[#27272A]"] {
+  background-color: var(--primary) !important;
+  color: var(--on-primary) !important;
+  box-shadow: 0 4px 0 var(--primary-shadow);
+}
+
+[class~="hover:bg-[#1E40AF]"]:hover,
+[class~="hover:bg-[#27272A]"]:hover,
+[class~="hover:bg-[#3F3F46]"]:hover {
+  background-color: var(--primary-hover) !important;
+}
+
+/* Icons and text inside a primary button follow the dark ink */
+[class~="bg-[#1D4ED8]"] *,
+[class~="bg-[#18181B]"] *,
+[class~="bg-[#27272A]"] * {
+  color: inherit !important;
+}
+
+[class~="border-[#1D4ED8]"],
+[class~="border-[#18181B]"] {
+  border-color: var(--primary) !important;
+}
+
+/* Faint blue tints → faint yellow tints */
+[class~="bg-[#1D4ED8]/10"],
+[class~="bg-[#EFF6FF]"],
+[class~="bg-[#EFF6FF]/40"],
+[class~="bg-[#DBEAFE]"] {
+  background-color: var(--accent-soft) !important;
+}
+
+[class~="border-[#BFDBFE]"] {
+  border-color: var(--accent-border) !important;
+}
+
+/* ---------- Hindi / warm boxes ---------- */
+[class~="bg-[#FFF7ED]"] {
+  background-color: var(--hindi-bg) !important;
+}
+
+[class~="border-[#FED7AA]"] {
+  border-color: var(--hindi-border) !important;
+}
+
+[class~="text-[#C2410C]"],
+[class~="text-[#9A3412]"] {
+  color: var(--hindi-text) !important;
+}
+
+[class~="text-[#7C2D12]"] {
+  color: var(--hindi-body) !important;
+}
+
+/* ---------- Success boxes ---------- */
+[class~="bg-[#F0FDF4]"] {
+  background-color: var(--success-bg) !important;
+}
+
+[class~="border-[#86EFAC]"],
+[class~="border-[#BBF7D0]"],
+[class~="border-[#DCFCE7]"] {
+  border-color: var(--success-border) !important;
+}
+
+[class~="text-[#15803D]"],
+[class~="text-[#14532D]"],
+[class~="text-[#166534]"] {
+  color: var(--success-text) !important;
+}
+
+/* ---------- Error boxes ---------- */
+[class~="bg-[#FEF2F2]"] {
+  background-color: rgba(255, 155, 155, 0.12) !important;
+}
+
+[class~="border-[#FECACA]"] {
+  border-color: rgba(255, 155, 155, 0.36) !important;
+}

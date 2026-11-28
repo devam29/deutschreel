@@ -79,7 +79,7 @@ export function WordTokenText({
               aria-label={`Translate German word ${clean}`}
               style={
                 isSelected
-                  ? { backgroundColor: 'var(--accent)', color: '#FFFFFF' }
+                  ? { backgroundColor: 'var(--accent)', color: 'var(--accent-ink)' }
                   : undefined
               }
               className={`rounded-md px-1 -mx-0.5 py-0.5 transition-colors cursor-pointer text-left underline decoration-dotted underline-offset-4 ${

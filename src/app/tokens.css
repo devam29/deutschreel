@@ -1,0 +1,174 @@
+/* ==================== DEUTSCHREEL DESIGN TOKENS ====================
+ * One dark theme: "Orbit + Sunny" (see CLAUDE.md, Design system).
+ *
+ * Part 1 = the new design palette (use these in new code).
+ * Part 2 = the OLD variable names, mapped onto the new palette so the
+ *          older Practice screens keep working without code changes.
+ * ==================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* ---------- Part 1: design palette ---------- */
+  --bg: #0D0F1E;
+  --surface: #1C1F38;
+  --surface-inner: #13152B;
+  --shadow-deep: #080A16;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #F4F1FF;
+  --text-2: #C9C5E6;
+  --text-3: #9AA0C4;
+
+  --primary: #EDC85E;
+  --primary-hover: #F3D98A;
+  --primary-shadow: #A8862F;
+  --on-primary: #1A1030;
+  --on-primary-muted: #5C4300; /* small labels on yellow, 5.8:1 */
+
+  --friday-1: #FFB37F;
+  --friday-2: #FF6B3D;
+  --friday-gradient: radial-gradient(circle at 35% 30%, var(--friday-1), var(--friday-2) 70%);
+  --friday-glow: 0 0 0 3px rgba(255, 179, 127, 0.25), 0 0 32px rgba(255, 107, 61, 0.55);
+
+  --cyan: #8FE6FF;
+  --streak: #FFB37F;
+  --danger: #FF9B9B;
+  --ch: #D52B1E;
+
+  --der: #7FB2FF;
+  --die: #FF8FAE;
+  --das: #7FE0B0;
+
+  --radius-lg: 28px;
+  --radius-md: 20px;
+  --radius-sm: 14px;
+  --press-depth: 5px;
+
+  /* ---------- Part 2: legacy names → new palette ---------- */
+  --bg-canvas: var(--bg);
+  --bg-canvas-accent:
+    radial-gradient(circle at 0% 0%, rgba(255, 138, 76, 0.20), transparent 380px),
+    radial-gradient(circle at 100% 40%, rgba(110, 124, 255, 0.16), transparent 360px);
+  --bg-header: rgba(13, 15, 30, 0.88);
+  --bg-surface: var(--surface);
+  --bg-surface-2: var(--surface-inner);
+  --bg-subtle: #262A4A;
+  --border-subtle: var(--line);
+  --border-strong: var(--line-strong);
+  --text-primary: var(--text);
+  --text-secondary: var(--text-2);
+  --text-muted: var(--text-3);
+
+  --accent: var(--primary);
+  --accent-hover: var(--primary-hover);
+  --accent-soft: rgba(237, 200, 94, 0.14);
+  --accent-border: rgba(237, 200, 94, 0.38);
+  --accent-ink: var(--on-primary); /* text placed ON an --accent background */
+
+  --hindi-bg: rgba(255, 179, 127, 0.12);
+  --hindi-border: rgba(255, 179, 127, 0.32);
+  --hindi-text: var(--friday-1);
+  --hindi-body: #FFD9BF;
+
+  --success-bg: rgba(127, 224, 176, 0.12);
+  --success-border: rgba(127, 224, 176, 0.34);
+  --success-text: var(--das);
+
+  --card-shadow: 0 6px 0 var(--shadow-deep);
+
+  --btn-dark-bg: var(--primary);
+  --btn-dark-hover: var(--primary-hover);
+  --btn-dark-text: var(--on-primary);
+
+  --der-fg: var(--der);
+  --der-bg: rgba(127, 178, 255, 0.16);
+  --der-border: rgba(127, 178, 255, 0.42);
+  --die-fg: var(--die);
+  --die-bg: rgba(255, 143, 174, 0.16);
+  --die-border: rgba(255, 143, 174, 0.42);
+  --das-fg: var(--das);
+  --das-bg: rgba(127, 224, 176, 0.16);
+  --das-border: rgba(127, 224, 176, 0.42);
+}
+
+html {
+  background-color: var(--bg);
+}
+
+body {
+  background-color: var(--bg);
+  background-image: var(--bg-canvas-accent);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: var(--text);
+  min-height: 100dvh;
+}
+
+/* Visible keyboard focus everywhere (yellow ring, 3:1+ on all surfaces) */
+:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ---------- Shared helper classes (used by old and new screens) ---------- */
+.dr-surface {
+  background-color: var(--bg-surface);
+  border-color: var(--border-subtle);
+  box-shadow: var(--card-shadow);
+}
+
+.dr-surface-2 {
+  background-color: var(--bg-surface-2);
+  border-color: var(--border-subtle);
+}
+
+.dr-hindi-box {
+  background-color: var(--hindi-bg);
+  border-color: var(--hindi-border);
+}
+
+.dr-success-box {
+  background-color: var(--success-bg);
+  border-color: var(--success-border);
+}
+
+.gender-der {
+  color: var(--der-fg);
+  background-color: var(--der-bg);
+  border-color: var(--der-border);
+}
+
+.gender-die {
+  color: var(--die-fg);
+  background-color: var(--die-bg);
+  border-color: var(--die-border);
+}
+
+.gender-das {
+  color: var(--das-fg);
+  background-color: var(--das-bg);
+  border-color: var(--das-border);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

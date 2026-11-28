@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import type {
-  AppTheme,
   CefrLevel,
   GradedStory,
   JournalEntry,
@@ -36,7 +35,6 @@ export function DeutschReelApp() {
   });
   const [isLoadingFeed, setIsLoadingFeed] = useState(true);
 
-  const [theme, setTheme] = useState<AppTheme>('editorial');
   const [soundMuted, setSoundMutedState] = useState(false);
   const [comboCount, setComboCount] = useState(0);
   const [sessionReelsDone, setSessionReelsDone] = useState(0);
@@ -56,26 +54,10 @@ export function DeutschReelApp() {
   const [fastTrackedIds, setFastTrackedIds] = useState<Set<string>>(new Set());
   const [savedIds, setSavedIds] = useState<Set<string>>(new Set());
 
-  // Initialize theme & sound preference from localStorage
+  // Initialize sound preference from localStorage (one dark theme only now)
   useEffect(() => {
-    if (typeof window === 'undefined') return;
-    const savedTheme = window.localStorage.getItem('deutschreel_theme') as AppTheme | null;
-    if (savedTheme && ['editorial', 'midnight', 'alpine'].includes(savedTheme)) {
-      setTheme(savedTheme);
-      document.documentElement.setAttribute('data-theme', savedTheme);
-    } else {
-      document.documentElement.setAttribute('data-theme', 'editorial');
-    }
     setSoundMutedState(getSoundMuted());
   }, []);
-
-  const handleChangeTheme = (next: AppTheme) => {
-    setTheme(next);
-    if (typeof window !== 'undefined') {
-      document.documentElement.setAttribute('data-theme', next);
-      window.localStorage.setItem('deutschreel_theme', next);
-    }
-  };
 
   const handleToggleSound = () => {
     const next = !soundMuted;
@@ -302,8 +284,6 @@ export function DeutschReelApp() {
         onOpenSyllabusModal={() => setIsSyllabusOpen(true)}
         lowBatteryMode={lowBatteryMode}
         onToggleLowBattery={() => void handleToggleLowBattery()}
-        theme={theme}
-        onChangeTheme={handleChangeTheme}
         soundMuted={soundMuted}
         onToggleSound={handleToggleSound}
         comboCount={comboCount}

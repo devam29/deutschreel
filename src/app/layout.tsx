@@ -1,17 +1,43 @@
 import type { Metadata, Viewport } from 'next';
+import { Fredoka, Noto_Sans_Devanagari, Nunito } from 'next/font/google';
 import './globals.css';
-import './themes.css';
+import './tokens.css';
+import './legacy-dark.css';
+
+// next/font downloads the fonts at build time and serves them from this app,
+// so there is no request to Google when Dev opens the page.
+const fredoka = Fredoka({
+  subsets: ['latin'],
+  weight: ['500', '600', '700'],
+  variable: '--font-fredoka',
+  display: 'swap',
+});
+
+const nunito = Nunito({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800'],
+  variable: '--font-nunito',
+  display: 'swap',
+});
+
+const devanagari = Noto_Sans_Devanagari({
+  subsets: ['devanagari'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-devanagari',
+  display: 'swap',
+});
 
 export const metadata: Metadata = {
-  title: 'DeutschReel — Rebuild German from Zero for Hindi Speakers',
-  description:
-    'Full-stack persistent German learning platform powered by Next.js, Postgres, SM-2 spaced repetition, PDF syllabus ingestion, Hindi memory bridges, and Gemini AI tutors.',
+  title: 'DeutschReel',
+  description: 'Your personal German tutor: one clear mission a day, from A1 to B1.',
 };
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
+  themeColor: '#0D0F1E',
+  colorScheme: 'dark',
 };
 
 export default function RootLayout({
@@ -20,18 +46,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
-          rel="stylesheet"
-        />
-      </head>
-      <body className="antialiased selection:bg-[#2563EB]/20">
-        {children}
-      </body>
+    <html
+      lang="en"
+      className={`${fredoka.variable} ${nunito.variable} ${devanagari.variable}`}
+    >
+      <body className="antialiased selection:bg-[#EDC85E]/30">{children}</body>
     </html>
   );
 }

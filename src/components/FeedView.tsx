@@ -200,7 +200,7 @@ export function FeedView({
             onClick={() => onJumpToTab('arcade')}
             style={{
               backgroundColor: 'var(--accent)',
-              color: '#FFFFFF',
+              color: 'var(--accent-ink)',
             }}
             className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-xl text-xs font-bold hover:opacity-95 active:scale-[0.98] transition-all cursor-pointer shadow-xs"
           >
@@ -393,7 +393,7 @@ export function FeedView({
                     type="button"
                     onClick={onOpenSyllabusModal}
                     style={{ backgroundColor: 'var(--accent)' }}
-                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-white text-sm font-semibold cursor-pointer"
+                    className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-[color:var(--accent-ink)] text-sm font-semibold cursor-pointer"
                   >
                     <FileUp className="w-4 h-4" />
                     <span>Import Course PDF</span>

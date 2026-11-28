@@ -157,7 +157,7 @@ export function ReelCardView({
               initial={{ opacity: 0, y: 16, scale: 0.85 }}
               animate={{ opacity: 1, y: -10, scale: 1 }}
               exit={{ opacity: 0, y: -28, scale: 0.9 }}
-              className="pointer-events-none absolute top-5 right-16 z-20 px-3 py-1 rounded-full font-mono text-xs font-extrabold text-white shadow-md"
+              className="pointer-events-none absolute top-5 right-16 z-20 px-3 py-1 rounded-full font-mono text-xs font-extrabold text-[color:var(--accent-ink)] shadow-md"
               style={{ backgroundColor: 'var(--accent)' }}
             >
               {xpPop}
@@ -266,7 +266,7 @@ export function ReelCardView({
                       onClick={() => void handlePlay(card.audioText, 0.75)}
                       style={
                         playingSpeed === 0.75
-                          ? { backgroundColor: 'var(--accent)', color: '#FFFFFF' }
+                          ? { backgroundColor: 'var(--accent)', color: 'var(--accent-ink)' }
                           : { backgroundColor: 'var(--accent-soft)', color: 'var(--accent)' }
                       }
                       className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[42px] rounded-xl text-sm font-semibold transition-colors cursor-pointer"
@@ -479,7 +479,7 @@ export function ReelCardView({
                         onClick={() => handleRemovePicked(pos)}
                         style={{
                           backgroundColor: 'var(--accent)',
-                          color: '#FFFFFF',
+                          color: 'var(--accent-ink)',
                         }}
                         className="px-3.5 py-2 min-h-[40px] rounded-xl text-sm font-semibold cursor-pointer shadow-xs"
                       >
@@ -702,7 +702,7 @@ export function ReelCardView({
                       type="button"
                       onClick={() => void handlePlay(card.spokenGerman, 1.0)}
                       style={{ backgroundColor: 'var(--accent)' }}
-                      className="inline-flex items-center gap-1.5 px-4 py-2 min-h-[42px] rounded-xl text-white text-sm font-semibold cursor-pointer"
+                      className="inline-flex items-center gap-1.5 px-4 py-2 min-h-[42px] rounded-xl text-[color:var(--accent-ink)] text-sm font-semibold cursor-pointer"
                     >
                       <Volume2 className="w-4 h-4" aria-hidden="true" />
                       <span>Play</span>
