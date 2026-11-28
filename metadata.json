@@ -1,0 +1,6 @@
+{
+  "name": "DeutschReel",
+  "description": "Mobile-first German learning reels app for native Hindi speakers rebuilding German from A1.1 to B1 workplace fluency with PDF syllabus import, Hindi memory bridges, and AI voice roleplay.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "deutschreel",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "lint": "tsc --noEmit",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "db:seed": "tsx src/db/seed.ts",
+    "ingest:pdfs": "tsx scripts/ingest-pdfs.ts",
+    "expand:b1": "tsx scripts/expand-to-b1.ts",
+    "enrich:lexicon": "tsx scripts/enrich-lexicon.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.2.17",
+    "@google/genai": "^1.28.0",
+    "@neondatabase/serverless": "^1.0.0",
+    "@tailwindcss/postcss": "^4.1.14",
+    "dotenv": "^17.2.3",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "next": "^15.5.4",
+    "pdf-lib": "^1.17.1",
+    "postcss": "^8.5.6",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "tailwindcss": "^4.1.14",
+    "unpdf": "^0.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.8.3"
+  }
+}

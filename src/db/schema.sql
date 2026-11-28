@@ -1,0 +1,150 @@
+-- DeutschReel PostgreSQL Schema (Compatible with Neon Serverless Postgres & local PGlite)
+-- Designed for thousands of vocabulary words, sentences, dialogues, and grammar patterns.
+
+CREATE TABLE IF NOT EXISTS curriculum_units (
+  id SERIAL PRIMARY KEY,
+  cefr_level TEXT NOT NULL CHECK (cefr_level IN ('A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1')),
+  unit_order INTEGER NOT NULL,
+  title TEXT NOT NULL,
+  hindi_subtitle TEXT NOT NULL DEFAULT '',
+  summary TEXT NOT NULL DEFAULT '',
+  source_pdf TEXT,
+  unlocked BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (cefr_level, unit_order)
+);
+
+CREATE INDEX IF NOT EXISTS idx_curriculum_units_level_order
+  ON curriculum_units (cefr_level, unit_order);
+CREATE INDEX IF NOT EXISTS idx_curriculum_units_unlocked
+  ON curriculum_units (unlocked);
+
+CREATE TABLE IF NOT EXISTS lexicon_items (
+  id SERIAL PRIMARY KEY,
+  unit_id INTEGER NOT NULL REFERENCES curriculum_units(id) ON DELETE CASCADE,
+  item_type TEXT NOT NULL CHECK (item_type IN ('word', 'phrase', 'sentence', 'dialogue')),
+  german_text TEXT NOT NULL,
+  article_or_pos TEXT NOT NULL DEFAULT '',
+  plural_form TEXT NOT NULL DEFAULT '',
+  english_meaning TEXT NOT NULL,
+  hindi_bridge_note TEXT NOT NULL,
+  hindi_devanagari TEXT NOT NULL DEFAULT '',
+  hinglish_anchor TEXT NOT NULL DEFAULT '',
+  example_sentence_de TEXT NOT NULL DEFAULT '',
+  example_sentence_en TEXT NOT NULL DEFAULT '',
+  example_sentence_hi TEXT NOT NULL DEFAULT '',
+  workplace_variant_de TEXT NOT NULL DEFAULT '',
+  casual_variant_de TEXT NOT NULL DEFAULT '',
+  audio_ssml TEXT NOT NULL DEFAULT '',
+  frequency_rank INTEGER NOT NULL DEFAULT 1000,
+  source_pdf TEXT,
+  normalized_key TEXT NOT NULL UNIQUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_lexicon_items_unit_freq
+  ON lexicon_items (unit_id, frequency_rank);
+CREATE INDEX IF NOT EXISTS idx_lexicon_items_type
+  ON lexicon_items (item_type);
+CREATE INDEX IF NOT EXISTS idx_lexicon_items_freq
+  ON lexicon_items (frequency_rank);
+CREATE INDEX IF NOT EXISTS idx_lexicon_items_source_pdf
+  ON lexicon_items (source_pdf);
+
+CREATE TABLE IF NOT EXISTS grammar_patterns (
+  id SERIAL PRIMARY KEY,
+  unit_id INTEGER NOT NULL REFERENCES curriculum_units(id) ON DELETE CASCADE,
+  pattern_name TEXT NOT NULL,
+  simple_hindi_rule TEXT NOT NULL,
+  pattern_examples_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  UNIQUE (unit_id, pattern_name)
+);
+
+CREATE INDEX IF NOT EXISTS idx_grammar_patterns_unit
+  ON grammar_patterns (unit_id);
+
+CREATE TABLE IF NOT EXISTS user_memory_state (
+  item_id INTEGER PRIMARY KEY REFERENCES lexicon_items(id) ON DELETE CASCADE,
+  status TEXT NOT NULL DEFAULT 'unseen' CHECK (status IN ('unseen', 'learning', 'fast_tracked', 'mastered')),
+  ease_factor DOUBLE PRECISION NOT NULL DEFAULT 2.5,
+  interval_days INTEGER NOT NULL DEFAULT 0,
+  repetitions INTEGER NOT NULL DEFAULT 0,
+  next_review_at TIMESTAMPTZ,
+  mistake_count INTEGER NOT NULL DEFAULT 0,
+  is_saved BOOLEAN NOT NULL DEFAULT FALSE,
+  last_reviewed_at TIMESTAMPTZ,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX IF NOT EXISTS idx_user_memory_status
+  ON user_memory_state (status);
+CREATE INDEX IF NOT EXISTS idx_user_memory_due
+  ON user_memory_state (next_review_at)
+  WHERE next_review_at IS NOT NULL;
+CREATE INDEX IF NOT EXISTS idx_user_memory_status_due
+  ON user_memory_state (status, next_review_at);
+CREATE INDEX IF NOT EXISTS idx_user_memory_saved
+  ON user_memory_state (is_saved)
+  WHERE is_saved = TRUE;
+
+CREATE TABLE IF NOT EXISTS user_stats (
+  id INTEGER PRIMARY KEY DEFAULT 1 CHECK (id = 1),
+  xp INTEGER NOT NULL DEFAULT 0,
+  streak_days INTEGER NOT NULL DEFAULT 3,
+  streak_shields INTEGER NOT NULL DEFAULT 2,
+  current_active_level TEXT NOT NULL DEFAULT 'A1.1' CHECK (current_active_level IN ('A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1')),
+  current_unit_id INTEGER REFERENCES curriculum_units(id) ON DELETE SET NULL,
+  low_battery_mode BOOLEAN NOT NULL DEFAULT FALSE,
+  daily_xp_seconds INTEGER NOT NULL DEFAULT 45,
+  last_active_date DATE NOT NULL DEFAULT CURRENT_DATE,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS speaking_mistakes (
+  id SERIAL PRIMARY KEY,
+  scenario_title TEXT NOT NULL,
+  cefr_level TEXT NOT NULL DEFAULT 'A1.1',
+  user_utterance TEXT NOT NULL,
+  natural_german TEXT NOT NULL,
+  grammar_note_hindi TEXT NOT NULL DEFAULT '',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS journal_entries (
+  id SERIAL PRIMARY KEY,
+  prompt_title TEXT NOT NULL,
+  cefr_level TEXT NOT NULL DEFAULT 'A1.1',
+  my_german TEXT NOT NULL,
+  natural_german TEXT NOT NULL,
+  workplace_b1_german TEXT NOT NULL DEFAULT '',
+  hindi_explanation TEXT NOT NULL DEFAULT '',
+  upgraded_phrases_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS graded_stories (
+  id SERIAL PRIMARY KEY,
+  cefr_level TEXT NOT NULL DEFAULT 'A1.1',
+  title TEXT NOT NULL,
+  german_title TEXT NOT NULL,
+  hindi_intro TEXT NOT NULL DEFAULT '',
+  read_time_label TEXT NOT NULL DEFAULT '2 min read',
+  cover_image TEXT,
+  sentences_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  glossary_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  required_words_json JSONB NOT NULL DEFAULT '[]'::jsonb,
+  is_custom_ai BOOLEAN NOT NULL DEFAULT TRUE,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE TABLE IF NOT EXISTS pdf_ingestion_logs (
+  id SERIAL PRIMARY KEY,
+  file_name TEXT NOT NULL,
+  cefr_level TEXT NOT NULL DEFAULT 'A1.1',
+  page_count INTEGER NOT NULL DEFAULT 1,
+  words_inserted INTEGER NOT NULL DEFAULT 0,
+  grammar_inserted INTEGER NOT NULL DEFAULT 0,
+  summary TEXT NOT NULL DEFAULT '',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
