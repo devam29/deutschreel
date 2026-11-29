@@ -5,6 +5,7 @@ import { FileUp, Gauge, Volume2, VolumeX } from 'lucide-react';
 import { Card } from '@/components/ui/Card';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { PressButton } from '@/components/ui/PressButton';
+import { FridayCards } from '@/components/friday/FridayCards';
 import { useAppState } from './AppStateProvider';
 import { PageHeader } from './AppShell';
 import { goalProgress, wordsReviewed } from './progress';
@@ -107,6 +108,8 @@ export function MeScreen() {
             {statsData?.stats.placementState === 'done' ? 'Redo the level check' : 'Take the level check (5 min)'}
           </PressButton>
         </Card>
+
+        <FridayCards />
 
         <Card className="flex flex-col gap-1" padded={false}>
           <h2 className="px-5 pt-5 pb-2 text-[18px] font-semibold text-ink">Settings</h2>

@@ -78,17 +78,47 @@ export function WordStep({
   step,
   busy,
   onRate,
+  onReveal,
 }: {
   step: Extract<ClientStep, { kind: 'review' | 'new' }>;
   busy: boolean;
   onRate: (r: Rating) => void;
+  onReveal?: () => void;
 }) {
   const [revealed, setRevealed] = useState(false);
   const w = step.word;
   const fullGerman = `${w.article ? `${w.article} ` : ''}${w.german}`;
 
+  const reveal = () => {
+    setRevealed(true);
+    onReveal?.();
+  };
+
   return (
     <div className="flex flex-col gap-4">
+      {w.fix ? (
+        <StepCard>
+          <p className="text-[12px] font-extrabold uppercase tracking-[0.08em] text-streak">Say it in German</p>
+          <h2 className="font-display text-[24px] font-semibold leading-snug text-ink">{w.english}</h2>
+          {revealed ? (
+            <>
+              <Divider />
+              <div className="flex items-start justify-between gap-3">
+                <p lang="de" className="text-[22px] font-extrabold leading-snug text-das">{w.german}</p>
+                <AudioButton text={w.german} label="Play the correct sentence" />
+              </div>
+              {w.fix.wrong && (
+                <p className="text-[14px] text-ink-3">
+                  You wrote: <s lang="de">{w.fix.wrong}</s>
+                </p>
+              )}
+              {w.fix.note && <p className="text-[14px] text-ink-2">{w.fix.note}</p>}
+            </>
+          ) : (
+            <p className="text-[14px] font-semibold text-ink-3">Friday corrected this one. Say it first, then show.</p>
+          )}
+        </StepCard>
+      ) : (
       <StepCard>
         <div className="flex items-start justify-between gap-3">
           <div className="flex min-w-0 flex-col gap-2">
@@ -140,10 +170,11 @@ export function WordStep({
           </p>
         )}
       </StepCard>
+      )}
 
       {!revealed ? (
         <div className="flex flex-col gap-2.5">
-          <PressButton size="lg" fullWidth onClick={() => setRevealed(true)}>
+          <PressButton size="lg" fullWidth onClick={reveal}>
             Show
           </PressButton>
           {step.kind === 'new' && step.canFastTrack && (

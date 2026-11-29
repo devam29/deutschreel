@@ -1,11 +1,25 @@
 'use client';
 
+import { useEffect } from 'react';
 import { Flame, ShieldCheck, Sparkles, Trophy } from 'lucide-react';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { PressButton } from '@/components/ui/PressButton';
 import type { MissionSummary } from '@/lib/mission/types';
 
-export function MissionComplete({ summary }: { summary: MissionSummary }) {
+export function MissionComplete({
+  summary,
+  fridayLine,
+  onFridayShown,
+}: {
+  summary: MissionSummary;
+  /** Friday's own closing line (AI); without it the short note from the summary shows. */
+  fridayLine?: string | null;
+  onFridayShown?: () => void;
+}) {
+  useEffect(() => {
+    if (fridayLine) onFridayShown?.();
+  }, [fridayLine, onFridayShown]);
+
   const streakUp = summary.streakAfter > summary.streakBefore;
   return (
     <div className="flex min-h-dvh flex-col items-center gap-6 px-5 pt-14 pb-10 text-center">
@@ -24,7 +38,7 @@ export function MissionComplete({ summary }: { summary: MissionSummary }) {
         </h1>
         <p className="mx-auto max-w-[320px] text-[16px] font-semibold leading-snug text-ink-2">
           <span className="sr-only">Friday says: </span>
-          {summary.fridayLine}
+          {fridayLine ?? summary.fridayLine}
         </p>
       </div>
 

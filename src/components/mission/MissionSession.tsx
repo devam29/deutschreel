@@ -12,6 +12,8 @@ import type { ClientMission, StepAnswer } from '@/lib/mission/types';
 import type { Rating } from '@/lib/sm2-preview';
 import { ChoiceStep, GrammarIntroStep, WordStep } from './steps';
 import { MissionComplete } from './MissionComplete';
+import { TypeIt } from '@/components/friday/TypeIt';
+import { useFridayComments } from '@/components/friday/useFridayComments';
 
 const KICKER: Record<string, string> = {
   review: 'REVIEW',
@@ -33,6 +35,7 @@ export function MissionSession() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [combo, setCombo] = useState(0);
+  const friday = useFridayComments(mission, viewIndex);
 
   const load = useCallback(async () => {
     setError(null);
@@ -79,6 +82,8 @@ export function MissionSession() {
   };
 
   const onRate = async (r: Rating) => {
+    if (busy) return;
+    friday.onAnswered(r !== 'again');
     const ok = await submit({ kind: 'word', rating: r }, true);
     if (!ok) return;
     if (r === 'again') {
@@ -91,6 +96,10 @@ export function MissionSession() {
   };
 
   const onChoose = async (i: number) => {
+    if (busy) return;
+    const card = mission?.steps[viewIndex];
+    if (card?.kind === 'grammar-drill') friday.onAnswered(i === card.drill.correctIndex);
+    else if (card?.kind === 'listen') friday.onAnswered(card.options[i].isCorrect);
     const next = await submit({ kind: 'choice', choiceIndex: i }, false);
     const correct = next?.results[viewIndex]?.correct;
     if (correct === true) {
@@ -120,7 +129,7 @@ export function MissionSession() {
   }
 
   if (mission.completed && viewIndex >= mission.total && mission.summary) {
-    return <MissionComplete summary={mission.summary} />;
+    return <MissionComplete summary={mission.summary} fridayLine={friday.finishLine} onFridayShown={friday.onFinishShown} />;
   }
 
   if (mission.total === 0) {
@@ -169,8 +178,27 @@ export function MissionSession() {
         {step.kind === 'grammar-drill' ? ` · ${step.topicTitle.split(/[(:]/)[0].trim().toUpperCase()}` : ''}
       </p>
 
-      <div className="relative" key={viewIndex}>
-        {(step.kind === 'review' || step.kind === 'new') && <WordStep step={step} busy={busy} onRate={(r) => void onRate(r)} />}
+      {/* Third time wrong: Friday wants it typed before the next card. */}
+      {friday.comment?.typeThis && (
+        <div className="relative flex flex-col gap-3 rounded-[22px] border border-[color:var(--hindi-border)] bg-surface p-4">
+          <div className="flex items-start gap-2.5">
+            <FridayOrb size="sm" />
+            <p className="text-[15px] font-bold leading-snug text-ink">
+              <span className="sr-only">Friday says: </span>
+              {friday.comment.text}
+            </p>
+          </div>
+          <TypeIt
+            expected={friday.comment.typeThis}
+            onDone={(typed) => setTimeout(friday.clearTypeIt, typed ? 1200 : 0)}
+          />
+        </div>
+      )}
+
+      <div className={`relative ${friday.comment?.typeThis ? 'hidden' : ''}`} key={viewIndex}>
+        {(step.kind === 'review' || step.kind === 'new') && (
+          <WordStep step={step} busy={busy} onReveal={friday.onReveal} onRate={(r) => void onRate(r)} />
+        )}
         {step.kind === 'grammar-intro' && (
           <GrammarIntroStep step={step} busy={busy} onDone={() => void submit({ kind: 'grammar-intro' }, true)} />
         )}
@@ -185,14 +213,33 @@ export function MissionSession() {
         )}
       </div>
 
-      {/* Friday's line */}
-      <div className="relative flex items-center gap-2.5">
-        <FridayOrb size="sm" />
-        <p className="text-[13px] leading-snug text-[#E6E3F8]">
-          <span className="sr-only">Friday says: </span>
-          {step.friday}
-        </p>
-      </div>
+      {/* Friday: her own comment, otherwise the short note for this card. The orb opens the chat. */}
+      {!friday.comment?.typeThis && (
+        <div className="relative flex items-center gap-2.5">
+          <Link
+            href={`/friday?mode=explain&mission=${mission.id}&step=${Math.min(viewIndex, mission.total - 1)}`}
+            aria-label="Ask Friday about this card"
+            className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full"
+          >
+            <FridayOrb size="sm" animated={Boolean(friday.comment)} />
+          </Link>
+          <div aria-live="polite" className="min-w-0">
+            {friday.comment || friday.notice ? (
+              <p className="rounded-[6px_18px_18px_18px] border border-[color:var(--hindi-border)] bg-surface px-3.5 py-2.5 text-[15px] font-bold leading-snug text-ink">
+                <span className="sr-only">Friday says: </span>
+                {friday.notice ?? friday.comment?.text}
+              </p>
+            ) : friday.quiet !== 'off' ? (
+              <p className="text-[13px] leading-snug text-[#E6E3F8]">
+                <span className="sr-only">Friday says: </span>
+                {step.friday}
+              </p>
+            ) : (
+              <p className="text-[13px] font-semibold text-ink-3">Tap Friday to ask about this card.</p>
+            )}
+          </div>
+        </div>
+      )}
 
       {error && (
         <p role="alert" className="relative rounded-[14px] bg-[rgba(255,155,155,0.12)] p-3 text-[14px] font-bold text-danger">
