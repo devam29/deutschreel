@@ -58,12 +58,12 @@ export interface VocabEntry {
   ch_note: string;
   /** "goethe-a1" | "goethe-a2" | "goethe-b1" | "ch-layer". */
   source: string;
-  /** Verb forms from the official list (or Gemini for A1): "ruft an", "rief an", "hat angerufen". */
+  /** Verb forms from the official list (or the enrichment for A1): "ruft an", "rief an", "hat angerufen". */
   forms?: string[];
   /** The word exactly as used in example_de, e.g. "rufe … an" (for checks + highlighting). */
   example_form?: string;
   /** Where the example sentence came from. */
-  example_source?: 'goethe' | 'gemini';
+  example_source?: 'goethe' | 'gemini' | 'claude';
   /** For Swiss words: the Standard German equivalent ("Fahrrad" for "Velo"). */
   standard_german?: string;
 }

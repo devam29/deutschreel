@@ -1,0 +1,776 @@
+{
+ "builtAt": "2026-11-29T05:54:44.501Z",
+ "b1": {
+  "status": "not enriched yet",
+  "wordsWaiting": 1881,
+  "raw": "content/vocab/raw/goethe-b1.json"
+ },
+ "candidates": 1329,
+ "droppedInReview": [
+  {
+   "list": "a1",
+   "word": "ihr/ihm/ihn",
+   "why": "three pronoun forms glued together in the list, not one word"
+  },
+  {
+   "list": "a2",
+   "word": "hat angeboten",
+   "why": "same verb as \"anbieten\" in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "dort",
+   "why": "same word as \"dort\" in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "gern",
+   "why": "same word as \"gern\" in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "hat genommen",
+   "why": "a verb form of \"nehmen\", which is already an A1 word"
+  },
+  {
+   "list": "a2",
+   "word": "Satz",
+   "why": "same word as \"der Satz\" in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "trifft",
+   "why": "a verb form of \"treffen\", which is already in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "tschüs",
+   "why": "second spelling of \"tschüss\", which is already in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "wehtun",
+   "why": "same verb as \"weh tun\", which is already in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "wer (wen werden, wird, ist geworden",
+   "why": "broken line from the PDF (two headwords glued together)"
+  },
+  {
+   "list": "a2",
+   "word": "zum Beispiel",
+   "why": "same phrase as \"zum Beispiel\" in the A1 list"
+  },
+  {
+   "list": "ch",
+   "word": "Ferien",
+   "why": "already in the A2 list (\"die Ferien\")"
+  },
+  {
+   "list": "ch",
+   "word": "Krankenkasse",
+   "why": "already in the A2 list (\"die Krankenkasse\")"
+  }
+ ],
+ "droppedAtParse": [
+  {
+   "list": "a1",
+   "head": "Feier-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a1",
+   "head": "(Kredit)-Karte, -n",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a1",
+   "head": "Lieblings-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(bekommen/ geben/sagen)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "da(r) (Bsp. darauf, dabei (sein), ist dabei",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "die (E-)Mail, -s",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(ab)fahren",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(z. B. Feierabend, feiern, feiert, hat gefeiert",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(ab)fliegen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "Geburts-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(jahr geehrtgefährlich gefallen, gefällt",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(sich) (über)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "Lieblings-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "mit (+ mitbringen/ -kommen/-machen/Fahren -nehmen/-spielen)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(z. B. Infotafel)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(aus)tauschen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(haben/machen)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(wegbringen/ -fahren/-gehen/ -laufen/-machen/ -nehmen/-werfen)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(z. B. weitermachen/-helfen)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(hat wollen als Modalverb)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(an-)/(aus)ziehen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(an/aus)gezogen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "zurück-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "(fahren, geben, zusammen zwischen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "aller-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(sich etwas) aussuchen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "-en (A Geldautomat",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(A) →ec-Karte/EC-Karte",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "-en",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "beid-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "besonder-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Bio-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→CH:dieBriefträgerin",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "-s",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Doppel-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die e-card (A)",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "→D: die Versichertenkarte",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "das Eck, -en (A) →D, CH: Ecke",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "einig-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Einzel-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "einzig-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Elektro-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "der Erdapfel, ¨- (A) → Kartoffel",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "erst-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→CH: Billet",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "das Faschierte (A) →D",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "Ferien-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(A) →Metzger",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(Internetforum)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→CH: Coiffeur",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→CH: Führerausweis",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "das Gasthaus, ¨-er (A)",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "-en",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Geldbörse, -n (A) → Brieftasche; D, CH: Portemonnaie/Portmonee",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "(CH) →D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→CH: grillieren",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Groß-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "- (D) →A: Hend(e)l; Poulet",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Haupt-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "das Hend(e)l, - (A) →D: Hähnchen/Hühnchen; CH: Poulet",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "heraus-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(heraus-) finden",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "herein-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "herunter-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(herunter-)laden",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(herunter-)fahren",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "heutig-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(hinunter) runterwerfen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "inner-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "irgend-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Jause, -n (A) →D: Imbiss; CH: Znüni/Zvieri",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "das Kaffeehaus, ¨-er (A)",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "(sich etwas) kaufen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→A: Schularbeit",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Kriminal-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "das Kuvert, -s (A) →der",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "Lieblings-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "link-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Marille, -n (A) →D, CH: Aprikose",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "miss-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "mittler-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(D nächst-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Not-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "ober-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "das/der (Schlag-)Obers (A)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→D: (Schlag-)Sahne; CH: (Schlag-)Rahm",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "der (Back-)Ofen, ¨- (D, CH)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→A: (Back-)Rohr",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Ordination, -en (A) → Praxis",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "die Ordination, -en (A) → Sprechstunde",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "(ein) paar",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "der Paradeiser, - (A) →Tomate",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "(CH) →D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "in Pension gehen/sein (D, gehen/sein; D, CH: pen-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(D gehen/sein; D: in Rente gehen/sein",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "der (Schlag-)Rahm (CH) → D: (Schlag-)Sahne",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "recht-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(D reparieren, repariert, reparierte, hat repariert",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "das (Back-)Rohr, -e (A) → D, CH: (Back-)Ofen",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "rück-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die (Schlag-)Sahne (D) → A: (Schlag-)Obers; CH: (Schlag-)Rahm",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "der/das (Schlag-)Obers (A)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "→D: (Schlag-)Sahne; CH: (Schlag-)Rahm",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Schularbeit, -en (A) → D: Klassenarbeit",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "das Schwammerl, -n (A) → Pilz",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "Schwieger-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "selb-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Semmel, -n (A) →D: Brötchen; CH: Brötli",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "/ die Serviceangestellte",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "der Sessel, - (A) →D, CH: Stuhl",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "sogenannt-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Sonder-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Spezial-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Stiege, -n (A) →D, CH: Treppe",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "das Stiegenhaus, ¨-er (A)",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "→D",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "Traum-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "über-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "un-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "unter-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(D) →A: e-card",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "vorder-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "-e",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "-weise",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "(hat wollen als Modalverb)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "b1",
+   "head": "die Zünder (A) (Pl.) → Streichholz; Zündholz",
+   "why": "Austrian only"
+  },
+  {
+   "list": "b1",
+   "head": "(CH) →D: Imbiss; A: Jause",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  }
+ ],
+ "mergedDuplicates": 1603,
+ "notEnrichedYet": 0,
+ "rejectedByValidation": 0,
+ "written": {
+  "a1.json": 667,
+  "a2.json": 539,
+  "b1.json": 0,
+  "ch.json": 110
+ },
+ "perLevel": {
+  "A1.1": 334,
+  "A1.2": 333,
+  "A2.1": 270,
+  "A2.2": 269,
+  "B1": 0
+ },
+ "chPerLevel": {
+  "A1.1": 9,
+  "A1.2": 16,
+  "A2.1": 33,
+  "A2.2": 52,
+  "B1": 0
+ },
+ "examples": {
+  "goethe": 1184,
+  "gemini": 2,
+  "claude": 130
+ },
+ "hindiBridges": 244,
+ "chNotes": 53,
+ "thisRun": {
+  "calls": 0,
+  "failedCalls": 0,
+  "prompt": 0,
+  "output": 0,
+  "thoughts": 0,
+  "retries": 0
+ }
+}

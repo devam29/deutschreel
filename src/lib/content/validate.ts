@@ -120,6 +120,9 @@ export function exampleHasWord(entry: Pick<VocabEntry, 'german' | 'pos' | 'forms
         if (toks.some((t) => t.startsWith(fold(prefix)) && tokenMatchesRoot(t.slice(fold(prefix).length), roots))) return true;
       }
       if (toks.some((t) => tokenMatchesRoot(t, stemVariants(verbRoot(single))))) return true;
+      // Very short verbs ("üben"): the root is too short to search for, so match whole forms.
+      const short = verbRoot(single);
+      if (short.length < 3 && toks.some((t) => ['e', 'st', 't', 'en', 'te', 'ten'].some((end) => t === short + end || t === `ge${short}${end}`))) return true;
     } else {
       const root = single.length > 4 ? single.slice(0, single.length - (single.length > 6 ? 2 : 1)) : single;
       if (toks.some((t) => t.startsWith(root) || (single.length >= 5 && t.includes(single.slice(0, -1))))) return true;
