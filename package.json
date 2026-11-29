@@ -15,7 +15,11 @@
     "test": "tsx --test tests/*.test.ts",
     "content:extract": "python scripts/extract-goethe.py",
     "content:build": "tsx scripts/build-content.ts",
-    "content:sync": "tsx scripts/sync-content.ts"
+    "content:sync": "tsx scripts/sync-content.ts",
+    "db:to-neon": "tsx scripts/db-to-neon.ts",
+    "db:deploy": "tsx scripts/deploy-db.ts",
+    "db:smoke": "tsx scripts/neon-smoke.ts",
+    "vercel-build": "tsx scripts/deploy-db.ts && next build && node scripts/check-secrets.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.2.17",

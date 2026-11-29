@@ -22,7 +22,7 @@ export interface DbClient {
 }
 
 /** The client handed to code inside a transaction. */
-function inTransaction(
+export function inTransaction(
   mode: DbMode,
   run: (sql: string, params: unknown[]) => Promise<QueryResult<unknown>>
 ): DbClient {
@@ -43,7 +43,7 @@ const globalForDb = globalThis as unknown as {
   __deutschreelSchemaReady?: Promise<void>;
 };
 
-function createNeonClient(databaseUrl: string): DbClient {
+export function createNeonClient(databaseUrl: string): DbClient {
   const sqlClient = neon(databaseUrl, { fullResults: true });
 
   return {
@@ -178,10 +178,27 @@ export async function runMigrations(): Promise<void> {
   await db.exec(schemaSql);
 }
 
+/**
+ * The online database is prepared by scripts (npm run db:to-neon once, then
+ * npm run db:deploy on every deployment). The app only checks that it is there:
+ * it never creates demo data in it, and cold starts stay fast.
+ */
+export async function assertOnlineDbReady(db: DbClient): Promise<void> {
+  const ready = await db
+    .query<{ n: number }>('SELECT COUNT(*)::int AS n FROM user_stats')
+    .then((r) => Number(r.rows[0]?.n ?? 0) > 0)
+    .catch((e: unknown) => {
+      if (/does not exist/i.test(e instanceof Error ? e.message : String(e))) return false;
+      throw e;
+    });
+  if (!ready) throw new Error('The online database is empty. Run "npm run db:to-neon" once on the laptop.');
+}
+
 export async function ensureDbReady(): Promise<DbClient> {
   const db = await getDb();
   if (!globalForDb.__deutschreelSchemaReady) {
     globalForDb.__deutschreelSchemaReady = (async () => {
+      if (db.mode === 'neon') return assertOnlineDbReady(db);
       await runMigrations();
       const countRes = await db.query<{ cnt: string }>(
         'SELECT COUNT(*)::text AS cnt FROM curriculum_units'
@@ -196,7 +213,12 @@ export async function ensureDbReady(): Promise<DbClient> {
       if (report) console.log(`[content] synced ${report.contentItems} items (version ${report.version}), progress matched ${report.matched}/${report.oldStudied}`);
     })();
   }
-  await globalForDb.__deutschreelSchemaReady;
+  try {
+    await globalForDb.__deutschreelSchemaReady;
+  } catch (e) {
+    globalForDb.__deutschreelSchemaReady = undefined; // try again on the next request
+    throw e;
+  }
   return db;
 }
 
