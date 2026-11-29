@@ -1,0 +1,681 @@
+{
+ "sein-haben.d8896d43": [
+  "student"
+ ],
+ "sein-haben.d1a04015": [
+  "beginnen",
+  "ch-velo",
+  "einkaufen"
+ ],
+ "sein-haben.3ab3b196": [
+  "aufstehen",
+  "ausmachen"
+ ],
+ "sein-haben.6dbca10f": [
+  "heute",
+  "zeit"
+ ],
+ "sein-haben.1dceaa26": [
+  "nett"
+ ],
+ "sein-haben.9885c3b0": [
+  "ch-halbtax",
+  "einkaufen"
+ ],
+ "sein-haben.9b254544": [
+  "eltern",
+  "meinen"
+ ],
+ "sein-haben.ef714eda": [
+  "aufstehen",
+  "buero",
+  "frau",
+  "keller"
+ ],
+ "sein-haben.c96d12c4": [
+  "beginnen",
+  "hunger"
+ ],
+ "sein-haben.0c5e95e5": [
+  "beginnen",
+  "einkaufen",
+  "neu",
+  "wohnung"
+ ],
+ "sein-haben.c768f16e": [
+  "aufstehen",
+  "entschuldigung",
+  "herr"
+ ],
+ "sein-haben.efbd5100": [
+  "beginnen",
+  "heute",
+  "zeit"
+ ],
+ "sein-haben.4bfe5039": [
+  "aufstehen",
+  "geschlossen",
+  "heute"
+ ],
+ "sein-haben.5710bf06": [
+  "muede"
+ ],
+ "sein-haben.ea049307": [
+  "beginnen",
+  "einkaufen",
+  "frage"
+ ],
+ "sein-haben.e25911bb": [
+  "aufstehen"
+ ],
+ "sein-haben.e75eed66": [
+  "durst"
+ ],
+ "sein-haben.57217ca1": [
+  "wo"
+ ],
+ "sein-haben.ccc47cfb": [
+  "bahn",
+  "zug"
+ ],
+ "sein-haben.cf3aec3f": [
+  "muede"
+ ],
+ "present-regular.a473cf67": [
+  "wohnen"
+ ],
+ "present-regular.0c4c362e": [
+  "lernen"
+ ],
+ "present-regular.978f5e64": [
+  "kochen",
+  "reis"
+ ],
+ "present-regular.cf3f7f72": [
+  "anbieten",
+  "arbeiten"
+ ],
+ "present-regular.d4670e7e": [
+  "heissen",
+  "wie"
+ ],
+ "present-regular.9b4c016b": [
+  "wandern",
+  "wochenende"
+ ],
+ "present-regular.14442bbd": [
+  "bus",
+  "nehmen",
+  "wann"
+ ],
+ "present-regular.f44e1fc2": [
+  "oeffnen",
+  "uhr",
+  "umziehen"
+ ],
+ "present-regular.a187fc99": [
+  "gern",
+  "machen",
+  "pizza"
+ ],
+ "present-regular.6998f0fa": [
+  "wohnen"
+ ],
+ "present-regular.34c39605": [
+  "arbeiten",
+  "viel"
+ ],
+ "present-regular.22931763": [
+  "brot",
+  "einkaufen"
+ ],
+ "present-regular.dbf767f9": [
+  "studieren",
+  "wo"
+ ],
+ "present-regular.ce6a9602": [
+  "spielen"
+ ],
+ "present-regular.85f0ee8a": [
+  "aufstehen",
+  "ch-tram",
+  "warten"
+ ],
+ "present-regular.72ca0503": [
+  "lernen"
+ ],
+ "present-regular.d9569a78": [
+  "kommen",
+  "uhr",
+  "umziehen",
+  "zug"
+ ],
+ "present-regular.55471517": [
+  "finden",
+  "schoen",
+  "wohnung"
+ ],
+ "present-regular.39b49464": [
+  "heute",
+  "kochen"
+ ],
+ "present-regular.f85442fb": [
+  "anbieten",
+  "arbeit"
+ ],
+ "articles-gender.9b238d7b": [
+  "aufstehen",
+  "neu",
+  "zeitung"
+ ],
+ "articles-gender.a62d906b": [
+  "kommen",
+  "zug"
+ ],
+ "articles-gender.35dad8d1": [
+  "aufstehen",
+  "klein",
+  "zimmer"
+ ],
+ "articles-gender.d285bea8": [
+  "aufstehen",
+  "einkaufen"
+ ],
+ "articles-gender.fe6d219c": [
+  "broetchen",
+  "ch-rappen",
+  "kosten"
+ ],
+ "articles-gender.ccde193c": [
+  "aufstehen",
+  "bahnhof",
+  "einkaufen"
+ ],
+ "articles-gender.dde2e1f8": [
+  "aufstehen",
+  "wichtig"
+ ],
+ "articles-gender.e48c8feb": [
+  "aufstehen",
+  "hell",
+  "wohnung"
+ ],
+ "articles-gender.895d0a20": [
+  "aufstehen",
+  "montag",
+  "stressig"
+ ],
+ "articles-gender.df92aa92": [
+  "aufstehen",
+  "einkaufen",
+  "universitaet"
+ ],
+ "articles-gender.924d8733": [
+  "aufstehen",
+  "wo"
+ ],
+ "articles-gender.59452531": [
+  "aufstehen",
+  "ch-velo",
+  "einkaufen"
+ ],
+ "articles-gender.fe00202d": [
+  "ch-billett",
+  "teuer"
+ ],
+ "articles-gender.639df17d": [
+  "einkaufen",
+  "kaffee"
+ ],
+ "articles-gender.c1b96ac9": [
+  "einkaufen",
+  "frage"
+ ],
+ "articles-gender.24ada682": [
+  "aufstehen",
+  "kueche",
+  "sauber"
+ ],
+ "articles-gender.20a1952e": [
+  "aufstehen",
+  "einkaufen",
+  "rechnung"
+ ],
+ "articles-gender.14e39a11": [
+  "aufstehen",
+  "offen"
+ ],
+ "articles-gender.288cbe74": [
+  "aufstehen",
+  "ch-billett",
+  "fahrkarte",
+  "teuer",
+  "ticket"
+ ],
+ "articles-gender.14f0ea67": [
+  "aufstehen",
+  "einkaufen",
+  "frei",
+  "zimmer"
+ ],
+ "plurals.bf404b5a": [
+  "foto"
+ ],
+ "plurals.fe71fcdb": [
+  "karte"
+ ],
+ "plurals.bc7d9556": [
+  "zimmer"
+ ],
+ "plurals.e49f9df5": [
+  "zug"
+ ],
+ "plurals.b9b1df79": [
+  "pruefung"
+ ],
+ "plurals.cdd1a876": [
+  "buch"
+ ],
+ "plurals.8635e75a": [
+  "studentin"
+ ],
+ "plurals.4cd79fdc": [
+  "apfel",
+  "frisch"
+ ],
+ "plurals.7b43f457": [
+  "wohnung"
+ ],
+ "plurals.5ea36e45": [
+  "alt",
+  "haus"
+ ],
+ "plurals.3980dd91": [
+  "geben",
+  "haltestelle"
+ ],
+ "plurals.a26f7797": [
+  "voll",
+  "zug"
+ ],
+ "plurals.def91229": [
+  "broetchen",
+  "einkaufen"
+ ],
+ "plurals.e512088e": [
+  "aufstehen",
+  "handy",
+  "neu"
+ ],
+ "plurals.21fe1666": [
+  "aufstehen",
+  "kaputt",
+  "stuhl"
+ ],
+ "plurals.0cb4ce0f": [
+  "kind",
+  "spielen"
+ ],
+ "plurals.48f7f188": [
+  "bruder"
+ ],
+ "plurals.4e6dfbeb": [
+  "ch-billett",
+  "teuer"
+ ],
+ "plurals.bc58aa0b": [
+  "frage"
+ ],
+ "plurals.892e8356": [
+  "geschaeft",
+  "geschlossen",
+  "heute",
+  "laden",
+  "zumachen"
+ ],
+ "word-order-v2.67bf65b7": [
+  "heute",
+  "lernen"
+ ],
+ "word-order-v2.c7d91bd7": [
+  "beginnen",
+  "kurs",
+  "montag"
+ ],
+ "word-order-v2.5a438e20": [
+  "essen",
+  "reis"
+ ],
+ "word-order-v2.c4f0a21e": [
+  "fahren",
+  "morgen-2"
+ ],
+ "word-order-v2.58613618": [
+  "aufstehen",
+  "uhr",
+  "umziehen"
+ ],
+ "word-order-v2.5d0140dd": [
+  "abend",
+  "aufstehen",
+  "kochen"
+ ],
+ "word-order-v2.5fa727b2": [
+  "aufstehen",
+  "heute",
+  "regnen"
+ ],
+ "word-order-v2.060cec1d": [
+  "student",
+  "wohnen"
+ ],
+ "word-order-v2.d87d26b7": [
+  "fahren",
+  "morgen"
+ ],
+ "word-order-v2.01bf6c7f": [
+  "heute",
+  "kochen"
+ ],
+ "word-order-v2.d7337799": [
+  "beginnen",
+  "uhr",
+  "umziehen"
+ ],
+ "word-order-v2.0b5fe5d4": [
+  "berg",
+  "wandern",
+  "wochenende"
+ ],
+ "word-order-v2.736e6f2e": [
+  "arbeiten",
+  "heute"
+ ],
+ "word-order-v2.e5f00a61": [
+  "einkaufen",
+  "kaufen",
+  "samstag"
+ ],
+ "word-order-v2.2049b656": [
+  "aufstehen",
+  "voll",
+  "zug"
+ ],
+ "word-order-v2.ffcc09bc": [
+  "morgen-2",
+  "zeit"
+ ],
+ "word-order-v2.1f5634b1": [
+  "abend",
+  "kochen",
+  "zusammen"
+ ],
+ "word-order-v2.d801972e": [
+  "schweiz",
+  "sprache",
+  "sprechen"
+ ],
+ "word-order-v2.132bbfa8": [
+  "fahren",
+  "morgen",
+  "morgen-2"
+ ],
+ "word-order-v2.2a033e6d": [
+  "freitag",
+  "kochen",
+  "wohnung"
+ ],
+ "questions.14a0b7d1": [
+  "wo",
+  "wohnen"
+ ],
+ "questions.89dd5291": [
+  "kommen",
+  "woher"
+ ],
+ "questions.0b52da85": [
+  "heissen",
+  "wie"
+ ],
+ "questions.cf9736a3": [
+  "fahren",
+  "wohin"
+ ],
+ "questions.243d7539": [
+  "fahren",
+  "wann",
+  "zug"
+ ],
+ "questions.17e35426": [
+  "aufstehen",
+  "gleis"
+ ],
+ "questions.c96d12c4": [
+  "beginnen",
+  "hunger"
+ ],
+ "questions.8b00a94f": [
+  "ch-billett",
+  "kosten",
+  "viel",
+  "wie"
+ ],
+ "questions.cca2982a": [
+  "kommen"
+ ],
+ "questions.887462d1": [
+  "fahren"
+ ],
+ "questions.2b89adf6": [
+  "heute",
+  "kommen"
+ ],
+ "questions.49deb5ed": [
+  "beginnen",
+  "kurs",
+  "wann"
+ ],
+ "questions.9e79d6f0": [
+  "kommen",
+  "woher"
+ ],
+ "questions.32c55f9e": [
+  "beginnen",
+  "ch-velo",
+  "einkaufen"
+ ],
+ "questions.5932febc": [
+  "wo",
+  "wohnen"
+ ],
+ "questions.dd8ab6ea": [
+  "wo",
+  "wohnen"
+ ],
+ "questions.94299fa3": [
+  "bus",
+  "kommen",
+  "wann"
+ ],
+ "questions.4ee93bf3": [
+  "abend",
+  "gehen",
+  "heute",
+  "hin",
+  "wo",
+  "wohin",
+  "zumachen"
+ ],
+ "questions.7bd38f5e": [
+  "aufstehen",
+  "toilette",
+  "wc",
+  "wo"
+ ],
+ "questions.e488ca18": [
+  "lernen",
+  "warum"
+ ],
+ "negation.c1b02941": [
+  "ch-velo"
+ ],
+ "negation.64662626": [
+  "aufstehen",
+  "teuer"
+ ],
+ "negation.a16569b2": [
+  "zeit"
+ ],
+ "negation.4a031fb1": [
+  "heute",
+  "kommen"
+ ],
+ "negation.71335e41": [
+  "brot",
+  "geben"
+ ],
+ "negation.ac925472": [
+  "beginnen",
+  "frage"
+ ],
+ "negation.901f179f": [
+  "verstehen"
+ ],
+ "negation.740e65ed": [],
+ "negation.42219d92": [
+  "aufstehen",
+  "meinen",
+  "schluessel"
+ ],
+ "negation.c7f84f4a": [
+  "aufstehen",
+  "einkaufen",
+  "studentin"
+ ],
+ "negation.06b91899": [
+  "aufstehen",
+  "richtig"
+ ],
+ "negation.a5056a1f": [
+  "heute",
+  "koennen",
+  "kommen"
+ ],
+ "negation.a96cf8e4": [
+  "hunger"
+ ],
+ "negation.73b8a93a": [
+  "wohnen"
+ ],
+ "negation.5516be72": [
+  "aufstehen",
+  "einkaufen",
+  "gut",
+  "idee"
+ ],
+ "negation.e384209d": [
+  "geld"
+ ],
+ "negation.23c47bba": [
+  "aufstehen",
+  "gross",
+  "wohnung"
+ ],
+ "negation.dedbe5d4": [
+  "kaffee",
+  "trinken"
+ ],
+ "negation.b56403de": [
+  "ch-billett",
+  "fahrkarte",
+  "ticket"
+ ],
+ "negation.e317fb52": [
+  "ch-tram",
+  "kommen",
+  "strassenbahn"
+ ],
+ "present-irregular.e8a0938a": [
+  "fahren"
+ ],
+ "present-irregular.f6a69906": [
+  "gut",
+  "sprechen"
+ ],
+ "present-irregular.dda9e2cd": [
+  "buch",
+  "einkaufen",
+  "lesen"
+ ],
+ "present-irregular.96b74977": [
+  "ch-tram",
+  "nehmen"
+ ],
+ "present-irregular.99c9974a": [
+  "aufstehen",
+  "reis",
+  "viel"
+ ],
+ "present-irregular.956c1c69": [
+  "heute",
+  "lange",
+  "schlafen"
+ ],
+ "present-irregular.09b13f96": [
+  "weiss"
+ ],
+ "present-irregular.6e8fdfe2": [
+  "film",
+  "sehen"
+ ],
+ "present-irregular.adfb472c": [
+  "helfen",
+  "kollege"
+ ],
+ "present-irregular.c081a073": [
+  "gut",
+  "sprechen"
+ ],
+ "present-irregular.221580af": [
+  "kind",
+  "laufen",
+  "schule"
+ ],
+ "present-irregular.02c16b8f": [
+  "ch-velo",
+  "fahren",
+  "mitbringen"
+ ],
+ "present-irregular.a18ceef5": [
+  "sich-treffen",
+  "wann"
+ ],
+ "present-irregular.2b7f7074": [
+  "bus",
+  "nehmen"
+ ],
+ "present-irregular.e3d3040e": [
+  "sich-waschen",
+  "waesche"
+ ],
+ "present-irregular.beabf92f": [
+  "sprechen"
+ ],
+ "present-irregular.928439a1": [
+  "fahren",
+  "schnell",
+  "zumachen"
+ ],
+ "present-irregular.12598466": [
+  "lesen",
+  "zeitung"
+ ],
+ "present-irregular.75acde61": [
+  "schlafen",
+  "viel"
+ ],
+ "present-irregular.556592d5": [
+  "ch-tram",
+  "nehmen"
+ ]
+}

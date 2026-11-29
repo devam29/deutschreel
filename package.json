@@ -22,7 +22,8 @@
     "vercel-build": "tsx scripts/deploy-db.ts && next build && node scripts/check-secrets.mjs",
     "vercel:env": "node scripts/vercel-env.mjs",
     "backup": "tsx scripts/backup.ts",
-    "restore": "tsx scripts/restore.ts"
+    "restore": "tsx scripts/restore.ts",
+    "grammar:check": "tsx scripts/grammar-check.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.2.17",
