@@ -158,6 +158,10 @@ export async function getDb(): Promise<DbClient> {
   if (process.env.NODE_TEST_CONTEXT) {
     throw new Error('Refusing to open the app database from a test run. Use createTestDb().');
   }
+  // Vercel "preview" copies (from other branches) must not touch the real data.
+  if (process.env.VERCEL_ENV === 'preview') {
+    throw new Error('Preview deployments do not use the database. Use the main (production) address.');
+  }
   if (!globalForDb.__deutschreelDbPromise) {
     const databaseUrl = process.env.DATABASE_URL?.trim();
     if (databaseUrl && databaseUrl.startsWith('postgres')) {

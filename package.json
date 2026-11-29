@@ -19,7 +19,8 @@
     "db:to-neon": "tsx scripts/db-to-neon.ts",
     "db:deploy": "tsx scripts/deploy-db.ts",
     "db:smoke": "tsx scripts/neon-smoke.ts",
-    "vercel-build": "tsx scripts/deploy-db.ts && next build && node scripts/check-secrets.mjs"
+    "vercel-build": "tsx scripts/deploy-db.ts && next build && node scripts/check-secrets.mjs",
+    "vercel:env": "node scripts/vercel-env.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.2.17",
