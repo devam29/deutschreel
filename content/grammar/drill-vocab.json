@@ -1739,5 +1739,919 @@
   "bleiben",
   "gestern",
   "zumachen"
+ ],
+ "two-way-prepositions.486b6536": [
+  "aufstehen",
+  "kuehlschrank",
+  "milch"
+ ],
+ "two-way-prepositions.78359773": [
+  "kuehlschrank",
+  "milch",
+  "sich-vorstellen"
+ ],
+ "two-way-prepositions.d6cf6dcf": [
+  "anbieten",
+  "bild",
+  "haengen"
+ ],
+ "two-way-prepositions.f7e50325": [
+  "gehen"
+ ],
+ "two-way-prepositions.73249ee5": [
+  "hund",
+  "liegen",
+  "tisch"
+ ],
+ "two-way-prepositions.6255617e": [
+  "haengen",
+  "jacke",
+  "stuhl"
+ ],
+ "two-way-prepositions.22af3321": [
+  "apotheke",
+  "aufstehen",
+  "bank"
+ ],
+ "two-way-prepositions.5311ae4b": [
+  "arbeiten",
+  "buero"
+ ],
+ "two-way-prepositions.b4a84c83": [
+  "abend",
+  "gehen",
+  "heute",
+  "kino"
+ ],
+ "two-way-prepositions.4ed3e37d": [
+  "aufstehen",
+  "legen",
+  "schluessel"
+ ],
+ "two-way-prepositions.05046885": [
+  "garten",
+  "kind",
+  "spielen"
+ ],
+ "two-way-prepositions.0057f827": [
+  "aufstehen",
+  "bett",
+  "handy",
+  "liegen"
+ ],
+ "two-way-prepositions.dbee923e": [
+  "ch-velo",
+  "haus",
+  "sich-vorstellen"
+ ],
+ "two-way-prepositions.e761cdec": [
+  "sitzen"
+ ],
+ "two-way-prepositions.9a263a04": [
+  "aufstehen",
+  "buch",
+  "legen",
+  "liegen",
+  "tisch"
+ ],
+ "two-way-prepositions.59459185": [
+  "aufstehen",
+  "sich-setzen",
+  "sitzen",
+  "stuhl"
+ ],
+ "two-way-prepositions.b0d64bdb": [
+  "aufstehen",
+  "liegen",
+  "tisch",
+  "zeitung"
+ ],
+ "two-way-prepositions.9ab0a8b7": [
+  "fahren",
+  "stadt"
+ ],
+ "two-way-prepositions.2821a7c9": [
+  "supermarkt"
+ ],
+ "two-way-prepositions.63add575": [
+  "bringen",
+  "kueche",
+  "sich-vorstellen",
+  "stelle",
+  "tasche"
+ ],
+ "coordinating-connectors.8f07e2ba": [
+  "abgeben",
+  "kochen",
+  "sich-waschen"
+ ],
+ "coordinating-connectors.a4d56861": [
+  "aufstehen",
+  "nett",
+  "oft",
+  "spaet"
+ ],
+ "coordinating-connectors.680441ce": [
+  "bleiben",
+  "krank",
+  "zumachen"
+ ],
+ "coordinating-connectors.d1479b5d": [
+  "aufstehen",
+  "bus",
+  "deshalb",
+  "fuss",
+  "gehen",
+  "weg",
+  "zumachen"
+ ],
+ "coordinating-connectors.44fba5b8": [
+  "aufstehen",
+  "gehen",
+  "kalt"
+ ],
+ "coordinating-connectors.1aa5f26b": [
+  "heute",
+  "kommen",
+  "morgen"
+ ],
+ "coordinating-connectors.5e8f6d62": [
+  "kaffee",
+  "tee",
+  "wollen"
+ ],
+ "coordinating-connectors.206bf864": [
+  "deshalb",
+  "hunger",
+  "kochen"
+ ],
+ "coordinating-connectors.525a942f": [
+  "einkaufen",
+  "lernen",
+  "pruefung",
+  "viel"
+ ],
+ "coordinating-connectors.18040ca3": [
+  "sich-beeilen",
+  "sonst",
+  "verpassen",
+  "zug"
+ ],
+ "coordinating-connectors.1d9334ed": [
+  "deshalb",
+  "kommen",
+  "spaet"
+ ],
+ "coordinating-connectors.a7b369bd": [
+  "zeit"
+ ],
+ "coordinating-connectors.ed646107": [
+  "gut",
+  "schlafen"
+ ],
+ "coordinating-connectors.edd221f6": [
+  "bett",
+  "deshalb",
+  "gehen",
+  "muede"
+ ],
+ "coordinating-connectors.79f3856f": [
+  "beginnen",
+  "einkaufen",
+  "lernen",
+  "pruefung",
+  "viel"
+ ],
+ "coordinating-connectors.eae16910": [
+  "gehen",
+  "regnen"
+ ],
+ "coordinating-connectors.26dada31": [
+  "kaffee",
+  "moegen",
+  "tee",
+  "trinken"
+ ],
+ "coordinating-connectors.d397a5a8": [
+  "fahren"
+ ],
+ "coordinating-connectors.b136d8c6": [
+  "kommen",
+  "zeit"
+ ],
+ "coordinating-connectors.826c1a1c": [
+  "aufstehen",
+  "bus",
+  "deshalb",
+  "nehmen",
+  "voll",
+  "zug"
+ ],
+ "weil-dass.521260bf": [
+  "kommen",
+  "krank"
+ ],
+ "weil-dass.99085e01": [
+  "beginnen",
+  "hoffen",
+  "zeit"
+ ],
+ "weil-dass.d04cb1ca": [
+  "arbeiten",
+  "bleiben",
+  "muessen"
+ ],
+ "weil-dass.e30c21d3": [
+  "abfahren",
+  "denken",
+  "umziehen",
+  "zug"
+ ],
+ "weil-dass.b324f2b4": [
+  "aufstehen",
+  "beginnen",
+  "bestehen",
+  "froh",
+  "pruefung"
+ ],
+ "weil-dass.0f2b062f": [
+  "aufstehen",
+  "bleiben",
+  "kalt",
+  "zumachen"
+ ],
+ "weil-dass.63045062": [
+  "lernen",
+  "wohnen"
+ ],
+ "weil-dass.9c5d4045": [
+  "aufstehen",
+  "glauben",
+  "laden",
+  "zumachen"
+ ],
+ "weil-dass.d23706c6": [
+  "aufstehen",
+  "muessen",
+  "spaet",
+  "warten"
+ ],
+ "weil-dass.91cfda79": [
+  "gestern",
+  "koennen",
+  "kommen"
+ ],
+ "weil-dass.f425bd0d": [
+  "muede"
+ ],
+ "weil-dass.b520d9b0": [
+  "kommen",
+  "morgen"
+ ],
+ "weil-dass.715d9dc2": [
+  "aufstehen",
+  "bus",
+  "fahren"
+ ],
+ "weil-dass.d8d5866f": [
+  "bleiben",
+  "regnen"
+ ],
+ "weil-dass.407cabf5": [
+  "kommen",
+  "sagen",
+  "spaeter"
+ ],
+ "weil-dass.cc3202ef": [
+  "lernen",
+  "zeit"
+ ],
+ "weil-dass.34466091": [
+  "gehen",
+  "hunger"
+ ],
+ "weil-dass.a87a5c3c": [
+  "aufstehen",
+  "finden",
+  "schoen",
+  "wohnung"
+ ],
+ "weil-dass.d4f70815": [
+  "arbeiten",
+  "muede",
+  "viel"
+ ],
+ "weil-dass.46f03748": [
+  "aufmachen",
+  "geschaeft",
+  "laden",
+  "oeffnen",
+  "uhr",
+  "umziehen",
+  "weiss"
+ ],
+ "wenn-als.ee13c492": [
+  "kochen",
+  "zeit"
+ ],
+ "wenn-als.4f3a7857": [
+  "kommen",
+  "wann",
+  "zug"
+ ],
+ "wenn-als.6825c0ec": [
+  "klein",
+  "leben"
+ ],
+ "wenn-als.0a2cd7c3": [
+  "besuchen",
+  "immer"
+ ],
+ "wenn-als.a3a7022b": [
+  "beginnen",
+  "kurs",
+  "wann",
+  "weiss"
+ ],
+ "wenn-als.350d0133": [
+  "gestern",
+  "mitkommen"
+ ],
+ "wenn-als.452335e2": [
+  "anbieten",
+  "ankommen",
+  "anrufen",
+  "wann"
+ ],
+ "wenn-als.1b3315de": [
+  "einkaufen",
+  "schnell",
+  "sich-anziehen",
+  "wann",
+  "wohnung"
+ ],
+ "wenn-als.460fcd9d": [
+  "besetzt",
+  "wann"
+ ],
+ "wenn-als.54f0da75": [
+  "aufstehen",
+  "koennen",
+  "pruefung",
+  "sagen",
+  "wann"
+ ],
+ "wenn-als.e1ee56ff": [
+  "beginnen",
+  "zeit"
+ ],
+ "wenn-als.4ac78559": [
+  "wohnen"
+ ],
+ "wenn-als.46f30ed3": [
+  "bus",
+  "nehmen",
+  "regnen"
+ ],
+ "wenn-als.16691eae": [
+  "anbieten",
+  "frei",
+  "gehen",
+  "see"
+ ],
+ "wenn-als.2c01d9a8": [
+  "anbieten",
+  "mitkommen",
+  "spaet"
+ ],
+ "wenn-als.7cb1fedd": [
+  "apfel",
+  "einkaufen",
+  "essen",
+  "hunger",
+  "wann"
+ ],
+ "wenn-als.b9d2c5a4": [
+  "gestern",
+  "schneien"
+ ],
+ "wenn-als.49d7262c": [
+  "anbieten",
+  "anrufen",
+  "zeit"
+ ],
+ "wenn-als.451fff2c": [
+  "kommen",
+  "wann"
+ ],
+ "wenn-als.f64ba277": [
+  "aufstehen",
+  "gehen",
+  "gut",
+  "schoen",
+  "wandern",
+  "wetter"
+ ],
+ "praeteritum-sein-modals.d27d8c17": [
+  "gestern",
+  "muede"
+ ],
+ "praeteritum-sein-modals.32300233": [
+  "arbeit",
+  "viel"
+ ],
+ "praeteritum-sein-modals.13108fdd": [
+  "koennen",
+  "schlafen"
+ ],
+ "praeteritum-sein-modals.ee7394ee": [
+  "muessen",
+  "schreiben"
+ ],
+ "praeteritum-sein-modals.f34ac43e": [
+  "gestern"
+ ],
+ "praeteritum-sein-modals.6495f785": [
+  "arzt",
+  "kind",
+  "wollen"
+ ],
+ "praeteritum-sein-modals.76353ef6": [
+  "duerfen",
+  "parken"
+ ],
+ "praeteritum-sein-modals.92f5cc34": [
+  "einmal",
+  "warten"
+ ],
+ "praeteritum-sein-modals.1282a518": [
+  "gestern",
+  "koennen",
+  "kommen",
+  "leider"
+ ],
+ "praeteritum-sein-modals.864dd7b5": [
+  "bahnhof",
+  "leute"
+ ],
+ "praeteritum-sein-modals.9c8a7618": [
+  "glueck"
+ ],
+ "praeteritum-sein-modals.0294f4a4": [
+  "gestern",
+  "krank"
+ ],
+ "praeteritum-sein-modals.0f8e1ef7": [
+  "lange",
+  "muessen",
+  "warten"
+ ],
+ "praeteritum-sein-modals.46283d17": [
+  "gestern",
+  "koennen",
+  "kommen"
+ ],
+ "praeteritum-sein-modals.9adbf487": [
+  "gestern",
+  "heute"
+ ],
+ "praeteritum-sein-modals.236b20bf": [
+  "gehen",
+  "wollen"
+ ],
+ "praeteritum-sein-modals.3158abdd": [
+  "zeit"
+ ],
+ "praeteritum-sein-modals.67214e43": [
+  "gestern",
+  "koennen",
+  "lernen"
+ ],
+ "praeteritum-sein-modals.a8754134": [
+  "viel",
+  "zeit"
+ ],
+ "praeteritum-sein-modals.5b9eaf7b": [
+  "muessen",
+  "umsteigen"
+ ],
+ "reflexive-verbs.a24fa53d": [
+  "aufstehen",
+  "sich-freuen",
+  "wochenende"
+ ],
+ "reflexive-verbs.01f405e5": [
+  "bahnhof",
+  "sich-treffen"
+ ],
+ "reflexive-verbs.54b4c117": [
+  "physik",
+  "sich-anziehen",
+  "sich-interessieren"
+ ],
+ "reflexive-verbs.1b5c12d6": [
+  "sich-beeilen"
+ ],
+ "reflexive-verbs.2f60911a": [
+  "hand",
+  "sich-waschen"
+ ],
+ "reflexive-verbs.4292cfa0": [
+  "sich-anmelden"
+ ],
+ "reflexive-verbs.dd69056a": [
+  "putzen",
+  "zahn"
+ ],
+ "reflexive-verbs.8e44d269": [
+  "sich-anziehen",
+  "sich-fuehlen",
+  "wie"
+ ],
+ "reflexive-verbs.4c95f479": [
+  "anbieten",
+  "kind",
+  "sich-anziehen"
+ ],
+ "reflexive-verbs.ed68da11": [
+  "koennen",
+  "merken",
+  "name",
+  "sich-anziehen"
+ ],
+ "reflexive-verbs.d58fc867": [
+  "bitten",
+  "sich-anziehen",
+  "sich-setzen"
+ ],
+ "reflexive-verbs.d7b1f2c4": [
+  "sich-beeilen"
+ ],
+ "reflexive-verbs.828b2e8a": [
+  "sich-treffen",
+  "umziehen"
+ ],
+ "reflexive-verbs.346cc63d": [
+  "beginnen",
+  "gestern",
+  "sich-anmelden",
+  "sich-anziehen"
+ ],
+ "reflexive-verbs.075d59f9": [
+  "sich-anziehen",
+  "sich-duschen"
+ ],
+ "reflexive-verbs.510edc18": [
+  "beginnen",
+  "sich-anziehen",
+  "sich-freuen"
+ ],
+ "reflexive-verbs.18c41b7b": [
+  "musik",
+  "sich-anziehen",
+  "sich-interessieren"
+ ],
+ "reflexive-verbs.7a7c5592": [
+  "sich-treffen",
+  "wann"
+ ],
+ "reflexive-verbs.f3b26a8d": [
+  "sich-beeilen"
+ ],
+ "reflexive-verbs.b0fe39b4": [
+  "deutsch",
+  "film",
+  "sich-interessieren"
+ ],
+ "comparison.46536536": [
+  "aufstehen",
+  "bus",
+  "schnell",
+  "zug"
+ ],
+ "comparison.bef7af3b": [
+  "aufstehen",
+  "klein",
+  "meinen",
+  "zimmer"
+ ],
+ "comparison.17d68dc8": [
+  "aufstehen",
+  "bruder",
+  "meinen"
+ ],
+ "comparison.41522659": [
+  "aufstehen"
+ ],
+ "comparison.ba0897fc": [
+  "aufstehen"
+ ],
+ "comparison.3bed8f36": [
+  "kaffee",
+  "lieber",
+  "tee",
+  "trinken"
+ ],
+ "comparison.9dcd72b3": [
+  "aufstehen",
+  "januar"
+ ],
+ "comparison.23c15959": [
+  "aufstehen",
+  "teuer",
+  "wie"
+ ],
+ "comparison.ad86fd23": [
+  "alt",
+  "aufstehen",
+  "wie"
+ ],
+ "comparison.16187df5": [
+  "aufstehen",
+  "weg-2"
+ ],
+ "comparison.64ff634b": [
+  "dort",
+  "geben",
+  "meiste",
+  "student"
+ ],
+ "comparison.fec07865": [
+  "aufstehen",
+  "klein"
+ ],
+ "comparison.f8edd83e": [
+  "lieb",
+  "moegen",
+  "sommer"
+ ],
+ "comparison.d773e38d": [
+  "aufstehen",
+  "bus",
+  "langsam",
+  "zug"
+ ],
+ "comparison.c0dd6205": [
+  "aufstehen",
+  "billig"
+ ],
+ "comparison.8d6dc505": [
+  "aufstehen",
+  "billig"
+ ],
+ "comparison.d0732ad8": [
+  "laufen",
+  "schnell",
+  "wie"
+ ],
+ "comparison.36735f0c": [
+  "aufstehen",
+  "gestern",
+  "heute",
+  "warm"
+ ],
+ "comparison.50b8700f": [
+  "aufstehen",
+  "billig",
+  "ch-tram",
+  "einkaufen",
+  "guenstig",
+  "strassenbahn",
+  "taxi"
+ ],
+ "comparison.131d8231": [
+  "kochen",
+  "lieb"
+ ],
+ "adjectives-definite.f161ae2a": [
+  "aufstehen",
+  "neu",
+  "voll",
+  "zug"
+ ],
+ "adjectives-definite.d49b165c": [
+  "aufstehen",
+  "klein",
+  "teuer",
+  "wohnung"
+ ],
+ "adjectives-definite.4d060eb2": [
+  "aufstehen",
+  "gross",
+  "hell",
+  "zimmer"
+ ],
+ "adjectives-definite.6eb8a360": [
+  "bus",
+  "nehmen"
+ ],
+ "adjectives-definite.e725870c": [
+  "haltestelle",
+  "neu",
+  "sehen"
+ ],
+ "adjectives-definite.19058e14": [
+  "alt",
+  "ch-tram",
+  "fahren",
+  "mitbringen"
+ ],
+ "adjectives-definite.dd1b02bc": [
+  "neu",
+  "student",
+  "warten"
+ ],
+ "adjectives-definite.a3a3bc31": [
+  "billig",
+  "ch-billett",
+  "einkaufen"
+ ],
+ "adjectives-definite.bcec7db2": [
+  "alt",
+  "aufstehen",
+  "mann",
+  "meinen",
+  "vermieter"
+ ],
+ "adjectives-definite.bcfc69d1": [
+  "klein",
+  "schluessel",
+  "suchen"
+ ],
+ "adjectives-definite.33fe1fb9": [
+  "aufstehen",
+  "einkaufen",
+  "gross",
+  "kueche",
+  "tisch"
+ ],
+ "adjectives-definite.8b3fc807": [
+  "film",
+  "heute",
+  "laufen",
+  "neu"
+ ],
+ "adjectives-definite.da3aa0c4": [
+  "aufstehen",
+  "koffer",
+  "rot",
+  "schwer"
+ ],
+ "adjectives-definite.d3313066": [
+  "nehmen",
+  "spaet",
+  "zug"
+ ],
+ "adjectives-definite.5e5a2f77": [
+  "aufstehen",
+  "kommen",
+  "puenktlich",
+  "zug"
+ ],
+ "adjectives-definite.fade5368": [
+  "aufstehen",
+  "ch-velo",
+  "fahren",
+  "mitbringen",
+  "neu"
+ ],
+ "adjectives-definite.266337cc": [
+  "fahren",
+  "naechste",
+  "umziehen",
+  "zug"
+ ],
+ "adjectives-definite.f50071fd": [
+  "alt",
+  "moegen"
+ ],
+ "adjectives-definite.d03321b6": [
+  "aufstehen",
+  "klein",
+  "neu",
+  "wohnung"
+ ],
+ "adjectives-definite.5b606f0c": [
+  "ch-tram",
+  "letzte",
+  "nehmen",
+  "strassenbahn"
+ ],
+ "adjectives-indefinite.a751fb2b": [
+  "aufstehen",
+  "einkaufen",
+  "schoen",
+  "tag"
+ ],
+ "adjectives-indefinite.9583be71": [
+  "beginnen",
+  "einkaufen",
+  "hell",
+  "wohnung"
+ ],
+ "adjectives-indefinite.cdc1ba81": [
+  "einkaufen",
+  "ruhig",
+  "suchen",
+  "zimmer"
+ ],
+ "adjectives-indefinite.9f158aae": [
+  "brauchen",
+  "computer",
+  "einkaufen",
+  "neu"
+ ],
+ "adjectives-indefinite.2f0b95c6": [
+  "bruder",
+  "klein",
+  "meinen",
+  "studieren"
+ ],
+ "adjectives-indefinite.8ade6c16": [
+  "alt",
+  "haus",
+  "wohnen"
+ ],
+ "adjectives-indefinite.c01d3673": [
+  "glas",
+  "sauber"
+ ],
+ "adjectives-indefinite.ba39bbab": [
+  "fahren",
+  "freundin",
+  "mitbringen",
+  "neu"
+ ],
+ "adjectives-indefinite.bc605c07": [
+  "aufstehen",
+  "buch",
+  "einkaufen",
+  "gut"
+ ],
+ "adjectives-indefinite.c2c5765c": [
+  "beginnen",
+  "einkaufen",
+  "gut",
+  "idee"
+ ],
+ "adjectives-indefinite.bffbaf28": [
+  "einkaufen",
+  "heiss",
+  "heissen",
+  "kaffee",
+  "trinken"
+ ],
+ "adjectives-indefinite.cf4c93d4": [
+  "aufstehen",
+  "einkaufen",
+  "gut",
+  "student"
+ ],
+ "adjectives-indefinite.a96cd1e8": [
+  "alt",
+  "aufstehen",
+  "einkaufen",
+  "haus"
+ ],
+ "adjectives-indefinite.14b0ed59": [
+  "einkaufen",
+  "neu"
+ ],
+ "adjectives-indefinite.bf08c175": [
+  "aufstehen",
+  "einkaufen",
+  "film",
+  "lustig"
+ ],
+ "adjectives-indefinite.b7c77fd8": [
+  "aufstehen",
+  "einkaufen",
+  "schwer",
+  "tasche",
+  "tragen"
+ ],
+ "adjectives-indefinite.98bcc4ec": [
+  "einkaufen",
+  "laptop",
+  "neu"
+ ],
+ "adjectives-indefinite.cd50a296": [
+  "aufstehen",
+  "einkaufen",
+  "schoen",
+  "zimmer"
+ ],
+ "adjectives-indefinite.86c0cb3e": [
+  "aufstehen",
+  "einkaufen",
+  "gross",
+  "stadt"
+ ],
+ "adjectives-indefinite.90b5cfbd": [
+  "billig",
+  "einkaufen",
+  "guenstig",
+  "suchen",
+  "wohnung"
  ]
 }
