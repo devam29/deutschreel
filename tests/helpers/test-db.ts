@@ -1,44 +1,124 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
+import { after } from 'node:test';
+import { Pool, type PoolClient } from '@neondatabase/serverless';
 import { PGlite } from '@electric-sql/pglite';
-import type { DbClient } from '../../src/db/client';
+import { parse } from 'dotenv';
+import { inTransaction, type DbClient } from '../../src/db/client';
+import { localClient } from '../../src/db/local-client';
 
-/** A fresh in-memory Postgres (PGlite) with the real schema. Nothing touches disk. */
-export async function createTestDb(): Promise<DbClient & { pg: PGlite }> {
-  const pg = new PGlite();
-  await pg.waitReady;
-  const client = {
-    pg,
-    mode: 'pglite' as const,
-    async query<T = Record<string, unknown>>(sql: string, params: unknown[] = []) {
-      const res = await pg.query<T>(sql, params);
-      return { rows: res.rows, rowCount: res.affectedRows ?? res.rows.length };
-    },
-    async exec(sql: string) {
-      await pg.exec(sql);
+/*
+ * A fresh, empty database for one test.
+ *
+ * Default: its own schema on the Neon TEST branch (TEST_DATABASE_URL), dropped
+ * afterwards. The same database engine as the live app, and never the real data.
+ * TEST_DB=local uses an in-memory database instead (quick, offline).
+ */
+
+const SCHEMA_FILE = path.resolve(__dirname, '../../src/db/schema.sql');
+const ENV_FILE = path.resolve(__dirname, '../../.env.local');
+
+/** "ep-abc-123-pooler.region…" → "ep-abc-123": the same for pooled and direct addresses. */
+const endpoint = (url: string) => new URL(url).hostname.split('.')[0].replace(/-pooler$/, '');
+
+export function testBranchUrl(): string {
+  const file = fs.existsSync(ENV_FILE) ? parse(fs.readFileSync(ENV_FILE)) : {};
+  const test = (process.env.TEST_DATABASE_URL || file.TEST_DATABASE_URL || '').trim();
+  const main = (file.DATABASE_URL || process.env.DATABASE_URL || '').trim();
+  if (!test) throw new Error('TEST_DATABASE_URL is not set in .env.local (or run with TEST_DB=local).');
+  if (main && endpoint(main) === endpoint(test)) {
+    throw new Error('TEST_DATABASE_URL points to the same Neon branch as DATABASE_URL. Tests never run on the real data.');
+  }
+  // The direct address: a pooled connection would not keep its schema setting.
+  const url = new URL(test);
+  url.hostname = url.hostname.replace(/^([^.]+)-pooler\./, '$1.');
+  return url.toString();
+}
+
+let swept = false;
+
+async function neonTestDb(): Promise<DbClient> {
+  const pool = new Pool({ connectionString: testBranchUrl(), max: 4 });
+  const schema = `t_${Date.now()}_${crypto.randomBytes(4).toString('hex')}`;
+  const prepared = new WeakSet<PoolClient>();
+  const connect = async () => {
+    const c = await pool.connect();
+    if (!prepared.has(c)) {
+      await c.query(`SET search_path TO ${schema}`);
+      prepared.add(c);
+    }
+    return c;
+  };
+  const main = await pool.connect();
+  if (!swept) {
+    swept = true;
+    // Schemas left over from interrupted runs (older than 2 hours).
+    const old = await main.query(`SELECT schema_name AS s FROM information_schema.schemata WHERE schema_name ~ '^t_[0-9]+_'`);
+    for (const row of old.rows as { s: string }[]) {
+      if (Date.now() - Number(row.s.split('_')[1]) > 2 * 3600_000) await main.query(`DROP SCHEMA IF EXISTS ${row.s} CASCADE`);
+    }
+  }
+  await main.query(`CREATE SCHEMA ${schema}`);
+  await main.query(`SET search_path TO ${schema}`);
+  prepared.add(main);
+
+  const run = async (c: PoolClient, sql: string, params: unknown[]) => {
+    const r = await c.query(sql, params);
+    return { rows: r.rows, rowCount: r.rowCount ?? r.rows.length };
+  };
+  return {
+    mode: 'neon',
+    query: async <T,>(sql: string, params: unknown[] = []) => (await run(main, sql, params)) as { rows: T[]; rowCount: number },
+    exec: async (sql: string) => {
+      await main.query(sql);
     },
     async transaction<T>(fn: (tx: DbClient) => Promise<T>): Promise<T> {
-      return (await pg.transaction((t) => {
-        const tx: DbClient = {
-          mode: 'pglite',
-          query: async <R,>(sql: string, params: unknown[] = []) => {
-            const res = await t.query<R>(sql, params);
-            return { rows: res.rows, rowCount: res.affectedRows ?? res.rows.length };
-          },
-          exec: async (sql: string) => {
-            await t.exec(sql);
-          },
-          transaction: (inner) => inner(tx),
-          close: async () => {},
-        };
-        return fn(tx);
-      })) as T;
+      const c = await connect();
+      try {
+        await c.query('BEGIN');
+        const out = await fn(inTransaction('neon', (sql, params) => run(c, sql, params)));
+        await c.query('COMMIT');
+        return out;
+      } catch (e) {
+        await c.query('ROLLBACK').catch(() => {});
+        throw e;
+      } finally {
+        c.release();
+      }
     },
     async close() {
-      await pg.close();
+      await main.query(`DROP SCHEMA IF EXISTS ${schema} CASCADE`).catch(() => {});
+      main.release();
+      await pool.end();
     },
   };
-  await client.exec(fs.readFileSync(path.resolve(__dirname, '../../src/db/schema.sql'), 'utf-8'));
+}
+
+async function localTestDb(): Promise<DbClient> {
+  const pg = new PGlite();
+  await pg.waitReady;
+  return localClient(pg);
+}
+
+/** Databases a test forgot to close: closed when its file is done, or the run would hang. */
+const open = new Set<DbClient>();
+after(async () => {
+  for (const db of open) await db.close();
+});
+
+export async function createTestDb(): Promise<DbClient> {
+  const client = process.env.TEST_DB === 'local' ? await localTestDb() : await neonTestDb();
+  const close = client.close.bind(client);
+  let closed = false;
+  client.close = async () => {
+    if (closed) return;
+    closed = true;
+    open.delete(client);
+    await close();
+  };
+  open.add(client);
+  await client.exec(fs.readFileSync(SCHEMA_FILE, 'utf-8'));
   await client.query(`INSERT INTO user_stats (id, xp, streak_days, streak_shields) VALUES (1, 0, 3, 2)`);
   return client;
 }

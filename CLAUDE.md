@@ -50,13 +50,20 @@ Navigation: exactly 4 tabs.
 - Never commit secrets (`.env*` except `.env.example`), `.data/`, `node_modules/`, or `syllabus_pdfs/` (too large).
 - Keep the existing good parts: SM-2 spaced repetition (`src/db/sm2.ts`), the database schema, the lexicon and grammar data, the Hindi bridge data, and PDF ingest.
 - After changes, run `npm run lint` and `npm run build`, and fix any errors before reporting.
+- The app is live. All tests run on the Neon **test** branch (`TEST_DATABASE_URL`), never on the main branch (`DATABASE_URL`). Try builds and data changes on the test branch or a copy first.
+- Pushing to `main` deploys to the live app. Push only after the tests, lint and build pass.
 - The report goes in `docs/reports/step-XX.md`: what changed, what was moved, what still worries you, and how Dev can test it (exact commands, what to click).
 
 ## Roadmap
-1. Safety + cleanup + audit (no visual changes)
-2. Design system + 4-tab shell (Today / Path / Practice / Me), old views moved under Practice
-3. Today's Mission flow + new session card UI
-4. Content pipeline: import the Goethe word lists from the PDFs
-5. Friday v1: floating bubble + chat (explain, roleplay, writing fix), with memory and a mistake counter
-6. Bonus reels, Path map, Me stats
-7. Deploy online (Vercel + Neon) + PWA for phone
+Done:
+1. Safety + cleanup + audit
+2. Design system + 4-tab shell
+3. Today's Mission flow + session cards
+4. Vocabulary from the Goethe lists (A1, A2, Swiss; B1 still waiting)
+5. Friday v1
+6. Online (Vercel + Neon) + phone app (PWA)
+
+Next:
+7. Grammar track: grammar as an equal pillar next to vocabulary
+8. Fun extras: bonus reels, stories, stats
+- January 2027: B1 words
