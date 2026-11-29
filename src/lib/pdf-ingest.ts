@@ -3,7 +3,9 @@ import { Type } from '@google/genai';
 import { ensureDbReady } from '../db/client';
 import { buildAudioSsml, buildNormalizedKey } from '../db/seed';
 import type { DbCefrLevel } from '../db/seed-units';
-import { extractJsonObject, GEMINI_FLASH_MODEL, getGeminiClient } from './gemini';
+import { extractJsonObject, GEMINI_FLASH_MODEL, hasGeminiKey } from './gemini';
+import { aiCall, thinkingFor } from './ai/gateway';
+import type { DbClient } from '../db/client';
 import { enrichGermanTermWithHindi } from './hindi-bridge-dictionary';
 
 export interface ExtractedVocabItem {
@@ -234,6 +236,7 @@ function extractGrammarFromFile(
 }
 
 async function extractBatchWithGemini(
+  db: DbClient,
   chunkBase64: string,
   fileName: string,
   cefrLevel: DbCefrLevel,
@@ -243,11 +246,6 @@ async function extractBatchWithGemini(
   grammar: ExtractedGrammarPattern[];
   summary: string;
 }> {
-  const ai = getGeminiClient();
-  if (!ai) {
-    return { items: [], grammar: [], summary: '' };
-  }
-
   const prompt = `You are DeutschReel's expert German-to-Hindi curriculum extractor.
 Analyze pages ${pageRangeLabel} of the German textbook PDF "${fileName}" (CEFR level: ${cefrLevel}).
 
@@ -265,8 +263,13 @@ For EVERY vocabulary/sentence item, enrich with:
 
 Return strictly valid JSON matching the schema.`;
 
-  const response = await ai.models.generateContent({
-    model: GEMINI_FLASH_MODEL,
+  const answer = await aiCall<string>(db, {
+    mode: 'pdf-import',
+    models: [GEMINI_FLASH_MODEL],
+    maxOutputTokens: 16_000,
+    timeoutMs: 120_000,
+    parse: (res) => res.text || null,
+    request: (model) => ({
     contents: {
       parts: [
         {
@@ -279,6 +282,8 @@ Return strictly valid JSON matching the schema.`;
       ],
     },
     config: {
+      maxOutputTokens: 16_000,
+      thinkingConfig: thinkingFor(model, 'off'),
       responseMimeType: 'application/json',
       responseSchema: {
         type: Type.OBJECT,
@@ -330,13 +335,15 @@ Return strictly valid JSON matching the schema.`;
         },
       },
     },
+    }),
   });
+  if (!answer.ok) throw new Error(`AI unavailable (${answer.reason})`);
 
   const parsed = extractJsonObject<{
     summary?: string;
     items?: ExtractedVocabItem[];
     grammar?: ExtractedGrammarPattern[];
-  }>(response.text, { summary: '', items: [], grammar: [] });
+  }>(answer.value, { summary: '', items: [], grammar: [] });
 
   return {
     summary: parsed.summary || '',
@@ -651,7 +658,7 @@ export async function ingestPdfBuffer(params: {
   const pdfBytes = new Uint8Array(buffer);
 
   const db = await ensureDbReady();
-  const useGemini = Boolean(getGeminiClient());
+  const useGemini = hasGeminiKey();
   const extractedItems: ExtractedVocabItem[] = [];
   const extractedGrammar: ExtractedGrammarPattern[] = [];
   const summaries: string[] = [];
@@ -681,6 +688,7 @@ export async function ingestPdfBuffer(params: {
 
       try {
         const batch = await extractBatchWithGemini(
+          db,
           subBase64,
           fileName,
           cefrLevel,
@@ -697,7 +705,9 @@ export async function ingestPdfBuffer(params: {
         );
       }
     }
-  } else {
+  }
+  // No key, or Gemini gave nothing (e.g. the budget is used up): read the PDF locally.
+  if (!useGemini || extractedItems.length === 0) {
     onProgress(`Extracting structured vocabulary & grammar locally from ${fileName}...`);
     const local = await extractLocallyFromPdfBytes(pdfBytes, fileName);
     totalPages = local.pageCount;

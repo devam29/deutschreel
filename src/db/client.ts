@@ -46,10 +46,12 @@ function createNeonClient(databaseUrl: string): DbClient {
     },
     async exec(sql: string): Promise<void> {
       // Split DDL statements cleanly for HTTP serverless execution
+      // Comment lines go first: a statement with a comment above it must not be dropped.
       const statements = sql
+        .replace(/^\s*--.*$/gm, '')
         .split(/;\s*(?:\r?\n|$)/)
         .map((s) => s.trim())
-        .filter((s) => s.length > 0 && !s.startsWith('--'));
+        .filter((s) => s.length > 0);
       for (const stmt of statements) {
         await sqlClient.query(stmt, []);
       }

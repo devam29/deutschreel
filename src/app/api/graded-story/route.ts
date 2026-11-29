@@ -1,11 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Type } from '@google/genai';
 import { ensureDbReady } from '@/db/client';
-import {
-  extractJsonObject,
-  GEMINI_FLASH_MODEL,
-  getGeminiClient,
-} from '@/lib/gemini';
+import { extractJsonObject, GEMINI_FLASH_MODEL } from '@/lib/gemini';
+import { aiCall, thinkingFor } from '@/lib/ai/gateway';
 
 interface DbWordRow {
   german_text: string;
@@ -67,7 +64,6 @@ export async function POST(req: NextRequest) {
     `);
 
     const targetLevel = body.level || 'A1.1';
-    const ai = getGeminiClient();
 
     let storyData: {
       title: string;
@@ -78,7 +74,8 @@ export async function POST(req: NextRequest) {
       newContextWords: string[];
     };
 
-    if (ai) {
+    let usedAi = false;
+    {
       const knownList = knownWords.map((w) => w.german_text).join(', ');
       const stretchList = newRes.rows.map((w) => `${w.german_text} (${w.english_meaning})`).join(', ');
 
@@ -87,12 +84,22 @@ VOCABULARY RATIO CONSTRAINT:
 - 90% of content words MUST come from the learner's known Postgres database rows: [${knownList}], plus basic glue words (ich, du, Sie, er, sie, wir, der, die, das, ein, eine, ist, sind, hat, und, aber, mit, in, am, nicht, ja, nein).
 - 10% (2 to 3 words) should gently weave in these NEW context words so the learner absorbs them naturally: [${stretchList}].
 
-Return valid JSON with title, germanTitle, hindiIntro (1 warm sentence in Hindi/Hinglish), sentences (array of {de, en, hindi}), glossary (key words with Devanagari hindi, hinglish, en, article), and newContextWords (array of the 2-3 new German words introduced).`;
+Return valid JSON with title, germanTitle, hindiIntro (1 warm sentence in Hindi/Hinglish), sentences (array of {de, en, hindi}), glossary (the 12 most useful words at most, with Devanagari hindi, hinglish, en, article), and newContextWords (array of the 2-3 new German words introduced).`;
 
-      const response = await ai.models.generateContent({
-        model: GEMINI_FLASH_MODEL,
+      const answer = await aiCall<Partial<typeof storyData>>(db, {
+        mode: 'story',
+        models: [GEMINI_FLASH_MODEL],
+        maxOutputTokens: 10_000,
+        timeoutMs: 90_000,
+        parse: (res) => {
+          const p = extractJsonObject<Partial<typeof storyData>>(res.text, {});
+          return Array.isArray(p.sentences) && p.sentences.length > 0 ? p : null;
+        },
+        request: (model) => ({
         contents: prompt,
         config: {
+          maxOutputTokens: 10_000,
+          thinkingConfig: thinkingFor(model, 'off'),
           responseMimeType: 'application/json',
           responseSchema: {
             type: Type.OBJECT,
@@ -129,11 +136,15 @@ Return valid JSON with title, germanTitle, hindiIntro (1 warm sentence in Hindi/
                 items: { type: Type.STRING },
               },
             },
+            required: ['title', 'germanTitle', 'hindiIntro', 'sentences', 'glossary', 'newContextWords'],
           },
         },
+        }),
       });
 
-      const parsed = extractJsonObject<Partial<typeof storyData>>(response.text, {});
+      if (answer.ok) {
+      usedAi = true;
+      const parsed = answer.value;
       storyData = {
         title: parsed.title || 'A Morning in Berlin',
         germanTitle: parsed.germanTitle || 'Ein Morgen in Berlin',
@@ -153,6 +164,7 @@ Return valid JSON with title, germanTitle, hindiIntro (1 warm sentence in Hindi/
           : newRes.rows.slice(0, 3).map((w) => w.german_text),
       };
     } else {
+      // No key, budget used up, or Gemini unavailable.
       // High-craft local 90/10 graded story composer built directly from user's DB rows!
       const knownSentences = knownWords
         .filter((w) => w.example_sentence_de)
@@ -192,6 +204,7 @@ Return valid JSON with title, germanTitle, hindiIntro (1 warm sentence in Hindi/
         glossary: allGlossary,
         newContextWords: newRes.rows.slice(0, 2).map((w) => w.german_text),
       };
+      }
     }
 
     const coverImages = [
@@ -237,7 +250,7 @@ Return valid JSON with title, germanTitle, hindiIntro (1 warm sentence in Hindi/
       requiredWords,
       newContextWords: storyData.newContextWords,
       isCustomAi: true,
-      mode: ai ? 'gemini' : 'local-composer',
+      mode: usedAi ? 'gemini' : 'local-composer',
     });
   } catch (err) {
     return NextResponse.json(

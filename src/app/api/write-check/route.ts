@@ -1,13 +1,18 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Type } from '@google/genai';
 import { ensureDbReady } from '@/db/client';
-import {
-  extractJsonObject,
-  GEMINI_FLASH_MODEL,
-  getGeminiClient,
-} from '@/lib/gemini';
+import { extractJsonObject, GEMINI_FLASH_MODEL } from '@/lib/gemini';
+import { aiCall, thinkingFor, type AiFailure } from '@/lib/ai/gateway';
 
-function buildLocalWriteFeedback(myGerman: string) {
+const OFFLINE_NOTE: Record<AiFailure, string> = {
+  'no-key': 'लाइव Gemini AI फ़ीडबैक के लिए .env.local में GEMINI_API_KEY जोड़ें।',
+  'daily-cap': "Today's AI calls are used up, so this is the offline coach.",
+  'monthly-cap': "This month's AI budget is used up, so this is the offline coach.",
+  'voice-cap': "The AI limit is reached, so this is the offline coach.",
+  failed: "Gemini didn't answer, so this is the offline coach.",
+};
+
+function buildLocalWriteFeedback(myGerman: string, why: AiFailure) {
   const upgrades: { before: string; after: string; whyHindi: string }[] = [];
   let natural = myGerman.trim();
 
@@ -50,7 +55,7 @@ function buildLocalWriteFeedback(myGerman: string) {
     naturalGerman: natural,
     workplaceB1German,
     hindiExplanation:
-      'बहुत बढ़िया कोशिश! आपका संदेश बिल्कुल साफ़ है। ऊपर दिए गए "Natural German" और "B1 Workplace" रूप को 0.75x पर सुनें — लाइव Gemini AI फ़ीडबैक के लिए .env.local में GEMINI_API_KEY जोड़ें।',
+      'बहुत बढ़िया कोशिश! आपका संदेश बिल्कुल साफ़ है। ऊपर दिए गए "Natural German" और "B1 Workplace" रूप को 0.75x पर सुनें। ' + OFFLINE_NOTE[why],
     upgradedPhrases: upgrades,
     mode: 'local-coach' as const,
   };
@@ -75,7 +80,6 @@ export async function POST(req: NextRequest) {
     const promptTitle = body.promptTitle || 'My day in 2 sentences';
     const level = body.level || 'A1.1';
     const db = await ensureDbReady();
-    const ai = getGeminiClient();
 
     let result: {
       naturalGerman: string;
@@ -85,7 +89,7 @@ export async function POST(req: NextRequest) {
       mode: 'gemini' | 'local-coach';
     };
 
-    if (ai) {
+    {
       const prompt = `You are a warm German writing coach for a native Hindi speaker rebuilding German (${level} → B1 workplace).
 Daily micro-journal prompt: "${promptTitle}"
 Learner's German ("My German"): "${myGerman}"
@@ -94,12 +98,23 @@ Evaluate their 2 sentences and return valid JSON:
 - naturalGerman: natural everyday German version of what they wrote (warm, accurate, close to their level)
 - workplaceB1German: how a polished B1/B2 coworker in a German office would express this same idea naturally
 - hindiExplanation: encouraging 2-sentence explanation in Hindi/Hinglish using clear Hindi grammar parallels (e.g. V2 verb seat, weil verb-final like हिंदी क्योंकि, Akkusativ einen, Sie/आप vs du/तुम)
-- upgradedPhrases: 1 to 3 crisp before → after phrase upgrades with a "whyHindi" explanation.`;
+- upgradedPhrases: 1 to 3 crisp before → after phrase upgrades with a "whyHindi" explanation.
+Keep it short: hindiExplanation at most 2 sentences, each whyHindi exactly 1 sentence. Never repeat yourself.`;
 
-      const response = await ai.models.generateContent({
-        model: GEMINI_FLASH_MODEL,
+      const answer = await aiCall<Partial<typeof result>>(db, {
+        mode: 'journal',
+        models: [GEMINI_FLASH_MODEL],
+        maxOutputTokens: 2048,
+        timeoutMs: 30_000,
+        parse: (res) => {
+          const p = extractJsonObject<Partial<typeof result>>(res.text, {});
+          return p.naturalGerman ? p : null;
+        },
+        request: (model) => ({
         contents: prompt,
         config: {
+          maxOutputTokens: 2048,
+          thinkingConfig: thinkingFor(model, 'small'),
           responseMimeType: 'application/json',
           responseSchema: {
             type: Type.OBJECT,
@@ -119,11 +134,16 @@ Evaluate their 2 sentences and return valid JSON:
                 },
               },
             },
+            required: ['naturalGerman', 'workplaceB1German', 'hindiExplanation', 'upgradedPhrases'],
           },
         },
+        }),
       });
 
-      const parsed = extractJsonObject<Partial<typeof result>>(response.text, {});
+      if (!answer.ok) {
+        result = buildLocalWriteFeedback(myGerman, answer.reason);
+      } else {
+      const parsed = answer.value;
       result = {
         naturalGerman: parsed.naturalGerman || myGerman,
         workplaceB1German: parsed.workplaceB1German || parsed.naturalGerman || myGerman,
@@ -132,8 +152,7 @@ Evaluate their 2 sentences and return valid JSON:
         upgradedPhrases: Array.isArray(parsed.upgradedPhrases) ? parsed.upgradedPhrases : [],
         mode: 'gemini',
       };
-    } else {
-      result = buildLocalWriteFeedback(myGerman);
+      }
     }
 
     const saved = await db.query<{ id: number; created_at: string }>(

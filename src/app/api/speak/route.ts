@@ -1,11 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Type } from '@google/genai';
 import { ensureDbReady } from '@/db/client';
-import {
-  extractJsonObject,
-  GEMINI_FLASH_MODEL,
-  getGeminiClient,
-} from '@/lib/gemini';
+import { extractJsonObject, GEMINI_FLASH_MODEL } from '@/lib/gemini';
+import { aiCall, thinkingFor } from '@/lib/ai/gateway';
 
 interface SpeakRequestBody {
   scenario?: {
@@ -123,9 +120,9 @@ export async function POST(req: NextRequest) {
     `);
 
     const unlockedWords = vocabRes.rows.map((r) => r.german_text);
-    const ai = getGeminiClient();
 
-    if (!ai) {
+    /** Offline reply: no key, budget used up, or Gemini unavailable. */
+    const offlineReply = async () => {
       const fallback = buildLocalSpeakFallback(
         scenario,
         userMessage?.trim() || 'Hallo, ich möchte kurz sprechen.',
@@ -146,7 +143,7 @@ export async function POST(req: NextRequest) {
       }
       await db.query(`UPDATE user_stats SET xp = xp + 15, updated_at = NOW() WHERE id = 1`);
       return NextResponse.json(fallback);
-    }
+    };
 
     const transcript = (history ?? [])
       .slice(-8)
@@ -187,10 +184,29 @@ Return valid JSON with:
     }
     parts.push({ text: prompt });
 
-    const response = await ai.models.generateContent({
-      model: GEMINI_FLASH_MODEL,
+    type SpeakData = {
+      userTranscript?: string;
+      germanReply?: string;
+      englishMeaning?: string;
+      hindiMeaning?: string;
+      hinglishRescueTip?: string;
+      gentleCorrection?: string;
+      grammarRuleHindi?: string;
+    };
+    const answer = await aiCall<SpeakData>(db, {
+      mode: 'speak',
+      models: [GEMINI_FLASH_MODEL],
+      maxOutputTokens: 2048,
+      timeoutMs: 30_000,
+      parse: (res) => {
+        const parsed = extractJsonObject<SpeakData>(res.text, {});
+        return parsed.germanReply ? parsed : null;
+      },
+      request: (model) => ({
       contents: { parts },
       config: {
+        maxOutputTokens: 2048,
+        thinkingConfig: thinkingFor(model, 'small'),
         responseMimeType: 'application/json',
         responseSchema: {
           type: Type.OBJECT,
@@ -203,19 +219,14 @@ Return valid JSON with:
             gentleCorrection: { type: Type.STRING },
             grammarRuleHindi: { type: Type.STRING },
           },
+          // Without this the model may leave out the reply itself.
+          required: ['userTranscript', 'germanReply', 'englishMeaning', 'hindiMeaning', 'hinglishRescueTip', 'gentleCorrection', 'grammarRuleHindi'],
         },
       },
+      }),
     });
-
-    const data = extractJsonObject<{
-      userTranscript?: string;
-      germanReply?: string;
-      englishMeaning?: string;
-      hindiMeaning?: string;
-      hinglishRescueTip?: string;
-      gentleCorrection?: string;
-      grammarRuleHindi?: string;
-    }>(response.text, {});
+    if (!answer.ok) return await offlineReply();
+    const data = answer.value;
 
     const finalTranscript = data.userTranscript || userMessage?.trim() || '(Voice message)';
     let grammarMistakeLogged = false;

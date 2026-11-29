@@ -213,3 +213,44 @@ CREATE TABLE IF NOT EXISTS content_meta (
   value TEXT NOT NULL,
   updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+
+-- ==================== Step 5: Friday ====================
+-- One row per Gemini call (written BEFORE the call, completed after it). day = learning day in Zurich.
+-- output_tokens already includes thinking_tokens. cost_usd is an estimate from content/friday/pricing.json.
+CREATE TABLE IF NOT EXISTS ai_calls (
+  id SERIAL PRIMARY KEY,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  day TEXT NOT NULL,
+  mode TEXT NOT NULL,
+  model TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'pending',
+  input_tokens INTEGER NOT NULL DEFAULT 0,
+  output_tokens INTEGER NOT NULL DEFAULT 0,
+  thinking_tokens INTEGER NOT NULL DEFAULT 0,
+  cost_usd DOUBLE PRECISION NOT NULL DEFAULT 0,
+  duration_ms INTEGER NOT NULL DEFAULT 0,
+  error TEXT NOT NULL DEFAULT ''
+);
+CREATE INDEX IF NOT EXISTS idx_ai_calls_day ON ai_calls (day);
+
+-- Durable facts Friday remembers. source: 'brief' (project description) or 'chat'.
+CREATE TABLE IF NOT EXISTS friday_memory (
+  id SERIAL PRIMARY KEY,
+  fact TEXT NOT NULL,
+  source TEXT NOT NULL DEFAULT 'chat',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+-- Small one-off flags ("cap notice already said", "memory seeded").
+CREATE TABLE IF NOT EXISTS friday_state (
+  key TEXT PRIMARY KEY,
+  value TEXT NOT NULL DEFAULT '',
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+-- How often Friday comments on her own: 'normal' | 'fewer' | 'off'.
+ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS friday_quiet TEXT NOT NULL DEFAULT 'normal';
+
+-- Review cards made from Friday's corrections (source_pdf = 'friday').
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS fix_wrong TEXT NOT NULL DEFAULT '';
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS fix_note TEXT NOT NULL DEFAULT '';
