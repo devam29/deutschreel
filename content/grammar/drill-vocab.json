@@ -677,5 +677,1067 @@
  "present-irregular.556592d5": [
   "ch-tram",
   "nehmen"
+ ],
+ "akkusativ.cdd02784": [
+  "nehmen",
+  "zug"
+ ],
+ "akkusativ.fd9e727c": [
+  "einkaufen",
+  "kaufen",
+  "tisch"
+ ],
+ "akkusativ.37a6502c": [
+  "trinken",
+  "wasser"
+ ],
+ "akkusativ.71bc384a": [
+  "beginnen",
+  "meinen",
+  "schluessel"
+ ],
+ "akkusativ.aae389d2": [
+  "geben"
+ ],
+ "akkusativ.dfc34d55": [
+  "haltestelle",
+  "sehen"
+ ],
+ "akkusativ.13f08af8": [
+  "fragen",
+  "student"
+ ],
+ "akkusativ.2ef92bf8": [
+  "brauchen",
+  "computer",
+  "einkaufen"
+ ],
+ "akkusativ.961f9403": [
+  "aufstehen",
+  "einkaufen",
+  "film",
+  "gut"
+ ],
+ "akkusativ.fc187ee8": [
+  "einkaufen",
+  "suchen",
+  "wohnung"
+ ],
+ "akkusativ.e3abb3d5": [
+  "dort",
+  "kennen"
+ ],
+ "akkusativ.cd699e74": [
+  "bus",
+  "nehmen"
+ ],
+ "akkusativ.23b906c1": [
+  "ch-lift",
+  "geben",
+  "haus"
+ ],
+ "akkusativ.932ab584": [
+  "heute",
+  "sich-treffen"
+ ],
+ "akkusativ.3e67a759": [
+  "aufstehen",
+  "automat",
+  "einkaufen",
+  "suchen"
+ ],
+ "akkusativ.83464d97": [
+  "aufstehen",
+  "heiss",
+  "kaffee",
+  "trinken"
+ ],
+ "akkusativ.e64a7359": [
+  "einkaufen",
+  "salat"
+ ],
+ "akkusativ.57865efb": [
+  "balkon"
+ ],
+ "akkusativ.af1306fc": [
+  "brauchen",
+  "ch-billett",
+  "einkaufen",
+  "fahrkarte",
+  "ticket"
+ ],
+ "akkusativ.c87acfbd": [
+  "beginnen",
+  "einkaufen",
+  "kurz",
+  "minute",
+  "moment",
+  "zeit"
+ ],
+ "possessives.c56c211e": [
+  "aufstehen",
+  "meinen",
+  "zimmer"
+ ],
+ "possessives.ef9dcb8f": [
+  "aufstehen",
+  "tasche",
+  "wo"
+ ],
+ "possessives.c30526dd": [
+  "handy",
+  "suchen"
+ ],
+ "possessives.8a195252": [
+  "chef",
+  "fragen"
+ ],
+ "possessives.715febd7": [
+  "aufstehen",
+  "klein",
+  "wohnung"
+ ],
+ "possessives.995a1ed9": [
+  "ch-velo",
+  "dabei"
+ ],
+ "possessives.09cb7720": [
+  "schluessel"
+ ],
+ "possessives.4fcedec4": [
+  "eltern",
+  "meinen"
+ ],
+ "possessives.5ad18d23": [
+  "anbieten",
+  "anrufen",
+  "mutter"
+ ],
+ "possessives.2ae4a46c": [
+  "aufstehen",
+  "auto",
+  "frau"
+ ],
+ "possessives.0ecdc9b4": [
+  "meinen",
+  "moegen"
+ ],
+ "possessives.02221290": [
+  "aufstehen",
+  "bruder",
+  "meinen"
+ ],
+ "possessives.547d0378": [
+  "brille",
+  "suchen"
+ ],
+ "possessives.557fe869": [
+  "aufstehen",
+  "her",
+  "koffer"
+ ],
+ "possessives.9f9d09e7": [
+  "brauchen",
+  "pass"
+ ],
+ "possessives.bdd75607": [
+  "aufstehen",
+  "computer",
+  "meinen"
+ ],
+ "possessives.2d7b91d7": [
+  "besuchen",
+  "onkel"
+ ],
+ "possessives.e8f4d3de": [
+  "jacke",
+  "nehmen"
+ ],
+ "possessives.d78c5048": [
+  "aufstehen",
+  "schluessel",
+  "wo"
+ ],
+ "possessives.01a2c7ce": [
+  "anbieten",
+  "anrufen",
+  "bruder",
+  "meinen",
+  "mitbringen",
+  "telefonieren"
+ ],
+ "separable-verbs.b9ad8757": [
+  "aufstehen",
+  "umziehen"
+ ],
+ "separable-verbs.e86412eb": [
+  "abgeben",
+  "fahren",
+  "gleich",
+  "zug"
+ ],
+ "separable-verbs.8ea30ac6": [
+  "anbieten",
+  "anrufen",
+  "mutter"
+ ],
+ "separable-verbs.1efa3f6a": [
+  "einkaufen",
+  "kaufen",
+  "samstag"
+ ],
+ "separable-verbs.78d61e01": [
+  "anbieten",
+  "bus",
+  "kommen",
+  "wann"
+ ],
+ "separable-verbs.6a946285": [
+  "muessen",
+  "umsteigen"
+ ],
+ "separable-verbs.f7da6d90": [
+  "aufstehen",
+  "kommen",
+  "mitbringen",
+  "mitkommen"
+ ],
+ "separable-verbs.06148d29": [
+  "aufstehen",
+  "formular",
+  "verstehen"
+ ],
+ "separable-verbs.7cc5360d": [
+  "aufstehen",
+  "fernsehen",
+  "sehen",
+  "viel"
+ ],
+ "separable-verbs.43c2d206": [
+  "anbieten",
+  "anfangen",
+  "kurs",
+  "uhr",
+  "umziehen"
+ ],
+ "separable-verbs.6949963c": [
+  "aufstehen",
+  "frueh"
+ ],
+ "separable-verbs.d9a9280d": [
+  "heute",
+  "kommen",
+  "mitbringen"
+ ],
+ "separable-verbs.b2580c7d": [
+  "abgeben",
+  "fahren",
+  "morgen-2",
+  "umziehen",
+  "zug"
+ ],
+ "separable-verbs.64019703": [
+  "aufraeumen",
+  "aufstehen",
+  "muessen",
+  "wohnung"
+ ],
+ "separable-verbs.fafd7e49": [
+  "abgeben",
+  "abholen",
+  "muessen",
+  "paket"
+ ],
+ "separable-verbs.711985cb": [
+  "anbieten",
+  "anrufen"
+ ],
+ "separable-verbs.7943d85b": [
+  "aufstehen",
+  "wann"
+ ],
+ "separable-verbs.23675b99": [
+  "abgeben",
+  "bus",
+  "fahren",
+  "uhr",
+  "umziehen"
+ ],
+ "separable-verbs.ec37017f": [
+  "anbieten",
+  "kommen",
+  "uhr",
+  "umziehen",
+  "zug"
+ ],
+ "separable-verbs.80d491f2": [
+  "einkaufen",
+  "gehen"
+ ],
+ "modal-verbs.a3f8e0c4": [
+  "gut",
+  "kochen",
+  "koennen"
+ ],
+ "modal-verbs.307e501f": [
+  "heute",
+  "lernen",
+  "muessen"
+ ],
+ "modal-verbs.5eef659b": [
+  "fahren",
+  "wollen"
+ ],
+ "modal-verbs.4b809fe1": [
+  "duerfen",
+  "parken"
+ ],
+ "modal-verbs.a2232dfb": [
+  "gehen",
+  "muessen",
+  "uhr",
+  "umziehen"
+ ],
+ "modal-verbs.0009e4f9": [
+  "bestellen",
+  "einkaufen",
+  "kaffee",
+  "moechten"
+ ],
+ "modal-verbs.6384745b": [
+  "koennen",
+  "sprechen"
+ ],
+ "modal-verbs.610767bc": [
+  "duerfen",
+  "rauchen",
+  "zumachen"
+ ],
+ "modal-verbs.fe618220": [
+  "arbeiten",
+  "aufstehen",
+  "duerfen",
+  "morgen-2",
+  "muessen",
+  "sonntag",
+  "wollen"
+ ],
+ "modal-verbs.b6d187f1": [
+  "aufstehen",
+  "duerfen",
+  "grillen",
+  "moechten",
+  "muessen",
+  "verboten"
+ ],
+ "modal-verbs.8cc3f3b1": [
+  "koennen",
+  "schwimmen"
+ ],
+ "modal-verbs.02fabee7": [
+  "heute",
+  "mitkommen",
+  "wollen"
+ ],
+ "modal-verbs.b361231c": [
+  "bezahlen",
+  "freitag",
+  "miete",
+  "muessen"
+ ],
+ "modal-verbs.f88d087d": [
+  "lernen",
+  "muessen"
+ ],
+ "modal-verbs.8a4fa059": [
+  "aufraeumen",
+  "aufstehen",
+  "sollen",
+  "zimmer"
+ ],
+ "modal-verbs.3c2c8699": [
+  "koennen",
+  "sprechen"
+ ],
+ "modal-verbs.3e1fad6d": [
+  "gehen",
+  "wollen",
+  "zumachen"
+ ],
+ "modal-verbs.9a740756": [
+  "arbeiten",
+  "heute",
+  "muessen"
+ ],
+ "modal-verbs.a5dd167f": [
+  "bezahlen",
+  "duerfen",
+  "karte",
+  "koennen",
+  "mitbringen",
+  "zahlen"
+ ],
+ "modal-verbs.7eb1b458": [
+  "muessen",
+  "umsteigen"
+ ],
+ "imperative.a49e428d": [
+  "bitten",
+  "warten"
+ ],
+ "imperative.2ee855e5": [
+  "bitten",
+  "machen",
+  "tuer",
+  "zumachen"
+ ],
+ "imperative.2dc18e11": [
+  "formular",
+  "lesen"
+ ],
+ "imperative.9ca76d1d": [
+  "fahren",
+  "langsam"
+ ],
+ "imperative.daa7ab17": [
+  "heute",
+  "puenktlich"
+ ],
+ "imperative.0283c0b3": [
+  "bitten",
+  "leise"
+ ],
+ "imperative.0d9fd734": [
+  "aufstehen",
+  "her",
+  "kommen"
+ ],
+ "imperative.8b3b35a4": [
+  "nehmen",
+  "umziehen",
+  "zug"
+ ],
+ "imperative.7a992c49": [
+  "bitten",
+  "helfen"
+ ],
+ "imperative.4c1bec2c": [
+  "kommen",
+  "samstag"
+ ],
+ "imperative.bc6db161": [
+  "bitte-2",
+  "bitten",
+  "warten"
+ ],
+ "imperative.9a22d0ea": [
+  "ausmachen",
+  "licht",
+  "machen"
+ ],
+ "imperative.f15874f0": [
+  "anbieten",
+  "anrufen"
+ ],
+ "imperative.661ac845": [
+  "aussteigen",
+  "umziehen"
+ ],
+ "imperative.3e65ae15": [
+  "aufstehen",
+  "essen",
+  "gemuese"
+ ],
+ "imperative.e6924e52": [
+  "gehen"
+ ],
+ "imperative.987e2d07": [
+  "bitten",
+  "laut",
+  "sprechen"
+ ],
+ "imperative.e7d27d5e": [
+  "aufstehen",
+  "jetzt"
+ ],
+ "imperative.e1d2d731": [
+  "aufstehen",
+  "bitte-2",
+  "bitten",
+  "fenster",
+  "machen",
+  "oeffnen"
+ ],
+ "imperative.87abc1f8": [
+  "bitte-2",
+  "bitten",
+  "ch-billett",
+  "fahrkarte",
+  "ticket",
+  "zeigen"
+ ],
+ "akkusativ-prepositions.62cc8213": [
+  "aufstehen",
+  "chef"
+ ],
+ "akkusativ-prepositions.78cb58b5": [
+  "bruder",
+  "kommen",
+  "meinen"
+ ],
+ "akkusativ-prepositions.acc755d9": [
+  "aufstehen",
+  "brief"
+ ],
+ "akkusativ-prepositions.a66d55f4": [
+  "laufen",
+  "park"
+ ],
+ "akkusativ-prepositions.f7d8ea0c": [
+  "aufstehen",
+  "ch-velo",
+  "ecke",
+  "umziehen"
+ ],
+ "akkusativ-prepositions.f22823ff": [],
+ "akkusativ-prepositions.f8848572": [
+  "aufstehen",
+  "kaffee"
+ ],
+ "akkusativ-prepositions.d161824e": [
+  "einkaufen",
+  "gehen",
+  "pass"
+ ],
+ "akkusativ-prepositions.3103ff01": [
+  "beginnen",
+  "kurs",
+  "uhr",
+  "umziehen"
+ ],
+ "akkusativ-prepositions.4471718d": [
+  "gehen",
+  "strasse"
+ ],
+ "akkusativ-prepositions.d0cd5bae": [
+  "aufstehen"
+ ],
+ "akkusativ-prepositions.25f75df0": [
+  "gehen",
+  "jacke",
+  "meinen"
+ ],
+ "akkusativ-prepositions.47b24925": [
+  "aufstehen",
+  "einkaufen",
+  "geschenk",
+  "vater"
+ ],
+ "akkusativ-prepositions.8191d4bc": [
+  "fahren"
+ ],
+ "akkusativ-prepositions.781a5f8f": [
+  "aufstehen",
+  "geschenk"
+ ],
+ "akkusativ-prepositions.34478762": [
+  "gehen",
+  "hund"
+ ],
+ "akkusativ-prepositions.9b2882d3": [
+  "fahren",
+  "see",
+  "umziehen"
+ ],
+ "akkusativ-prepositions.6e778873": [
+  "aufstehen"
+ ],
+ "akkusativ-prepositions.083f47f6": [
+  "koennen",
+  "kommen",
+  "meinen",
+  "schluessel"
+ ],
+ "akkusativ-prepositions.d9699edd": [
+  "aufstehen",
+  "ecke",
+  "geschaeft",
+  "laden",
+  "umziehen"
+ ],
+ "time-expressions.2e7b1f80": [
+  "beginnen",
+  "kurs",
+  "uhr",
+  "umziehen"
+ ],
+ "time-expressions.1be19f01": [
+  "frei",
+  "freitag"
+ ],
+ "time-expressions.659ef948": [
+  "aufstehen",
+  "kalt",
+  "winter"
+ ],
+ "time-expressions.9fd50f9c": [
+  "ankommen",
+  "sich-vorstellen",
+  "woche"
+ ],
+ "time-expressions.c905060f": [
+  "beginnen",
+  "ferien",
+  "tag"
+ ],
+ "time-expressions.b26de2bd": [
+  "gehen"
+ ],
+ "time-expressions.ac7189f2": [
+  "jahr",
+  "lernen"
+ ],
+ "time-expressions.0e540cdb": [
+  "abend",
+  "kochen",
+  "umziehen"
+ ],
+ "time-expressions.6ec4d034": [
+  "nacht",
+  "schlafen",
+  "umziehen"
+ ],
+ "time-expressions.dce908d5": [
+  "aufstehen"
+ ],
+ "time-expressions.ef7f49c2": [
+  "laufen",
+  "sich-vorstellen"
+ ],
+ "time-expressions.4a06074e": [
+  "montag",
+  "sich-treffen"
+ ],
+ "time-expressions.fb53857b": [
+  "kommen",
+  "minute",
+  "zug"
+ ],
+ "time-expressions.318d9f36": [
+  "aufstehen",
+  "jetzt",
+  "juli",
+  "kurs",
+  "mai",
+  "monat",
+  "sich-vorstellen"
+ ],
+ "time-expressions.27d01b91": [
+  "aufstehen",
+  "dienstag",
+  "uhr",
+  "umziehen"
+ ],
+ "time-expressions.eccb4370": [
+  "samstag",
+  "sehen"
+ ],
+ "time-expressions.b41a2607": [
+  "machen"
+ ],
+ "time-expressions.716d61db": [
+  "jahr",
+  "sich-vorstellen",
+  "wohnen"
+ ],
+ "time-expressions.6e5bf612": [
+  "aufstehen",
+  "geschaeft",
+  "laden",
+  "machen",
+  "oeffnen",
+  "umziehen"
+ ],
+ "time-expressions.ab9faa18": [
+  "einkaufen",
+  "maerz",
+  "pruefung"
+ ],
+ "dativ.19b60369": [
+  "helfen",
+  "nachbar"
+ ],
+ "dativ.30069705": [
+  "frau",
+  "geben",
+  "schluessel"
+ ],
+ "dativ.765ed1c2": [
+  "schmecken",
+  "suppe"
+ ],
+ "dativ.2795e5a1": [
+  "auto",
+  "chef",
+  "hoeren"
+ ],
+ "dativ.4832a6b1": [
+  "gehen",
+  "wie"
+ ],
+ "dativ.580c3096": [
+  "danken",
+  "kollegin"
+ ],
+ "dativ.32f33a74": [
+  "gefallen",
+  "kind",
+  "wohnung"
+ ],
+ "dativ.e8b19174": [
+  "antworten"
+ ],
+ "dativ.f6cbb0f1": [
+  "aufpassen",
+  "gut",
+  "kleid"
+ ],
+ "dativ.cb777c72": [
+  "blume",
+  "mutter",
+  "schenken"
+ ],
+ "dativ.220872f5": [
+  "mitbringen",
+  "sprechen",
+  "student",
+  "studentin"
+ ],
+ "dativ.288cc3fe": [
+  "geben",
+  "geld",
+  "mann"
+ ],
+ "dativ.2adfe18d": [
+  "gefallen"
+ ],
+ "dativ.37085cf5": [
+  "adresse",
+  "schicken"
+ ],
+ "dativ.ef46646f": [
+  "film",
+  "gefallen",
+  "moegen"
+ ],
+ "dativ.6d3af326": [
+  "anbieten",
+  "einkaufen",
+  "karte",
+  "oma",
+  "schreiben"
+ ],
+ "dativ.30a67c5a": [
+  "helfen",
+  "koennen"
+ ],
+ "dativ.85bbac2f": [
+  "hoeren",
+  "jacke",
+  "mann"
+ ],
+ "dativ.50b03daa": [
+  "helfen",
+  "koennen"
+ ],
+ "dativ.66b7451b": [
+  "einkaufen",
+  "geben",
+  "geschenk",
+  "kind",
+  "schenken"
+ ],
+ "dativ-prepositions.b0b47469": [
+  "bus",
+  "fahren",
+  "mitbringen"
+ ],
+ "dativ-prepositions.e975c61a": [
+  "arbeit",
+  "kommen"
+ ],
+ "dativ-prepositions.1c0ba776": [
+  "krank",
+  "woche"
+ ],
+ "dativ-prepositions.a6195e60": [
+  "arzt",
+  "gehen"
+ ],
+ "dativ-prepositions.5253c260": [
+  "eltern",
+  "meinen",
+  "wohnen"
+ ],
+ "dativ-prepositions.3a48065a": [
+  "fahren"
+ ],
+ "dativ-prepositions.7181b94c": [
+  "aufstehen",
+  "bahnhof",
+  "einkaufen",
+  "kiosk"
+ ],
+ "dativ-prepositions.0856ba63": [
+  "chefin",
+  "mitbringen",
+  "sprechen"
+ ],
+ "dativ-prepositions.2333db47": [
+  "essen-2",
+  "tee",
+  "trinken"
+ ],
+ "dativ-prepositions.f2f16913": [
+  "gehen",
+  "morgen-2",
+  "zumachen"
+ ],
+ "dativ-prepositions.6a9c1693": [
+  "ausmachen",
+  "kommen",
+  "schweiz"
+ ],
+ "dativ-prepositions.7d51f905": [
+  "ch-velo",
+  "fahren",
+  "mitbringen"
+ ],
+ "dativ-prepositions.63b7bc20": [
+  "fuss",
+  "gehen",
+  "zumachen"
+ ],
+ "dativ-prepositions.c29e1f79": [
+  "ch-tram",
+  "fahren",
+  "mitbringen",
+  "nehmen"
+ ],
+ "dativ-prepositions.06034b06": [
+  "arzt",
+  "gehen",
+  "hin",
+  "warten",
+  "zumachen"
+ ],
+ "dativ-prepositions.6491fa83": [
+  "bahn",
+  "fahren",
+  "mitbringen"
+ ],
+ "dativ-prepositions.de070b87": [
+  "arbeiten"
+ ],
+ "dativ-prepositions.f55b2e94": [
+  "bank",
+  "gehen",
+  "zumachen"
+ ],
+ "dativ-prepositions.468689f7": [
+  "freund",
+  "freundin",
+  "mitbringen",
+  "wohnen",
+  "zusammen"
+ ],
+ "dativ-prepositions.68bfe989": [
+  "arbeit",
+  "gehen"
+ ],
+ "perfekt-haben.b73badb4": [
+  "kochen",
+  "reis"
+ ],
+ "perfekt-haben.52437658": [
+  "tee",
+  "trinken"
+ ],
+ "perfekt-haben.0e75ec5b": [
+  "arbeiten",
+  "beginnen",
+  "lange"
+ ],
+ "perfekt-haben.bb14c9e8": [
+  "einkaufen"
+ ],
+ "perfekt-haben.f8eef472": [
+  "beginnen",
+  "brief",
+  "lesen"
+ ],
+ "perfekt-haben.66c5364e": [
+  "beginnen",
+  "physik",
+  "studieren"
+ ],
+ "perfekt-haben.6e644da8": [
+  "besuchen",
+  "meinen",
+  "tante"
+ ],
+ "perfekt-haben.92f3f48b": [
+  "arbeiten",
+  "beginnen",
+  "gestern"
+ ],
+ "perfekt-haben.39d466b8": [
+  "anrufen",
+  "beginnen"
+ ],
+ "perfekt-haben.e7c4998d": [
+  "verstehen"
+ ],
+ "perfekt-haben.1ceed39a": [
+  "beginnen",
+  "essen"
+ ],
+ "perfekt-haben.08e790c1": [
+  "gestern",
+  "kochen"
+ ],
+ "perfekt-haben.f824d742": [
+  "beginnen",
+  "bezahlen",
+  "miete"
+ ],
+ "perfekt-haben.a93b401f": [
+  "aufraeumen",
+  "wochenende",
+  "wohnung"
+ ],
+ "perfekt-haben.767a5237": [
+  "e-mail",
+  "einkaufen",
+  "schreiben"
+ ],
+ "perfekt-haben.7067416e": [
+  "beginnen",
+  "ch-velo",
+  "einkaufen",
+  "kaufen"
+ ],
+ "perfekt-haben.a6d2ac01": [
+  "aufgabe",
+  "machen"
+ ],
+ "perfekt-haben.613b486b": [
+  "gestern",
+  "telefonieren"
+ ],
+ "perfekt-haben.b760d8ff": [
+  "beginnen",
+  "gestern",
+  "machen"
+ ],
+ "perfekt-haben.2ca8f2c7": [
+  "bezahlen",
+  "rechnung",
+  "zahlen"
+ ],
+ "perfekt-sein.444a4885": [
+  "fahren"
+ ],
+ "perfekt-sein.c8407e31": [
+  "aufstehen",
+  "buero",
+  "gehen"
+ ],
+ "perfekt-sein.27d6c6a4": [
+  "ankommen",
+  "umziehen"
+ ],
+ "perfekt-sein.120c2bce": [
+  "aufstehen",
+  "bleiben",
+  "zumachen"
+ ],
+ "perfekt-sein.d0f30231": [
+  "aufstehen",
+  "spaet"
+ ],
+ "perfekt-sein.c9a61eea": [
+  "aufstehen",
+  "passieren"
+ ],
+ "perfekt-sein.4261f5c3": [
+  "fliegen"
+ ],
+ "perfekt-sein.d453e441": [
+  "aufstehen",
+  "kaffee",
+  "trinken"
+ ],
+ "perfekt-sein.fda113e6": [
+  "abfahren",
+  "aufstehen",
+  "beginnen",
+  "puenktlich",
+  "zug"
+ ],
+ "perfekt-sein.1b2c8dbd": [
+  "aufstehen",
+  "beginnen",
+  "einmal"
+ ],
+ "perfekt-sein.a1216733": [
+  "kommen",
+  "spaet"
+ ],
+ "perfekt-sein.fe9cb3cb": [
+  "aufstehen",
+  "gestern",
+  "passieren",
+  "viel"
+ ],
+ "perfekt-sein.5111bb82": [
+  "umsteigen"
+ ],
+ "perfekt-sein.760dc734": [
+  "gehen",
+  "kino"
+ ],
+ "perfekt-sein.715663bb": [
+  "aufstehen",
+  "einkaufen",
+  "schlafen",
+  "schnell"
+ ],
+ "perfekt-sein.24fb951f": [
+  "gehen"
+ ],
+ "perfekt-sein.c42ffac1": [
+  "einkaufen",
+  "film",
+  "sehen"
+ ],
+ "perfekt-sein.558fa1c5": [
+  "aufstehen",
+  "beginnen",
+  "bus",
+  "kommen",
+  "spaet",
+  "zumachen"
+ ],
+ "perfekt-sein.5725d113": [
+  "bahn",
+  "fahren",
+  "mitbringen",
+  "zug"
+ ],
+ "perfekt-sein.f69d6281": [
+  "bleiben",
+  "gestern",
+  "zumachen"
  ]
 }
