@@ -8,7 +8,7 @@ old: g-a11-articles-gender
 ---
 
 ## Explanation
-Every German noun starts with a **capital letter** and has a gender: **der** (masculine), **die** (feminine) or **das** (neuter). All plurals take **die**.
+Every German noun starts with a **capital letter** and has a gender: **der** (masculine), **die** (feminine) or **das** (neuter). In the plural, "the" is **die**.
 
 The gender is about the word, not the thing: das Mädchen (the girl) is neuter. So learn each noun **with** its article.
 
