@@ -552,7 +552,11 @@ async function main() {
     'ch.json': good.filter((e) => e.source === 'ch-layer').map(strip),
   };
   const levelOrder = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1'];
-  if (!DRY) {
+  // Never write the final files while words are still waiting for Gemini: the app seeds
+  // whatever is in content/vocab/*.json, and a half list must never reach Dev's DB.
+  const complete = missing.length === 0;
+  if (!complete && !DRY) console.log(`NOT writing content files: ${missing.length} words still need Gemini. Run again to continue.`);
+  if (!DRY && complete) {
     for (const [name, list] of Object.entries(files)) {
       list.sort((a, b) => levelOrder.indexOf(a.level) - levelOrder.indexOf(b.level) || a.id.localeCompare(b.id, 'de'));
       fs.writeFileSync(path.join(VOCAB, name), `${JSON.stringify(list, null, 1)}\n`);
@@ -577,7 +581,7 @@ async function main() {
     chNotes: good.filter((e) => e.ch_note && e.source !== 'ch-layer').length,
     thisRun: usage,
   };
-  if (!DRY) fs.writeFileSync(path.join(VOCAB, 'build-report.json'), `${JSON.stringify(report, null, 1)}\n`);
+  if (!DRY && complete) fs.writeFileSync(path.join(VOCAB, 'build-report.json'), `${JSON.stringify(report, null, 1)}\n`);
   const { droppedAtParse, ...short } = report;
   console.log(JSON.stringify({ ...short, droppedAtParse: droppedAtParse.length }, null, 1));
 }
