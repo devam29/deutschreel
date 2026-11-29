@@ -19,8 +19,8 @@ export { needsQuiz, PLACEMENT_LEVELS, QUIZ_EVERY } from '@/lib/placement-shared'
 export type { PlacementCheck, PlacementLevel, PlacementOutcome, PlacementResult, PlacementWord } from '@/lib/placement-shared';
 
 /*
- * Placement check (≈5 min): ~30 "Do you know this word?" taps across
- * A1.1 → B1 plus 8 grammar questions. About 1 in 5 "Yes" taps gets a quick
+ * Placement check (≈5 min): "Do you know this word?" taps (6 per level that has
+ * words: A1.1 → A2.2 for now, B1 later) plus 8 grammar questions up to B1. About 1 in 5 "Yes" taps gets a quick
  * "pick the meaning" check, so the result stays honest.
  *
  * Result: Dev's current level (for grammar bites + new-word order), and the
@@ -74,8 +74,9 @@ export function scorePlacement(words: WordAnswer[], grammar: GrammarAnswer[]): P
     const vocab = ws.length ? known / ws.length : 0;
     const gs = grammar.filter((g) => g.level === L);
     const g = gs.length ? gs.filter((x) => x.correct).length / gs.length : null;
-    const score = g === null ? vocab : 0.7 * vocab + 0.3 * g;
-    perLevel[L] = { vocab, grammar: g, score, solid: vocab >= SOLID && score >= SOLID };
+    // No words asked at this level (B1 not added yet): grammar is all we know about it.
+    const score = ws.length === 0 ? (g ?? 0) : g === null ? vocab : 0.7 * vocab + 0.3 * g;
+    perLevel[L] = { vocab, asked: ws.length > 0, grammar: g, score, solid: vocab >= SOLID && score >= SOLID };
   }
 
   // Current level = the first level that is not solid yet (all solid → B1).

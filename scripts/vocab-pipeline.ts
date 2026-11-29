@@ -292,7 +292,7 @@ export function cleanForms(raw: string[]): string[] | undefined {
 
 /** The Goethe lists print "(sich) ärgern … hat geärgert": a learner needs "hat sich geärgert". */
 export function reflexiveForm(form: string): string {
-  if (/sich/.test(form)) return form;
+  if (/\bsich\b/.test(form)) return form;
   const perfect = /^(?:hat\/ist|ist\/hat|hat|ist) (.+)$/.exec(form);
   if (perfect) return `hat sich ${perfect[1]}`;
   const [verb, ...rest] = form.split(' ');

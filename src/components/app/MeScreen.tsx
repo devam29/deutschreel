@@ -97,6 +97,11 @@ export function MeScreen() {
           <p className="text-[13px] font-semibold text-ink-3">
             Grammar bites and new words follow this level. If you haven&apos;t started today&apos;s mission, it updates right away.
           </p>
+          {level === 'B1' && statsData?.goal?.b1.total === 0 && (
+            <p className="text-[13px] font-semibold text-streak">
+              B1 words aren&apos;t added yet. New words come from A1 and A2 until they are.
+            </p>
+          )}
           <PressButton href="/placement" variant="secondary" fullWidth>
             <Gauge className="h-5 w-5 text-cyan" aria-hidden="true" />
             {statsData?.stats.placementState === 'done' ? 'Redo the level check' : 'Take the level check (5 min)'}

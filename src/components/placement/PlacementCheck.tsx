@@ -263,7 +263,7 @@ export function PlacementCheck() {
 
         <div className="flex flex-col gap-3 rounded-[28px] border border-[color:var(--line)] bg-surface p-5 shadow-[0_6px_0_var(--shadow-deep)]">
           <h2 className="text-[16px] font-semibold text-ink">Words you know, by level</h2>
-          {PLACEMENT_LEVELS.map((L) => {
+          {PLACEMENT_LEVELS.filter((L) => result.perLevel[L].asked !== false).map((L) => {
             const v = Math.round(result.perLevel[L].vocab * 100);
             return (
               <div key={L} className="flex items-center gap-3">

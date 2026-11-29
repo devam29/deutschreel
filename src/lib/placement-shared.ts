@@ -39,6 +39,8 @@ export interface PlacementCheck {
 
 export interface LevelScore {
   vocab: number; // 0..1
+  /** False when no words were asked at this level (B1 has no word list yet). */
+  asked?: boolean;
   grammar: number | null; // 0..1, null = no question at this level
   score: number;
   solid: boolean;

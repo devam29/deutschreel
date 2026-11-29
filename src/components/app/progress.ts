@@ -16,11 +16,13 @@ export interface GoalProgress {
 
 /**
  * Share of items in the goal's levels that are "learned"
- * (mastered or fast-tracked). Goal is A2 until Dev reaches B1 level.
+ * (mastered or fast-tracked). Goal is A2 until Dev reaches B1 level
+ * AND the B1 word list has been added (it isn't yet).
  */
 export function goalProgress(stats: PersistentStatsPayload | null): GoalProgress | null {
   if (!stats) return null;
-  const goal = stats.stats.currentActiveLevel.startsWith('B1') ? 'B1' : 'A2';
+  const b1Missing = Boolean(stats.goal && stats.goal.a2.total > 0 && stats.goal.b1.total === 0);
+  const goal = stats.stats.currentActiveLevel.startsWith('B1') && !b1Missing ? 'B1' : 'A2';
   let total: number;
   let learned: number;
   const real = stats.goal?.[goal === 'A2' ? 'a2' : 'b1'];

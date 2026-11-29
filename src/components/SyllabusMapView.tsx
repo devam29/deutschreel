@@ -316,6 +316,15 @@ export function SyllabusMapView({
         })}
       </div>
 
+      {statsData?.goal && statsData.goal.a2.total > 0 && statsData.goal.b1.total === 0 && (
+        <div className="rounded-3xl bg-[#FAF9F6] border border-[#ECEAE4] p-5 sm:p-6 space-y-1">
+          <h2 className="font-display text-lg font-bold text-[#18181B]">B1 words: not added yet</h2>
+          <p className="text-sm text-[#52525B]">
+            The official Goethe B1 list is saved and waiting. A1 and A2 come first.
+          </p>
+        </div>
+      )}
+
       {/* Imported PDF Packs Section */}
       {statsData && statsData.importedPacks.length > 0 && (
         <div className="rounded-3xl bg-white border border-[#E5E3DC] p-5 sm:p-6 space-y-3">

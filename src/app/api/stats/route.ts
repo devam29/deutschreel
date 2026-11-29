@@ -22,8 +22,10 @@ async function goalCounts(db: Awaited<ReturnType<typeof ensureDbReady>>) {
     SELECT
       COUNT(*) FILTER (WHERE l.source_pdf IN ('goethe-a1', 'goethe-a2'))::text AS a2_total,
       COUNT(*) FILTER (WHERE l.source_pdf IN ('goethe-a1', 'goethe-a2') AND m.status IN ('mastered', 'fast_tracked'))::text AS a2_learned,
-      COUNT(*) FILTER (WHERE l.source_pdf LIKE 'goethe-%')::text AS b1_total,
-      COUNT(*) FILTER (WHERE l.source_pdf LIKE 'goethe-%' AND m.status IN ('mastered', 'fast_tracked'))::text AS b1_learned
+      CASE WHEN COUNT(*) FILTER (WHERE l.source_pdf = 'goethe-b1') = 0 THEN '0'
+        ELSE COUNT(*) FILTER (WHERE l.source_pdf LIKE 'goethe-%')::text END AS b1_total,
+      CASE WHEN COUNT(*) FILTER (WHERE l.source_pdf = 'goethe-b1') = 0 THEN '0'
+        ELSE COUNT(*) FILTER (WHERE l.source_pdf LIKE 'goethe-%' AND m.status IN ('mastered', 'fast_tracked'))::text END AS b1_learned
     FROM lexicon_items l LEFT JOIN user_memory_state m ON m.item_id = l.id
     WHERE l.is_active AND l.content_id IS NOT NULL
   `);
@@ -87,6 +89,7 @@ export async function GET() {
         LEFT JOIN lexicon_items l ON l.unit_id = u.id AND l.is_active
         LEFT JOIN user_memory_state m ON m.item_id = l.id
         GROUP BY u.id
+        HAVING COUNT(l.id) > 0
         ORDER BY
           CASE u.cefr_level WHEN 'A1.1' THEN 1 WHEN 'A1.2' THEN 2 WHEN 'A2.1' THEN 3 WHEN 'A2.2' THEN 4 ELSE 5 END,
           u.unit_order ASC
