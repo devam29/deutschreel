@@ -1,0 +1,32 @@
+{
+  "topicId": "passive",
+  "rounds": [
+    {
+      "hash": "a63a027196a7",
+      "at": "2026-11-29T14:07:30.865Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.036432,
+      "inputTokens": 1886,
+      "outputTokens": 9338,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "passive.8d12e4f2",
+          "where": "drill 13",
+          "severity": "error",
+          "problem": "Fronting the temporal adverbial is completely standard in German, but '1854 wurde die ETH gegründet.' is missing and would be marked wrong.",
+          "suggestion": "Add '1854 wurde die ETH gegründet.' to the accepted answers.",
+          "text": "13. [order] task: wurde / Die / ETH / 1854 / gegründet  (meaning: ETH was founded in 1854.)\n   accepted: Die ETH wurde 1854 gegründet.\n   explanation: wurde + Partizip."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE werden",
+          "severity": "minor",
+          "problem": "The table omits 'ihr' (werdet / wurdet), singular 'sie' (she), and formal 'Sie'.",
+          "suggestion": "Add a row for 'ihr | werdet | wurdet', expand 'er/es' to 'er/sie/es', and clarify 'wir / sie / Sie'.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

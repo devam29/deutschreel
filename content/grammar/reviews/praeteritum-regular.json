@@ -1,0 +1,56 @@
+{
+  "topicId": "praeteritum-regular",
+  "rounds": [
+    {
+      "hash": "811fc8ad684a",
+      "at": "2026-11-29T14:04:43.676Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.07482,
+      "inputTokens": 1710,
+      "outputTokens": 19610,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "praeteritum-regular.fd2a6efb",
+          "where": "drill 3",
+          "severity": "error",
+          "problem": "The prompt explicitly specifies that the subject is 'She', so only the 3rd person singular 'arbeitete' is correct. Accepting 'arbeiteten' marks an agreement error as correct.",
+          "suggestion": "Remove 'arbeiteten' from accepted answers so that only 'arbeitete' is accepted.",
+          "text": "3. [gap] task: Sie ___ lange im Labor. (arbeiten)  (meaning: She worked in the lab for a long time.)\n   accepted: arbeitete | arbeiteten\n   explanation: After t: -ete."
+        },
+        {
+          "key": "praeteritum-regular.aa9c393c",
+          "where": "drill 12",
+          "severity": "minor",
+          "problem": "Fronting the place adverbial ('Zu Hause blieb er.') is a completely natural valid German word order, but it is not listed among accepted answers.",
+          "suggestion": "Also accept 'Zu Hause blieb er.'",
+          "text": "12. [order] task: blieb / Er / zu / Hause  (meaning: He stayed at home.)\n   accepted: Er blieb zu Hause.\n   explanation: Past verb second."
+        },
+        {
+          "key": "praeteritum-regular.d0ba3e98",
+          "where": "drill 16",
+          "severity": "minor",
+          "problem": "'Wir haben lange gedacht / Wir dachten lange' is unnatural German for 'We thought for a long time'. German uses 'nachdenken' or 'überlegen' for pondering, while 'denken' requires an object or clause.",
+          "suggestion": "Change the prompt to include a clause or object, for example 'Wir haben gedacht, dass er kommt' -> 'Wir dachten, dass er kommt' or 'Wir haben an dich gedacht' -> 'Wir dachten an dich'.",
+          "text": "16. [transform] task: Wir haben lange gedacht. → Präteritum.  (meaning: We thought for a long time.)\n   accepted: Wir dachten lange.\n   explanation: denken → dachten."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION, TABLE, and RULE",
+          "severity": "error",
+          "problem": "The text and rule state that irregular verbs take no ending for 'ich and er', completely omitting 'sie' (she) and 'es' (it), and the table only pairs 'sie' with 'wir' (plural). This misleads learners into thinking singular 'sie' takes an ending or uses plural forms.",
+          "suggestion": "Include all 3rd person singular pronouns ('er, sie, es') alongside 'ich' in the explanation, rule, and table.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The formula 'stem + -te + ending: machen -> machte' is contradictory, as no personal ending is added after '-te' for ich/er/sie/es.",
+          "suggestion": "Present the endings directly as '-te, -test, -te, -ten, -tet, -ten', or clarify that 1st and 3rd person singular take a zero ending after '-te-'.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

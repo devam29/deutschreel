@@ -1,0 +1,40 @@
+{
+  "topicId": "konjunktiv-polite",
+  "rounds": [
+    {
+      "hash": "4f790b32484a",
+      "at": "2026-11-29T13:57:58.939Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0489135,
+      "inputTokens": 1938,
+      "outputTokens": 12656,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "konjunktiv-polite.5de3e63d",
+          "where": "drill 13",
+          "severity": "minor",
+          "problem": "Topicalising the direct object ('Ein Brötchen hätte ich gern.') is very common in bakery and café interactions, but would be rejected.",
+          "suggestion": "Add 'Ein Brötchen hätte ich gern.' to the accepted answers.",
+          "text": "13. [order] task: hätte / Ich / gern / ein / Brötchen  (meaning: I'd like a roll.)\n   accepted: Ich hätte gern ein Brötchen.\n   explanation: hätte gern."
+        },
+        {
+          "key": "konjunktiv-polite.1322e16f",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "Placing 'bitte' directly before the infinitive ('Würdest du das Fenster bitte zumachen?') is equally natural and common, but would be marked wrong.",
+          "suggestion": "Add 'Würdest du das Fenster bitte zumachen?' to the accepted answers.",
+          "text": "14. [order] task: Würdest / du / bitte / das / Fenster / zumachen / ?  (meaning: Would you please close the window?)\n   accepted: Würdest du bitte das Fenster zumachen?\n   explanation: Infinitive last."
+        },
+        {
+          "key": "konjunktiv-polite.01237d99",
+          "where": "drill 16",
+          "severity": "minor",
+          "problem": "Learners frequently use 'gerne' instead of 'gern', or naturally add 'bitte' to polite requests.",
+          "suggestion": "Also accept 'Ich hätte gerne einen Kaffee.' and 'Ich hätte gern einen Kaffee, bitte.'",
+          "text": "16. [transform] task: Ich will einen Kaffee. → Polite order with \"hätte gern\".  (meaning: I'd like a coffee.)\n   accepted: Ich hätte gern einen Kaffee.\n   explanation: hätte gern + Akkusativ."
+        }
+      ]
+    }
+  ]
+}

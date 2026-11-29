@@ -1,0 +1,40 @@
+{
+  "topicId": "zu-infinitive",
+  "rounds": [
+    {
+      "hash": "dcc5d2841dc1",
+      "at": "2026-11-29T14:00:32.864Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.080523,
+      "inputTokens": 1869,
+      "outputTokens": 21099,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "zu-infinitive.c89a6396",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "Because the prompt gives the sentence starter with an ellipsis ('Ich plane, …'), learners will frequently enter only the completion 'Deutsch zu lernen', which is marked wrong.",
+          "suggestion": "Add 'Deutsch zu lernen' to the accepted answers, or remove the quotes and starter from the prompt so that learners know to type the full sentence.",
+          "text": "14. [transform] task: Ich lerne Deutsch. Das ist mein Plan. → \"Ich plane, …\"  (meaning: I plan to learn German.)\n   accepted: Ich plane, Deutsch zu lernen.\n   explanation: zu lernen."
+        },
+        {
+          "key": "zu-infinitive.d9bbd8a6",
+          "where": "drill 15",
+          "severity": "error",
+          "problem": "Because the prompt gives the starter 'Er hat keine Lust, …', learners will frequently type only the completion 'aufzuräumen', which will be marked wrong.",
+          "suggestion": "Add 'aufzuräumen' to the accepted answers, or adjust the prompt.",
+          "text": "15. [transform] task: Er räumt auf. Er hat keine Lust. → \"Er hat keine Lust, …\"  (meaning: He doesn't feel like tidying up.)\n   accepted: Er hat keine Lust, aufzuräumen.\n   explanation: auf-zu-räumen."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The phrase 'usually after gehen' is misleading because motion verbs like 'gehen' never take 'zu + infinitive'.",
+          "suggestion": "Remove 'usually' and state clearly that verbs of motion like 'gehen' take a bare infinitive without 'zu'.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

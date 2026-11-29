@@ -1,0 +1,40 @@
+{
+  "topicId": "adjectives-indefinite",
+  "rounds": [
+    {
+      "hash": "b670d97c580f",
+      "at": "2026-11-29T13:56:16.589Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.10104375,
+      "inputTokens": 1810,
+      "outputTokens": 26583,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "adjectives-indefinite.bf08c175",
+          "where": "drill 15",
+          "severity": "minor",
+          "problem": "Because the prompt provides the target sentence with an ellipsis (\"Das ist ein … Film.\"), learners may enter only the inflected adjective \"lustiger\" instead of the full sentence.",
+          "suggestion": "Add \"lustiger\" to accepted answers: \"Das ist ein lustiger Film. | lustiger\".",
+          "text": "15. [transform] task: Der Film ist lustig. → \"Das ist ein … Film.\"  (meaning: That is a funny film.)\n   accepted: Das ist ein lustiger Film.\n   explanation: Nominativ der → -er."
+        },
+        {
+          "key": "adjectives-indefinite.b7c77fd8",
+          "where": "drill 16",
+          "severity": "minor",
+          "problem": "Because the prompt provides the target sentence with an ellipsis (\"Ich trage eine … Tasche.\"), learners may enter only the inflected adjective \"schwere\" instead of the full sentence.",
+          "suggestion": "Add \"schwere\" to accepted answers: \"Ich trage eine schwere Tasche. | schwere\".",
+          "text": "16. [transform] task: Die Tasche ist schwer. → \"Ich trage eine … Tasche.\"  (meaning: I carry a heavy bag.)\n   accepted: Ich trage eine schwere Tasche.\n   explanation: die → -e."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The explanation states \"-e for feminine\", but this rule only applies to Nominativ and Akkusativ; feminine Dativ takes -en (as shown in the table).",
+          "suggestion": "Clarify the wording to \"-e for feminine Nominativ and Akkusativ (eine neue Wohnung)\".",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

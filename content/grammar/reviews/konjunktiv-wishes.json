@@ -1,0 +1,48 @@
+{
+  "topicId": "konjunktiv-wishes",
+  "rounds": [
+    {
+      "hash": "638858a44698",
+      "at": "2026-11-29T14:03:52.749Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0662925,
+      "inputTokens": 2000,
+      "outputTokens": 17278,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "konjunktiv-wishes.1440dcfc",
+          "where": "drill 11",
+          "severity": "minor",
+          "problem": "\"Gern würde ich mitkommen.\" is an idiomatic and grammatically valid word order that would be marked wrong.",
+          "suggestion": "Add \"Gern würde ich mitkommen.\" to the accepted answers.",
+          "text": "11. [order] task: Ich / würde / gern / mitkommen  (meaning: I'd like to come along.)\n   accepted: Ich würde gern mitkommen.\n   explanation: Infinitive last."
+        },
+        {
+          "key": "konjunktiv-wishes.5e2b44b8",
+          "where": "drill 13",
+          "severity": "minor",
+          "problem": "\"Ich würde kommen, wenn ich Zeit hätte.\" is a natural, valid order using the provided tokens that would be marked wrong.",
+          "suggestion": "Add \"Ich würde kommen, wenn ich Zeit hätte.\" to the accepted answers.",
+          "text": "13. [order] task: Wenn / ich / Zeit / hätte / , / würde / ich / kommen  (meaning: If I had time, I would come.)\n   accepted: Wenn ich Zeit hätte, würde ich kommen.\n   explanation: Verb last, then verb first."
+        },
+        {
+          "key": "other-1",
+          "where": "EXAMPLES",
+          "severity": "minor",
+          "problem": "\"Hätte ich doch früher gebucht!\" uses past Konjunktiv II (hätte + Partizip II), which is not introduced or explained in this lesson.",
+          "suggestion": "Replace it with a present unreal wish such as \"Hätte ich doch mehr Zeit!\" or \"Wäre ich doch jetzt am Meer!\".",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "\"Do not use würde in both halves with haben or sein\" can be misread to mean that \"würde haben\" or \"würde sein\" is allowed in one half.",
+          "suggestion": "Change the wording to: \"Do not use würde with haben or sein in either clause (use hätte and wäre instead).\"",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

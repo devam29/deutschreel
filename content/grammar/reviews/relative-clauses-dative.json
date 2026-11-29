@@ -1,0 +1,40 @@
+{
+  "topicId": "relative-clauses-dative",
+  "rounds": [
+    {
+      "hash": "35cfb74eec41",
+      "at": "2026-11-29T14:01:46.769Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.09379725,
+      "inputTokens": 2038,
+      "outputTokens": 24605,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "relative-clauses-dative.588cffe7",
+          "where": "drill 4",
+          "severity": "error",
+          "problem": "In standard German, the relative pronoun 'welcher' has no Dativ plural form; only 'denen' is correct. Accepting 'welchen' marks a grammatically incorrect form as right.",
+          "suggestion": "Remove 'welchen' from the accepted answers so that only 'denen' is accepted.",
+          "text": "4. [gap] task: Die Kollegen, mit ___ ich arbeite, sind jung.  (meaning: The colleagues I work with are young.)\n   accepted: denen | welchen\n   explanation: Plural Dativ: denen."
+        },
+        {
+          "key": "other-1",
+          "where": "HINDI NOTE",
+          "severity": "minor",
+          "problem": "In Hindi, 'में' is a postposition placed after the noun/pronoun (जिस घर में / जिसमें), so the comparison stating that it works just like a preposition coming before ('पहले आता है') is contradictory and inaccurate.",
+          "suggestion": "Clarify that unlike in English where prepositions can dangle at the end of the clause, German prepositions must stay attached to the relative pronoun at the beginning, just as Hindi postpositions remain adjacent to the relative phrase.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "Using 'wo' for antecedent nouns with a definite article ('die Stadt, wo ich studiere') is colloquial; standard written German and Goethe B1 exams require 'in der'.",
+          "suggestion": "Clarify that 'wo' with common nouns is informal/spoken, or use a proper place name without an article for the example (e.g. 'Zürich, wo ich studiere').",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

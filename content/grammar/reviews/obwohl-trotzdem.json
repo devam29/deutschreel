@@ -1,0 +1,48 @@
+{
+  "topicId": "obwohl-trotzdem",
+  "rounds": [
+    {
+      "hash": "a6394fbf858e",
+      "at": "2026-11-29T14:03:27.420Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.07704975,
+      "inputTokens": 2008,
+      "outputTokens": 20145,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "obwohl-trotzdem.6701ce94",
+          "where": "drill 8",
+          "severity": "minor",
+          "problem": "'Der Bus war spät' ist ein Anglizismus; standardsprachlich heißt es 'Der Bus hatte Verspätung' oder 'Der Bus kam zu spät'.",
+          "suggestion": "Ändern Sie die Vorgabe zu: 'Der Bus hatte Verspätung, ___ war ich pünktlich.'",
+          "text": "8. [mc] task: Der Bus war spät, ___ war ich pünktlich.  (meaning: The bus was late, still I was on time.)\n   options: [right] trotzdem / obwohl / trotz\n   explanation: Verb next → trotzdem."
+        },
+        {
+          "key": "obwohl-trotzdem.0a0519f7",
+          "where": "drill 12",
+          "severity": "minor",
+          "problem": "Die Wortstellung 'Ich bleibe trotzdem hier.' ist standardsprachlich vollkommen natürlich und grammatisch korrekt, wird hier jedoch als falsch gewertet.",
+          "suggestion": "Fügen Sie 'Ich bleibe trotzdem hier.' zu den akzeptierten Lösungen hinzu.",
+          "text": "12. [order] task: Trotzdem / bleibe / ich / hier  (meaning: Still I'm staying here.)\n   accepted: Trotzdem bleibe ich hier.\n   explanation: Verb second."
+        },
+        {
+          "key": "obwohl-trotzdem.a391935b",
+          "where": "drill 14",
+          "severity": "minor",
+          "problem": "Durch die Vorgabe 'Ich bin müde. …' geben manche Lernende nur die Fortsetzung 'Trotzdem gehe ich.' ein und werden als falsch bewertet.",
+          "suggestion": "Fügen Sie 'Trotzdem gehe ich.' zu den akzeptierten Antworten hinzu.",
+          "text": "14. [transform] task: Ich gehe, obwohl ich müde bin. → \"Ich bin müde. …\" with trotzdem  (meaning: I'm tired. Still I'm going.)\n   accepted: Ich bin müde. Trotzdem gehe ich. | Ich bin müde, trotzdem gehe ich.\n   explanation: trotzdem + verb."
+        },
+        {
+          "key": "obwohl-trotzdem.58e0539d",
+          "where": "drill 15",
+          "severity": "error",
+          "problem": "Da die Satzgliedfolge nicht explizit vorgegeben ist, wird die grammatisch einwandfreie Lösung 'Die Züge fahren trotz des Schnees.' fälschlicherweise als falsch gewertet.",
+          "suggestion": "Ergänzen Sie 'Die Züge fahren trotz des Schnees.' bei den akzeptierten Antworten oder geben Sie im Prompt 'Beginnen Sie mit Trotz …' vor.",
+          "text": "15. [transform] task: Obwohl es schneit, fahren die Züge. → Use \"trotz\" + \"der Schnee\".  (meaning: Despite the snow the trains run.)\n   accepted: Trotz des Schnees fahren die Züge.\n   explanation: trotz + Genitiv."
+        }
+      ]
+    }
+  ]
+}

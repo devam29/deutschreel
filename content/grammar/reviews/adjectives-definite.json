@@ -1,0 +1,40 @@
+{
+  "topicId": "adjectives-definite",
+  "rounds": [
+    {
+      "hash": "902dc92a3f33",
+      "at": "2026-11-29T13:55:06.928Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0738975,
+      "inputTokens": 1810,
+      "outputTokens": 19344,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "adjectives-definite.d3313066",
+          "where": "drill 14",
+          "severity": "minor",
+          "problem": "The task only accepts SVO order, but topicalizing the accusative object ('Den späten Zug nehme ich.') is completely natural and common in German.",
+          "suggestion": "Add 'Den späten Zug nehme ich.' to the accepted answers.",
+          "text": "14. [order] task: nehme / Ich / den / späten / Zug  (meaning: I take the late train.)\n   accepted: Ich nehme den späten Zug.\n   explanation: den + -en."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The phrasing 'After a noun with sein it has none' is misleading, as the adjective follows the verb 'sein' in predicative position rather than following a noun.",
+          "suggestion": "Rephrase to 'When used with **sein** (predicative position), it has no ending: Der Zug ist **neu**.'",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "TABLE after der, die, das",
+          "severity": "minor",
+          "problem": "Headers 'der word', 'die word', 'das word' are confusing because in German pedagogy 'der-words' refers to determiners (der, dieser, etc.), and articles like 'der' or 'die' also appear in other cases and genders.",
+          "suggestion": "Label the columns clearly by gender: 'masculine (der)', 'feminine (die)', 'neuter (das)', and 'plural'.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

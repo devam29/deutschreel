@@ -1,0 +1,32 @@
+{
+  "topicId": "verbs-with-prepositions",
+  "rounds": [
+    {
+      "hash": "76ce403e06ba",
+      "at": "2026-11-29T13:57:44.084Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.053373,
+      "inputTokens": 1844,
+      "outputTokens": 13864,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "verbs-with-prepositions.8f5f3109",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "The prompt does not specify informal address, so a learner using the polite form 'Worauf warten Sie?' would be marked wrong.",
+          "suggestion": "Add 'Worauf warten Sie?' and 'Worauf wartet ihr?' to accepted answers, or specify informal 'du' in the task prompt.",
+          "text": "14. [transform] task: Ich warte auf den Zug. → Ask about the thing.  (meaning: What are you waiting for?)\n   accepted: Worauf wartest du?\n   explanation: wor + auf."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The verb entry '- sich interessieren für (+ Akk)' is missing its English translation ('be interested in'), unlike the other entries in the list.",
+          "suggestion": "Add ': be interested in' to the entry.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

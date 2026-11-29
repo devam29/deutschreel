@@ -1,0 +1,48 @@
+{
+  "topicId": "comparison",
+  "rounds": [
+    {
+      "hash": "1932c022809f",
+      "at": "2026-11-29T13:56:05.565Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.10074075,
+      "inputTokens": 1956,
+      "outputTokens": 26473,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "comparison.64ff634b",
+          "where": "drill 11",
+          "severity": "error",
+          "problem": "The English translation 'There are more students here.' does not match the German sentence because it omits 'als dort' ('than there').",
+          "suggestion": "Change the English meaning to 'There are more students here than there.'",
+          "text": "11. [mc] task: Hier gibt es ___ Studenten als dort.  (meaning: There are more students here.)\n   options: [right] mehr / vieler / meiste\n   explanation: viel → mehr."
+        },
+        {
+          "key": "comparison.f8edd83e",
+          "where": "drill 13",
+          "severity": "error",
+          "problem": "The natural and fully valid German word order 'Den Sommer mag ich am liebsten.' is missing from the accepted answers and would be marked wrong.",
+          "suggestion": "Add 'Den Sommer mag ich am liebsten.' to the accepted answers.",
+          "text": "13. [order] task: mag / Ich / am / Sommer / den / liebsten  (meaning: I like summer best.)\n   accepted: Ich mag den Sommer am liebsten. | Am liebsten mag ich den Sommer.\n   explanation: am liebsten."
+        },
+        {
+          "key": "other-1",
+          "where": "explanation",
+          "severity": "minor",
+          "problem": "The explanation states 'Add -esten after d, t, s, ß, z: am ältesten, am kürzesten. (groß → am größten)', which wrongly implies that 'groß' follows the -esten rule rather than being an exception that takes only -ten.",
+          "suggestion": "Clarify that 'groß → am größten' is an exception to the rule for s-sounds.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "explanation",
+          "severity": "minor",
+          "problem": "The explanation and rule only cover the predicative superlative with 'am ...-sten', leaving the attributive superlative tested in Drill 10 ('der kürzeste Weg') unexplained.",
+          "suggestion": "Add a brief note explaining that the superlative ending is '-ste' when used directly after a definite article.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

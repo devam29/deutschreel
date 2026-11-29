@@ -1,0 +1,40 @@
+{
+  "topicId": "two-part-connectors",
+  "rounds": [
+    {
+      "hash": "b0c1d1c8da39",
+      "at": "2026-11-29T14:03:52.712Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.07416975,
+      "inputTokens": 1963,
+      "outputTokens": 19386,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "two-part-connectors.64fe0023",
+          "where": "drill 4",
+          "severity": "minor",
+          "problem": "'wie' is a widespread, standard variant in 'sowohl … wie auch' and would currently be marked wrong.",
+          "suggestion": "Accept 'als | wie'.",
+          "text": "4. [gap] task: Sie spricht sowohl Deutsch ___ auch Französisch.  (meaning: She speaks both German and French.)\n   accepted: als\n   explanation: sowohl … als auch."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The bullet point glosses 'je … desto' as 'the more … the more', which is misleading because it works with any comparative (e.g. 'je früher, desto besser').",
+          "suggestion": "Change the gloss to 'the … the' to match the table below.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "TABLE / EXAMPLES",
+          "severity": "minor",
+          "problem": "'zwar … aber' is introduced in the explanation list and drilled in drill 6, but it is omitted from both the summary table and the example sentences.",
+          "suggestion": "Add 'zwar … aber' to the table ('it's true that … but') and provide an example sentence.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

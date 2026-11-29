@@ -1,0 +1,32 @@
+{
+  "topicId": "um-zu-damit",
+  "rounds": [
+    {
+      "hash": "5a896d782db6",
+      "at": "2026-11-29T14:00:50.299Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0690705,
+      "inputTokens": 1994,
+      "outputTokens": 18020,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "um-zu-damit.0c892d10",
+          "where": "drill 4",
+          "severity": "minor",
+          "problem": "In Switzerland, 'Migros' is feminine and always used with an article ('in die Migros' or 'zur Migros'); 'zu Migros' without an article is unidiomatic.",
+          "suggestion": "Change the prompt to 'Sie geht in die Migros, um ___.' or 'Sie geht zur Migros, um ___.'",
+          "text": "4. [gap] task: Sie geht zu Migros, um ___. (einkaufen)  (meaning: She goes to Migros to shop.)\n   accepted: einzukaufen\n   explanation: ein-zu-kaufen."
+        },
+        {
+          "key": "um-zu-damit.6098bb81",
+          "where": "drill 13",
+          "severity": "minor",
+          "problem": "Fronting the infinitive clause ('Um fit zu bleiben, jogge ich.') is also a natural, valid word order in German and can be formed from the provided tokens.",
+          "suggestion": "Add 'Um fit zu bleiben, jogge ich.' to the accepted answers.",
+          "text": "13. [order] task: Ich / jogge / , / um / fit / zu / bleiben  (meaning: I jog to stay fit.)\n   accepted: Ich jogge, um fit zu bleiben.\n   explanation: um … zu bleiben."
+        }
+      ]
+    }
+  ]
+}

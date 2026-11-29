@@ -1,0 +1,32 @@
+{
+  "topicId": "genitive",
+  "rounds": [
+    {
+      "hash": "280c5ecf6a87",
+      "at": "2026-11-29T14:07:41.442Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.038949,
+      "inputTokens": 1897,
+      "outputTokens": 10007,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "genitive.750d7946",
+          "where": "drill 18",
+          "severity": "error",
+          "problem": "The genitive of Unterricht can be formed with -s or -es (des Unterrichts or des Unterrichtes). A learner entering 'Während des Unterrichtes schreibe ich mit.' would be marked wrong because exact endings are required.",
+          "suggestion": "Add 'Während des Unterrichtes schreibe ich mit.' to the accepted answers.",
+          "text": "18. [fix] task: Während dem Unterrichts schreibe ich mit.  (meaning: During the lesson I take notes.)\n   accepted: Während des Unterrichts schreibe ich mit.\n   explanation: während + des."
+        },
+        {
+          "key": "other-1",
+          "where": "TYPICAL MISTAKES",
+          "severity": "minor",
+          "problem": "The explanation 'No apostrophe in German' is an overgeneralisation, as German does use apostrophes for names ending in s-sounds (e.g. Max' Velo) and contractions.",
+          "suggestion": "Rephrase to clarify that regular names add -s without an apostrophe, unlike in English.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

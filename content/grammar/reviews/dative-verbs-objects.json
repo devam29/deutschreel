@@ -1,0 +1,15 @@
+{
+  "topicId": "dative-verbs-objects",
+  "rounds": [
+    {
+      "hash": "0913d5aeb129",
+      "at": "2026-11-29T13:57:05.047Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0431325,
+      "inputTokens": 1845,
+      "outputTokens": 11133,
+      "drillsChecked": 20,
+      "flags": []
+    }
+  ]
+}

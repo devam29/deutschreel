@@ -1,0 +1,40 @@
+{
+  "topicId": "indirect-questions",
+  "rounds": [
+    {
+      "hash": "fe5e3a26578d",
+      "at": "2026-11-29T13:57:59.226Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0434505,
+      "inputTokens": 1934,
+      "outputTokens": 11200,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "indirect-questions.f63b2e82",
+          "where": "drill 5",
+          "severity": "error",
+          "problem": "The closed compound spelling 'wieviel' is an officially accepted variant according to official spelling rules (§ 34 E7) and is widely used, but it would be marked wrong.",
+          "suggestion": "Add 'wieviel' to the accepted answers: 'wie viel | wieviel | was'.",
+          "text": "5. [gap] task: Können Sie mir sagen, ___ das kostet? (how much)  (meaning: Can you tell me how much that costs?)\n   accepted: wie viel | was\n   explanation: wie viel / was + verb at the end."
+        },
+        {
+          "key": "indirect-questions.3c00e1aa",
+          "where": "drill 16",
+          "severity": "minor",
+          "problem": "'Wann hat der Zug Verspätung?' is unnatural phrasing when asking about a train's delay.",
+          "suggestion": "Change the prompt to 'Hat der Zug Verspätung? → \"Ich frage mich, …\"' (accepted: 'Ich frage mich, ob der Zug Verspätung hat.') or use 'Wie viel Verspätung'.",
+          "text": "16. [transform] task: Wann hat der Zug Verspätung? → \"Ich frage mich, …\"  (meaning: I wonder when the train is late.)\n   accepted: Ich frage mich, wann der Zug Verspätung hat.\n   explanation: Verb at the end."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE direct to indirect",
+          "severity": "minor",
+          "problem": "All indirect clause fragments end in a question mark (e.g. '…, ob du kochen kannst?'), which directly contradicts the rule above stating that question marks are only used if the main clause is a question.",
+          "suggestion": "Show complete examples with openers (e.g. 'Wissen Sie, wo das WC ist?' vs 'Ich weiß nicht, ob du kochen kannst.') or omit punctuation from clause fragments.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "topicId": "adjectives-no-article",
+  "rounds": [
+    {
+      "hash": "51c4c09f4eba",
+      "at": "2026-11-29T13:55:16.134Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0750645,
+      "inputTokens": 1826,
+      "outputTokens": 19652,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "adjectives-no-article.fc90b3a0",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "The prompt frames the target sentence as 'Er trinkt …', so learners who type only the missing words ('kaltes Bier') will be marked wrong.",
+          "suggestion": "Add 'kaltes Bier' to the accepted answers: 'Er trinkt kaltes Bier. | kaltes Bier'.",
+          "text": "14. [transform] task: Das Bier ist kalt. → \"Er trinkt …\" (no article)  (meaning: He drinks cold beer.)\n   accepted: Er trinkt kaltes Bier.\n   explanation: das → -es."
+        },
+        {
+          "key": "adjectives-no-article.9eb663f7",
+          "where": "drill 15",
+          "severity": "error",
+          "problem": "The prompt explicitly includes 'Studenten.' after the ellipsis ('Es gibt … Studenten.'), so learners will naturally enter only 'neue' and be marked wrong.",
+          "suggestion": "Accept 'neue' as well ('Es gibt neue Studenten. | neue'), or change the prompt to 'Die Studenten sind neu. → \"Es gibt …\"'.",
+          "text": "15. [transform] task: Die Studenten sind neu. → \"Es gibt … Studenten.\"  (meaning: There are new students.)\n   accepted: Es gibt neue Studenten.\n   explanation: Plural: -e."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The explanation states that after 'viele, einige, wenige' and numbers the plural ending is always '-e', but this rule only applies to Nominative and Accusative. In the Dative plural, both 'viele' and the adjective take '-en' (e.g. 'mit vielen netten Leuten', 'mit drei langen Zügen').",
+          "suggestion": "Specify that '-e' applies to Nominative and Accusative: 'In Nominativ and Akkusativ plural, use the ending -e after viele, einige, wenige and numbers (viele nette Leute); after alle, use -en (alle netten Leute).'",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

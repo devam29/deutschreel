@@ -1,0 +1,24 @@
+{
+  "topicId": "relative-clauses",
+  "rounds": [
+    {
+      "hash": "71fa0d6c673c",
+      "at": "2026-11-29T14:01:18.461Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.09033,
+      "inputTokens": 1940,
+      "outputTokens": 23700,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "relative-clauses.d8af867d",
+          "where": "drill 15",
+          "severity": "minor",
+          "problem": "A learner who uses 'welchen' (explicitly accepted in drills 3 and 6) would be marked wrong because the prompt does not restrict the pronoun.",
+          "suggestion": "Add 'Der Kurs, welchen ich besuche, ist gut.' to accepted answers, or specify 'mit \"den\"' in the task prompt.",
+          "text": "15. [transform] task: Der Kurs ist gut. Ich besuche ihn. → One sentence.  (meaning: The course I attend is good.)\n   accepted: Der Kurs, den ich besuche, ist gut.\n   explanation: Object: den."
+        }
+      ]
+    }
+  ]
+}
