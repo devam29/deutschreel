@@ -1,4 +1,5 @@
 import type { Rating } from '@/lib/sm2-preview';
+import type { QuietMode } from '@/lib/friday/types';
 
 /* Data shapes for Today's Mission (stored as JSON in the `missions` table). */
 
@@ -13,6 +14,8 @@ export interface WordCardData {
   exampleEn: string;
   chNote: string | null;
   level: string;
+  /** A correction card from Friday: show the English first, ask for the German. */
+  fix?: { wrong: string; note: string };
 }
 
 export interface GrammarDrill {
@@ -118,7 +121,16 @@ export interface MissionSummary {
 export interface ClientMission {
   id: number;
   date: string;
-  steps: (MissionStep & { intervals?: Record<'again' | 'hard' | 'good' | 'easy', string>; friday: string })[];
+  steps: (MissionStep & {
+    intervals?: Record<'again' | 'hard' | 'good' | 'easy', string>;
+    friday: string;
+    /** Earlier mistakes on this word or topic. */
+    mistakeCount?: number;
+    /** The word touches Dev's life (from Friday's memory). */
+    lifeWord?: boolean;
+  })[];
+  /** What Friday's trigger engine needs. */
+  fridayInfo?: { quiet: QuietMode; daysSinceLast: number | null };
   results: (StepResult | null)[];
   currentIndex: number;
   total: number;

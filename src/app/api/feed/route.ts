@@ -21,7 +21,7 @@ const BASE_SELECT = `
     m.next_review_at::text AS next_review_at,
     COALESCE(m.mistake_count, 0) AS mistake_count,
     COALESCE(m.is_saved, FALSE) AS is_saved
-  FROM (SELECT * FROM lexicon_items WHERE is_active) l
+  FROM (SELECT * FROM lexicon_items WHERE is_active AND source_pdf IS DISTINCT FROM 'friday') l
   JOIN curriculum_units u ON u.id = l.unit_id
   LEFT JOIN user_memory_state m ON m.item_id = l.id
 `;

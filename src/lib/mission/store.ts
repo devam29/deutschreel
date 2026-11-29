@@ -7,6 +7,10 @@ import { learningDate } from '@/lib/zurich-date';
 import { buildMission } from './builder';
 import { appearancesUpTo, decideLearning, isWordStep, previewForStep, reschedule } from './learning';
 import { fridayLineForFinish, fridayLineForStep } from './friday-lines';
+import { daysSinceLastSession } from '@/lib/friday/context';
+import { isLifeWord, lifeWordSet } from '@/lib/friday/life-words';
+import { listFacts } from '@/lib/friday/memory';
+import { QUIET_MODES, type QuietMode } from '@/lib/friday/types';
 import type { ClientMission, MissionBuildStats, MissionStep, MissionSummary, StepAnswer, StepResult } from './types';
 
 export const COMPLETION_BONUS_XP = 50;
@@ -281,16 +285,23 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
     if (m.topic_id) byTopic.set(m.topic_id, (byTopic.get(m.topic_id) ?? 0) + Number(m.count));
   }
 
+  const lifeWords = lifeWordSet((await listFacts(db)).map((f) => f.fact));
+  const quietRow = await db.query<{ friday_quiet: string }>(`SELECT friday_quiet FROM user_stats WHERE id = 1`);
+  const quiet = quietRow.rows[0]?.friday_quiet as QuietMode;
+
   const clientSteps = steps.map((s, i) => {
     if (s.kind === 'review' || s.kind === 'new') {
+      const mistakeCount = byItem.get(s.word.itemId) ?? 0;
       return {
         ...s,
         intervals: previewForStep(s, states.get(s.word.itemId), appearancesUpTo(steps, i), now),
-        friday: fridayLineForStep(s, i, byItem.get(s.word.itemId) ?? 0),
+        friday: fridayLineForStep(s, i, mistakeCount),
+        mistakeCount,
+        lifeWord: !s.word.fix && isLifeWord(s.word.german, lifeWords),
       };
     }
     const topicCount = s.kind === 'grammar-intro' || s.kind === 'grammar-drill' ? (byTopic.get(s.topicId) ?? 0) : 0;
-    return { ...s, friday: fridayLineForStep(s, i, topicCount) };
+    return { ...s, friday: fridayLineForStep(s, i, topicCount), mistakeCount: topicCount };
   });
 
   return {
@@ -311,6 +322,10 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
     xpEarned: row.xp_earned,
     completed: Boolean(row.completed_at),
     summary: row.summary_json,
+    fridayInfo: {
+      quiet: QUIET_MODES.includes(quiet) ? quiet : 'normal',
+      daysSinceLast: await daysSinceLastSession(db, now),
+    },
   };
 }
 

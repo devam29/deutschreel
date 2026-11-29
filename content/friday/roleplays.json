@@ -1,0 +1,59 @@
+{
+ "note": "Friday's roleplay scenes. 'opening' is her first line (shown without an AI call). Edit freely.",
+ "scenes": [
+  {
+   "id": "sbb",
+   "title": "SBB ticket counter",
+   "place": "Zürich HB",
+   "setting": "You are at Zürich HB. I work at the SBB counter.",
+   "role": "a friendly SBB counter clerk at Zürich HB. Tickets, platforms, times, Halbtax, Supersaver tickets, delays.",
+   "register": "Sie",
+   "opening": { "de": "Grüezi! Wie kann ich Ihnen helfen?", "en": "Hello! How can I help you?" }
+  },
+  {
+   "id": "migros",
+   "title": "Migros checkout",
+   "place": "Migros",
+   "setting": "You are at the Migros checkout. I am at the till.",
+   "role": "a Migros cashier. Cumulus card, bags, paying by card or TWINT, prices in Franken, receipt.",
+   "register": "Sie",
+   "opening": { "de": "Grüezi! Haben Sie eine Cumulus-Karte?", "en": "Hello! Do you have a Cumulus card?" }
+  },
+  {
+   "id": "waschkueche",
+   "title": "Landlord: Waschküche",
+   "place": "Verwaltung",
+   "setting": "You call the Verwaltung about the shared laundry room.",
+   "role": "an employee of the Swiss property management (Verwaltung). The topic is the shared laundry room (Waschküche): washing times, the key, a broken machine, noisy neighbours.",
+   "register": "Sie",
+   "opening": { "de": "Verwaltung Keller, guten Tag. Worum geht es?", "en": "Keller property management, good day. What is it about?" }
+  },
+  {
+   "id": "doctor",
+   "title": "Doctor appointment",
+   "place": "Praxis",
+   "setting": "You call a doctor's practice for an appointment.",
+   "role": "a medical assistant at a doctor's practice. Appointment times, the reason for the visit in simple words, insurance card.",
+   "register": "Sie",
+   "opening": { "de": "Praxis Doktor Meier, guten Tag. Wie kann ich Ihnen helfen?", "en": "Doctor Meier's practice, good day. How can I help you?" }
+  },
+  {
+   "id": "eth",
+   "title": "ETH small talk",
+   "place": "ETH",
+   "setting": "Coffee break at ETH. I am your colleague.",
+   "role": "a relaxed ETH colleague having a coffee. Studies, projects, the weekend, food, Zürich life.",
+   "register": "du",
+   "opening": { "de": "Hoi! Wie läuft dein Projekt?", "en": "Hi! How is your project going?" }
+  },
+  {
+   "id": "kreisbuero",
+   "title": "Kreisbüro registration",
+   "place": "Kreisbüro",
+   "setting": "You register your address at the Kreisbüro.",
+   "role": "an official at a Zürich Kreisbüro. Registering a new address: passport, rental contract, residence permit, health insurance, forms and fees.",
+   "register": "Sie",
+   "opening": { "de": "Guten Tag! Möchten Sie sich anmelden?", "en": "Good day! Would you like to register?" }
+  }
+ ]
+}

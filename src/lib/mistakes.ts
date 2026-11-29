@@ -13,7 +13,10 @@ export type MistakeType =
   | 'verb'
   | 'preposition'
   | 'adjective'
-  | 'listening';
+  | 'listening'
+  // from Friday's corrections
+  | 'plural'
+  | 'spelling';
 
 /** Grammar Lab category → mistake type. */
 export function mistakeTypeForCategory(category: string): MistakeType {

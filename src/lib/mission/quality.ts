@@ -22,6 +22,9 @@ export interface LexiconRow {
   ch_note?: string;
   /** Main topic of a content word ("essen", "verkehr" …), used to mix new words. */
   topic?: string | null;
+  /** Friday's correction cards (source_pdf 'friday'). */
+  fix_wrong?: string;
+  fix_note?: string;
 }
 
 export type SkipReason = keyof SkipCounts;
@@ -159,6 +162,22 @@ export function formatPlural(word: string, plural: string): string {
 }
 
 export function toWordCard(row: LexiconRow): WordCardData {
+  if (row.source_pdf === 'friday') {
+    // A whole corrected sentence: no article split, no example, no Hindi.
+    return {
+      itemId: row.id,
+      german: row.german_text.trim(),
+      article: null,
+      plural: '',
+      english: row.english_meaning.trim(),
+      hindi: null,
+      exampleDe: '',
+      exampleEn: '',
+      chNote: null,
+      level: row.cefr_level,
+      fix: { wrong: row.fix_wrong ?? '', note: row.fix_note ?? '' },
+    };
+  }
   const m = row.german_text.trim().match(ARTICLE_RE);
   const article = (m ? m[1].toLowerCase() : null) as WordCardData['article'];
   const hindi = row.hindi_devanagari.trim();

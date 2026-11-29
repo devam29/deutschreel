@@ -228,7 +228,7 @@ async function runSync(
             m.mistake_count, m.is_saved, m.last_reviewed_at,
             (SELECT COUNT(*) FROM mistakes x WHERE x.item_id = l.id)::text AS mistakes
      FROM lexicon_items l LEFT JOIN user_memory_state m ON m.item_id = l.id
-     WHERE l.content_id IS NULL`
+     WHERE l.content_id IS NULL AND COALESCE(l.source_pdf, '') <> 'friday'`
   );
   // Only old items that are still active: not migrated yet (first run) or kept as legacy.
   // A migrated item is inactive; copying it again would overwrite newer reviews.
@@ -349,7 +349,7 @@ async function runSync(
   const keep = unmatched.map((u) => u.id);
   const deact = await db.query<{ id: number }>(
     `UPDATE lexicon_items SET is_active = FALSE, is_legacy = FALSE
-     WHERE content_id IS NULL AND NOT (id = ANY($1::int[])) AND is_active RETURNING id`,
+     WHERE content_id IS NULL AND COALESCE(source_pdf, '') <> 'friday' AND NOT (id = ANY($1::int[])) AND is_active RETURNING id`,
     [keep]
   );
   await db.query(`UPDATE lexicon_items SET is_active = TRUE, is_legacy = TRUE WHERE id = ANY($1::int[])`, [keep]);
