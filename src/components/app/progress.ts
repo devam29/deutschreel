@@ -21,9 +21,18 @@ export interface GoalProgress {
 export function goalProgress(stats: PersistentStatsPayload | null): GoalProgress | null {
   if (!stats) return null;
   const goal = stats.stats.currentActiveLevel.startsWith('B1') ? 'B1' : 'A2';
-  const units = goal === 'A2' ? stats.units.filter((u) => A2_LEVELS.includes(u.cefrLevel)) : stats.units;
-  const total = units.reduce((s, u) => s + u.totalItems, 0);
-  const learned = units.reduce((s, u) => s + u.masteredItems + u.fastTrackedItems, 0);
+  let total: number;
+  let learned: number;
+  const real = stats.goal?.[goal === 'A2' ? 'a2' : 'b1'];
+  if (real && real.total > 0) {
+    // The real Goethe word lists (step 4)
+    total = real.total;
+    learned = real.learned;
+  } else {
+    const units = goal === 'A2' ? stats.units.filter((u) => A2_LEVELS.includes(u.cefrLevel)) : stats.units;
+    total = units.reduce((s, u) => s + u.totalItems, 0);
+    learned = units.reduce((s, u) => s + u.masteredItems + u.fastTrackedItems, 0);
+  }
   const raw = total > 0 ? (learned / total) * 100 : 0;
   // Never show "0%" once something is learned; Math.round would hide small wins.
   const percent = learned > 0 ? Math.max(1, Math.round(raw)) : 0;

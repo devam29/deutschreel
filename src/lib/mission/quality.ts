@@ -18,6 +18,8 @@ export interface LexiconRow {
   example_sentence_de: string;
   example_sentence_en: string;
   source_pdf: string | null;
+  /** Step 4 content: Swiss usage note from content/vocab (empty for old items). */
+  ch_note?: string;
 }
 
 export type SkipReason = keyof SkipCounts;
@@ -144,8 +146,12 @@ export function chNoteFor(german: string): string | null {
 export function formatPlural(word: string, plural: string): string {
   const p = plural.trim();
   if (!p || p === '-' || /^(–|—)$/.test(p)) return '';
+  if (p === 'plural only') return '';
+  if (p === 'no plural') return 'no plural';
   const m = p.match(/^-(e|en|n|er|s|nen)$/);
   if (m) return `die ${word}${m[1]}`;
+  // Step 4 content stores the full plural: "Ärzte" → "die Ärzte"
+  if (/^[A-ZÄÖÜ][^\s]*$/.test(p)) return `die ${p}`;
   if (/^die\s+/i.test(p)) return p;
   return `Plural: ${p}`;
 }
@@ -168,7 +174,7 @@ export function toWordCard(row: LexiconRow): WordCardData {
     // Hide examples that are filler or don't contain the word (reviews are not skipped for this).
     exampleDe: exampleOk ? row.example_sentence_de.trim() : '',
     exampleEn: exampleOk ? row.example_sentence_en.trim() : '',
-    chNote: chNoteFor(row.german_text),
+    chNote: row.ch_note?.trim() || chNoteFor(row.german_text),
     level: row.cefr_level,
   };
 }

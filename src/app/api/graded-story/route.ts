@@ -31,7 +31,7 @@ export async function POST(req: NextRequest) {
       SELECT l.german_text, l.article_or_pos, l.english_meaning,
              l.hindi_devanagari, l.hinglish_anchor,
              l.example_sentence_de, l.example_sentence_en, l.example_sentence_hi
-      FROM lexicon_items l
+      FROM (SELECT * FROM lexicon_items WHERE is_active) l
       JOIN user_memory_state m ON m.item_id = l.id
       WHERE m.status IN ('learning', 'fast_tracked', 'mastered')
       ORDER BY m.updated_at DESC
@@ -45,7 +45,7 @@ export async function POST(req: NextRequest) {
         SELECT l.german_text, l.article_or_pos, l.english_meaning,
                l.hindi_devanagari, l.hinglish_anchor,
                l.example_sentence_de, l.example_sentence_en, l.example_sentence_hi
-        FROM lexicon_items l
+        FROM (SELECT * FROM lexicon_items WHERE is_active) l
         JOIN curriculum_units u ON u.id = l.unit_id
         WHERE u.cefr_level = 'A1.1'
         ORDER BY l.frequency_rank ASC
@@ -59,7 +59,7 @@ export async function POST(req: NextRequest) {
       SELECT l.german_text, l.article_or_pos, l.english_meaning,
              l.hindi_devanagari, l.hinglish_anchor,
              l.example_sentence_de, l.example_sentence_en, l.example_sentence_hi
-      FROM lexicon_items l
+      FROM (SELECT * FROM lexicon_items WHERE is_active) l
       LEFT JOIN user_memory_state m ON m.item_id = l.id
       WHERE COALESCE(m.status, 'unseen') = 'unseen'
       ORDER BY l.frequency_rank ASC

@@ -26,7 +26,7 @@ export async function POST(req: NextRequest) {
              interval_days = GREATEST(21, interval_days),
              next_review_at = NOW() + INTERVAL '21 days',
              updated_at = NOW()
-         FROM lexicon_items l
+         FROM (SELECT * FROM lexicon_items WHERE is_active) l
          WHERE m.item_id = l.id AND l.unit_id = $1`,
         [unitId]
       );

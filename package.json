@@ -12,7 +12,10 @@
     "ingest:pdfs": "tsx scripts/ingest-pdfs.ts",
     "expand:b1": "tsx scripts/expand-to-b1.ts",
     "enrich:lexicon": "tsx scripts/enrich-lexicon.ts",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "content:extract": "python scripts/extract-goethe.py",
+    "content:build": "tsx scripts/build-content.ts",
+    "content:sync": "tsx scripts/sync-content.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.2.17",

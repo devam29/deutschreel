@@ -119,7 +119,7 @@ export function formatPerLevel(r: PlacementResult): string {
 
 const ROW_COLUMNS = `
   l.id, u.cefr_level, l.item_type, l.german_text, l.article_or_pos, l.plural_form,
-  l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf`;
+  l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf, l.ch_note`;
 
 /** Small seeded random generator so a check can be rebuilt the same way in tests. */
 function rng(seed: number) {
@@ -149,6 +149,7 @@ async function cleanUnseen(db: DbClient, level: string, limit = 400): Promise<Le
      JOIN curriculum_units u ON u.id = l.unit_id
      LEFT JOIN user_memory_state m ON m.item_id = l.id
      WHERE u.cefr_level = $1 AND l.item_type = 'word' AND (m.item_id IS NULL OR m.status = 'unseen')
+       AND l.content_id IS NOT NULL AND l.is_active AND l.source_pdf LIKE 'goethe-%'
      ORDER BY l.frequency_rank ASC, l.id ASC
      LIMIT ${limit}`,
     [level]

@@ -1,0 +1,9925 @@
+[
+ {
+  "head": "ab",
+  "forms": [],
+  "examples": [
+   "Ab morgen muss ich wieder arbeiten."
+  ],
+  "page": 8
+ },
+ {
+  "head": "aber",
+  "forms": [],
+  "examples": [
+   "Heute kann ich nicht kommen, aber morgen habe ich Zeit.",
+   "Wir haben nur eine kleine Wohnung, sind aber damit zufrieden.",
+   "Es war sehr schön. Jetzt muss ich aber gehen.",
+   "Das ist aber nett von dir."
+  ],
+  "page": 8
+ },
+ {
+  "head": "abgeben",
+  "forms": [
+   "gibt ab",
+   "hat abgegeben"
+  ],
+  "examples": [
+   "Ich muss meinen Schlüssel an der Rezeption abgeben."
+  ],
+  "page": 8
+ },
+ {
+  "head": "abholen",
+  "forms": [
+   "holt ab",
+   "hat abgeholt"
+  ],
+  "examples": [
+   "Wann kann ich die Sachen bei dir abholen?",
+   "Wir müssen noch meinen Bruder abholen."
+  ],
+  "page": 8
+ },
+ {
+  "head": "abschließen",
+  "forms": [
+   "schließt ab",
+   "hat abgeschlossen"
+  ],
+  "examples": [
+   "Hast du die Tür abgeschlossen?",
+   "Ich schließe dieses Jahr mein Studium/ meine Ausbildung ab."
+  ],
+  "page": 8
+ },
+ {
+  "head": "Achtung (Sg.)",
+  "forms": [],
+  "examples": [
+   "Achtung an Gleis drei: Die Türen schließen. Der Zug fährt jetzt ab.",
+   "Achtung! Pass auf! Der Verkehr ist hier gefährlich."
+  ],
+  "page": 8
+ },
+ {
+  "head": "die Adresse, -n",
+  "forms": [],
+  "examples": [
+   "Können Sie mir Ihre Adresse geben?"
+  ],
+  "page": 8
+ },
+ {
+  "head": "die Ahnung, -en",
+  "forms": [],
+  "examples": [
+   "Ich hatte keine Ahnung, dass du heute Geburtstag hast.",
+   "Wie spät ist es? - Ich habe keine Ahnung."
+  ],
+  "page": 8
+ },
+ {
+  "head": "aktiv",
+  "forms": [],
+  "examples": [
+   "Peter ist sehr aktiv und macht viel Sport."
+  ],
+  "page": 8
+ },
+ {
+  "head": "aktuell",
+  "forms": [],
+  "examples": [
+   "Das ist das aktuelle Kinoprogramm."
+  ],
+  "page": 8
+ },
+ {
+  "head": "all-",
+  "forms": [],
+  "examples": [
+   "Ich wünsche dir alles Gute!",
+   "Hast du alles?",
+   "Möchten Sie noch etwas? - Nein, danke. Das ist alles.",
+   "Sind alle da? - Nein, Rita fehlt noch.",
+   "Alle Freunde kommen."
+  ],
+  "page": 8
+ },
+ {
+  "head": "allein",
+  "forms": [],
+  "examples": [
+   "Kommt seine Freundin mit? - Nein, er kommt allein.",
+   "Soll ich Ihnen/dir helfen? - Nein danke, ich schaffe das schon allein."
+  ],
+  "page": 8
+ },
+ {
+  "head": "als",
+  "forms": [],
+  "examples": [
+   "Hector ist jünger als seine Schwester.",
+   "Sie arbeitet als Krankenschwester."
+  ],
+  "page": 8
+ },
+ {
+  "head": "also",
+  "forms": [],
+  "examples": [
+   "Also, die Sache ist so: …",
+   "Er hat Zeit, also kann er uns helfen."
+  ],
+  "page": 8
+ },
+ {
+  "head": "alt",
+  "forms": [],
+  "examples": [
+   "Wie alt sind Sie?",
+   "Mein Computer ist schon sehr alt.",
+   "Wir wohnen in einem ganz alten Haus.",
+   "Köln ist eine alte Stadt."
+  ],
+  "page": 8
+ },
+ {
+  "head": "das Alter (Sg.)",
+  "forms": [],
+  "examples": [
+   "Alter: 18 Jahre."
+  ],
+  "page": 8
+ },
+ {
+  "head": "die Ampel, -n",
+  "forms": [],
+  "examples": [
+   "Du kannst fahren, die Ampel ist grün.",
+   "Nach der Ampel musst du nach links fahren."
+  ],
+  "page": 8
+ },
+ {
+  "head": "an",
+  "forms": [],
+  "examples": [
+   "Fahren Sie an der nächsten Kreuzung nach rechts."
+  ],
+  "page": 8
+ },
+ {
+  "head": "hat angeboten",
+  "forms": [],
+  "examples": [
+   "Er hat mir eine Stelle als Verkäuferin angeboten."
+  ],
+  "page": 8
+ },
+ {
+  "head": "das Angebot, -e",
+  "forms": [],
+  "examples": [
+   "Heute sind Bananen im Angebot.",
+   "Stellenangebote finden Sie in der Zeitung oder im Internet."
+  ],
+  "page": 8
+ },
+ {
+  "head": "ander-",
+  "forms": [],
+  "examples": [
+   "Willst du diesen Mantel? – Nein, ich möchte den anderen.",
+   "Die anderen sind schon nach Hause gegangen.",
+   "Bitte nicht alle auf einmal! Einer nach dem anderen."
+  ],
+  "page": 8
+ },
+ {
+  "head": "ändern",
+  "forms": [
+   "ändert",
+   "hat geändert"
+  ],
+  "examples": [
+   "Das Wetter hat sich geändert.",
+   "Wie kann ich mein Passwort ändern?"
+  ],
+  "page": 8
+ },
+ {
+  "head": "anders",
+  "forms": [],
+  "examples": [
+   "Anders geht das leider nicht.",
+   "Oliver ist anders als seine Freunde."
+  ],
+  "page": 8
+ },
+ {
+  "head": "anfangen",
+  "forms": [
+   "fängt an",
+   "hat angefangen"
+  ],
+  "examples": [
+   "Hier fängt die Bahnhofstraße an.",
+   "Der Unterricht fängt gleich an.",
+   "Würden Sie bitte anfangen?",
+   "Ich fange im Herbst meine Ausbildung an."
+  ],
+  "page": 8
+ },
+ {
+  "head": "der Anfang, ¨-e",
+  "forms": [],
+  "examples": [
+   "Sie wohnt am Anfang der Straße.",
+   "Wir machen Anfang Juli Urlaub."
+  ],
+  "page": 8
+ },
+ {
+  "head": "die Angst, ¨-e",
+  "forms": [],
+  "examples": [
+   "Hab keine Angst!",
+   "Ich habe Angst vor großen Hunden."
+  ],
+  "page": 8
+ },
+ {
+  "head": "ankommen",
+  "forms": [
+   "kommt an",
+   "ist angekommen"
+  ],
+  "examples": [
+   "Wann kommt dieser Zug in Hamburg an?",
+   "Auf diesem Fahrplan steht nur die Ankunft der Züge."
+  ],
+  "page": 8
+ },
+ {
+  "head": "die Ankunft, -¨e",
+  "forms": [],
+  "examples": [],
+  "page": 8
+ },
+ {
+  "head": "anmachen",
+  "forms": [
+   "macht an",
+   "hat angemacht"
+  ],
+  "examples": [
+   "Mach bitte das Licht an!"
+  ],
+  "page": 8
+ },
+ {
+  "head": "anmelden (sich)",
+  "forms": [
+   "meldet an",
+   "hat angemeldet"
+  ],
+  "examples": [
+   "Wo kann ich mich anmelden?",
+   "Eine Anmeldung für diesen Kurs ist nicht mehr möglich."
+  ],
+  "page": 8
+ },
+ {
+  "head": "die Anmeldung,-en",
+  "forms": [],
+  "examples": [
+   "Wo bekomme ich das Formular für die Anmeldung?"
+  ],
+  "page": 8
+ },
+ {
+  "head": "der Anrufbeantworter, -",
+  "forms": [],
+  "examples": [
+   "Wir sind im Moment nicht da. Sprechen Sie bitte auf den Anrufbeantworter."
+  ],
+  "page": 8
+ },
+ {
+  "head": "anrufen",
+  "forms": [
+   "ruft an",
+   "hat angerufen"
+  ],
+  "examples": [
+   "Kann ich Sie heute Abend anrufen?",
+   "Juan ruft seine Freundin an."
+  ],
+  "page": 8
+ },
+ {
+  "head": "der Anruf, -e",
+  "forms": [],
+  "examples": [
+   "Eva bekommt viele Anrufe von ihrem Freund Juan."
+  ],
+  "page": 8
+ },
+ {
+  "head": "der Anschluss, ¨-e",
+  "forms": [],
+  "examples": [
+   "In Mannheim haben Sie Anschluss nach Saarbrücken.",
+   "In Stuttgart erreichen Sie alle Anschlüsse. Auch der Zug nach Paris wartet.",
+   "Gibt es in der Wohnung einen Waschmaschinen- anschluss?"
+  ],
+  "page": 8
+ },
+ {
+  "head": "ansehen",
+  "forms": [
+   "sieht an",
+   "hat angesehen"
+  ],
+  "examples": [
+   "Darf ich eure Urlaubsfotos ansehen?",
+   "Ich sehe (mir) diese Sendung jeden Tag an."
+  ],
+  "page": 8
+ },
+ {
+  "head": "antworten",
+  "forms": [
+   "antwortet",
+   "hat geantwortet"
+  ],
+  "examples": [
+   "Er antwortet nicht."
+  ],
+  "page": 8
+ },
+ {
+  "head": "die Antwort, -en",
+  "forms": [],
+  "examples": [
+   "Er gibt leider keine Antwort."
+  ],
+  "page": 8
+ },
+ {
+  "head": "der Apparat, -e",
+  "forms": [],
+  "examples": [
+   "Was machen wir mit deinem alten Apparat?",
+   "Ich habe einen neuen Fotoapparat."
+  ],
+  "page": 9
+ },
+ {
+  "head": "arbeiten",
+  "forms": [
+   "arbeitet",
+   "hat gearbeitet"
+  ],
+  "examples": [
+   "Wo arbeiten Sie?",
+   "Ich arbeite als Krankenschwester in einem Krankenhaus."
+  ],
+  "page": 9
+ },
+ {
+  "head": "die Arbeit, -en",
+  "forms": [],
+  "examples": [
+   "Mein Bruder sucht Arbeit."
+  ],
+  "page": 9
+ },
+ {
+  "head": "arbeitslos",
+  "forms": [],
+  "examples": [
+   "Seit wann ist er schon arbeitslos?",
+   "Es gibt bei uns viele Leute, die schon lange arbeitslos sind."
+  ],
+  "page": 9
+ },
+ {
+  "head": "ärgern (sich)",
+  "forms": [
+   "ärgert",
+   "hat geärgert"
+  ],
+  "examples": [
+   "Warum ärgerst du dich? - Ich ärgere mich, weil das Wetter schlecht ist."
+  ],
+  "page": 9
+ },
+ {
+  "head": "arm",
+  "forms": [],
+  "examples": [
+   "Sie haben nicht viel Geld, sie sind arm."
+  ],
+  "page": 9
+ },
+ {
+  "head": "der Arm, -e",
+  "forms": [],
+  "examples": [
+   "Mein Arm tut weh."
+  ],
+  "page": 9
+ },
+ {
+  "head": "der Artikel, -",
+  "forms": [],
+  "examples": [
+   "Im Deutschen gibt es drei Artikel: der, die und das.",
+   "Ich habe in der Zeitung einen interessanten Artikel gelesen."
+  ],
+  "page": 9
+ },
+ {
+  "head": "auch",
+  "forms": [],
+  "examples": [
+   "Ich bin auch Spanier.",
+   "Maria muss auch am Wochenende arbeiten."
+  ],
+  "page": 9
+ },
+ {
+  "head": "auf",
+  "forms": [],
+  "examples": [
+   "Das Wörterbuch liegt auf dem Tisch.",
+   "Die Kinder spielen auf der Straße.",
+   "Am Samstag gehen wir auf eine Party.",
+   "Meine Eltern wohnen auf dem Land.",
+   "Auf dem Foto ist auch meine Schwester.",
+   "Die Tür ist auf, kommen Sie rein!",
+   "Hat das Geschäft noch auf?",
+   "Auf Wiedersehen.",
+   "Wie heißt das auf Deutsch?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "auf jeden/ keinen Fall",
+  "forms": [],
+  "examples": [
+   "Ich möchte auf jeden Fall den neuen James-Bond- Film sehen. - Wirklich? Ich finde James-Bond-Filme langweilig. Ich sehe ihn auf keinen Fall an!"
+  ],
+  "page": 9
+ },
+ {
+  "head": "aufhören",
+  "forms": [
+   "hört auf",
+   "hat aufgehört"
+  ],
+  "examples": [
+   "Wann hört ihr mit der Arbeit auf?",
+   "Kannst du bitte damit aufhören? Ich muss jetzt arbeiten."
+  ],
+  "page": 9
+ },
+ {
+  "head": "aufmachen",
+  "forms": [
+   "macht auf",
+   "hat aufgemacht"
+  ],
+  "examples": [
+   "Kannst du bitte die Tür aufmachen?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "aufpassen",
+  "forms": [
+   "passt auf",
+   "hat aufgepasst"
+  ],
+  "examples": [
+   "Pass auf, der Teller fällt gleich auf den Boden!",
+   "Der Babysitter passt heute Abend auf die Kinder auf.",
+   "Er passt im Unterricht nicht auf."
+  ],
+  "page": 9
+ },
+ {
+  "head": "aufräumen",
+  "forms": [
+   "räumt auf",
+   "hat aufgeräumt"
+  ],
+  "examples": [
+   "Die Kinder müssen ihr Zimmer aufräumen."
+  ],
+  "page": 9
+ },
+ {
+  "head": "aufregend",
+  "forms": [],
+  "examples": [
+   "Die letzte Woche war sehr aufregend.",
+   "Der Film ist nicht besonders aufregend."
+  ],
+  "page": 9
+ },
+ {
+  "head": "aufstehen",
+  "forms": [
+   "steht auf",
+   "aus"
+  ],
+  "examples": [
+   "Ich stehe jeden Morgen um sieben Uhr auf.",
+   "Michele kommt aus Brasilien.",
+   "Frau Müller geht immer um acht Uhr aus dem Haus.",
+   "Der Tisch ist aus Glas.",
+   "Ich sehe nichts. Das Licht ist aus."
+  ],
+  "page": 9
+ },
+ {
+  "head": "die Ausbildung,-en",
+  "forms": [],
+  "examples": [
+   "Ich möchte eine Ausbildung zum Krankenpfleger machen."
+  ],
+  "page": 9
+ },
+ {
+  "head": "der Ausflug, ¨-e",
+  "forms": [],
+  "examples": [
+   "Morgen machen wir einen Ausflug nach Heidelberg/ an die Ostsee."
+  ],
+  "page": 9
+ },
+ {
+  "head": "ausfüllen",
+  "forms": [
+   "füllt aus",
+   "hat ausgefüllt"
+  ],
+  "examples": [
+   "Füllen Sie/Füll bitte dieses Formular aus!"
+  ],
+  "page": 9
+ },
+ {
+  "head": "der Ausgang, ¨-e",
+  "forms": [],
+  "examples": [
+   "Entschuldigung, wo ist der Ausgang?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "ausgeben",
+  "forms": [
+   "gibt aus",
+   "hat ausgegeben"
+  ],
+  "examples": [
+   "Agata gibt viel Geld für Bücher aus.",
+   "Ich möchte nicht so viel Geld ausgeben."
+  ],
+  "page": 9
+ },
+ {
+  "head": "ausgehen",
+  "forms": [
+   "geht aus",
+   "ist ausgegangen"
+  ],
+  "examples": [
+   "Gehen wir am Freitag zusammen aus?",
+   "Plötzlich ist das Licht ausgegangen."
+  ],
+  "page": 9
+ },
+ {
+  "head": "die Auskunft, ¨-e",
+  "forms": [],
+  "examples": [
+   "Wo ist die Auskunft?",
+   "Können Sie mir bitte eine Auskunft geben?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "das Ausland (Sg.)",
+  "forms": [],
+  "examples": [
+   "Fahren Sie ins Ausland?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "ausmachen",
+  "forms": [
+   "macht aus",
+   "hat ausgemacht"
+  ],
+  "examples": [
+   "Mach bitte das Licht aus!"
+  ],
+  "page": 9
+ },
+ {
+  "head": "auspacken",
+  "forms": [
+   "packt aus",
+   "hat ausgepackt"
+  ],
+  "examples": [
+   "Packst du bitte den Koffer aus?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "ausruhen (sich)",
+  "forms": [
+   "ruht aus",
+   "hat ausgeruht"
+  ],
+  "examples": [
+   "Ruh dich erst mal aus! Du bist sicher müde.",
+   "Er ruht sich nach der Arbeit immer aus."
+  ],
+  "page": 9
+ },
+ {
+  "head": "aussehen",
+  "forms": [
+   "sieht aus",
+   "hat ausgesehen"
+  ],
+  "examples": [
+   "Wie sieht er aus? - Groß und blond.",
+   "Sie sieht wie ihre Mutter aus.",
+   "Das Kleid sieht hübsch aus."
+  ],
+  "page": 9
+ },
+ {
+  "head": "außer",
+  "forms": [],
+  "examples": [
+   "Außer Lisa möchte niemand den Film sehen.",
+   "Wir haben täglich außer Samstag geöffnet."
+  ],
+  "page": 9
+ },
+ {
+  "head": "außerdem",
+  "forms": [],
+  "examples": [
+   "Vier Brötchen, möchten Sie außerdem noch etwas?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "außerhalb",
+  "forms": [],
+  "examples": [
+   "Die Wohnung ist nicht in der Stadt, sie liegt etwas außerhalb."
+  ],
+  "page": 9
+ },
+ {
+  "head": "aussprechen",
+  "forms": [
+   "spricht aus",
+   "hat ausgesprochen"
+  ],
+  "examples": [
+   "Wie spricht man das Wort aus?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "aussteigen",
+  "forms": [
+   "steigt aus",
+   "ist ausgestiegen"
+  ],
+  "examples": [
+   "Wo müssen wir aussteigen? – An der nächsten Haltestelle."
+  ],
+  "page": 9
+ },
+ {
+  "head": "die Ausstellung,-en",
+  "forms": [],
+  "examples": [
+   "Gehen wir morgen zusammen in die Ausstellung?"
+  ],
+  "page": 9
+ },
+ {
+  "head": "austragen",
+  "forms": [
+   "trägt aus",
+   "hat ausgetragen"
+  ],
+  "examples": [
+   "Er trägt jeden Morgen die Zeitung aus."
+  ],
+  "page": 9
+ },
+ {
+  "head": "der Automat, -en",
+  "forms": [],
+  "examples": [
+   "Fahrkarten gibt es nur am Automaten.",
+   "In Berlin ist der Fahrkartenautomat auf dem Bahnsteig."
+  ],
+  "page": 10
+ },
+ {
+  "head": "automatisch",
+  "forms": [],
+  "examples": [
+   "Achtung, die Türen schließen automatisch!"
+  ],
+  "page": 10
+ },
+ {
+  "head": "das Baby, -s",
+  "forms": [],
+  "examples": [
+   "Wir haben ein Baby. Es ist sechs Wochen alt."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Babysitter,-",
+  "forms": [],
+  "examples": [
+   "Meine Tochter arbeitet als Babysitter bei einer Familie mit vier Kindern."
+  ],
+  "page": 10
+ },
+ {
+  "head": "backen",
+  "forms": [
+   "bäckt/backt",
+   "hat gebacken"
+  ],
+  "examples": [
+   "Wenn du kommst, backe ich einen Kuchen."
+  ],
+  "page": 10
+ },
+ {
+  "head": "die Bäckerei, -en",
+  "forms": [],
+  "examples": [
+   "Ich geh mal schnell zur Bäckerei."
+  ],
+  "page": 10
+ },
+ {
+  "head": "das Bad, ¨-er",
+  "forms": [],
+  "examples": [
+   "Das Haus ist sehr alt. Es hat kein Bad.",
+   "Im Winter nehme ich gern ein warmes Bad."
+  ],
+  "page": 10
+ },
+ {
+  "head": "baden",
+  "forms": [
+   "badet",
+   "hat gebadet"
+  ],
+  "examples": [
+   "Ich bade nicht so gern, ich dusche lieber.",
+   "In diesem See darf man nicht baden."
+  ],
+  "page": 10
+ },
+ {
+  "head": "die Bahn, -en",
+  "forms": [],
+  "examples": [
+   "Wir fahren lieber mit der Bahn als mit dem Bus.",
+   "Ich nehme die nächste S-Bahn."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Bahnhof, ¨-e",
+  "forms": [],
+  "examples": [
+   "Entschuldigung, komme ich hier zum Bahnhof?"
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Bahnsteig, -e",
+  "forms": [],
+  "examples": [
+   "Auf Hauptbahnhöfen gibt es meist viele Bahnsteige."
+  ],
+  "page": 10
+ },
+ {
+  "head": "bald",
+  "forms": [],
+  "examples": [
+   "Ich komme bald.",
+   "Auf Wiedersehen! Bis bald!"
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Balkon, -e",
+  "forms": [],
+  "examples": [
+   "Die Wohnung hat auch einen kleinen Balkon."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Ball, ¨-e",
+  "forms": [],
+  "examples": [
+   "Meine Kinder spielen gern Ball."
+  ],
+  "page": 10
+ },
+ {
+  "head": "die Banane, -n",
+  "forms": [],
+  "examples": [
+   "Drei Bananen, bitte!"
+  ],
+  "page": 10
+ },
+ {
+  "head": "die Band, -s",
+  "forms": [],
+  "examples": [
+   "Was ist deine Lieblingsband? Anton spielt in einer Band."
+  ],
+  "page": 10
+ },
+ {
+  "head": "die Bank, -en",
+  "forms": [],
+  "examples": [
+   "Bei welcher Bank haben Sie Ihr Konto?"
+  ],
+  "page": 10
+ },
+ {
+  "head": "die Bank, ¨-e",
+  "forms": [],
+  "examples": [
+   "Kommt, wir setzen uns auf diese Bank."
+  ],
+  "page": 10
+ },
+ {
+  "head": "bar",
+  "forms": [],
+  "examples": [
+   "Muss ich bar zahlen oder geht‘s auch mit Karte?"
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Basketball, ¨-e",
+  "forms": [],
+  "examples": [
+   "Yannick spielt lieber Basketball als Fußball."
+  ],
+  "page": 10
+ },
+ {
+  "head": "basteln",
+  "forms": [
+   "bastelt",
+   "hat gebastelt"
+  ],
+  "examples": [
+   "Die Kinder haben etwas gebastelt."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Bauch, ¨-e",
+  "forms": [],
+  "examples": [
+   "Seit gestern tut mir der Bauch weh."
+  ],
+  "page": 10
+ },
+ {
+  "head": "bauen",
+  "forms": [
+   "baut",
+   "hat gebaut"
+  ],
+  "examples": [
+   "Unsere Nachbarn bauen ein neues Haus."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Baum, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der Baum ist über hundert Jahre alt.",
+   "Wir haben zwei Apfelbäume im Garten."
+  ],
+  "page": 10
+ },
+ {
+  "head": "die Baustelle, -n",
+  "forms": [],
+  "examples": [
+   "Vor unserem Haus ist eine große Baustelle."
+  ],
+  "page": 10
+ },
+ {
+  "head": "beantworten",
+  "forms": [
+   "beantwortet",
+   "hat beantwortet"
+  ],
+  "examples": [
+   "Können Sie meine Frage bitte beantworten?",
+   "Hast du die Mail schon beantwortet?"
+  ],
+  "page": 10
+ },
+ {
+  "head": "bedanken (sich)",
+  "forms": [
+   "bedankt",
+   "hat bedankt"
+  ],
+  "examples": [
+   "Ich möchte mich noch einmal sehr herzlich für Ihre Hilfe bedanken."
+  ],
+  "page": 10
+ },
+ {
+  "head": "beenden",
+  "forms": [
+   "beendet",
+   "hat beendet"
+  ],
+  "examples": [
+   "Du musst deine Ausbildung auf jeden Fall beenden."
+  ],
+  "page": 10
+ },
+ {
+  "head": "beginnen",
+  "forms": [
+   "beginnt",
+   "hat begonnen"
+  ],
+  "examples": [
+   "Das Spiel beginnt um 15.30 Uhr."
+  ],
+  "page": 10
+ },
+ {
+  "head": "begründen",
+  "forms": [
+   "begründet",
+   "hat begründet"
+  ],
+  "examples": [
+   "Bitte begründen Sie Ihre Meinung."
+  ],
+  "page": 10
+ },
+ {
+  "head": "bei",
+  "forms": [],
+  "examples": [
+   "Offenbach liegt bei Frankfurt.",
+   "Ich wohne bei meinen Eltern.",
+   "Bei uns ist das anders als hier.",
+   "Er arbeitet bei Siemens.",
+   "Ich möchte euch nicht beim Essen stören."
+  ],
+  "page": 10
+ },
+ {
+  "head": "beide",
+  "forms": [],
+  "examples": [
+   "Wir kommen beide.",
+   "Welche Bluse möchten Sie, die rote oder die grüne? - Ich nehme beide."
+  ],
+  "page": 10
+ },
+ {
+  "head": "das Bein, -e",
+  "forms": [],
+  "examples": [
+   "Mein rechtes Bein tut weh."
+  ],
+  "page": 10
+ },
+ {
+  "head": "bekannt",
+  "forms": [],
+  "examples": [
+   "Picasso ist sehr bekannt. Er ist ein bekannter Maler."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der/die Bekannte, -n",
+  "forms": [],
+  "examples": [
+   "Ein Bekannter von mir heißt Klaus."
+  ],
+  "page": 10
+ },
+ {
+  "head": "bekommen",
+  "forms": [
+   "bekommt",
+   "hat bekommen"
+  ],
+  "examples": [
+   "Haben Sie meinen Brief bekommen?",
+   "Aspirin bekommen Sie in der Apotheke."
+  ],
+  "page": 10
+ },
+ {
+  "head": "beliebt",
+  "forms": [],
+  "examples": [
+   "Fußball ist bei vielen Menschen beliebt."
+  ],
+  "page": 10
+ },
+ {
+  "head": "benutzen",
+  "forms": [
+   "benutzt",
+   "hat benutzt"
+  ],
+  "examples": [
+   "Die Aufzüge bitte nicht benutzen!"
+  ],
+  "page": 10
+ },
+ {
+  "head": "bequem",
+  "forms": [],
+  "examples": [
+   "Das Sofa ist sehr bequem.",
+   "Meine Kinder ziehen am liebsten bequeme Schuhe an."
+  ],
+  "page": 10
+ },
+ {
+  "head": "beraten",
+  "forms": [
+   "berät",
+   "hat beraten"
+  ],
+  "examples": [
+   "Unsere Sekretärin berät Sie gern, wenn Sie Fragen haben."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Berg, -e",
+  "forms": [],
+  "examples": [
+   "Die Zugspitze ist der höchste Berg in Deutschland.",
+   "Wir fahren am Wochenende in die Berge."
+  ],
+  "page": 10
+ },
+ {
+  "head": "berichten",
+  "forms": [
+   "berichtet",
+   "hat berichtet"
+  ],
+  "examples": [
+   "Alle Zeitungen berichten von dem Unfall."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Beruf, -e",
+  "forms": [],
+  "examples": [
+   "Was bist du von Beruf?"
+  ],
+  "page": 10
+ },
+ {
+  "head": "berühmt",
+  "forms": [],
+  "examples": [
+   "Thomas Müller ist ein berühmter Fußballspieler."
+  ],
+  "page": 10
+ },
+ {
+  "head": "der Bescheid",
+  "forms": [],
+  "examples": [
+   "Kann Lisa in Heidelberg studieren? - Sie weiß es"
+  ],
+  "page": 10
+ },
+ {
+  "head": "(bekommen/ geben/sagen)",
+  "forms": [],
+  "examples": [
+   "noch nicht. Sie bekommt erst nächste Woche Bescheid.",
+   "Kannst du mir bis morgen Bescheid geben?",
+   "Ich frage Herrn Maier und sage Ihnen dann Bescheid."
+  ],
+  "page": 10
+ },
+ {
+  "head": "beschreiben",
+  "forms": [
+   "beschreibt",
+   "hat beschrieben"
+  ],
+  "examples": [
+   "Kannst du mir den Weg zum Bahnhof beschreiben?"
+  ],
+  "page": 10
+ },
+ {
+  "head": "besichtigen",
+  "forms": [
+   "besichtigt",
+   "hat besichtigt"
+  ],
+  "examples": [
+   "Ich möchte gern das Schloss besichtigen.",
+   "Sie können die Wohnung am Mittwochabend besichtigen."
+  ],
+  "page": 11
+ },
+ {
+  "head": "besonders",
+  "forms": [],
+  "examples": [
+   "Dieses Angebot ist besonders günstig.",
+   "Hier ist die Pizza besonders gut.",
+   "Wie geht's? - Nicht besonders."
+  ],
+  "page": 11
+ },
+ {
+  "head": "bestätigen",
+  "forms": [
+   "bestätigt",
+   "hat bestätigt"
+  ],
+  "examples": [
+   "Ich kann bestätigen, dass er hier war."
+  ],
+  "page": 11
+ },
+ {
+  "head": "bestehen",
+  "forms": [
+   "besteht",
+   "hat bestanden"
+  ],
+  "examples": [
+   "Ich habe die Prüfung bestanden!",
+   "Die Prüfung besteht aus vier Teilen: Hören, Lesen, Schreiben und Sprechen."
+  ],
+  "page": 11
+ },
+ {
+  "head": "bestellen",
+  "forms": [
+   "bestellt",
+   "hat bestellt"
+  ],
+  "examples": [
+   "Wir möchten bitte bestellen.",
+   "Dieses Buch haben wir nicht da. Sollen wir es für Sie bestellen?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "der Besuch, -e",
+  "forms": [],
+  "examples": [
+   "Wir bekommen am Wochenende Besuch.",
+   "Ich mache einen Besuch im Krankenhaus."
+  ],
+  "page": 11
+ },
+ {
+  "head": "besuchen",
+  "forms": [
+   "besucht",
+   "hat besucht"
+  ],
+  "examples": [
+   "Darf ich dich mal besuchen?",
+   "Möchtest du mich in den Ferien besuchen?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "das Bett, -en",
+  "forms": [],
+  "examples": [
+   "Sie ist krank und muss heute im Bett bleiben."
+  ],
+  "page": 11
+ },
+ {
+  "head": "bewerben (sich)",
+  "forms": [
+   "bewirbt",
+   "hat beworben"
+  ],
+  "examples": [
+   "Ich möchte mich um diese Stelle bewerben.",
+   "Kannst du mir bei meiner Bewerbung helfen?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Bewerbung, -en",
+  "forms": [],
+  "examples": [],
+  "page": 11
+ },
+ {
+  "head": "bewölkt",
+  "forms": [],
+  "examples": [
+   "Heute ist es bewölkt."
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Wolke, -n",
+  "forms": [],
+  "examples": [
+   "Es gibt viele Wolken am Himmel."
+  ],
+  "page": 11
+ },
+ {
+  "head": "bezahlen",
+  "forms": [
+   "bezahlt",
+   "hat bezahlt"
+  ],
+  "examples": [
+   "Wo kann ich bezahlen?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Bibliothek, -en",
+  "forms": [],
+  "examples": [
+   "Sie lernt jeden Tag in der Bibliothek."
+  ],
+  "page": 11
+ },
+ {
+  "head": "das Bier, -e",
+  "forms": [],
+  "examples": [
+   "Noch ein Bier, bitte."
+  ],
+  "page": 11
+ },
+ {
+  "head": "das Bild, -er",
+  "forms": [],
+  "examples": [
+   "Hast du ein Bild von deinem Sohn?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "billig",
+  "forms": [],
+  "examples": [
+   "Das Wörterbuch kostet nur fünf Euro. - Fünf Euro?",
+   "Das ist aber billig!"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Birne, -n",
+  "forms": [],
+  "examples": [
+   "Ein Kilo Birnen, bitte!"
+  ],
+  "page": 11
+ },
+ {
+  "head": "bis",
+  "forms": [],
+  "examples": [
+   "Ich fahre nur bis Stuttgart.",
+   "Ich warte bis Freitag.",
+   "Tschüss, bis gleich!"
+  ],
+  "page": 11
+ },
+ {
+  "head": "bisschen",
+  "forms": [],
+  "examples": [
+   "Können Sie bitte ein bisschen lauter sprechen?",
+   "Ich spreche ein bisschen Französisch.",
+   "Möchten Sie noch ein bisschen Salat?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "bitte",
+  "forms": [],
+  "examples": [
+   "Eine Tasse Kaffee bitte! - Bitte schön!",
+   "Wie bitte? Sprechen Sie bitte ein bisschen lauter!"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Bitte, -n",
+  "forms": [],
+  "examples": [
+   "Ich habe noch eine Bitte."
+  ],
+  "page": 11
+ },
+ {
+  "head": "bitten",
+  "forms": [
+   "bittet",
+   "hat gebeten"
+  ],
+  "examples": [
+   "Darf ich Sie um etwas bitten?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "bleiben",
+  "forms": [
+   "bleibt",
+   "ist geblieben"
+  ],
+  "examples": [
+   "Wir bleiben drei Tage in Berlin.",
+   "Bitte bleiben Sie stehen!",
+   "Oh nein, meine Uhr ist stehen geblieben. Wie spät ist es?",
+   "Ich bleibe heute zu Hause."
+  ],
+  "page": 11
+ },
+ {
+  "head": "der Bleistift, -e",
+  "forms": [],
+  "examples": [
+   "Hast du einen Bleistift?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "blöd",
+  "forms": [],
+  "examples": [
+   "Ich finde es blöd, dass du morgen gehen musst."
+  ],
+  "page": 11
+ },
+ {
+  "head": "der/das Blog, -s",
+  "forms": [],
+  "examples": [
+   "Ich schreibe einen Blog über Mode."
+  ],
+  "page": 11
+ },
+ {
+  "head": "blond",
+  "forms": [],
+  "examples": [
+   "Lisa hat blonde Haare."
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Blume, -n",
+  "forms": [],
+  "examples": [
+   "Gefallen dir die Blumen?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Bluse, -n",
+  "forms": [],
+  "examples": [
+   "Ich suche eine weiße Bluse."
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Bohne, -n",
+  "forms": [],
+  "examples": [
+   "Hans isst nicht gern Bohnen."
+  ],
+  "page": 11
+ },
+ {
+  "head": "böse",
+  "forms": [],
+  "examples": [
+   "Sie ist richtig böse auf mich.",
+   "Ich habe dein Buch vergessen. Hoffentlich bist du mir nicht böse."
+  ],
+  "page": 11
+ },
+ {
+  "head": "braten",
+  "forms": [
+   "brät",
+   "hat gebraten"
+  ],
+  "examples": [
+   "Braten Sie das Fleisch in etwas Öl!",
+   "Der Fisch brät in der Pfanne."
+  ],
+  "page": 11
+ },
+ {
+  "head": "brauchen",
+  "forms": [
+   "braucht",
+   "hat gebraucht"
+  ],
+  "examples": [
+   "Ich brauche ein neues Auto.",
+   "Brauchst du die Zeitung noch oder kann ich sie haben?",
+   "Meine Großmutter ist krank. Sie braucht viel Ruhe."
+  ],
+  "page": 11
+ },
+ {
+  "head": "der Brief, -e",
+  "forms": [],
+  "examples": [
+   "Haben Sie einen Brief für mich?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Briefmarke, -n",
+  "forms": [],
+  "examples": [
+   "Bitte die Briefmarke nicht vergessen!"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Brille, -n",
+  "forms": [],
+  "examples": [
+   "Wo ist meine Brille?",
+   "Mit dieser Brille kann ich nicht mehr gut sehen."
+  ],
+  "page": 11
+ },
+ {
+  "head": "bringen",
+  "forms": [
+   "bringt",
+   "hat gebracht"
+  ],
+  "examples": [
+   "Bringen Sie mir bitte noch einen Kaffee!",
+   "Wir müssen Max ins Krankenhaus bringen."
+  ],
+  "page": 11
+ },
+ {
+  "head": "das Brot, -e",
+  "forms": [],
+  "examples": [
+   "Nimm doch noch ein Brot für das Abendessen.",
+   "Haben Sie auch Weißbrot?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "das Brötchen, -",
+  "forms": [],
+  "examples": [
+   "Möchtest du Brot oder Brötchen zum Frühstück?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "die Brücke, -n",
+  "forms": [],
+  "examples": [
+   "Fahren Sie über die nächste Brücke und dann nach links."
+  ],
+  "page": 11
+ },
+ {
+  "head": "das Buch, ¨-er",
+  "forms": [],
+  "examples": [
+   "Was kostet das Buch, bitte?",
+   "In diesem Wörterbuch finden Sie mehr als 20.000 Wörter."
+  ],
+  "page": 11
+ },
+ {
+  "head": "buchen",
+  "forms": [
+   "bucht",
+   "hat gebucht"
+  ],
+  "examples": [
+   "Morgen buche ich unsere Urlaubsreise."
+  ],
+  "page": 11
+ },
+ {
+  "head": "der Buchstabe, -n",
+  "forms": [],
+  "examples": [
+   "Diesen Buchstaben gibt es in meiner Sprache nicht."
+  ],
+  "page": 11
+ },
+ {
+  "head": "buchstabieren",
+  "forms": [
+   "buchstabiert",
+   "hat buchstabiert"
+  ],
+  "examples": [
+   "Würden Sie bitte Ihren Namen buchstabieren?"
+  ],
+  "page": 11
+ },
+ {
+  "head": "bunt",
+  "forms": [],
+  "examples": [
+   "Anna trägt gern bunte Kleider.",
+   "Meine Wohnung ist sehr bunt: Das Wohnzimmer ist rot, die Küche grün und das Bad blau."
+  ],
+  "page": 11
+ },
+ {
+  "head": "das Café, -s",
+  "forms": [],
+  "examples": [
+   "Kommst du mit ins Café? Ich möchte gern einen Kaffee trinken."
+  ],
+  "page": 12
+ },
+ {
+  "head": "die Cafeteria, -s",
+  "forms": [],
+  "examples": [
+   "Ich gehe jetzt in die Cafeteria. Soll ich dir etwas mitbringen?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "chatten",
+  "forms": [
+   "chattet",
+   "hat gechattet"
+  ],
+  "examples": [
+   "Luis chattet gern mit seinen Freunden im Internet."
+  ],
+  "page": 12
+ },
+ {
+  "head": "der Chef, -s /",
+  "forms": [],
+  "examples": [],
+  "page": 12
+ },
+ {
+  "head": "die Chefin,-nen",
+  "forms": [],
+  "examples": [
+   "Wir haben eine neue Chefin."
+  ],
+  "page": 12
+ },
+ {
+  "head": "der Club, -s / Klub, -s",
+  "forms": [],
+  "examples": [
+   "Gibt es hier einen Tennis-Club/Klub?",
+   "Ich möchte gern tanzen gehen. Wo gibt es hier einen Club/Klub mit guter Musik?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "der/das Comic, -s",
+  "forms": [],
+  "examples": [
+   "Mein Sohn liest immer nur Comics."
+  ],
+  "page": 12
+ },
+ {
+  "head": "der Computer, -",
+  "forms": [],
+  "examples": [
+   "Wann bekommst du deinen neuen Computer?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "die Creme, -s/-n",
+  "forms": [],
+  "examples": [
+   "Ich suche eine Creme für die Hände.",
+   "Der Kuchen schmeckt super! Was ist in der Creme? – Das ist eine Buttercreme mit viel Schokolade."
+  ],
+  "page": 12
+ },
+ {
+  "head": "da",
+  "forms": [],
+  "examples": [
+   "Welche Bluse nehmen Sie? - Die da.",
+   "Ist Herr Klein schon da?",
+   "Wir sprechen gerade über Paul. Da kommt er ja.",
+   "Da drüben ist der Bahnhof."
+  ],
+  "page": 12
+ },
+ {
+  "head": "da(r) (Bsp. darauf, dabei (sein), ist dabei",
+  "forms": [
+   "darüber)"
+  ],
+  "examples": [
+   "Darauf fällt mir keine Antwort ein.",
+   "Darüber spreche ich nicht gern.",
+   "Hast du einen Stift dabei?",
+   "Schön, dass du da bist. Ist deine Familie auch"
+  ],
+  "page": 12
+ },
+ {
+  "head": "war dabei",
+  "forms": [
+   "ist dabei gewesen"
+  ],
+  "examples": [
+   "dabei?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "dafür/dagegen sein",
+  "forms": [
+   "ist dafür/dagegen",
+   "war dafür/dagegen",
+   "ist dafür/",
+   "dagegen gewesen"
+  ],
+  "examples": [
+   "Ich bin dafür/dagegen."
+  ],
+  "page": 12
+ },
+ {
+  "head": "damals",
+  "forms": [],
+  "examples": [
+   "Als Student hatte ich viel Zeit und wollte reisen.",
+   "Aber damals hatte ich kein Geld."
+  ],
+  "page": 12
+ },
+ {
+  "head": "die Dame, -n",
+  "forms": [],
+  "examples": [
+   "Damen (an der Toilette) Sehr geehrte Damen und Herren,"
+  ],
+  "page": 12
+ },
+ {
+  "head": "daneben",
+  "forms": [],
+  "examples": [
+   "Du weißt doch, wo die Post ist. Daneben ist die Bank."
+  ],
+  "page": 12
+ },
+ {
+  "head": "der Dank (Sg.)",
+  "forms": [],
+  "examples": [
+   "Vielen Dank!",
+   "Herzlichen Dank!"
+  ],
+  "page": 12
+ },
+ {
+  "head": "danke",
+  "forms": [],
+  "examples": [
+   "Soll ich Ihnen helfen? - Sehr freundlich, ja danke!",
+   "Guten Appetit! - Danke gleichfalls."
+  ],
+  "page": 12
+ },
+ {
+  "head": "danken",
+  "forms": [
+   "dankt",
+   "hat gedankt"
+  ],
+  "examples": [
+   "Ich danke Ihnen für die Einladung."
+  ],
+  "page": 12
+ },
+ {
+  "head": "dann",
+  "forms": [],
+  "examples": [
+   "Ich muss noch schnell zur Post, dann komme ich."
+  ],
+  "page": 12
+ },
+ {
+  "head": "das Datum, -en",
+  "forms": [],
+  "examples": [
+   "Bitte Datum und Unterschrift nicht vergessen!",
+   "Welches Datum haben wir heute?",
+   "Haben Sie meine Kontaktdaten?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "dauern",
+  "forms": [
+   "dauert",
+   "hat gedauert"
+  ],
+  "examples": [
+   "Wie lange dauert die Pause? - Eine halbe Stunde."
+  ],
+  "page": 12
+ },
+ {
+  "head": "denken",
+  "forms": [
+   "denkt",
+   "hat gedacht"
+  ],
+  "examples": [
+   "Ich denke, du hast recht.",
+   "Ich denke oft an meine Freundin.",
+   "Was denktst du? Sollen wir heute Abend ins Kino gehen?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "denn",
+  "forms": [],
+  "examples": [
+   "Ich kann nicht kommen, denn ich bin krank."
+  ],
+  "page": 12
+ },
+ {
+  "head": "deshalb",
+  "forms": [],
+  "examples": [
+   "Ich bin krank. Deshalb komme ich heute nicht ins Büro."
+  ],
+  "page": 12
+ },
+ {
+  "head": "deutlich",
+  "forms": [],
+  "examples": [
+   "Sprechen Sie bitte deutlich!",
+   "Können Sie das bitte deutlicher schreiben? Ich kann das nicht lesen."
+  ],
+  "page": 12
+ },
+ {
+  "head": "dick",
+  "forms": [],
+  "examples": [
+   "Ich bin zu dick. Ich muss weniger essen."
+  ],
+  "page": 12
+ },
+ {
+  "head": "das Ding, -e",
+  "forms": [],
+  "examples": [
+   "Gib mir bitte mal das Ding da drüben!",
+   "Was macht man mit diesem Ding? - Damit kann man Flaschen öffnen."
+  ],
+  "page": 12
+ },
+ {
+  "head": "direkt",
+  "forms": [],
+  "examples": [
+   "Wir wohnen direkt über dem Café.",
+   "Gibt es keinen direkten Zug nach Hamburg? - Nein, Sie müssen immer umsteigen.",
+   "Ich möchte nicht direkt nach der Schule studieren.",
+   "Ich möchte erst reisen.",
+   "Wir liefern Ihnen das Sofa direkt ins Haus."
+  ],
+  "page": 12
+ },
+ {
+  "head": "die Disco, -s /",
+  "forms": [],
+  "examples": [
+   "Wir gehen heute Abend in die Disco/Disko."
+  ],
+  "page": 12
+ },
+ {
+  "head": "die Disko, -s",
+  "forms": [],
+  "examples": [],
+  "page": 12
+ },
+ {
+  "head": "diskutieren",
+  "forms": [
+   "diskutiert",
+   "hat diskutiert"
+  ],
+  "examples": [
+   "Ich möchte das mit meinen Kollegen diskutieren."
+  ],
+  "page": 12
+ },
+ {
+  "head": "doch",
+  "forms": [],
+  "examples": [
+   "Hast du keinen Hunger? - Doch, ich bin sehr hungrig.",
+   "Kannst du morgen nicht kommen? - Doch.",
+   "Geh doch mal wieder ins Kino!",
+   "Das macht doch nichts!"
+  ],
+  "page": 12
+ },
+ {
+  "head": "das Doppelzimmer",
+  "forms": [],
+  "examples": [
+   "- Möchten Sie ein Doppelzimmer oder ein Einzelzimmer?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "das Dorf, ¨-er",
+  "forms": [],
+  "examples": [
+   "Unser Dorf liegt direkt an der Autobahn.",
+   "Meine Familie lebt in einem Dorf."
+  ],
+  "page": 12
+ },
+ {
+  "head": "dort",
+  "forms": [
+   "-her",
+   "-hin"
+  ],
+  "examples": [
+   "Wir treffen uns vor dem Kino. - Gut, ich bin in fünf Minuten dort.",
+   "Dort ist unser Haus.",
+   "Deine Tasche kannst du dorthin stellen.",
+   "Kommst du mit in die Stadt? - Nein, ich komme gerade dorther/von dort."
+  ],
+  "page": 12
+ },
+ {
+  "head": "draußen",
+  "forms": [],
+  "examples": [
+   "Das Wetter ist so schön. Wollen wir draußen sitzen?",
+   "Hunde müssen draußen bleiben."
+  ],
+  "page": 12
+ },
+ {
+  "head": "dringend",
+  "forms": [],
+  "examples": [
+   "Bitte kommen Sie schnell. Es ist dringend."
+  ],
+  "page": 12
+ },
+ {
+  "head": "drinnen",
+  "forms": [],
+  "examples": [
+   "Wollen Sie drinnen oder draußen sitzen?"
+  ],
+  "page": 12
+ },
+ {
+  "head": "drucken",
+  "forms": [
+   "druckt",
+   "hat gedruckt"
+  ],
+  "examples": [
+   "Wähle einfach „Datei drucken“!"
+  ],
+  "page": 13
+ },
+ {
+  "head": "der Drucker, -",
+  "forms": [],
+  "examples": [
+   "Mein Drucker ist kaputt."
+  ],
+  "page": 13
+ },
+ {
+  "head": "dumm",
+  "forms": [],
+  "examples": [
+   "Ich finde den Film dumm.",
+   "Entschuldigung, das war dumm von mir.",
+   "Das ist mir zu dumm."
+  ],
+  "page": 13
+ },
+ {
+  "head": "dunkel",
+  "forms": [],
+  "examples": [
+   "Um sechs Uhr ist es schon dunkel.",
+   "Meine Schwester hat dunkle Haare.",
+   "Ich will eine dunkelblaue Bluse kaufen."
+  ],
+  "page": 13
+ },
+ {
+  "head": "dünn",
+  "forms": [],
+  "examples": [
+   "Das Buch ist sehr dünn. Es hat nur 40 Seiten.",
+   "Mein Bruder ist 1,80 Meter groß und 62 Kilo schwer, er ist zu dünn."
+  ],
+  "page": 13
+ },
+ {
+  "head": "durch",
+  "forms": [],
+  "examples": [
+   "Am besten gehen Sie durch die Tengstraße.",
+   "Wir fahren mit dem Fahrrad durch den Wald."
+  ],
+  "page": 13
+ },
+ {
+  "head": "dürfen",
+  "forms": [
+   "darf",
+   "durfte",
+   "hat gedurft"
+  ],
+  "examples": [
+   "Sie dürfen hier nicht parken.",
+   "Dürfen wir heute länger fernsehen?",
+   "Darf ich Sie zu einem Kaffee einladen?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "der Durst (Sing.)",
+  "forms": [],
+  "examples": [
+   "Hast du etwas zu trinken? Ich habe großen Durst."
+  ],
+  "page": 13
+ },
+ {
+  "head": "die Dusche, -n",
+  "forms": [],
+  "examples": [
+   "Unsere Wohnung hat nur eine Dusche."
+  ],
+  "page": 13
+ },
+ {
+  "head": "duschen (sich)",
+  "forms": [
+   "duscht",
+   "hat geduscht"
+  ],
+  "examples": [
+   "Ich bade nicht so gern, ich dusche lieber.",
+   "Möchten Sie sich duschen? Das Badezimmer ist dort hinten links."
+  ],
+  "page": 13
+ },
+ {
+  "head": "das E-Book, -s",
+  "forms": [],
+  "examples": [
+   "Liest du lieber E-Books oder Bücher aus Papier?",
+   "Entschuldigung, kann man hier E-Books kaufen?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "echt",
+  "forms": [],
+  "examples": [
+   "Ist das Bild ein echter Picasso?",
+   "Der Film ist echt gut."
+  ],
+  "page": 13
+ },
+ {
+  "head": "die Ecke, -n",
+  "forms": [],
+  "examples": [
+   "Gehen Sie an der nächsten Ecke links. Dann kommen Sie zur Apotheke.",
+   "Wir stellen das Regal in die Ecke."
+  ],
+  "page": 13
+ },
+ {
+  "head": "egal",
+  "forms": [],
+  "examples": [
+   "Das ist mir egal.",
+   "Willst du Tee oder Kaffee trinken? – Egal."
+  ],
+  "page": 13
+ },
+ {
+  "head": "die Ehefrau, -en/",
+  "forms": [],
+  "examples": [],
+  "page": 13
+ },
+ {
+  "head": "der Ehemann,¨-er/",
+  "forms": [],
+  "examples": [
+   "Das ist mein Ehemann/meine Ehefrau."
+  ],
+  "page": 13
+ },
+ {
+  "head": "der Ehepartner, -",
+  "forms": [],
+  "examples": [],
+  "page": 13
+ },
+ {
+  "head": "das Ei, -er",
+  "forms": [],
+  "examples": [
+   "Möchtest du ein Ei zum Frühstück?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "eigen-",
+  "forms": [],
+  "examples": [
+   "Nicht alle Kinder haben ein eigenes Zimmer."
+  ],
+  "page": 13
+ },
+ {
+  "head": "eigentlich",
+  "forms": [],
+  "examples": [
+   "Wir wollten eigentlich Freunde besuchen, aber dann sind wir doch zu Hause geblieben.",
+   "Kennst du eigentlich Susanne?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "eilig",
+  "forms": [],
+  "examples": [
+   "Hast du es eilig?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "einfach",
+  "forms": [],
+  "examples": [
+   "Die Prüfung ist ganz einfach.",
+   "Ich verstehe das nicht. Kannst du es bitte einfacher sagen?",
+   "Hin und zurück? – Nein, bitte nur eine einfache Fahrt nach Berlin."
+  ],
+  "page": 13
+ },
+ {
+  "head": "der Eingang, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der Eingang ist um die Ecke."
+  ],
+  "page": 13
+ },
+ {
+  "head": "das Einkaufszentrum, -en",
+  "forms": [],
+  "examples": [
+   "Kommst du morgen mit ins Einkaufszentrum?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "einladen",
+  "forms": [
+   "lädt ein",
+   "hat eingeladen"
+  ],
+  "examples": [
+   "Darf ich Sie zu einem Kaffee einladen?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "die Einladung, -en",
+  "forms": [],
+  "examples": [
+   "Danke für die Einladung zu deinem Geburtstag!"
+  ],
+  "page": 13
+ },
+ {
+  "head": "einmal",
+  "forms": [],
+  "examples": [
+   "Rufen Sie/Ruf mich bitte morgen noch einmal an.",
+   "Diese Prüfung mache ich nicht noch einmal.",
+   "Warst du schon einmal in Paris?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "einpacken",
+  "forms": [
+   "packt ein",
+   "hat eingepackt"
+  ],
+  "examples": [
+   "Pack bitte die Handtücher ein !",
+   "Soll ich Ihnen das als Geschenk einpacken?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "einsteigen",
+  "forms": [
+   "steigt ein",
+   "ist eingestiegen"
+  ],
+  "examples": [
+   "Schnell, steig ein, der Zug fährt gleich ab.",
+   "Bitte ab 20 Uhr vorn im Bus einsteigen."
+  ],
+  "page": 13
+ },
+ {
+  "head": "eintragen (sich)",
+  "forms": [
+   "trägt ein",
+   "hat eingetragen"
+  ],
+  "examples": [
+   "Tragen Sie sich bitte in diese Liste ein!",
+   "Sie müssen Ihren Namen und Ihre Adresse eintragen."
+  ],
+  "page": 13
+ },
+ {
+  "head": "der Eintritt, -e",
+  "forms": [],
+  "examples": [
+   "Der Eintritt kostet fünf Euro.",
+   "Der Eintritt ist frei. Sie müssen nichts bezahlen."
+  ],
+  "page": 13
+ },
+ {
+  "head": "einverstanden",
+  "forms": [],
+  "examples": [
+   "Als Termin schlage ich den 11. Juni vor. - Gut, (ich"
+  ],
+  "page": 13
+ },
+ {
+  "head": "sein",
+  "forms": [
+   "ist einverstanden",
+   "war einverstanden",
+   "ist einverstanden gewesen"
+  ],
+  "examples": [
+   "bin) einverstanden.",
+   "Bist du einverstanden, wenn wir bald nach Hause gehen?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "einzel-",
+  "forms": [],
+  "examples": [
+   "Nicht alle zusammen. Könnt ihr bitte einzeln sprechen?",
+   "Florian ist ein Einzelkind. Er hat keine Geschwister.",
+   "Ein Einzelzimmer ist noch frei."
+  ],
+  "page": 13
+ },
+ {
+  "head": "einziehen",
+  "forms": [
+   "zieht ein",
+   "ist eingezogen"
+  ],
+  "examples": [
+   "Im Juni ziehen unsere neuen Nachbarn ein.",
+   "Wann können wir in die Wohnung einziehen?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "das Eis (Sg.)",
+  "forms": [],
+  "examples": [
+   "Möchtest du auch ein Eis?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "die (E-)Mail, -s",
+  "forms": [],
+  "examples": [
+   "Ich schreibe Ihnen/dir eine E-Mail."
+  ],
+  "page": 13
+ },
+ {
+  "head": "der Empfänger, –",
+  "forms": [],
+  "examples": [
+   "Auf dem Brief steht dein Name, also bist du der Empfänger."
+  ],
+  "page": 13
+ },
+ {
+  "head": "empfehlen",
+  "forms": [
+   "empfiehlt",
+   "hat empfohlen"
+  ],
+  "examples": [
+   "Welchen Wein können Sie mir empfehlen?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "das Ende, -n",
+  "forms": [],
+  "examples": [
+   "Sie wohnt am Ende der Straße.",
+   "Er bekommt sein Geld am Monatsende."
+  ],
+  "page": 13
+ },
+ {
+  "head": "enden",
+  "forms": [
+   "endet",
+   "hat geendet"
+  ],
+  "examples": [
+   "Die Straße endet hier.",
+   "Der Kurs endet in einer Woche."
+  ],
+  "page": 13
+ },
+ {
+  "head": "endlich",
+  "forms": [],
+  "examples": [
+   "Wann kommst du endlich? Der Film fängt gleich an.",
+   "Endlich bist du da!"
+  ],
+  "page": 13
+ },
+ {
+  "head": "eng",
+  "forms": [],
+  "examples": [
+   "Diese Hose ist zu eng. Gibt es sie auch eine Nummer größer?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "das Erdgeschoss,-e",
+  "forms": [],
+  "examples": [
+   "Ich wohne im Erdgeschoss."
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Erfahrung, -en",
+  "forms": [],
+  "examples": [
+   "Ich habe zehn Jahre Erfahrung in diesem Beruf."
+  ],
+  "page": 14
+ },
+ {
+  "head": "erinnern (sich)",
+  "forms": [
+   "erinnert",
+   "hat erinnert"
+  ],
+  "examples": [
+   "Erinnerst du dich an José? - Nein, ich erinnere mich nicht an ihn, tut mir leid.",
+   "Kannst du mich morgen bitte an meinen Arzttermin erinnern?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "erkältet sein",
+  "forms": [
+   "ist erkältet",
+   "war erkältet",
+   "ist erkältet gewesen"
+  ],
+  "examples": [
+   "Lisa ist erkältet. Sie kann heute nicht zur Schule gehen."
+  ],
+  "page": 14
+ },
+ {
+  "head": "erklären",
+  "forms": [
+   "erklärt",
+   "hat erklärt"
+  ],
+  "examples": [
+   "Ich verstehe das nicht. Kannst du mir das erklären?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "erlauben",
+  "forms": [
+   "erlaubt",
+   "hat erlaubt"
+  ],
+  "examples": [
+   "Meine Kinder dürfen diesen Film sehen. Ich habe es ihnen erlaubt."
+  ],
+  "page": 14
+ },
+ {
+  "head": "erlaubt sein",
+  "forms": [
+   "ist erlaubt",
+   "war erlaubt",
+   "ist erlaubt gewesen"
+  ],
+  "examples": [
+   "Parken ist hier nicht erlaubt."
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Erlaubnis (Sg.)",
+  "forms": [],
+  "examples": [
+   "Haben Sie eine Arbeitserlaubnis?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Ermäßigung,-en",
+  "forms": [],
+  "examples": [
+   "Für Schüler, Studenten und Rentner gibt es eine Ermäßigung."
+  ],
+  "page": 14
+ },
+ {
+  "head": "erreichen",
+  "forms": [
+   "erreicht",
+   "hat erreicht"
+  ],
+  "examples": [
+   "Wenn wir uns beeilen, erreichen wir noch den Zug um acht Uhr.",
+   "Bis 18 Uhr können Sie mich im Büro erreichen."
+  ],
+  "page": 14
+ },
+ {
+  "head": "erst",
+  "forms": [],
+  "examples": [
+   "Wir können erst morgen kommen.",
+   "Dina ist keine 18, sie ist erst 16 Jahre alt."
+  ],
+  "page": 14
+ },
+ {
+  "head": "der Erwachsene,-n",
+  "forms": [],
+  "examples": [
+   "Erwachsene zahlen zehn Euro, für Kinder ist der Eintritt frei.",
+   "Dieser Film ist nur für Erwachsene."
+  ],
+  "page": 14
+ },
+ {
+  "head": "erzählen",
+  "forms": [
+   "erzählt",
+   "hat erzählt"
+  ],
+  "examples": [
+   "Wir müssen euch etwas erzählen!",
+   "Erzählst du mir eine Geschichte?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "essen",
+  "forms": [
+   "isst",
+   "hat gegessen"
+  ],
+  "examples": [
+   "Was gibt es zu essen?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "das Essen, -",
+  "forms": [],
+  "examples": [
+   "Das Essen in der Cafeteria ist meistens ganz gut.",
+   "Darf ich Sie zum Essen einladen?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "etwas",
+  "forms": [],
+  "examples": [
+   "Ich muss dir etwas erzählen!",
+   "Haben Sie etwas zum Schreiben?",
+   "Ich habe leider nur Tee. Etwas anderes kann ich dir leider nicht anbieten."
+  ],
+  "page": 14
+ },
+ {
+  "head": "das Fach, ¨-er",
+  "forms": [],
+  "examples": [
+   "Welches Fach magst du in der Schule am liebsten?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "(ab)fahren",
+  "forms": [
+   "fährt (ab)",
+   "ist (ab)gefahren"
+  ],
+  "examples": [
+   "Ich fahre mit dem Auto zur Arbeit.",
+   "Achtung an Gleis 17! Der Zug München - Paris fährt jetzt ab."
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Abfahrt, -en",
+  "forms": [],
+  "examples": [
+   "Wir haben noch zwanzig Minuten bis zur Abfahrt."
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Fahrkarte, -n",
+  "forms": [],
+  "examples": [
+   "Hast du schon eine Fahrkarte?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "falsch",
+  "forms": [],
+  "examples": [
+   "Die Lösung ist falsch.",
+   "Sie haben die falsche Nummer gewählt."
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Familie, -n",
+  "forms": [],
+  "examples": [
+   "Meine Familie lebt in Spanien.",
+   "Ich habe eine große Familie."
+  ],
+  "page": 14
+ },
+ {
+  "head": "der Familienname, -n",
+  "forms": [],
+  "examples": [
+   "Mein Familienname ist González."
+  ],
+  "page": 14
+ },
+ {
+  "head": "der Fan, -s",
+  "forms": [],
+  "examples": [
+   "Er ist ein großer Fußballfan.",
+   "Bella ist ein Fan von Rammstein."
+  ],
+  "page": 14
+ },
+ {
+  "head": "fantastisch",
+  "forms": [],
+  "examples": [
+   "Dein neues Kleid sieht fantastisch aus!",
+   "Das Buch ist fantastisch. Du musst es unbedingt lesen!"
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Farbe, -n",
+  "forms": [],
+  "examples": [
+   "Die Farbe gefällt mir gut.",
+   "Was ist deine Lieblingsfarbe?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "fast",
+  "forms": [],
+  "examples": [
+   "Der Film ist fast zu Ende.",
+   "Ich habe fast alles verstanden."
+  ],
+  "page": 14
+ },
+ {
+  "head": "faul",
+  "forms": [],
+  "examples": [
+   "Heute sind wir faul: Wir machen keine Hausauf- gaben und arbeiten nicht."
+  ],
+  "page": 14
+ },
+ {
+  "head": "fehlen",
+  "forms": [
+   "fehlt",
+   "hat gefehlt"
+  ],
+  "examples": [
+   "Herr Müller ist nicht da, er fehlt schon seit drei Tagen.",
+   "Was fehlt Ihnen?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "der Fehler, -",
+  "forms": [],
+  "examples": [
+   "Diesen Fehler mache ich immer wieder."
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Feier, -n",
+  "forms": [],
+  "examples": [
+   "Wann hast du Feierabend?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "(z. B. Feierabend, feiern, feiert, hat gefeiert",
+  "forms": [
+   "Feiertag)"
+  ],
+  "examples": [
+   "Am ersten Mai ist ein Feiertag.",
+   "Wir feiern heute meinen Geburtstag.",
+   "Die Feier war sehr schön."
+  ],
+  "page": 14
+ },
+ {
+  "head": "das Fenster, -",
+  "forms": [],
+  "examples": [
+   "Kannst du bitte das Fenster öffnen?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Ferien (Pl.)",
+  "forms": [],
+  "examples": [
+   "Bald haben wir Ferien.",
+   "Fährst du in den Ferien weg oder bleibst du zu Hause?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "fernsehen",
+  "forms": [
+   "sieht fern",
+   "hat ferngesehen"
+  ],
+  "examples": [
+   "Lass uns heute Abend mal fernsehen."
+  ],
+  "page": 14
+ },
+ {
+  "head": "der Fernseher, -",
+  "forms": [],
+  "examples": [
+   "Der Fernseher ist kaputt."
+  ],
+  "page": 14
+ },
+ {
+  "head": "fertig sein",
+  "forms": [
+   "ist fertig",
+   "war fertig",
+   "ist fertig gewesen"
+  ],
+  "examples": [
+   "Das Essen ist gleich fertig. Kommst du?",
+   "Wir müssen gleich gehen. Bist du fertig?"
+  ],
+  "page": 14
+ },
+ {
+  "head": "das Fest, -e",
+  "forms": [],
+  "examples": [
+   "Frohes Fest!",
+   "Am Wochenende feiern wir ein Fest. Meine Tochter hat Geburtstag."
+  ],
+  "page": 14
+ },
+ {
+  "head": "das Festival, -s",
+  "forms": [],
+  "examples": [
+   "Am Wochenende ist in der Stadt ein Musik-Festival."
+  ],
+  "page": 14
+ },
+ {
+  "head": "fett",
+  "forms": [],
+  "examples": [
+   "Die Wurst ist mir zu fett."
+  ],
+  "page": 14
+ },
+ {
+  "head": "das Fieber (Sg.)",
+  "forms": [],
+  "examples": [
+   "Sie hat hohes Fieber."
+  ],
+  "page": 14
+ },
+ {
+  "head": "der Film, -e",
+  "forms": [],
+  "examples": [
+   "Ich möchte gern diesen Film sehen."
+  ],
+  "page": 14
+ },
+ {
+  "head": "finden",
+  "forms": [
+   "findet",
+   "hat gefunden"
+  ],
+  "examples": [
+   "Wir müssen den Schlüssel finden.",
+   "Ich finde es nicht gut, dass du so viel arbeitest."
+  ],
+  "page": 14
+ },
+ {
+  "head": "die Flasche, -n",
+  "forms": [],
+  "examples": [
+   "Eine Flasche Mineralwasser, bitte!"
+  ],
+  "page": 15
+ },
+ {
+  "head": "das Fleisch (Sg.)",
+  "forms": [],
+  "examples": [
+   "Fleisch mag ich nicht."
+  ],
+  "page": 15
+ },
+ {
+  "head": "fleißig",
+  "forms": [],
+  "examples": [
+   "Ibrahim ist sehr fleißig. Er macht immer seine Hausaufgaben."
+  ],
+  "page": 15
+ },
+ {
+  "head": "(ab)fliegen",
+  "forms": [
+   "fliegt (ab)",
+   "ist (ab)geflogen"
+  ],
+  "examples": [
+   "Ich fliege nicht gern; ich fahre lieber mit dem Zug.",
+   "Ich fliege in den Ferien nach Spanien.",
+   "Wann fliegst du ab?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Flohmarkt, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich gehe gern auf den Flohmarkt.",
+   "Diesen Hut habe ich auf dem Flohmarkt gekauft."
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Flug, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich möchte einen Flug nach Kanada buchen.",
+   "Der Flug LH123 von München nach Frankfurt ist um 21:00 Uhr."
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Flughafen, ¨",
+  "forms": [],
+  "examples": [
+   "Kannst du mich zum Flughafen bringen?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "das Flugzeug, -e",
+  "forms": [],
+  "examples": [
+   "Das Flugzeug aus Berlin hat Verspätung.",
+   "Das Flugzeug startet in einer halben Stunde. Wir müssen uns beeilen."
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Fluss, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der Rhein ist ein großer Fluss."
+  ],
+  "page": 15
+ },
+ {
+  "head": "das Formular, -e",
+  "forms": [],
+  "examples": [
+   "Sie müssen dieses Formular ausfüllen."
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Fotoapparat, -e",
+  "forms": [],
+  "examples": [
+   "Ich möchte mir einen Fotoapparat kaufen."
+  ],
+  "page": 15
+ },
+ {
+  "head": "fotografieren",
+  "forms": [
+   "fotografiert",
+   "hat fotografiert"
+  ],
+  "examples": [
+   "Ich fotografiere gern."
+  ],
+  "page": 15
+ },
+ {
+  "head": "das Foto, -s",
+  "forms": [],
+  "examples": [
+   "Darf ich ein Foto machen?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Frage, -n",
+  "forms": [],
+  "examples": [
+   "Ich habe eine Frage."
+  ],
+  "page": 15
+ },
+ {
+  "head": "fragen",
+  "forms": [
+   "fragt",
+   "hat gefragt"
+  ],
+  "examples": [
+   "Er fragt, wann er kommen kann.",
+   "Ich möchte Sie etwas fragen."
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Frau, -en",
+  "forms": [],
+  "examples": [
+   "Das ist Frau Becker.",
+   "Guten Tag, Frau Schmitt!",
+   "Hier arbeiten mehr Frauen als Männer."
+  ],
+  "page": 15
+ },
+ {
+  "head": "frei",
+  "forms": [],
+  "examples": [
+   "Entschuldigung, ist dieser Platz noch frei?",
+   "Morgen haben wir frei.",
+   "Eintritt frei."
+  ],
+  "page": 15
+ },
+ {
+  "head": "freiwillig",
+  "forms": [],
+  "examples": [
+   "Manchmal bleibe ich freiwillig länger im Büro."
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Freizeit (Sg.)",
+  "forms": [],
+  "examples": [
+   "In meiner Freizeit spiele ich oft Fußball."
+  ],
+  "page": 15
+ },
+ {
+  "head": "fremd",
+  "forms": [],
+  "examples": [
+   "Das weiß ich nicht; ich bin fremd hier.",
+   "Ich reise gern in fremde Länder."
+  ],
+  "page": 15
+ },
+ {
+  "head": "freuen (sich)",
+  "forms": [
+   "freut",
+   "hat gefreut"
+  ],
+  "examples": [
+   "Zum Geburtstag habe ich ein interessantes Buch bekommen. Ich freue mich sehr über das Geschenk.",
+   "Die Kinder freuen sich schon auf die Ferien.",
+   "Ich freue mich, weil ich heute mit meinen Freunden Fußball spiele.",
+   "Es/Das freut mich!"
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Freund, -e",
+  "forms": [],
+  "examples": [
+   "Das ist ein Freund von mir."
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Freundin, -nen",
+  "forms": [],
+  "examples": [
+   "Das ist meine Freundin Susanne."
+  ],
+  "page": 15
+ },
+ {
+  "head": "freundlich",
+  "forms": [],
+  "examples": [
+   "Er ist immer sehr freundlich zu mir.",
+   "Mit freundlichen Grüßen"
+  ],
+  "page": 15
+ },
+ {
+  "head": "frisch",
+  "forms": [],
+  "examples": [
+   "Das Brot ist noch ganz frisch. Ich habe es gerade"
+  ],
+  "page": 15
+ },
+ {
+  "head": "früher",
+  "forms": [],
+  "examples": [
+   "Früher habe ich in Berlin gewohnt.",
+   "Wir nehmen den früheren Zug."
+  ],
+  "page": 15
+ },
+ {
+  "head": "das Frühstück (Sg.)",
+  "forms": [],
+  "examples": [
+   "Möchtest du ein Ei zum Frühstück?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "frühstücken",
+  "forms": [
+   "frühstückt",
+   "hat gefrühstückt"
+  ],
+  "examples": [
+   "Ich frühstücke immer um 9:00 Uhr."
+  ],
+  "page": 15
+ },
+ {
+  "head": "fühlen (sich)",
+  "forms": [
+   "fühlt, hat gefühlt"
+  ],
+  "examples": [
+   "Wie fühlen Sie sich?",
+   "Ich fühle mich heute nicht gut."
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Führerschein, -e",
+  "forms": [],
+  "examples": [
+   "Hast du den Führerschein?",
+   "Sie hat die Führerscheinprüfung bestanden."
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Führung, -en",
+  "forms": [],
+  "examples": [
+   "Die nächste Führung beginnt um 15 Uhr."
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Fundsachen (Pl.)",
+  "forms": [],
+  "examples": [
+   "Haben Sie meinen Schirm gefunden? - Sie können dort bei den Fundsachen schauen."
+  ],
+  "page": 15
+ },
+ {
+  "head": "für",
+  "forms": [],
+  "examples": [
+   "Das Paket ist für Sie.",
+   "Das ist der Schlüssel für die Haustür.",
+   "Gibt es hier einen Sportverein für Jugendliche?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "furchtbar",
+  "forms": [],
+  "examples": [
+   "Er hat furchtbare Schmerzen.",
+   "Die Hose sieht ja furchtbar aus. So kannst du nicht zur Arbeit gehen!"
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Fuß, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der linke Fuß tut mir weh.",
+   "Gehen Sie zu Fuß zur Arbeit?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Fußball, ¨-e",
+  "forms": [],
+  "examples": [
+   "Spielt ihr gern Fußball?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Gabel, -n",
+  "forms": [],
+  "examples": [
+   "Kann ich bitte eine Gabel haben?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "ganz",
+  "forms": [],
+  "examples": [
+   "Oh nein! Was ist passiert? Ist deine Brille jetzt kaputt? - Nein, zum Glück ist sie noch ganz!",
+   "Morgen haben wir den ganzen Tag Schule.",
+   "Ich bin ganz sicher, dass dein Termin am Montag ist.",
+   "Ich finde Lara ganz nett.",
+   "Oh, ich habe meinen Zahnarzttermin ganz vergessen."
+  ],
+  "page": 15
+ },
+ {
+  "head": "die Garage, -n",
+  "forms": [],
+  "examples": [
+   "Hier ist eine Garage für dein Auto."
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Garten, ¨",
+  "forms": [],
+  "examples": [
+   "Wir haben leider keinen Garten."
+  ],
+  "page": 15
+ },
+ {
+  "head": "der Gast, ¨-e",
+  "forms": [],
+  "examples": [
+   "Heute Abend haben wir Gäste."
+  ],
+  "page": 15
+ },
+ {
+  "head": "geben",
+  "forms": [
+   "gibt",
+   "hat gegeben"
+  ],
+  "examples": [
+   "Kannst du mir mal deinen Stift geben?",
+   "Es gibt keine Karten mehr für das Konzert."
+  ],
+  "page": 15
+ },
+ {
+  "head": "geboren",
+  "forms": [],
+  "examples": [
+   "Ich bin in Zagreb geboren.",
+   "Wann und wo sind Sie geboren?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "Geburts-",
+  "forms": [],
+  "examples": [
+   "Das Geburtsjahr Ihres Sohnes, bitte?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "(jahr geehrtgefährlich gefallen, gefällt",
+  "forms": [
+   "ort",
+   "tag)",
+   "(-e, -e, -e)"
+  ],
+  "examples": [
+   "Bitte tragen Sie Ihren Geburtsort noch ein.",
+   "Herzlichen Glückwunsch zum Geburtstag!",
+   "Sehr geehrte Damen und Herren, Du darfst nicht bei Rot über die Straße gehen. Das ist gefährlich.",
+   "Das Bild gefällt mir."
+  ],
+  "page": 15
+ },
+ {
+  "head": "das Gegenteil , -e",
+  "forms": [],
+  "examples": [
+   "Das Gegenteil von „klein“ ist „groß“."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gegenüber",
+  "forms": [],
+  "examples": [
+   "Die Post ist gegenüber vom Bahnhof.",
+   "Die Hausnummer 84 ist gleich gegenüber."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gehalt, ¨-er",
+  "forms": [],
+  "examples": [
+   "Sie ist mit ihrem Gehalt zufrieden."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gehen",
+  "forms": [
+   "geht",
+   "ist gegangen"
+  ],
+  "examples": [
+   "Ich weiß nicht, wie das geht.",
+   "Wie geht‘s? - Es geht.",
+   "Ich muss jetzt leider gehen.",
+   "Ich muss zum Arzt gehen.",
+   "Das geht (doch) nicht!",
+   "Nimmst du die Straßenbahn? - Nein, ich gehe lieber zu Fuß."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gehören",
+  "forms": [
+   "gehört",
+   "hat gehört"
+  ],
+  "examples": [
+   "Gehört der Stift dir?"
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Geld (Sg.)",
+  "forms": [],
+  "examples": [
+   "Hast du noch Geld?",
+   "Kannst du mir ein bisschen Geld leihen?"
+  ],
+  "page": 16
+ },
+ {
+  "head": "die Geldbörse, -n",
+  "forms": [],
+  "examples": [
+   "Sie hat ihre Geldbörse verloren."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gemüse (Sg.)",
+  "forms": [],
+  "examples": [
+   "Wir kaufen das Gemüse immer auf dem Markt.",
+   "Tomaten sind mein Lieblingsgemüse."
+  ],
+  "page": 16
+ },
+ {
+  "head": "genau",
+  "forms": [],
+  "examples": [
+   "Sind Sie sicher, dass die Prüfung am 15. Juni ist? - Ja, das weiß ich genau.",
+   "Die Uhr geht genau.",
+   "Es ist genau acht Uhr."
+  ],
+  "page": 16
+ },
+ {
+  "head": "genug",
+  "forms": [],
+  "examples": [
+   "Es ist noch genug Pizza da. Möchtest du noch ein Stück?",
+   "Ich verdiene nicht genug."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gepäck (Sg.)",
+  "forms": [],
+  "examples": [
+   "Wollen Sie Ihr Gepäck mitnehmen?",
+   "Sie können Ihr Gepäck auch im Hotel lassen."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gerade",
+  "forms": [],
+  "examples": [
+   "Kannst du später anrufen? Wir essen gerade.",
+   "Was machst du gerade?",
+   "Da kommt er ja gerade."
+  ],
+  "page": 16
+ },
+ {
+  "head": "geradeaus",
+  "forms": [],
+  "examples": [
+   "Gehen Sie immer geradeaus!"
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gerät, -e",
+  "forms": [],
+  "examples": [
+   "Elektrogeräte finden Sie im dritten Stock."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gericht, -e",
+  "forms": [],
+  "examples": [
+   "Mein Lieblingsgericht ist Pizza."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gern",
+  "forms": [
+   "lieber",
+   "am liebsten"
+  ],
+  "examples": [
+   "Ich helfe Ihnen gern.",
+   "Kaffee oder Tee? - Ich trinke lieber einen Tee.",
+   "Am liebsten trinke ich Kaffee."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Geschäft, -e",
+  "forms": [],
+  "examples": [
+   "Die Geschäfte schließen um 18.30 Uhr."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Geschenk, -e",
+  "forms": [],
+  "examples": [
+   "Danke für das schöne Geschenk."
+  ],
+  "page": 16
+ },
+ {
+  "head": "die Geschichte, -n",
+  "forms": [],
+  "examples": [
+   "Erzählst du mir eine Geschichte?",
+   "Ich interessiere mich nicht für Geschichte.",
+   "Paul hat gute Noten in Geschichte."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Geschirr (Sg.)",
+  "forms": [],
+  "examples": [
+   "Stellst du bitte das Geschirr in den Schrank?"
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gesicht, -er",
+  "forms": [],
+  "examples": [
+   "Wasch dir bitte das Gesicht.",
+   "Sie hat ein freundliches Gesicht."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gespräch, -e",
+  "forms": [],
+  "examples": [
+   "Sie hören ein Gespräch. Zu diesem Gespräch gibt es fünf Aufgaben.",
+   "Das Gespräch mit Frau Kunz ist um 14 Uhr."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gewinnen",
+  "forms": [
+   "gewinnt",
+   "hat gewonnen"
+  ],
+  "examples": [
+   "Unsere Mannschaft hat gewonnen.",
+   "Mein Sohn will bei diesem Spiel immer gewinnen."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gewitter, -",
+  "forms": [],
+  "examples": [
+   "Ich glaube, es gibt heute ein Gewitter."
+  ],
+  "page": 16
+ },
+ {
+  "head": "die Gitarre, -n",
+  "forms": [],
+  "examples": [
+   "Er kann gut Gitarre spielen."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Glas, ¨-er",
+  "forms": [],
+  "examples": [
+   "Bitte noch ein Glas Apfelsaft!",
+   "Wir brauchen noch drei Gläser."
+  ],
+  "page": 16
+ },
+ {
+  "head": "glauben",
+  "forms": [
+   "glaubt",
+   "hat geglaubt"
+  ],
+  "examples": [
+   "Sie können mir glauben, es ist so.",
+   "Ich glaube, er kommt gleich."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gleich",
+  "forms": [],
+  "examples": [
+   "Ich komme gleich.",
+   "Wir sind gleich alt."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Gleis, -e",
+  "forms": [],
+  "examples": [
+   "Der ICE nach Berlin hält heute an Gleis 12."
+  ],
+  "page": 16
+ },
+ {
+  "head": "das Glück (Sg.)",
+  "forms": [],
+  "examples": [
+   "Viel Glück!",
+   "Oh, es regnet. Zum Glück habe ich meinen Schirm dabei."
+  ],
+  "page": 16
+ },
+ {
+  "head": "glücklich",
+  "forms": [],
+  "examples": [
+   "Meine Tochter ist glücklich verheiratet.",
+   "Ein glückliches neues Jahr!"
+  ],
+  "page": 16
+ },
+ {
+  "head": "der Glückwunsch, ¨-e",
+  "forms": [],
+  "examples": [
+   "Herzlichen Glückwunsch zum Geburtstag!"
+  ],
+  "page": 16
+ },
+ {
+  "head": "gratulieren",
+  "forms": [
+   "gratuliert",
+   "hat gratuliert"
+  ],
+  "examples": [
+   "Ich gratuliere dir!"
+  ],
+  "page": 16
+ },
+ {
+  "head": "grillen",
+  "forms": [
+   "grillt",
+   "hat gegrillt"
+  ],
+  "examples": [
+   "Heute grillen wir im Garten."
+  ],
+  "page": 16
+ },
+ {
+  "head": "die Grippe (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ich habe eine Grippe und kann leider nicht kommen."
+  ],
+  "page": 16
+ },
+ {
+  "head": "groß",
+  "forms": [],
+  "examples": [
+   "Mein Bruder und ich sind gleich groß.",
+   "Frankfurt ist eine große Stadt.",
+   "Unsere Wohnung ist 80 m² groß."
+  ],
+  "page": 16
+ },
+ {
+  "head": "die Größe, -n",
+  "forms": [],
+  "examples": [
+   "Haben Sie das T-Shirt auch in Größe M?"
+  ],
+  "page": 16
+ },
+ {
+  "head": "die Gruppe, -n",
+  "forms": [],
+  "examples": [
+   "Die erste Gruppe beginnt um 16 Uhr.",
+   "Für Gruppen gibt es eine Ermäßigung."
+  ],
+  "page": 16
+ },
+ {
+  "head": "der Gruß, ¨-e",
+  "forms": [],
+  "examples": [
+   "Viele Grüße an Ihre Frau.",
+   "Liebe Grüße Mit freundlichen Grüßen"
+  ],
+  "page": 16
+ },
+ {
+  "head": "gültig sein",
+  "forms": [
+   "ist gültig",
+   "war gültig",
+   "ist gültig gewesen"
+  ],
+  "examples": [
+   "Der Pass ist nicht mehr gültig."
+  ],
+  "page": 16
+ },
+ {
+  "head": "günstig",
+  "forms": [],
+  "examples": [
+   "In diesem Laden gibt es immer günstige Angebote.",
+   "Ich suche ein günstiges Sofa."
+  ],
+  "page": 16
+ },
+ {
+  "head": "gut",
+  "forms": [
+   "besser",
+   "am besten"
+  ],
+  "examples": [
+   "Das finde ich gut.",
+   "Ich komme um 17 Uhr. – Gut!",
+   "Guten Morgen!",
+   "Ein gutes neues Jahr!",
+   "Guten Appetit!",
+   "Welches Bild gefällt dir besser?",
+   "Dieses Kleid finde ich am besten."
+  ],
+  "page": 16
+ },
+ {
+  "head": "die Halle, -n",
+  "forms": [],
+  "examples": [
+   "Wir treffen uns in Halle B.",
+   "Wo ist die neue Sporthalle?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "hallo",
+  "forms": [],
+  "examples": [
+   "Hallo Inge! Wie geht’s?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "der Hals, ¨-e",
+  "forms": [],
+  "examples": [
+   "Mir tut der Hals weh.",
+   "Ich habe seit gestern Halsschmerzen."
+  ],
+  "page": 17
+ },
+ {
+  "head": "halten",
+  "forms": [
+   "hält",
+   "hat gehalten"
+  ],
+  "examples": [
+   "Dieser Zug hält nicht in Rüdesheim.",
+   "Kannst du mal kurz meine Jacke halten?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Haltestelle, -n",
+  "forms": [],
+  "examples": [
+   "An der nächsten Haltestelle müssen Sie aussteigen."
+  ],
+  "page": 17
+ },
+ {
+  "head": "der Hamburger, -",
+  "forms": [],
+  "examples": [
+   "Einen Hamburger ohne Salat, bitte."
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Hand, ¨-e",
+  "forms": [],
+  "examples": [
+   "Wasch dir bitte die Hände vor dem Essen."
+  ],
+  "page": 17
+ },
+ {
+  "head": "das Handtuch, ¨-er",
+  "forms": [],
+  "examples": [
+   "Gibst du mir bitte ein frisches Handtuch?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "das Handy, -s",
+  "forms": [],
+  "examples": [
+   "In der Schule bitte die Handys ausmachen!",
+   "Kannst du mir bitte deine Handynummer geben?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "hängen",
+  "forms": [
+   "hängt",
+   "hat gehangen/",
+   "gehängt"
+  ],
+  "examples": [
+   "Im Museum hängen moderne Bilder.",
+   "Warum hast du das Bild noch nicht an die Wand gehängt?",
+   "Das Bild von meiner Tochter hat im Wohnzimmer gehangen."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hart",
+  "forms": [],
+  "examples": [
+   "Ich finde das Bett zu hart.",
+   "Die Brötchen sind ja ganz hart."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hässlich",
+  "forms": [],
+  "examples": [
+   "Ich finde das Kleid hässlich. Es gefällt mir nicht."
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Hauptstadt, ¨-e",
+  "forms": [],
+  "examples": [
+   "Berlin ist die Hauptstadt von Deutschland."
+  ],
+  "page": 17
+ },
+ {
+  "head": "das Haus, ¨-er",
+  "forms": [],
+  "examples": [
+   "In welchem Haus wohnst du?",
+   "Ich gehe jetzt nach Hause.",
+   "Paul ist nicht zu Hause."
+  ],
+  "page": 17
+ },
+ {
+  "head": "der Haushalt, -e",
+  "forms": [],
+  "examples": [
+   "Wer macht bei euch den Haushalt? - Meine Frau und ich machen den Haushalt zusammen:",
+   "Ich wasche die Wäsche und sie putzt und räumt auf."
+  ],
+  "page": 17
+ },
+ {
+  "head": "das Heft, -e",
+  "forms": [],
+  "examples": [
+   "Hast du dein Heft dabei?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Heimat (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ich komme aus der Schweiz. Das ist meine Heimat.",
+   "Mein Heimatland ist Italien. Dort bin ich geboren.",
+   "Jetzt lebe ich in Deutschland, das ist meine neue Heimat."
+  ],
+  "page": 17
+ },
+ {
+  "head": "heiraten",
+  "forms": [
+   "heiratet",
+   "hat geheiratet"
+  ],
+  "examples": [
+   "Meine Schwester heiratet nächsten Monat."
+  ],
+  "page": 17
+ },
+ {
+  "head": "heiß",
+  "forms": [],
+  "examples": [
+   "Vorsicht, der Tee ist heiß!",
+   "Mir ist heiß. Kannst du das Fenster öffnen?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "heißen",
+  "forms": [
+   "heißt",
+   "hat geheißen"
+  ],
+  "examples": [
+   "Ich heiße Charlotte Meier.",
+   "Wie heißt das auf Deutsch?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Heizung, -en",
+  "forms": [],
+  "examples": [
+   "Es ist kalt. Ist die Heizung kaputt?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "helfen",
+  "forms": [
+   "hilft",
+   "hat geholfen"
+  ],
+  "examples": [
+   "Würden Sie mir bitte helfen?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "hell",
+  "forms": [],
+  "examples": [
+   "Im Sommer ist es bis 21 Uhr hell.",
+   "Mein Zimmer ist sehr hell.",
+   "Haben Sie das T-Shirt auch in hellblau?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "das Hemd, -en",
+  "forms": [],
+  "examples": [
+   "Nick trägt heute ein neues Hemd."
+  ],
+  "page": 17
+ },
+ {
+  "head": "her/her-/-her",
+  "forms": [],
+  "examples": [
+   "Komm bitte mal her!"
+  ],
+  "page": 17
+ },
+ {
+  "head": "herein/rein",
+  "forms": [],
+  "examples": [
+   "Herein! Die Tür ist offen.",
+   "Möchtest du nicht reinkommen? Ich kann uns einen Tee machen."
+  ],
+  "page": 17
+ },
+ {
+  "head": "der Herd, -e",
+  "forms": [],
+  "examples": [
+   "In der neuen Küche fehlt noch der Herd."
+  ],
+  "page": 17
+ },
+ {
+  "head": "der Herr, -en",
+  "forms": [],
+  "examples": [
+   "Guten Tag, Herr Sommer!"
+  ],
+  "page": 17
+ },
+ {
+  "head": "herstellen",
+  "forms": [
+   "stellt her",
+   "hat hergestellt"
+  ],
+  "examples": [
+   "In unserer Firma stellen wir Möbel her."
+  ],
+  "page": 17
+ },
+ {
+  "head": "herunterladen",
+  "forms": [
+   "lädt herunter",
+   "hat heruntergeladen"
+  ],
+  "examples": [
+   "Er lädt die Musik aus dem Internet herunter."
+  ],
+  "page": 17
+ },
+ {
+  "head": "herzlich",
+  "forms": [],
+  "examples": [
+   "Herzlichen Glückwunsch!"
+  ],
+  "page": 17
+ },
+ {
+  "head": "heute",
+  "forms": [],
+  "examples": [
+   "Heute ist ein schöner Tag.",
+   "Heute muss ich nur bis 16 Uhr arbeiten."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hier",
+  "forms": [],
+  "examples": [
+   "Elektro Bauer, guten Tag. Hier ist Pamela Linke.",
+   "Was kann ich für Sie tun?",
+   "Hier wohne ich.",
+   "Unterschreiben Sie bitte hier!"
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Hilfe (Sg.)",
+  "forms": [],
+  "examples": [
+   "Hilfe! Bitte helfen Sie mir!",
+   "Er bekommt Hilfe von Freunden."
+  ],
+  "page": 17
+ },
+ {
+  "head": "der Himmel (Sg.)",
+  "forms": [],
+  "examples": [
+   "Heute ist so tolles Wetter: Der Himmel ist blau und es gibt keine Wolken."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hin/hin-/-hin",
+  "forms": [],
+  "examples": [
+   "Wo gehst du hin?/Wohin gehst du?",
+   "Wohin ist Paul gegangen? – Ich glaube dorthin.",
+   "Er geht in den Garten hinaus.",
+   "Wir gehen ins Haus hinein."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hinten",
+  "forms": [],
+  "examples": [
+   "Die Tür zum Aussteigen ist hinten.",
+   "Bitte hinten aussteigen!"
+  ],
+  "page": 17
+ },
+ {
+  "head": "hinter",
+  "forms": [],
+  "examples": [
+   "Hinter dem Haus haben wir einen Garten."
+  ],
+  "page": 17
+ },
+ {
+  "head": "das Hobby, -s",
+  "forms": [],
+  "examples": [
+   "Meine Hobbys sind Joggen und Schwimmen."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hoch",
+  "forms": [],
+  "examples": [
+   "Der Mount Everest ist circa 8.880 Meter hoch.",
+   "Die Preise in diesem Laden sind sehr hoch."
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Hochzeit, -en",
+  "forms": [],
+  "examples": [
+   "Zu seiner Hochzeit kommen mehr als einhundert Gäste."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hoffen",
+  "forms": [
+   "hofft",
+   "hat gehofft"
+  ],
+  "examples": [
+   "Ich hoffe, dass es dir gut geht."
+  ],
+  "page": 17
+ },
+ {
+  "head": "hoffentlich",
+  "forms": [],
+  "examples": [
+   "Hoffentlich hat unser Zug keine Verspätung."
+  ],
+  "page": 17
+ },
+ {
+  "head": "holen",
+  "forms": [
+   "holt",
+   "hat geholt"
+  ],
+  "examples": [
+   "Soll ich uns etwas zu trinken holen?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Homepage, -s",
+  "forms": [],
+  "examples": [
+   "Auf der Homepage von Freiburg gibt es alle wichtigen Informationen über die Stadt.",
+   "Kennst du eine Homepage mit Deutschübungen?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "hören",
+  "forms": [
+   "hört",
+   "hat gehört"
+  ],
+  "examples": [
+   "Hör mal! Was ist das?",
+   "Ich habe das Lied schon mal gehört."
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Hose, -n",
+  "forms": [],
+  "examples": [
+   "Kann ich die Hose waschen?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "das Hotel, -s",
+  "forms": [],
+  "examples": [
+   "Im Urlaub sind wir in einem Hotel am Meer."
+  ],
+  "page": 17
+ },
+ {
+  "head": "der Hund, -e",
+  "forms": [],
+  "examples": [
+   "Magst du Hunde?"
+  ],
+  "page": 17
+ },
+ {
+  "head": "die Idee, -n",
+  "forms": [],
+  "examples": [
+   "Was machen wir heute Abend? Hast du eine gute Idee?"
+  ],
+  "page": 18
+ },
+ {
+  "head": "immer",
+  "forms": [],
+  "examples": [
+   "Frau Bast kommt immer zu spät."
+  ],
+  "page": 18
+ },
+ {
+  "head": "in",
+  "forms": [],
+  "examples": [
+   "Ich wohne in Wiesbaden.",
+   "Der Zug kommt in fünf Minuten.",
+   "Frau Rausch arbeitet im Reisebüro.",
+   "Komm, wir gehen ins Kino."
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Information,-en",
+  "forms": [],
+  "examples": [
+   "Wir haben hier einige wichtige Informationen für Sie.",
+   "Wenn Sie Fragen haben, gehen Sie zur Information."
+  ],
+  "page": 18
+ },
+ {
+  "head": "informieren",
+  "forms": [],
+  "examples": [
+   "Ich möchte mich vor der Reise über das Land"
+  ],
+  "page": 18
+ },
+ {
+  "head": "(sich) (über)",
+  "forms": [
+   "informiert",
+   "hat informiert"
+  ],
+  "examples": [
+   "informieren.",
+   "Hast du dich über die Prüfung informiert?"
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Insel, -n",
+  "forms": [],
+  "examples": [
+   "Ich möchte im Sommer auf einer Insel Urlaub machen.",
+   "Rügen ist die größte deutsche Insel."
+  ],
+  "page": 18
+ },
+ {
+  "head": "das Instrument, -e",
+  "forms": [],
+  "examples": [
+   "Ich spiele Klavier. Spielen Sie auch ein Instrument?"
+  ],
+  "page": 18
+ },
+ {
+  "head": "intelligent",
+  "forms": [],
+  "examples": [
+   "Einstein war sehr intelligent."
+  ],
+  "page": 18
+ },
+ {
+  "head": "das Interesse, -n",
+  "forms": [],
+  "examples": [
+   "Ich habe viele Interessen: Sport, Lesen, Kultur, Reisen."
+  ],
+  "page": 18
+ },
+ {
+  "head": "interessieren (sich)",
+  "forms": [
+   "interessiert",
+   "hat interessiert"
+  ],
+  "examples": [
+   "Ich interessiere mich für Fußball.",
+   "Den Artikel über Brasilien finde ich sehr interessant."
+  ],
+  "page": 18
+ },
+ {
+  "head": "interessant",
+  "forms": [],
+  "examples": [
+   "Ich lese gerade ein interessantes Buch."
+  ],
+  "page": 18
+ },
+ {
+  "head": "international",
+  "forms": [],
+  "examples": [
+   "Unser Deutschkurs ist international: Silvana kommt aus Italien, Conchi aus Spanien, Yin aus China …"
+  ],
+  "page": 18
+ },
+ {
+  "head": "das Internet (Sg.)",
+  "forms": [],
+  "examples": [
+   "Das findest du im Internet.",
+   "Du kannst im Internet Musik hören oder Spiele spielen."
+  ],
+  "page": 18
+ },
+ {
+  "head": "das Interview, -s",
+  "forms": [],
+  "examples": [
+   "Komm schnell! Im Radio kommt ein Interview mit deinem Lieblingssänger."
+  ],
+  "page": 18
+ },
+ {
+  "head": "ja",
+  "forms": [],
+  "examples": [
+   "Sind Sie Herr Watanabe? – Ja.",
+   "Du bist hier in Berlin? Das ist ja toll!"
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Jacke, -n",
+  "forms": [],
+  "examples": [
+   "Zieh dir eine Jacke an. Es ist kalt."
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Jeans (Pl.)",
+  "forms": [],
+  "examples": [
+   "Ich mag Jeans lieber als Röcke."
+  ],
+  "page": 18
+ },
+ {
+  "head": "jeder",
+  "forms": [
+   "e",
+   "s"
+  ],
+  "examples": [
+   "Das Restaurant hat jeden Tag geöffnet.",
+   "Jedes Kind bekommt einen Ball."
+  ],
+  "page": 18
+ },
+ {
+  "head": "jemand",
+  "forms": [],
+  "examples": [
+   "Hat jemand meinen Stift?",
+   "Hallo, ist jemand da?"
+  ],
+  "page": 18
+ },
+ {
+  "head": "jetzt",
+  "forms": [],
+  "examples": [
+   "Jetzt machen wir eine Pause."
+  ],
+  "page": 18
+ },
+ {
+  "head": "der Job, -s",
+  "forms": [],
+  "examples": [
+   "Jenny hat einen neuen Job bei der Post.",
+   "Ich suche noch einen Ferienjob."
+  ],
+  "page": 18
+ },
+ {
+  "head": "joggen",
+  "forms": [
+   "joggt",
+   "jung"
+  ],
+  "examples": [
+   "Ich jogge gern im Park.",
+   "Claudia ist 21. – Was? Noch so jung?",
+   "Bei uns im Haus wohnen viele junge Leute.",
+   "Mein Bruder ist fünf Jahre jünger als ich."
+  ],
+  "page": 18
+ },
+ {
+  "head": "der Junge, -n",
+  "forms": [],
+  "examples": [
+   "In der Klasse von meiner Tochter sind 13 Jungen und 15 Mädchen."
+  ],
+  "page": 18
+ },
+ {
+  "head": "der Kaffee, -s",
+  "forms": [],
+  "examples": [
+   "Zum Frühstück trinke ich immer Kaffee.",
+   "Einen Kaffee, bitte."
+  ],
+  "page": 18
+ },
+ {
+  "head": "der Kalender, -",
+  "forms": [],
+  "examples": [
+   "Haben Sie am Montag Zeit? - Einen Moment, ich schaue in meinem Kalender.",
+   "Ich schreibe alle Termine in meinen Kalender."
+  ],
+  "page": 18
+ },
+ {
+  "head": "kalt",
+  "forms": [],
+  "examples": [
+   "Heute ist es sehr kalt.",
+   "Der Kaffee ist kalt. Ich möchte ihn nicht mehr trinken.",
+   "Mir ist kalt."
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Kamera, -s",
+  "forms": [],
+  "examples": [
+   "Hannes hat eine neue Kamera. Er kann mit der Kamera Fotos und Filme machen."
+  ],
+  "page": 18
+ },
+ {
+  "head": "kaputt",
+  "forms": [],
+  "examples": [
+   "Unsere Waschmaschine ist kaputt."
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Karte, -n",
+  "forms": [],
+  "examples": [
+   "Ich schreibe meinen Bekannten eine Karte aus dem Urlaub.",
+   "Wollen wir Karten spielen?",
+   "Du musst noch die Karten für das Konzert abholen, vergiss das bitte nicht!",
+   "Die Karte, bitte! Ich möchte etwas bestellen.",
+   "Kann ich auch mit Karte (be-)zahlen?"
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Kartoffel, -n",
+  "forms": [],
+  "examples": [
+   "Für Pommes frites braucht man Kartoffeln."
+  ],
+  "page": 18
+ },
+ {
+  "head": "der Käse (Sg.)",
+  "forms": [],
+  "examples": [
+   "Isst du lieber Käse oder Wurst?"
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Kasse, -n",
+  "forms": [],
+  "examples": [
+   "Zahlen Sie bitte an der Kasse."
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Katze, -n",
+  "forms": [],
+  "examples": [
+   "Meine Tochter wünscht sich eine Katze."
+  ],
+  "page": 18
+ },
+ {
+  "head": "kaufen",
+  "forms": [
+   "kauft",
+   "hat gekauft"
+  ],
+  "examples": [
+   "Tim kauft sich ein neues Auto."
+  ],
+  "page": 18
+ },
+ {
+  "head": "das Kaufhaus, -¨er",
+  "forms": [],
+  "examples": [
+   "Meine Pullover kaufe ich immer im Kaufhaus Hertie."
+  ],
+  "page": 18
+ },
+ {
+  "head": "kein",
+  "forms": [
+   "e"
+  ],
+  "examples": [
+   "Hast du keinen Hunger?",
+   "Ich habe heute leider keine Zeit.",
+   "Ich spreche leider kein Chinesisch.",
+   "Ich habe keine Kinder."
+  ],
+  "page": 18
+ },
+ {
+  "head": "der Keller, -",
+  "forms": [],
+  "examples": [
+   "Bitte bring die Kartoffeln in den Keller!",
+   "Die Waschmaschinen sind im Keller."
+  ],
+  "page": 18
+ },
+ {
+  "head": "kennen",
+  "forms": [
+   "kennt",
+   "hat gekannt"
+  ],
+  "examples": [
+   "Kennen Sie diese Frau? – Nein, leider nicht.",
+   "Kennen Sie Berlin? – Ja, eine tolle Stadt."
+  ],
+  "page": 18
+ },
+ {
+  "head": "kennenlernen",
+  "forms": [
+   "lernt kennen",
+   "hat kennengelernt"
+  ],
+  "examples": [
+   "Wo habt ihr euch kennengelernt? – Wir haben uns in München kennengelernt."
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Kenntnisse (Pl.)",
+  "forms": [],
+  "examples": [
+   "Deine Deutschkenntnisse sind sehr gut!",
+   "Ich möchte meine Computerkenntnisse verbessern."
+  ],
+  "page": 18
+ },
+ {
+  "head": "die Kette, -n",
+  "forms": [],
+  "examples": [
+   "Meine Mutter bekommt eine schöne Kette zum"
+  ],
+  "page": 18
+ },
+ {
+  "head": "der Kiosk , -e",
+  "forms": [],
+  "examples": [
+   "Zeitungen kannst du am Kiosk kaufen."
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Kirche, -n",
+  "forms": [],
+  "examples": [
+   "Diese Kirche ist fast 800 Jahre alt."
+  ],
+  "page": 19
+ },
+ {
+  "head": "klappen",
+  "forms": [
+   "klappt",
+   "hat geklappt"
+  ],
+  "examples": [
+   "Können wir uns heute Mittag treffen? – Ja, das klappt.",
+   "Wie war die Reise? - Gut, es hat alles super geklappt."
+  ],
+  "page": 19
+ },
+ {
+  "head": "klar",
+  "forms": [],
+  "examples": [
+   "Kommst du mit? – Klar!",
+   "Ich komme morgen zu deiner Party, das ist doch klar."
+  ],
+  "page": 19
+ },
+ {
+  "head": "das Klavier, -e",
+  "forms": [],
+  "examples": [
+   "Jakob kann sehr gut Klavier spielen."
+  ],
+  "page": 19
+ },
+ {
+  "head": "das Kleid, -er",
+  "forms": [],
+  "examples": [
+   "Julia möchte ein rotes Kleid kaufen."
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Kleidung (Sg.)",
+  "forms": [],
+  "examples": [
+   "Wo finde ich Kleidung? – Hosen im ersten, Kleider und Röcke im zweiten Stock."
+  ],
+  "page": 19
+ },
+ {
+  "head": "klein",
+  "forms": [],
+  "examples": [
+   "Unsere Wohnung ist sehr klein.",
+   "Unsere Tochter ist noch klein. Sie ist erst zwei Jahre alt.",
+   "Wir machen am Wochenende einen kleinen Ausflug."
+  ],
+  "page": 19
+ },
+ {
+  "head": "klug",
+  "forms": [],
+  "examples": [
+   "Molly ist ein kluges Mädchen.",
+   "Lisa ist sehr klug. Sie bekommt immer gute Noten.",
+   "Das ist klug von dir."
+  ],
+  "page": 19
+ },
+ {
+  "head": "kochen",
+  "forms": [
+   "kocht",
+   "hat gekocht"
+  ],
+  "examples": [
+   "Herr Georgi kann gut kochen.",
+   "Das Wasser kocht."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Koffer, -",
+  "forms": [],
+  "examples": [
+   "Hast du den Koffer schon gepackt?"
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kollege, -n /",
+  "forms": [],
+  "examples": [
+   "Wie heißt die neue Kollegin?"
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Kollegin, -nen",
+  "forms": [],
+  "examples": [],
+  "page": 19
+ },
+ {
+  "head": "komisch",
+  "forms": [],
+  "examples": [
+   "Der Film war sehr komisch. Wir haben viel gelacht.",
+   "Eine grüne Hose und gelbe Schuhe? Das sieht komisch aus.",
+   "Das Essen schmeckt komisch. Probier mal!"
+  ],
+  "page": 19
+ },
+ {
+  "head": "kommen",
+  "forms": [
+   "kommt",
+   "ist gekommen"
+  ],
+  "examples": [
+   "Woher kommen Sie? – Aus Frankreich.",
+   "Er wird bald kommen."
+  ],
+  "page": 19
+ },
+ {
+  "head": "können",
+  "forms": [
+   "kann",
+   "konnte",
+   "hat gekonnt"
+  ],
+  "examples": [
+   "Ich kann Deutsch und Russisch. Aber Englisch kann ich nicht.",
+   "Können Sie mir helfen?",
+   "Du kannst durch den Park laufen, das ist am schnellsten.",
+   "Kann ich jetzt nach Hause gehen?",
+   "Sie können mit dem Bus an den Bahnhof fahren."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kontakt, -e",
+  "forms": [],
+  "examples": [
+   "Ich habe wenig Kontakt zu meinen Kollegen.",
+   "Bitte schicken Sie mir Ihre Kontaktdaten!"
+  ],
+  "page": 19
+ },
+ {
+  "head": "das Konto, -en",
+  "forms": [],
+  "examples": [
+   "Das Geld überweisen wir am ersten März auf Ihr Konto."
+  ],
+  "page": 19
+ },
+ {
+  "head": "kontrollieren",
+  "forms": [
+   "kontrolliert",
+   "hat kontrolliert"
+  ],
+  "examples": [
+   "Können Sie bei meinem Auto bitte das Öl kontrollieren?",
+   "Bitte öffnen Sie Ihren Koffer, wir müssen Ihr Gepäck kontrollieren."
+  ],
+  "page": 19
+ },
+ {
+  "head": "das Konzert, -e",
+  "forms": [],
+  "examples": [
+   "Für das Konzert am Sonntag gibt es noch Karten."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kopf, ¨-e",
+  "forms": [],
+  "examples": [
+   "Mein Kopf tut weh!"
+  ],
+  "page": 19
+ },
+ {
+  "head": "kostenlos",
+  "forms": [],
+  "examples": [
+   "Diese Zeitschrift kostet nichts. Sie ist kostenlos."
+  ],
+  "page": 19
+ },
+ {
+  "head": "krank",
+  "forms": [],
+  "examples": [
+   "Ich kann heute nicht zur Arbeit kommen, ich bin krank und liege im Bett."
+  ],
+  "page": 19
+ },
+ {
+  "head": "das Krankenhaus, ¨-er",
+  "forms": [],
+  "examples": [
+   "Meine Tante ist im Krankenhaus.",
+   "Er hat sich verletzt und muss ins Krankenhaus."
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Krankenkasse, -n",
+  "forms": [],
+  "examples": [
+   "Bei welcher Krankenkasse sind Sie?"
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Krankheit, -en",
+  "forms": [],
+  "examples": [
+   "Welche Krankheit hat Herr Brandner?"
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kredit, -e",
+  "forms": [],
+  "examples": [
+   "Ich brauche einen Kredit von der Bank.",
+   "Bezahlen Sie mit Kreditkarte?"
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Kreuzung, -en",
+  "forms": [],
+  "examples": [
+   "Fahren Sie an der nächsten Kreuzung rechts."
+  ],
+  "page": 19
+ },
+ {
+  "head": "kriegen",
+  "forms": [
+   "kriegt",
+   "hat gekriegt"
+  ],
+  "examples": [
+   "Ich kriege 15 Euro pro Stunde für meinen Job.",
+   "Auch wenn du schnell läufst: Ich kriege dich.",
+   "Was kriegen Sie? – Ein Käsebrötchen, bitte."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Krimi, -s",
+  "forms": [],
+  "examples": [
+   "Miriam liest gern spannende Krimis.",
+   "Schauen wir am Sonntag zusammen den Tatort? – Nein, ich mag keine Krimis."
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Küche, -n",
+  "forms": [],
+  "examples": [
+   "Ich suche eine neue Wohnung mit drei Zimmern, Küche und Bad."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kuchen, -",
+  "forms": [],
+  "examples": [
+   "Er ißt sonntags ein Stück Kuchen.",
+   "Schokoladenkuchen schmeckt mir am besten."
+  ],
+  "page": 19
+ },
+ {
+  "head": "kühl",
+  "forms": [],
+  "examples": [
+   "Es ist kühl draußen. Zieh dir eine Jacke an."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kühlschrank, ¨-e",
+  "forms": [],
+  "examples": [
+   "Haben wir noch Milch? – Ja, im Kühlschrank."
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Kultur, -en",
+  "forms": [],
+  "examples": [
+   "Ich finde fremde Länder und Kulturen sehr interessant.",
+   "Jana interessiert sich sehr für Kultur. Sie geht jede Woche ins Theater oder ins Museum."
+  ],
+  "page": 19
+ },
+ {
+  "head": "kümmern (sich)",
+  "forms": [
+   "kümmert",
+   "hat gekümmert"
+  ],
+  "examples": [
+   "Sonja kann nicht arbeiten. Sie muss sich um ihre Tochter kümmern.",
+   "Ich habe jetzt keine Zeit. Ich muss mich um das Essen kümmern."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kunde, -n /",
+  "forms": [],
+  "examples": [
+   "Einen Moment, bitte. Ich habe eine Kundin."
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Kundin, -nen",
+  "forms": [],
+  "examples": [],
+  "page": 19
+ },
+ {
+  "head": "kündigen",
+  "forms": [
+   "kündigt",
+   "hat gekündigt"
+  ],
+  "examples": [
+   "Meine Arbeit gefällt mir nicht mehr. Ich habe heute gekündigt."
+  ],
+  "page": 19
+ },
+ {
+  "head": "die Kunst, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich verstehe nichts von moderner Kunst.",
+   "Kunst war mein Lieblingsfach in der Schule."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Kurs, -e",
+  "forms": [],
+  "examples": [
+   "Der Deutschkurs dauert zwei Monate."
+  ],
+  "page": 19
+ },
+ {
+  "head": "kurz",
+  "forms": [],
+  "examples": [
+   "Ricardo hat kurze Haare.",
+   "Kann ich Sie kurz sprechen?"
+  ],
+  "page": 19
+ },
+ {
+  "head": "lachen",
+  "forms": [
+   "lacht",
+   "hat gelacht"
+  ],
+  "examples": [
+   "Die Kinder lachen über den Witz.",
+   "Lachen ist gesund."
+  ],
+  "page": 19
+ },
+ {
+  "head": "der Laden, ¨-",
+  "forms": [],
+  "examples": [
+   "Ich kaufe meine Kleider immer in einem kleinen Laden im Zentrum."
+  ],
+  "page": 19
+ },
+ {
+  "head": "lang",
+  "forms": [],
+  "examples": [
+   "Die Hose ist zu lang. Können Sie sie ändern?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "lange",
+  "forms": [],
+  "examples": [
+   "Wie lange fährt der Zug von Hamburg nach Berlin?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "langsam",
+  "forms": [],
+  "examples": [
+   "Könnten Sie bitte etwas langsamer sprechen?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "langweilig",
+  "forms": [],
+  "examples": [
+   "Mir ist langweilig.",
+   "Sie findet Fußball sehr langweilig."
+  ],
+  "page": 20
+ },
+ {
+  "head": "der/das Laptop, -s",
+  "forms": [],
+  "examples": [
+   "Ich brauche einen neuen Laptop."
+  ],
+  "page": 20
+ },
+ {
+  "head": "lassen",
+  "forms": [
+   "lässt",
+   "hat gelassen"
+  ],
+  "examples": [
+   "Lass mich in Ruhe!",
+   "Kann ich mein Auto hier stehen lassen?",
+   "Ich kann meine kleine Tochter noch nicht allein lassen."
+  ],
+  "page": 20
+ },
+ {
+  "head": "laufen",
+  "forms": [
+   "läuft",
+   "ist gelaufen"
+  ],
+  "examples": [
+   "Ich gehe jeden Morgen laufen.",
+   "Unsere Tochter ist erst ein Jahr alt, aber sie kann schon laufen.",
+   "Wann läuft der Film?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "laut",
+  "forms": [],
+  "examples": [
+   "Nicht so laut! Das Baby schläft."
+  ],
+  "page": 20
+ },
+ {
+  "head": "leben",
+  "forms": [
+   "lebt",
+   "hat gelebt"
+  ],
+  "examples": [
+   "Sie lebt bei ihrer Schwester.",
+   "Ihre Großeltern leben nicht mehr."
+  ],
+  "page": 20
+ },
+ {
+  "head": "das Leben, -",
+  "forms": [],
+  "examples": [
+   "Hier in London ist das Leben teuer."
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Lebensmittel (Pl.)",
+  "forms": [],
+  "examples": [
+   "Lebensmittel bekommen Sie im Supermarkt."
+  ],
+  "page": 20
+ },
+ {
+  "head": "leer",
+  "forms": [],
+  "examples": [
+   "Die Kanne ist fast leer. Ich mache neuen Tee."
+  ],
+  "page": 20
+ },
+ {
+  "head": "legen",
+  "forms": [
+   "legt",
+   "hat gelegt"
+  ],
+  "examples": [
+   "Legen Sie das Buch auf den Tisch."
+  ],
+  "page": 20
+ },
+ {
+  "head": "leicht",
+  "forms": [],
+  "examples": [
+   "Das Paket ist leicht, es wiegt nur ein Kilo.",
+   "Die Aufgabe ist nicht leicht."
+  ],
+  "page": 20
+ },
+ {
+  "head": "leider",
+  "forms": [],
+  "examples": [
+   "Leider kann ich nicht kommen. Ich muss zum Arzt."
+  ],
+  "page": 20
+ },
+ {
+  "head": "leidtun/leid tun",
+  "forms": [
+   "tut leid",
+   "hat leidgetan"
+  ],
+  "examples": [
+   "Es tut mir leid, dass ich nicht kommen kann."
+  ],
+  "page": 20
+ },
+ {
+  "head": "leihen",
+  "forms": [
+   "leiht",
+   "hat geliehen"
+  ],
+  "examples": [
+   "Kannst du mir fünf Euro leihen?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "leise",
+  "forms": [],
+  "examples": [
+   "Seid leise. Die anderen schlafen schon."
+  ],
+  "page": 20
+ },
+ {
+  "head": "lernen",
+  "forms": [
+   "lernt",
+   "hat gelernt"
+  ],
+  "examples": [
+   "Wie lange lernen Sie schon Deutsch?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "lesen",
+  "forms": [
+   "liest",
+   "hat gelesen"
+  ],
+  "examples": [
+   "In der Schule lesen wir ein Buch von Goethe."
+  ],
+  "page": 20
+ },
+ {
+  "head": "letzt-",
+  "forms": [],
+  "examples": [
+   "Morgen ist der letzte Kurstag.",
+   "Was hast du letzte Woche gemacht?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Leute (Pl.)",
+  "forms": [],
+  "examples": [
+   "Auf der Party sind viele Leute."
+  ],
+  "page": 20
+ },
+ {
+  "head": "das Licht, -er",
+  "forms": [],
+  "examples": [
+   "Es ist so dunkel. Mach bitte das Licht an!"
+  ],
+  "page": 20
+ },
+ {
+  "head": "lieb-",
+  "forms": [],
+  "examples": [
+   "Liebe Susanne, lieber Hans, Ich fahre lieber mit dem Zug als mit dem Bus.",
+   "Möchtest du Pommes oder lieber eine Pizza?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "lieben",
+  "forms": [
+   "liebt",
+   "hat geliebt"
+  ],
+  "examples": [
+   "Ich liebe dich!"
+  ],
+  "page": 20
+ },
+ {
+  "head": "Lieblings-",
+  "forms": [],
+  "examples": [
+   "Meine Lieblingsfarbe ist Blau."
+  ],
+  "page": 20
+ },
+ {
+  "head": "der Link, -s",
+  "forms": [],
+  "examples": [
+   "Ich schicke dir einen Link zu Deutschübungen."
+  ],
+  "page": 20
+ },
+ {
+  "head": "links",
+  "forms": [],
+  "examples": [
+   "Gehen Sie die nächste Straße links."
+  ],
+  "page": 20
+ },
+ {
+  "head": "der Löffel, -",
+  "forms": [],
+  "examples": [
+   "Bitte bringen Sie mir einen Löffel."
+  ],
+  "page": 20
+ },
+ {
+  "head": "das Lokal, -e",
+  "forms": [],
+  "examples": [
+   "Gibt es hier in der Nähe ein gutes Lokal?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Lüge, -n",
+  "forms": [],
+  "examples": [
+   "Das stimmt nicht! Das ist eine Lüge!"
+  ],
+  "page": 20
+ },
+ {
+  "head": "lügen",
+  "forms": [
+   "lügt",
+   "hat gelogen"
+  ],
+  "examples": [
+   "Du sollst nicht lügen.",
+   "Glaub ihm nicht, er lügt."
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Lust (Sg.)",
+  "forms": [],
+  "examples": [
+   "Gehen wir heute Abend ins Kino? - Nein, ich habe keine Lust.",
+   "Ich habe Lust auf Schokolade."
+  ],
+  "page": 20
+ },
+ {
+  "head": "lustig",
+  "forms": [],
+  "examples": [
+   "Warum lacht ihr? Was ist so lustig?",
+   "Ich mag lustige Filme."
+  ],
+  "page": 20
+ },
+ {
+  "head": "machen",
+  "forms": [
+   "macht",
+   "hat gemacht"
+  ],
+  "examples": [
+   "Was machst du heute Abend?",
+   "Ich muss jetzt das Essen machen.",
+   "Das macht 5 Euro 95.",
+   "Entschuldigung! - Das macht doch nichts."
+  ],
+  "page": 20
+ },
+ {
+  "head": "das Mädchen, -",
+  "forms": [],
+  "examples": [
+   "Familie Kurz bekommt ein Baby. – Junge oder Mädchen?"
+  ],
+  "page": 20
+ },
+ {
+  "head": "der Magen, ¨-",
+  "forms": [],
+  "examples": [
+   "Mein Magen tut weh."
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Mailbox, -en",
+  "forms": [],
+  "examples": [
+   "Hier ist die Mailbox von Susanne König.",
+   "Ich habe dir auf die Mailbox gesprochen."
+  ],
+  "page": 20
+ },
+ {
+  "head": "mal / das Mal",
+  "forms": [],
+  "examples": [
+   "Sag mal, wie gefällt dir mein neues Kleid?",
+   "Das erste Mal war ich vor fünf Jahren in England.",
+   "Tschüss, bis zum nächsten Mal!"
+  ],
+  "page": 20
+ },
+ {
+  "head": "malen",
+  "forms": [
+   "malt",
+   "hat gemalt"
+  ],
+  "examples": [
+   "Mein Sohn kann gut malen."
+  ],
+  "page": 20
+ },
+ {
+  "head": "man",
+  "forms": [],
+  "examples": [
+   "Wie schreibt man das?",
+   "Hier darf man nicht rauchen."
+  ],
+  "page": 20
+ },
+ {
+  "head": "manch-",
+  "forms": [],
+  "examples": [
+   "Manche Nachbarn sind unfreundlich."
+  ],
+  "page": 20
+ },
+ {
+  "head": "manchmal",
+  "forms": [],
+  "examples": [
+   "Manchmal essen wir im Restaurant.",
+   "Rauchen Sie? - Manchmal."
+  ],
+  "page": 20
+ },
+ {
+  "head": "der Mann, ¨-er",
+  "forms": [],
+  "examples": [
+   "Mein Mann ist Polizist."
+  ],
+  "page": 20
+ },
+ {
+  "head": "männlich",
+  "forms": [],
+  "examples": [
+   "Bitte wählen Sie: „weiblich“ oder „männlich“."
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Mannschaft,-en",
+  "forms": [],
+  "examples": [
+   "Meine Lieblingsmannschaft hat 1:0 verloren."
+  ],
+  "page": 20
+ },
+ {
+  "head": "der Mantel, ¨-",
+  "forms": [],
+  "examples": [
+   "Es ist kalt. Zieh deinen Mantel an!"
+  ],
+  "page": 20
+ },
+ {
+  "head": "der Markt, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich gehe heute auf den Markt.",
+   "Samstags ist hier Markt."
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Maschine, -n",
+  "forms": [],
+  "examples": [
+   "Die Waschmaschine funktioniert sehr gut."
+  ],
+  "page": 20
+ },
+ {
+  "head": "das Medikament,-e",
+  "forms": [],
+  "examples": [
+   "Nehmen Sie dieses Medikament dreimal pro Tag!"
+  ],
+  "page": 20
+ },
+ {
+  "head": "das Meer, -e",
+  "forms": [],
+  "examples": [
+   "Wir machen Urlaub am Meer."
+  ],
+  "page": 20
+ },
+ {
+  "head": "mehr",
+  "forms": [],
+  "examples": [
+   "Dieses Auto kostet 1.000 Euro mehr als das andere.",
+   "Mehr kann ich nicht essen!",
+   "Ich möchte mehr Taschengeld."
+  ],
+  "page": 20
+ },
+ {
+  "head": "meinen",
+  "forms": [
+   "meint",
+   "meistens"
+  ],
+  "examples": [
+   "Wie meinst du das? Erklär mir das bitte genauer!",
+   "Meistens trinke ich zum Frühstück nur einen Kaffee."
+  ],
+  "page": 20
+ },
+ {
+  "head": "die Menge, -n",
+  "forms": [],
+  "examples": [
+   "Wir haben noch eine Menge Zeit.",
+   "Ich kenne eine Menge Leute in dieser Stadt."
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Mensch, -en",
+  "forms": [],
+  "examples": [
+   "Die Menschen sind hier ein bisschen anders als im Süden."
+  ],
+  "page": 21
+ },
+ {
+  "head": "merken",
+  "forms": [
+   "merkt",
+   "hat gemerkt"
+  ],
+  "examples": [
+   "Ich kann mir keine Zahlen merken. Ich vergesse sie sofort.",
+   "Merkst du, dass es wärmer wird?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Messe, -n",
+  "forms": [],
+  "examples": [
+   "Kommst du mit zur Buchmesse nach Frankfurt?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "das Messer, -",
+  "forms": [],
+  "examples": [
+   "Das Messer schneidet nicht gut.",
+   "Ich habe nur ein Messer. Kannst du mir bitte noch eine Gabel bringen?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Miete, -n",
+  "forms": [],
+  "examples": [
+   "Wie viel Miete bezahlst du für deine Wohnung?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "mieten",
+  "forms": [
+   "mietet",
+   "hat gemietet"
+  ],
+  "examples": [
+   "Ich möchte ein Auto mieten."
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Milch (Sg.)",
+  "forms": [],
+  "examples": [
+   "Die Milch steht im Kühlschrank."
+  ],
+  "page": 21
+ },
+ {
+  "head": "mindestens",
+  "forms": [],
+  "examples": [
+   "Bitte kommen Sie mindestens zwei Stunden vor Ihrem Flug zum Flughafen.",
+   "Schreiben Sie mindestens sieben Sätze!",
+   "Ich warte schon mindestens 20 Minuten. Wann kommst du denn endlich?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "das Mineralwasser (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ein Glas Mineralwasser, bitte."
+  ],
+  "page": 21
+ },
+ {
+  "head": "mit (+ mitbringen/ -kommen/-machen/Fahren -nehmen/-spielen)",
+  "forms": [],
+  "examples": [
+   "Trinken Sie den Kaffee mit oder ohne Zucker?",
+   "wir mit dem Auto oder mit dem Zug nach Hamburg?",
+   "Ich komme mit meinem Freund.",
+   "Ich gehe einkaufen. Soll ich dir was mitbringen?",
+   "Ich gehe ins Kino. Kommst du mit?",
+   "Wir organisieren ein Fest. Möchtest du auch mitmachen?",
+   "Wir fahren am Wochenende in die Berge. Ich muss mein Zelt mitnehmen.",
+   "Warum spielt ihr nicht mit?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Mitarbeiter, -",
+  "forms": [],
+  "examples": [
+   "Unsere Firma hat sieben Mitarbeiter."
+  ],
+  "page": 21
+ },
+ {
+  "head": "das Mittagessen, -",
+  "forms": [],
+  "examples": [
+   "Um zwölf Uhr gibt es Mittagessen."
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Mitte, -n",
+  "forms": [],
+  "examples": [
+   "Den Schrank stellen wir an die Wand, den Tisch in die Mitte.",
+   "Ich habe bis Mitte August frei."
+  ],
+  "page": 21
+ },
+ {
+  "head": "das Mittel, -",
+  "forms": [],
+  "examples": [
+   "Haben Sie ein Mittel gegen Magenschmerzen?",
+   "Das neue Waschmittel ist sehr gut."
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Möbel (Pl.)",
+  "forms": [],
+  "examples": [
+   "Eure Möbel sind sehr schön."
+  ],
+  "page": 21
+ },
+ {
+  "head": "das Mobiltelefon, -e",
+  "forms": [],
+  "examples": [
+   "Wie kann ich Sie erreichen? Haben Sie ein Mobiltelefon?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "möchten",
+  "forms": [
+   "möchte",
+   "mochte",
+   "hat gemocht"
+  ],
+  "examples": [
+   "Was möchten Sie trinken?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Mode, -n",
+  "forms": [],
+  "examples": [
+   "Wie findest du die neue Mode?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Moment, -e",
+  "forms": [],
+  "examples": [
+   "Einen Moment, bitte.",
+   "Warten Sie bitte einen Moment.",
+   "Ich habe im Moment sehr viel zu tun."
+  ],
+  "page": 21
+ },
+ {
+  "head": "morgen",
+  "forms": [],
+  "examples": [
+   "Morgen beginnt die Schule erst um zehn Uhr."
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Motor, -en",
+  "forms": [],
+  "examples": [
+   "Der Motor ist kaputt. Das Auto fährt nicht mehr."
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Motorroller, -",
+  "forms": [],
+  "examples": [
+   "Oskar fährt mit dem Motorroller zur Arbeit."
+  ],
+  "page": 21
+ },
+ {
+  "head": "müde",
+  "forms": [],
+  "examples": [
+   "Ich bin müde. Ich gehe schlafen."
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Müll (Sg.)",
+  "forms": [],
+  "examples": [
+   "Bringst du bitte den Müll raus?",
+   "Kann ich die Zeitungen wegwerfen? - Ja, sie sind alt. Bring/Wirf sie bitte in den Müll!"
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Mund, ¨-er",
+  "forms": [],
+  "examples": [
+   "Öffnen Sie bitte den Mund. Ich möchte in Ihren Hals sehen."
+  ],
+  "page": 21
+ },
+ {
+  "head": "das Museum, -een",
+  "forms": [],
+  "examples": [
+   "Im Kunstmuseum gibt es eine neue Ausstellung."
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Musik (Sg.)",
+  "forms": [],
+  "examples": [
+   "Wie findest du die Musik?",
+   "Spanische Musik gefällt mir gut."
+  ],
+  "page": 21
+ },
+ {
+  "head": "müssen",
+  "forms": [
+   "muss",
+   "musste"
+  ],
+  "examples": [
+   "Ich muss jeden Tag von 8 Uhr bis 18 Uhr arbeiten."
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Mütze, -n",
+  "forms": [],
+  "examples": [
+   "Haben Sie rote Mützen?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "nach",
+  "forms": [],
+  "examples": [
+   "Ich gehe jetzt nach Hause.",
+   "Ich fliege nach München.",
+   "Es ist schon fünf nach zwölf.",
+   "Wir treffen uns nach der Arbeit."
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Nachbar, -n",
+  "forms": [],
+  "examples": [
+   "Mein Nachbar kommt aus Brasilien und meine"
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Nachbarin,-nen",
+  "forms": [],
+  "examples": [
+   "Nachbarin ist Italienerin.",
+   "Die neuen Nachbarn sind sehr nett."
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Nachricht, -en",
+  "forms": [],
+  "examples": [
+   "Ich sehe abends immer die Nachrichten im Fernsehen.",
+   "Kommst du mit ins Kino? - Ich weiß es noch nicht.",
+   "Ich schreibe dir später eine Nachricht.",
+   "Sie haben keine neuen Nachrichten."
+  ],
+  "page": 21
+ },
+ {
+  "head": "nächste",
+  "forms": [
+   "-er",
+   "-es"
+  ],
+  "examples": [
+   "Sehen wir uns nächste Woche?",
+   "Ihr nächster Termin ist in einem Monat.",
+   "Bis nächstes Mal!"
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Nähe (Sg.)",
+  "forms": [],
+  "examples": [
+   "Die Post ist in der Nähe vom Bahnhof."
+  ],
+  "page": 21
+ },
+ {
+  "head": "der Name, -n",
+  "forms": [],
+  "examples": [
+   "Wie ist Ihr Name?",
+   "Mein Name ist Thomas Schmidt.",
+   "Mein Vorname ist Thomas; Schmidt ist der Familien- name."
+  ],
+  "page": 21
+ },
+ {
+  "head": "nass",
+  "forms": [],
+  "examples": [
+   "Geh nicht mit den nassen Schuhen ins Wohnzimmer!",
+   "Du bist ja ganz nass. Hast du den Regenschirm vergessen?"
+  ],
+  "page": 21
+ },
+ {
+  "head": "die Natur (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ich bin gern draußen in der Natur."
+  ],
+  "page": 21
+ },
+ {
+  "head": "natürlich",
+  "forms": [],
+  "examples": [
+   "Natürlich helfen wir dir.",
+   "Kommst du zu meiner Party? – Natürlich."
+  ],
+  "page": 21
+ },
+ {
+  "head": "neben",
+  "forms": [],
+  "examples": [
+   "Neben mir ist noch ein Platz frei."
+  ],
+  "page": 21
+ },
+ {
+  "head": "hat genommen",
+  "forms": [],
+  "examples": [
+   "Was möchten Sie? – Ich nehme einen Salat.",
+   "Ich nehme den Bus."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nein",
+  "forms": [],
+  "examples": [
+   "Möchten Sie ein Stück Kuchen? – Nein, danke.",
+   "Fährst du auch nach München? – Nein, ich habe keine Zeit."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nennen",
+  "forms": [
+   "nennt",
+   "hat genannt"
+  ],
+  "examples": [
+   "Mein Freund heißt Alexander, aber alle nennen ihn Alex."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nervös",
+  "forms": [],
+  "examples": [
+   "Bei Prüfungen bin ich immer sehr nervös."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nett",
+  "forms": [],
+  "examples": [
+   "Ich habe viele nette Kollegen.",
+   "Vielen Dank! Das ist sehr nett von dir."
+  ],
+  "page": 22
+ },
+ {
+  "head": "neu",
+  "forms": [],
+  "examples": [
+   "Ich bin der neue Mitarbeiter.",
+   "Wir haben eine neue Wohnung.",
+   "Zeig mal! Ist das dein neues Handy?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "nicht",
+  "forms": [],
+  "examples": [
+   "Das stimmt nicht.",
+   "Ich kann morgen leider nicht kommen.",
+   "Lisa wohnt nicht in Hamburg, sie wohnt in Bremen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nichts",
+  "forms": [],
+  "examples": [
+   "Das macht nichts.",
+   "Hier kaufe ich nichts. Der Laden gefällt mir nicht."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nie",
+  "forms": [],
+  "examples": [
+   "Er kommt nie pünktlich."
+  ],
+  "page": 22
+ },
+ {
+  "head": "niemand",
+  "forms": [],
+  "examples": [
+   "Hier ist niemand.",
+   "Hier ist der Anrufbeantworter von Familie Klein.",
+   "Leider ist im Moment niemand zu Hause."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nirgends",
+  "forms": [],
+  "examples": [
+   "Hier kann man nirgends parken.",
+   "Wo ist Stefan? Ich kann ihn nirgends sehen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "noch",
+  "forms": [],
+  "examples": [
+   "Vielleicht kommt er noch.",
+   "Es dauert noch ein paar Minuten.",
+   "Ich habe noch 20 Euro."
+  ],
+  "page": 22
+ },
+ {
+  "head": "normal",
+  "forms": [],
+  "examples": [
+   "Das ist doch ganz normal."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Note, -n",
+  "forms": [],
+  "examples": [
+   "Eva hat immer sehr gute Noten in Deutsch."
+  ],
+  "page": 22
+ },
+ {
+  "head": "notieren",
+  "forms": [
+   "notiert",
+   "hat notiert"
+  ],
+  "examples": [
+   "Notieren Sie bitte alle wichtigen Informationen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Notiz, -en",
+  "forms": [],
+  "examples": [
+   "Schreib mir bitte eine Notiz.",
+   "Haben Sie einen Notizzettel für mich?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "notwendig",
+  "forms": [],
+  "examples": [
+   "Muss ich noch einmal kommen? – Nein, das ist nicht notwendig."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Nudel, -n",
+  "forms": [],
+  "examples": [
+   "Möchten Sie lieber Reis oder Nudeln? – Lieber Nudeln, bitte."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Nummer, -n",
+  "forms": [],
+  "examples": [
+   "Sie haben Zimmer Nummer zwölf.",
+   "Welche Hausnummer haben Sie?",
+   "Können Sie mir bitte Ihre Nummer geben?",
+   "Haben Sie die Bluse auch eine Nummer kleiner?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "nur",
+  "forms": [],
+  "examples": [
+   "Ich möchte nur ein Glas Wasser.",
+   "Das T-Shirt kostet nur fünf Euro."
+  ],
+  "page": 22
+ },
+ {
+  "head": "nützlich",
+  "forms": [],
+  "examples": [
+   "Danke für den Tipp. Er war sehr nützlich."
+  ],
+  "page": 22
+ },
+ {
+  "head": "oben",
+  "forms": [],
+  "examples": [
+   "Ich wohne oben im 4. Stock."
+  ],
+  "page": 22
+ },
+ {
+  "head": "offen",
+  "forms": [],
+  "examples": [
+   "Ist das Fenster im Bad noch offen?",
+   "Ich glaube, der Supermarkt ist jetzt noch offen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "öffnen",
+  "forms": [
+   "öffnet",
+   "hat geöffnet"
+  ],
+  "examples": [
+   "Ich öffne die Tür.",
+   "Der Laden ist samstags bis 16.00 Uhr geöffnet."
+  ],
+  "page": 22
+ },
+ {
+  "head": "oft",
+  "forms": [],
+  "examples": [
+   "Ich gehe nicht oft ins Kino."
+  ],
+  "page": 22
+ },
+ {
+  "head": "ohne",
+  "forms": [],
+  "examples": [
+   "Bitte einen Kaffee ohne Milch und Zucker.",
+   "Schaffst du das auch ohne mich oder soll ich dir helfen?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "das Ohr, -en",
+  "forms": [],
+  "examples": [
+   "Ich habe Ohrenschmerzen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "das Öl, -e",
+  "forms": [],
+  "examples": [
+   "Machen wir den Salat mit Öl?",
+   "Können Sie bei meinem Auto bitte das Öl kontrollieren?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "online",
+  "forms": [],
+  "examples": [
+   "Wann bist du wieder online?",
+   "Ich habe hier kein Internet. Ich bin erst heute Abend wieder online.",
+   "Sie können das Geld auch online überweisen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Orange, -n",
+  "forms": [],
+  "examples": [
+   "Ich esse gern Orangen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Ordnung, -en",
+  "forms": [],
+  "examples": [
+   "Er hat seine Hausaufgabe gut gemacht. Das ist alles in Ordnung.",
+   "Ich mache gleich Ordnung in meinem Zimmer."
+  ],
+  "page": 22
+ },
+ {
+  "head": "organisieren",
+  "forms": [
+   "organisiert",
+   "hat organisiert"
+  ],
+  "examples": [
+   "Frau Gomez organisiert unseren Ausflug.",
+   "Hast du schon alles für deinen Urlaub organisiert?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "der Ort, -e",
+  "forms": [],
+  "examples": [
+   "Vergessen Sie Ort und Datum nicht, wenn Sie einen Brief schreiben.",
+   "Der Ort liegt in den Bergen.",
+   "Wohnort: Köln."
+  ],
+  "page": 22
+ },
+ {
+  "head": "das Paar, -e",
+  "forms": [],
+  "examples": [
+   "Romeo und Julia sind ein Paar.",
+   "Ich brauche ein Paar Schuhe."
+  ],
+  "page": 22
+ },
+ {
+  "head": "ein paar",
+  "forms": [],
+  "examples": [
+   "Wir fahren ein paar Tage ans Meer.",
+   "Hast du ein paar Minuten Zeit?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "packen",
+  "forms": [
+   "packt",
+   "hat gepackt"
+  ],
+  "examples": [
+   "Ich muss noch meinen Koffer packen."
+  ],
+  "page": 22
+ },
+ {
+  "head": "das Paket, -e",
+  "forms": [],
+  "examples": [
+   "Bringst du bitte das Paket zur Post?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "das Papier, -e",
+  "forms": [],
+  "examples": [
+   "Hier sind Papier und Bleistift."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Papiere (Pl.)",
+  "forms": [],
+  "examples": [
+   "Haben Sie Ihre Papiere dabei?"
+  ],
+  "page": 22
+ },
+ {
+  "head": "das Parfüm, -s",
+  "forms": [],
+  "examples": [
+   "Ich suche ein Parfum als Geschenk für meine Frau."
+  ],
+  "page": 22
+ },
+ {
+  "head": "der Park, -s",
+  "forms": [],
+  "examples": [
+   "Ich gehe gern im Park spazieren."
+  ],
+  "page": 22
+ },
+ {
+  "head": "parken",
+  "forms": [
+   "parkt",
+   "hat geparkt"
+  ],
+  "examples": [
+   "Darf ich hier parken?",
+   "Hier ist Parken verboten."
+  ],
+  "page": 22
+ },
+ {
+  "head": "der Partner, -",
+  "forms": [],
+  "examples": [
+   "Veronika ist meine Partnerin."
+  ],
+  "page": 22
+ },
+ {
+  "head": "die Partnerin, -nen",
+  "forms": [],
+  "examples": [],
+  "page": 22
+ },
+ {
+  "head": "die Party, -s",
+  "forms": [],
+  "examples": [
+   "Heute Abend machen wir eine Party."
+  ],
+  "page": 22
+ },
+ {
+  "head": "der Pass, ¨-e",
+  "forms": [],
+  "examples": [
+   "Am Flughafen brauchst du deinen Pass."
+  ],
+  "page": 22
+ },
+ {
+  "head": "das Passwort, ¨-er",
+  "forms": [],
+  "examples": [
+   "Bitte schreiben Sie Ihr Passwort.",
+   "Sie brauchen ein Passwort.",
+   "Ich habe mein Passwort vergessen."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Pause, -n",
+  "forms": [],
+  "examples": [
+   "Von 12.00 bis 12.30 Uhr haben wir Mittagspause."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Person, -en",
+  "forms": [],
+  "examples": [
+   "Eintritt pro Person: 5 Euro."
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Pferd, -e",
+  "forms": [],
+  "examples": [
+   "Amira liebt Pferde. Sie reitet seit zehn Jahren."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Pflanze, -n",
+  "forms": [],
+  "examples": [
+   "Können Sie sich bitte um unsere Pflanzen kümmern? Wir sind nächste Woche im Urlaub."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Pizza, -s/-en",
+  "forms": [],
+  "examples": [
+   "Mein Lieblingsessen ist Pizza.",
+   "Eine Pizza mit viel Käse, bitte."
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Plakat, -e",
+  "forms": [],
+  "examples": [
+   "Wir machen im Unterricht ein Plakat zum Thema „Essen und Trinken“."
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Plan, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich kaufe mir einen Stadtplan."
+  ],
+  "page": 23
+ },
+ {
+  "head": "planen",
+  "forms": [
+   "plant",
+   "hat geplant"
+  ],
+  "examples": [
+   "Wir sollen zusammen eine Klassenparty planen.",
+   "Morgen schwimmen ... ist ein guter Plan."
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Platz, ¨-e",
+  "forms": [],
+  "examples": [
+   "Hier ist noch ein Platz frei.",
+   "Bitte nehmen Sie Platz!",
+   "Ich wohne am Messeplatz 5.",
+   "Ich finde keinen Parkplatz."
+  ],
+  "page": 23
+ },
+ {
+  "head": "plötzlich",
+  "forms": [],
+  "examples": [
+   "Plötzlich war das Licht aus."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Polizei (Sg.)",
+  "forms": [],
+  "examples": [
+   "Rufen Sie die Polizei!"
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Pommes frites (Pl.)",
+  "forms": [],
+  "examples": [
+   "Die Kinder essen Bratwurst mit Pommes frites."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Portion, -en",
+  "forms": [],
+  "examples": [
+   "Ich nehme eine kleine Portion Eis."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Post (Sg.)",
+  "forms": [],
+  "examples": [
+   "Entschuldigung, wo ist die Post?",
+   "Ist Post für mich da?"
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Poster, -",
+  "forms": [],
+  "examples": [
+   "Das Poster hängt über dem Bett."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Postkarte, -n",
+  "forms": [],
+  "examples": [
+   "Schreibst du mir eine Postkarte aus Kanada?"
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Postleitzahl, -en",
+  "forms": [],
+  "examples": [
+   "Wie ist Ihre Postleitzahl?"
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Praktikum, -a",
+  "forms": [],
+  "examples": [
+   "Ich mache ein Praktikum bei Siemens."
+  ],
+  "page": 23
+ },
+ {
+  "head": "praktisch",
+  "forms": [],
+  "examples": [
+   "Mit meinem neuen Handy kann ich auch im Internet surfen und Fotos machen. Das finde ich sehr praktisch."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Praxis, -en",
+  "forms": [],
+  "examples": [
+   "Unsere Praxis ist ab acht Uhr geöffnet. Frau Doktor Weiß hat ab neun Uhr Sprechstunde."
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Preis, -e",
+  "forms": [],
+  "examples": [
+   "Die Preise sind hier viel höher als bei uns."
+  ],
+  "page": 23
+ },
+ {
+  "head": "preiswert",
+  "forms": [],
+  "examples": [
+   "Die Jacke ist sehr preiswert. Sie kostet nur 15 Euro."
+  ],
+  "page": 23
+ },
+ {
+  "head": "privat",
+  "forms": [],
+  "examples": [
+   "Das ist meine Nummer im Büro und das ist meine private Handynummer.",
+   "Dieser Strand ist privat. Wir dürfen hier nicht schwimmen gehen.",
+   "Hey, du darfst die Mail nicht lesen! Sie ist privat."
+  ],
+  "page": 23
+ },
+ {
+  "head": "pro",
+  "forms": [],
+  "examples": [
+   "Das Zimmer kostet 100 Euro pro Nacht."
+  ],
+  "page": 23
+ },
+ {
+  "head": "probieren",
+  "forms": [
+   "probiert",
+   "das Projekt, -e"
+  ],
+  "examples": [
+   "Möchten Sie den Käse probieren?",
+   "Die Tür geht schwer auf. Probier mal!",
+   "Wir machen ein Projekt über Sehenswürdigkeiten in unserer Stadt."
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Prospekt, -e",
+  "forms": [],
+  "examples": [
+   "Bitte schicken Sie mir einen Prospekt von Ihrem Hotel."
+  ],
+  "page": 23
+ },
+ {
+  "head": "prüfen",
+  "forms": [
+   "prüft",
+   "hat geprüft"
+  ],
+  "examples": [
+   "Bitte prüfen Sie die Rechnung sofort."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Prüfung, -en",
+  "forms": [],
+  "examples": [
+   "Ich habe die Prüfung bestanden."
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Pullover, -",
+  "forms": [],
+  "examples": [
+   "Ich muss mir einen Pullover kaufen."
+  ],
+  "page": 23
+ },
+ {
+  "head": "pünktlich",
+  "forms": [],
+  "examples": [
+   "Der Bus fährt pünktlich um acht Uhr.",
+   "Herr Müller ist immer pünktlich."
+  ],
+  "page": 23
+ },
+ {
+  "head": "putzen",
+  "forms": [
+   "putzt",
+   "hat geputzt"
+  ],
+  "examples": [
+   "Ich muss heute noch das Bad putzen."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Qualität, -en",
+  "forms": [],
+  "examples": [
+   "Dieser Fernseher hat eine gute Qualität.",
+   "Ich finde die Qualität wichtiger als den Preis."
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Quiz (Sg.)",
+  "forms": [],
+  "examples": [
+   "Er schaut gern Quizsendungen an.",
+   "Sie hat beim Quiz gewonnen."
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Radio, -s",
+  "forms": [],
+  "examples": [
+   "Ich höre im Auto gern Radio."
+  ],
+  "page": 23
+ },
+ {
+  "head": "raten",
+  "forms": [
+   "rät",
+   "hat geraten"
+  ],
+  "examples": [
+   "Ich weiß nicht, welches Handy ich kaufen soll. Was raten Sie mir?",
+   "Rate mal, wen ich heute gesehen habe! Deinen Lehrer."
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Rathaus, ¨-er",
+  "forms": [],
+  "examples": [
+   "Das Formular bekommen Sie im Rathaus.",
+   "Sie müssen sich im Rathaus anmelden."
+  ],
+  "page": 23
+ },
+ {
+  "head": "das Rätsel, -",
+  "forms": [],
+  "examples": [
+   "Das Rätsel ist schwierig! Ich weiß die Antwort nicht."
+  ],
+  "page": 23
+ },
+ {
+  "head": "rauchen",
+  "forms": [
+   "raucht",
+   "hat geraucht"
+  ],
+  "examples": [
+   "Stört es Sie, wenn ich rauche?",
+   "Rauchen ist hier verboten!"
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Raum, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der Unterricht findet heute in Raum 332 statt."
+  ],
+  "page": 23
+ },
+ {
+  "head": "rechnen",
+  "forms": [
+   "rechnet",
+   "hat gerechnet"
+  ],
+  "examples": [
+   "Sarah kann gut rechnen."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Rechnung, -en",
+  "forms": [],
+  "examples": [
+   "Schicken Sie die Rechnung an mich.",
+   "Bitte, die Rechnung!"
+  ],
+  "page": 23
+ },
+ {
+  "head": "recht haben",
+  "forms": [
+   "hat recht",
+   "hatte recht",
+   "hat recht gehabt"
+  ],
+  "examples": [
+   "Du hast (nicht) recht."
+  ],
+  "page": 23
+ },
+ {
+  "head": "rechts",
+  "forms": [],
+  "examples": [
+   "Der Bahnhof ist hier rechts."
+  ],
+  "page": 23
+ },
+ {
+  "head": "reden",
+  "forms": [
+   "redet",
+   "hat geredet"
+  ],
+  "examples": [
+   "Mit meiner Freundin kann ich über alles reden.",
+   "Rede nicht so viel!"
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Regen (Sg.)",
+  "forms": [],
+  "examples": [
+   "Bei Regen gehe ich nicht aus dem Haus."
+  ],
+  "page": 23
+ },
+ {
+  "head": "regnen",
+  "forms": [
+   "regnet",
+   "hat geregnet"
+  ],
+  "examples": [
+   "Wenn es regnet, bleiben wir zu Hause."
+  ],
+  "page": 23
+ },
+ {
+  "head": "reich",
+  "forms": [],
+  "examples": [
+   "Lotte ist reich. Sie hat sehr viel Geld."
+  ],
+  "page": 23
+ },
+ {
+  "head": "der Reis (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ich esse gern Reis mit Gemüse und Fisch."
+  ],
+  "page": 24
+ },
+ {
+  "head": "die Reise, -n",
+  "forms": [],
+  "examples": [
+   "Wir machen eine Reise nach Österreich.",
+   "Ich mache nächste Woche eine Geschäftsreise."
+  ],
+  "page": 24
+ },
+ {
+  "head": "das Reisebüro, -s",
+  "forms": [],
+  "examples": [
+   "Wir organisieren eine Rundreise durch Deutschland.",
+   "Wir buchen die Reise im Reisebüro."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Reiseführer, -",
+  "forms": [],
+  "examples": [
+   "Ich kaufe mir einen Reiseführer von Berlin.",
+   "Unser Reiseführer heißt Robert und ist sehr sympathisch."
+  ],
+  "page": 24
+ },
+ {
+  "head": "reisen",
+  "forms": [
+   "reist",
+   "ist gereist"
+  ],
+  "examples": [
+   "Ich reise gern."
+  ],
+  "page": 24
+ },
+ {
+  "head": "reiten",
+  "forms": [
+   "reitet",
+   "ist geritten"
+  ],
+  "examples": [
+   "Möchtest du reiten lernen?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "renovieren",
+  "forms": [
+   "renoviert",
+   "hat renoviert"
+  ],
+  "examples": [
+   "Wir renovieren das ganze Haus."
+  ],
+  "page": 24
+ },
+ {
+  "head": "de Rentner, - /",
+  "forms": [],
+  "examples": [
+   "Mein Onkel arbeitet nicht mehr. Er ist Rentner."
+  ],
+  "page": 24
+ },
+ {
+  "head": "die Rentnerin, -nen",
+  "forms": [],
+  "examples": [],
+  "page": 24
+ },
+ {
+  "head": "die Reparatur, -en",
+  "forms": [],
+  "examples": [
+   "Die Reparatur ist sehr teuer."
+  ],
+  "page": 24
+ },
+ {
+  "head": "reparieren",
+  "forms": [
+   "repariert",
+   "hat repariert"
+  ],
+  "examples": [
+   "Er muss den Motor reparieren."
+  ],
+  "page": 24
+ },
+ {
+  "head": "reservieren",
+  "forms": [
+   "reserviert",
+   "reservierte",
+   "hat reserviert"
+  ],
+  "examples": [
+   "Reservieren Sie bitte ein Doppelzimmer.",
+   "Ich möchte gern einen Tisch für fünf Personen reservieren."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Rest, -e",
+  "forms": [],
+  "examples": [
+   "Hier sind 50 Euro. Den Rest gebe ich dir später.",
+   "Es ist noch ein Rest Suppe da. Möchtest du noch?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "das Restaurant, -s",
+  "forms": [],
+  "examples": [
+   "Wir essen heute in einem Restaurant."
+  ],
+  "page": 24
+ },
+ {
+  "head": "das Rezept, -e",
+  "forms": [],
+  "examples": [
+   "Dieser Kuchen schmeckt super! Kannst du mir bitte das Rezept geben?",
+   "Dieses Medikament gibt es nur auf Rezept."
+  ],
+  "page": 24
+ },
+ {
+  "head": "die Rezeption, en",
+  "forms": [],
+  "examples": [
+   "Geben Sie bitte den Schlüssel an der Rezeption ab."
+  ],
+  "page": 24
+ },
+ {
+  "head": "richtig",
+  "forms": [],
+  "examples": [
+   "Habe ich das richtig verstanden?",
+   "Das ist richtig."
+  ],
+  "page": 24
+ },
+ {
+  "head": "riechen",
+  "forms": [
+   "riecht",
+   "hat gerochen"
+  ],
+  "examples": [
+   "Diese Blumen riechen gut.",
+   "Hier riecht es nach Fisch."
+  ],
+  "page": 24
+ },
+ {
+  "head": "das Rind",
+  "forms": [],
+  "examples": [
+   "Ich esse nur Fleisch vom Rind."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Ring, -e",
+  "forms": [],
+  "examples": [
+   "Ich habe meinen Ring verloren."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Rock, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der Rock ist zu eng."
+  ],
+  "page": 24
+ },
+ {
+  "head": "romantisch",
+  "forms": [],
+  "examples": [
+   "Dieser Film ist sehr romantisch.",
+   "Meine Freundin ist total romantisch."
+  ],
+  "page": 24
+ },
+ {
+  "head": "die Rose, -n",
+  "forms": [],
+  "examples": [
+   "Er schenkt seiner Freundin rote Rosen zum Geburtstag."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Rücken, -",
+  "forms": [],
+  "examples": [
+   "Mein Rücken tut mir weh."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Rucksack, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich nehme lieber einen Rucksack als einen Koffer mit."
+  ],
+  "page": 24
+ },
+ {
+  "head": "rufen",
+  "forms": [
+   "ruft",
+   "rund"
+  ],
+  "examples": [
+   "Rufst du bitte die Kinder. Das Essen ist fertig.",
+   "Unser Wohnzimmertisch ist rund.",
+   "Bis Berlin sind es noch rund 80 Kilometer."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Rundgang, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der Rundgang durch das Schloss beginnt in wenigen Minuten."
+  ],
+  "page": 24
+ },
+ {
+  "head": "die Sache, -n",
+  "forms": [],
+  "examples": [
+   "Ihr könnt eure Sachen im Hotel lassen.",
+   "Nimm deine Sachen und komm!",
+   "Das ist meine Sache."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Saft, ¨-e",
+  "forms": [],
+  "examples": [
+   "Möchtest du einen Apfelsaft?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "sagen",
+  "forms": [
+   "sagt",
+   "hat gesagt"
+  ],
+  "examples": [
+   "Entschuldigung, was haben Sie gesagt?",
+   "Wie sagt man „sorry“ auf Deutsch?",
+   "Sag mal, wie geht es dir denn?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Salat, -e",
+  "forms": [],
+  "examples": [
+   "Wie schmeckt dir der Salat?",
+   "Möchten Sie zum Fisch einen Salat?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "das Salz, -e",
+  "forms": [],
+  "examples": [
+   "Entschuldigung, kann ich bitte Salz haben?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "sammeln",
+  "forms": [
+   "sammelt",
+   "hat gesammelt"
+  ],
+  "examples": [
+   "Peter sammelt Briefmarken.",
+   "Im Herbst sammeln wir im Wald bunte Blätter."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Satz, ¨-e",
+  "forms": [],
+  "examples": [
+   "Den letzten Satz verstehe ich nicht."
+  ],
+  "page": 24
+ },
+ {
+  "head": "sauber",
+  "forms": [],
+  "examples": [
+   "Bringen Sie mir bitte ein sauberes Glas!"
+  ],
+  "page": 24
+ },
+ {
+  "head": "sauer",
+  "forms": [],
+  "examples": [
+   "Zitronen sind mir zu sauer.",
+   "Was ist los? – Ich bin sauer. Ich muss am Wochen- ende zu Hause bleiben und darf nicht mit meinen Freunden ins Kino gehen."
+  ],
+  "page": 24
+ },
+ {
+  "head": "schade",
+  "forms": [],
+  "examples": [
+   "Schade, dass du nicht kommen kannst."
+  ],
+  "page": 24
+ },
+ {
+  "head": "schädlich",
+  "forms": [],
+  "examples": [
+   "Rauchen ist schädlich für die Gesundheit."
+  ],
+  "page": 24
+ },
+ {
+  "head": "schaffen",
+  "forms": [
+   "schafft",
+   "hat geschafft"
+  ],
+  "examples": [
+   "Kannst du mir bitte helfen? Ich schaffe das nicht alleine.",
+   "Geschafft! Das Projekt ist endlich fertig."
+  ],
+  "page": 24
+ },
+ {
+  "head": "der Schalter, -",
+  "forms": [],
+  "examples": [
+   "Gehen Sie bitte zum Schalter drei!",
+   "Der Lichtschalter ist neben der Tür."
+  ],
+  "page": 24
+ },
+ {
+  "head": "scharf",
+  "forms": [],
+  "examples": [
+   "Die Suppe ist mir zu scharf.",
+   "Pass auf! Das Messer ist sehr scharf."
+  ],
+  "page": 24
+ },
+ {
+  "head": "scheinen",
+  "forms": [
+   "scheint",
+   "hat geschienen"
+  ],
+  "examples": [
+   "Die Sonne scheint."
+  ],
+  "page": 24
+ },
+ {
+  "head": "schenken",
+  "forms": [
+   "schenkt",
+   "hat geschenkt"
+  ],
+  "examples": [
+   "Was schenken wir Michael zum Geburtstag?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "die Schere, -n",
+  "forms": [],
+  "examples": [
+   "Die Schere schneidet nicht gut. Hast du eine andere?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "schicken",
+  "forms": [
+   "schickt",
+   "hat geschickt"
+  ],
+  "examples": [
+   "Bitte schicken Sie mir eine E-Mail.",
+   "Ich schicke dir den Brief nach Hause."
+  ],
+  "page": 24
+ },
+ {
+  "head": "das Schiff, -e",
+  "forms": [],
+  "examples": [
+   "Wir fahren mit dem Schiff von Basel nach Köln."
+  ],
+  "page": 24
+ },
+ {
+  "head": "das Schild, -er",
+  "forms": [],
+  "examples": [
+   "Haben Sie das Schild nicht gesehen?"
+  ],
+  "page": 24
+ },
+ {
+  "head": "schimpfen",
+  "forms": [
+   "schimpft",
+   "das Schlafzimmer, schlecht"
+  ],
+  "examples": [
+   "Warum schimpfst du denn so laut? – Ich ärgere mich über mein Auto.",
+   "Hier ist das Schlafzimmer.",
+   "Das Wetter ist schlecht. Wir haben schon seit einer Woche schlechtes Wetter.",
+   "Mir ist schlecht!",
+   "Mir geht es schlecht. Ich habe Fieber."
+  ],
+  "page": 24
+ },
+ {
+  "head": "schließen",
+  "forms": [
+   "schließt",
+   "hat geschlossen"
+  ],
+  "examples": [
+   "Bitte schließen Sie die Tür.",
+   "Wir müssen uns beeilen, die Bank schließt um 18 Uhr."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schlimm",
+  "forms": [],
+  "examples": [
+   "Kein Problem, das ist nicht so schlimm."
+  ],
+  "page": 25
+ },
+ {
+  "head": "das Schloss, ¨-er",
+  "forms": [],
+  "examples": [
+   "Am Wochenende besichtigen wir Schloss Neuschwanstein.",
+   "An unserer Tür ist das Schloss kaputt."
+  ],
+  "page": 25
+ },
+ {
+  "head": "der Schluss, ¨-e",
+  "forms": [],
+  "examples": [
+   "Zum Schluss nochmals herzlichen Dank.",
+   "Ich muss jetzt Schluss machen. Bis bald!"
+  ],
+  "page": 25
+ },
+ {
+  "head": "der Schlüssel, -",
+  "forms": [],
+  "examples": [
+   "Ich gebe Ihnen noch den Zimmerschlüssel.",
+   "Ich finde meinen Schlüssel nicht."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schmecken",
+  "forms": [
+   "schmeckt",
+   "hat geschmeckt"
+  ],
+  "examples": [
+   "Schmeckt dir die Suppe?",
+   "Hat es Ihnen geschmeckt?",
+   "Schmeckt's?"
+  ],
+  "page": 25
+ },
+ {
+  "head": "der Schmerz, -en",
+  "forms": [],
+  "examples": [
+   "Haben Sie Schmerzen?",
+   "Ich habe Bauchschmerzen."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schmutzig",
+  "forms": [],
+  "examples": [
+   "Das Handtuch ist schmutzig."
+  ],
+  "page": 25
+ },
+ {
+  "head": "der Schnee (Sg.)",
+  "forms": [],
+  "examples": [
+   "In den Bergen liegt viel Schnee."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schneiden (sich)",
+  "forms": [
+   "schneidet",
+   "hat geschnitten"
+  ],
+  "examples": [
+   "Das Messer schneidet nicht gut.",
+   "Wer schneidet dir die Haare?",
+   "Aua! Ich habe mich geschnitten!"
+  ],
+  "page": 25
+ },
+ {
+  "head": "schneien",
+  "forms": [
+   "schneit",
+   "hat geschneit"
+  ],
+  "examples": [
+   "Morgen schneit es."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schnell",
+  "forms": [],
+  "examples": [
+   "Warum fährst du so schnell?"
+  ],
+  "page": 25
+ },
+ {
+  "head": "die Schokolade (Sg.)",
+  "forms": [],
+  "examples": [
+   "Julia liebt Schokolade."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schon",
+  "forms": [],
+  "examples": [
+   "Ist das Essen schon fertig?",
+   "Ich wohne schon seit fünf Jahren in Freiburg."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schön",
+  "forms": [],
+  "examples": [
+   "Schöne Ferien!",
+   "Das Bild ist sehr schön.",
+   "Schön, dass du kommst."
+  ],
+  "page": 25
+ },
+ {
+  "head": "der Schrank, ¨-e",
+  "forms": [],
+  "examples": [
+   "Die Gläser stehen im Schrank.",
+   "Legst du bitte die Handtücher in den Schrank?"
+  ],
+  "page": 25
+ },
+ {
+  "head": "schrecklich",
+  "forms": [],
+  "examples": [
+   "Ich finde ihren Rock schrecklich. Er sieht furchtbar aus!",
+   "Ich finde den Film schrecklick. Er macht mir Angst."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schreiben",
+  "forms": [
+   "schreibt",
+   "hat geschrieben"
+  ],
+  "examples": [
+   "Ich schreibe dir eine E-Mail."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schriftlich",
+  "forms": [],
+  "examples": [
+   "Sie müssen sich schriftlich anmelden.",
+   "Die schriftliche Prüfung dauert 70 Minuten."
+  ],
+  "page": 25
+ },
+ {
+  "head": "der Schuh, -e",
+  "forms": [],
+  "examples": [
+   "Zieh die Schuhe aus!"
+  ],
+  "page": 25
+ },
+ {
+  "head": "der Schüler, - /",
+  "forms": [],
+  "examples": [
+   "In meinem Kurs sind acht Schülerinnen und fünf"
+  ],
+  "page": 25
+ },
+ {
+  "head": "die Schülerin, -nen",
+  "forms": [],
+  "examples": [
+   "Schüler."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schwach",
+  "forms": [],
+  "examples": [
+   "Er ist krank und schwach.",
+   "Ich fühle mich sehr schwach.",
+   "Die Tabletten sind zu schwach. Sie helfen nicht."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schwanger",
+  "forms": [],
+  "examples": [
+   "Lena ist schwanger. Sie bekommt im Juli ein Kind."
+  ],
+  "page": 25
+ },
+ {
+  "head": "das Schwein, -e",
+  "forms": [],
+  "examples": [
+   "Ich esse kein Schweinefleisch."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schwer",
+  "forms": [],
+  "examples": [
+   "Wie schwer ist das Paket?",
+   "Das ist eine schwere Arbeit."
+  ],
+  "page": 25
+ },
+ {
+  "head": "schwierig",
+  "forms": [],
+  "examples": [
+   "Die Prüfung war nicht schwierig."
+  ],
+  "page": 25
+ },
+ {
+  "head": "das Schwimmbad, ¨-er",
+  "forms": [],
+  "examples": [
+   "Kommst du mit ins Schwimmbad?"
+  ],
+  "page": 25
+ },
+ {
+  "head": "schwimmen",
+  "forms": [
+   "schwimmt",
+   "ist geschwommen"
+  ],
+  "examples": [
+   "Ich schwimme täglich einen Kilometer."
+  ],
+  "page": 25
+ },
+ {
+  "head": "der See, -n",
+  "forms": [],
+  "examples": [
+   "Morgen fahren wir mal an einen See schwimmen.",
+   "Komm, wir fahren an den Bodensee."
+  ],
+  "page": 25
+ },
+ {
+  "head": "die See (Sg)",
+  "forms": [],
+  "examples": [
+   "Die See ist heute ruhig.",
+   "Wir machen Urlaub an der Nordsee."
+  ],
+  "page": 25
+ },
+ {
+  "head": "sehen",
+  "forms": [
+   "sieht",
+   "hat gesehen"
+  ],
+  "examples": [
+   "Ich kann dich nicht sehen.",
+   "Möchtest du einen Film sehen?",
+   "Ich habe Lisa lange nicht gesehen. Ist sie im Urlaub?",
+   "Darf ich mal Ihren Ausweis sehen?"
+  ],
+  "page": 25
+ },
+ {
+  "head": "die Sehenswürdigkeit, -en",
+  "forms": [],
+  "examples": [
+   "Welche Sehenswürdigkeiten gibt es in Frankfurt?"
+  ],
+  "page": 25
+ },
+ {
+  "head": "sehr",
+  "forms": [],
+  "examples": [
+   "Danke sehr!",
+   "Das Wetter ist heute sehr schön."
+  ],
+  "page": 25
+ },
+ {
+  "head": "die Seife, -n",
+  "forms": [],
+  "examples": [
+   "Hier gibt es keine Seife."
+  ],
+  "page": 25
+ },
+ {
+  "head": "sein",
+  "forms": [
+   "ist",
+   "war",
+   "ist gewesen"
+  ],
+  "examples": [
+   "Das sind meine Kollegen.",
+   "Ich bin Mechaniker.",
+   "Die Cola ist kalt.",
+   "Mir ist kalt.",
+   "Ich bin dreiundzwanzig.",
+   "Um halb elf ist Pause.",
+   "Frau Berger ist im Urlaub."
+  ],
+  "page": 25
+ },
+ {
+  "head": "an sein / aus sein",
+  "forms": [],
+  "examples": [
+   "Das Licht ist noch an/schon aus."
+  ],
+  "page": 25
+ },
+ {
+  "head": "auf sein",
+  "forms": [],
+  "examples": [
+   "Das Fenster ist noch auf."
+  ],
+  "page": 25
+ },
+ {
+  "head": "weg sein",
+  "forms": [],
+  "examples": [
+   "Herr Meier ist schon weg."
+  ],
+  "page": 25
+ },
+ {
+  "head": "zu sein",
+  "forms": [],
+  "examples": [
+   "Die Tür ist zu."
+  ],
+  "page": 25
+ },
+ {
+  "head": "seit",
+  "forms": [],
+  "examples": [
+   "Ich wohne seit drei Jahren in Köln."
+  ],
+  "page": 25
+ },
+ {
+  "head": "die Seite, -n",
+  "forms": [],
+  "examples": [
+   "Öffnen Sie das Kursbuch auf Seite 20.",
+   "Das ist die Bachstraße. Mein Haus ist auf der linken Seite."
+  ],
+  "page": 25
+ },
+ {
+  "head": "selbst",
+  "forms": [],
+  "examples": [
+   "Du musst mir nicht helfen, ich mache das selbst."
+  ],
+  "page": 25
+ },
+ {
+  "head": "die Sendung, -en",
+  "forms": [],
+  "examples": [
+   "Welche Sendungen schaust du gern an? – Ich mag Sportsendungen.",
+   "Diese Sendung ist nicht für Jugendliche unter"
+  ],
+  "page": 25
+ },
+ {
+  "head": "sicher",
+  "forms": [],
+  "examples": [
+   "Dieses Auto ist besonders sicher.",
+   "Ich bin ganz sicher, dass er kommt.",
+   "Er ist sicher gleich da."
+  ],
+  "page": 26
+ },
+ {
+  "head": "singen",
+  "forms": [
+   "singt",
+   "hat gesungen"
+  ],
+  "examples": [
+   "Er singt gern."
+  ],
+  "page": 26
+ },
+ {
+  "head": "die Situation, -en",
+  "forms": [],
+  "examples": [
+   "Ich bin in einer schwierigen Situation. Ich weiß nicht, was ich tun soll.",
+   "Lesen Sie die Anzeigen und die Aufgaben 11-15.",
+   "Welche Anzeige passt zu welcher Situation?"
+  ],
+  "page": 26
+ },
+ {
+  "head": "sitzen",
+  "forms": [
+   "sitzt",
+   "hat/ist gesessen"
+  ],
+  "examples": [
+   "Wo möchten Sie sitzen? – Bitte ganz hinten."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Ski, -, -er",
+  "forms": [],
+  "examples": [
+   "Gehen wir am Wochenende Ski fahren?",
+   "Er kauft sich neue Ski."
+  ],
+  "page": 26
+ },
+ {
+  "head": "so",
+  "forms": [],
+  "examples": [
+   "Sie müssen das so machen!",
+   "Fahren Sie bitte nicht so schnell!",
+   "Meine Frau ist so groß wie ich.",
+   "So, das war‘s/wär‘s!"
+  ],
+  "page": 26
+ },
+ {
+  "head": "das Sofa, -s",
+  "forms": [],
+  "examples": [
+   "Das Sofa ist bequem."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sofort",
+  "forms": [],
+  "examples": [
+   "Bitte antworten Sie sofort.",
+   "Sie können sich ab sofort für den Kurs anmelden."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sogar",
+  "forms": [],
+  "examples": [
+   "Heute ist es sehr kalt. In den Bergen schneit es sogar.",
+   "Zu meiner Hochzeit kommen viele Gäste. Sogar meine Tante aus Kanada kommt."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sollen",
+  "forms": [
+   "soll",
+   "sollte"
+  ],
+  "examples": [
+   "Wann soll ich kommen und was soll ich mitbringen?",
+   "Und, was hat der Arzt gesagt? – Ich soll drei Tage im Bett bleiben und viel Tee trinken."
+  ],
+  "page": 26
+ },
+ {
+  "head": "die Sonne, -n",
+  "forms": [],
+  "examples": [
+   "Die Sonne scheint."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sonnig",
+  "forms": [],
+  "examples": [
+   "Morgen ist das Wetter wieder warm und sonnig."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sonst",
+  "forms": [],
+  "examples": [
+   "Haben Sie sonst noch einen Wunsch? – Nein danke, das ist alles.",
+   "Beeil dich, sonst kommen wir zu spät!"
+  ],
+  "page": 26
+ },
+ {
+  "head": "spannend",
+  "forms": [],
+  "examples": [
+   "Ich finde den Film sehr spannend."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sparen",
+  "forms": [
+   "spart",
+   "hat gespart"
+  ],
+  "examples": [
+   "Ein neues Auto ist sehr teuer. Ich muss sparen."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Spaß (Sg.)",
+  "forms": [],
+  "examples": [
+   "Meine Arbeit macht mir Spaß.",
+   "Ich will nicht aufräumen. Das macht mir keinen Spaß.",
+   "Viel Spaß!"
+  ],
+  "page": 26
+ },
+ {
+  "head": "spät",
+  "forms": [],
+  "examples": [
+   "Es ist schon spät, ich muss gehen."
+  ],
+  "page": 26
+ },
+ {
+  "head": "später",
+  "forms": [],
+  "examples": [
+   "Das können wir später machen."
+  ],
+  "page": 26
+ },
+ {
+  "head": "spazieren gehen",
+  "forms": [
+   "geht spazieren",
+   "ist spazieren gegangen"
+  ],
+  "examples": [
+   "Wir gehen sonntags immer spazieren."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Spaziergang, ¨-e",
+  "forms": [],
+  "examples": [
+   "Abends mache ich immer einen Spaziergang."
+  ],
+  "page": 26
+ },
+ {
+  "head": "speichern",
+  "forms": [
+   "speichert",
+   "spielen",
+   "spielt",
+   "hat gespielt"
+  ],
+  "examples": [
+   "Sie müssen die Datei speichern.",
+   "Die Kinder spielen draußen.",
+   "Spielen Sie Karten?",
+   "Jakob spielt Klavier."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Sport (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ich mache viel Sport."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sportlich",
+  "forms": [],
+  "examples": [
+   "Tom ist sehr sportlich."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Sportplatz, ¨-e",
+  "forms": [],
+  "examples": [
+   "Das Fußballtraining ist um 17 Uhr auf dem Sportplatz."
+  ],
+  "page": 26
+ },
+ {
+  "head": "die Sprache, -n",
+  "forms": [],
+  "examples": [
+   "Welche Sprachen sprichst du? – Ich spreche Englisch und Spanisch."
+  ],
+  "page": 26
+ },
+ {
+  "head": "sprechen",
+  "forms": [
+   "spricht",
+   "hat gesprochen"
+  ],
+  "examples": [
+   "Kann ich (mit) Herrn Klein sprechen?"
+  ],
+  "page": 26
+ },
+ {
+  "head": "die Sprechstunde, -n",
+  "forms": [],
+  "examples": [
+   "Frau Doktor Weiß hat von 9:00 bis 12:30 Uhr Sprechstunde."
+  ],
+  "page": 26
+ },
+ {
+  "head": "die Stadt, ¨-e",
+  "forms": [],
+  "examples": [
+   "Heidelberg ist eine alte Stadt."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Stadtplan, ¨-e",
+  "forms": [],
+  "examples": [
+   "Haben Sie einen Stadtplan von Salzburg?"
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Star, -s",
+  "forms": [],
+  "examples": [
+   "Diese Sängerin ist ein Star in Deutschland."
+  ],
+  "page": 26
+ },
+ {
+  "head": "stark",
+  "forms": [],
+  "examples": [
+   "Ich habe starke Kopfschmerzen.",
+   "Es regnet stark.",
+   "Der Kaffee ist sehr stark."
+  ],
+  "page": 26
+ },
+ {
+  "head": "stattfinden",
+  "forms": [
+   "findet statt",
+   "hat stattgefunden"
+  ],
+  "examples": [
+   "Das Spiel findet auch bei Regen statt."
+  ],
+  "page": 26
+ },
+ {
+  "head": "stehen",
+  "forms": [
+   "steht",
+   "hat/ist gestanden"
+  ],
+  "examples": [
+   "Der Bus steht schon an der Haltestelle.",
+   "Ich bin Verkäuferin. In meinem Beruf muss ich viel stehen.",
+   "Was steht heute in der Zeitung?"
+  ],
+  "page": 26
+ },
+ {
+  "head": "die Stelle, -n",
+  "forms": [],
+  "examples": [
+   "Ich habe eine neue Stelle. Ich arbeite jetzt bei Mercedes.",
+   "Wir treffen uns hier an dieser Stelle."
+  ],
+  "page": 26
+ },
+ {
+  "head": "stellen",
+  "forms": [
+   "stellt",
+   "hat gestellt"
+  ],
+  "examples": [
+   "Stell die Milch bitte in den Kühlschrank!"
+  ],
+  "page": 26
+ },
+ {
+  "head": "sterben",
+  "forms": [
+   "stirbt",
+   "ist gestorben"
+  ],
+  "examples": [
+   "Herr Müller kommt heute nicht. Sein Vater ist gestern gestorben."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Stiefel, -",
+  "forms": [],
+  "examples": [
+   "Wie viel kosten die roten Stiefel?"
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Stift, -e",
+  "forms": [],
+  "examples": [
+   "Kannst du mir bitte einen Stift geben? - Was brauchst du? Einen Farbstift oder einen Bleistift oder einen Kugelschreiber?"
+  ],
+  "page": 26
+ },
+ {
+  "head": "das Stipendium, -en",
+  "forms": [],
+  "examples": [
+   "Wenn ich ein gutes Zeugnis habe, bekomme ich ein Stipendium."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Stock, ¨-e; das Stockwerk, -e",
+  "forms": [],
+  "examples": [
+   "Unsere Wohnung liegt im ersten Stock.",
+   "Das Gebäude hat zwanzig Stockwerke."
+  ],
+  "page": 26
+ },
+ {
+  "head": "stören",
+  "forms": [
+   "stört",
+   "hat gestört"
+  ],
+  "examples": [
+   "Störe ich?",
+   "Darf ich Sie kurz stören?",
+   "Mach die Musik leiser! Sie stört mich."
+  ],
+  "page": 26
+ },
+ {
+  "head": "der Strand, ¨-e",
+  "forms": [],
+  "examples": [
+   "Im Urlaub bin ich am liebsten am Strand."
+  ],
+  "page": 26
+ },
+ {
+  "head": "die Straße, -n",
+  "forms": [],
+  "examples": [
+   "In welcher Straße wohnen Sie?"
+  ],
+  "page": 26
+ },
+ {
+  "head": "streng",
+  "forms": [],
+  "examples": [
+   "Der Lehrer von meiner Tochter ist sehr streng."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Stress (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ich habe bei der Arbeit viel Stress."
+  ],
+  "page": 27
+ },
+ {
+  "head": "stressig",
+  "forms": [],
+  "examples": [
+   "Meine Arbeit ist stressig."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Stück, -e",
+  "forms": [],
+  "examples": [
+   "Möchten Sie noch ein Stück Kuchen?",
+   "Im Theater spielen sie heute das Stück „Romeo und Julia“."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Student, -en",
+  "forms": [],
+  "examples": [
+   "Ich bin Studentin."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Studentin, -nen",
+  "forms": [],
+  "examples": [],
+  "page": 27
+ },
+ {
+  "head": "studieren",
+  "forms": [
+   "studiert",
+   "hat studiert"
+  ],
+  "examples": [
+   "Ich studiere in Mainz."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Studium (Sg.)",
+  "forms": [],
+  "examples": [
+   "Das Studium dauert drei Jahre."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Stuhl, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ist der Stuhl frei?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "suchen",
+  "forms": [
+   "sucht",
+   "hat gesucht"
+  ],
+  "examples": [
+   "Suchst du etwas?",
+   "Ich suche meine Brille.",
+   "Wir suchen eine größere Wohnung."
+  ],
+  "page": 27
+ },
+ {
+  "head": "super",
+  "forms": [],
+  "examples": [
+   "Der Film ist super.",
+   "Er kann super tanzen."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Supermarkt, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich kaufe oft im Supermarkt ein."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Suppe, -n",
+  "forms": [],
+  "examples": [
+   "Schmeckt dir die Suppe?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "surfen",
+  "forms": [
+   "surft",
+   "hat/ist gesurft"
+  ],
+  "examples": [
+   "Ich möchte gern surfen lernen.",
+   "Surfst du oft im Internet?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "süß",
+  "forms": [],
+  "examples": [
+   "Ich finde die Torte zu süß.",
+   "Ist das deine Tochter? Die ist ja süß!"
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Süßigkeiten (Pl.)",
+  "forms": [],
+  "examples": [
+   "Welche Süßigkeiten isst du am liebsten? - Schokolade und Eis."
+  ],
+  "page": 27
+ },
+ {
+  "head": "sympathisch",
+  "forms": [],
+  "examples": [
+   "Der neue Chef ist sehr sympathisch."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Tablet, -s",
+  "forms": [],
+  "examples": [
+   "Hast du ein Tablet? - Nein, ich habe einen Laptop und ein Handy."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Tablette, -n",
+  "forms": [],
+  "examples": [
+   "Du sollst am Abend zwei Tabletten nehmen."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Tafel, -n",
+  "forms": [],
+  "examples": [
+   "Der Lehrer schreibt das neue Wort an die Tafel."
+  ],
+  "page": 27
+ },
+ {
+  "head": "(z. B. Infotafel)",
+  "forms": [],
+  "examples": [
+   "Am Eingang gibt es Tafeln mit Informationen.",
+   "Die Infotafel ist am Eingang."
+  ],
+  "page": 27
+ },
+ {
+  "head": "tanzen",
+  "forms": [
+   "tanzt",
+   "hat getanzt"
+  ],
+  "examples": [
+   "Tanzen Sie gern?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Tasche, -n",
+  "forms": [],
+  "examples": [
+   "Ich habe die Schlüssel in der Tasche.",
+   "Ich habe nicht viel Gepäck. Nur eine Tasche."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Taschengeld (Sg.)",
+  "forms": [],
+  "examples": [
+   "Wie viel Taschengeld bekommen deine Kinder?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Tasse, -n",
+  "forms": [],
+  "examples": [
+   "Möchten Sie eine Tasse Kaffee?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "(aus)tauschen",
+  "forms": [
+   "tauscht (aus)",
+   "hat (aus)getauscht"
+  ],
+  "examples": [
+   "Können wir bitte die Plätze tauschen?",
+   "Können wir unsere Adressen austauschen?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Taxi, -s",
+  "forms": [],
+  "examples": [
+   "Bitte rufen Sie mir ein Taxi."
+  ],
+  "page": 27
+ },
+ {
+  "head": "hat geteilt",
+  "forms": [],
+  "examples": [
+   "Mein Mann und ich teilen uns die Arbeit."
+  ],
+  "page": 27
+ },
+ {
+  "head": "teilnehmen",
+  "forms": [
+   "nimmt teil",
+   "hat teilgenommen"
+  ],
+  "examples": [
+   "Ich möchte an dem Tanzkurs teilnehmen."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Telefon, -e",
+  "forms": [],
+  "examples": [
+   "Darf ich bitte Ihr Telefon benutzen?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "telefonieren",
+  "forms": [
+   "telefoniert",
+   "hat telefoniert"
+  ],
+  "examples": [
+   "Ich muss kurz telefonieren."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Teller, -",
+  "forms": [],
+  "examples": [
+   "Stell die Teller bitte auf den Tisch!",
+   "Möchtest du noch einen Teller Suppe?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Tennis (Sg.)",
+  "forms": [],
+  "examples": [
+   "Steffi spielt sehr gut Tennis."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Termin, -e",
+  "forms": [],
+  "examples": [
+   "Am besten machen wir sofort einen Termin.",
+   "Ich habe heute einen Termin bei meiner Zahnärztin."
+  ],
+  "page": 27
+ },
+ {
+  "head": "teuer",
+  "forms": [],
+  "examples": [
+   "Das ist mir zu teuer."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Text, -e",
+  "forms": [],
+  "examples": [
+   "Lesen Sie bitte den Text."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Theater, -",
+  "forms": [],
+  "examples": [
+   "Ich gehe nicht gern ins Theater."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Thema, -en",
+  "forms": [],
+  "examples": [
+   "Heute heißt unser Thema: „Essen und Trinken“."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Ticket, -s",
+  "forms": [],
+  "examples": [
+   "Wie viel kostet das Ticket?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "tief",
+  "forms": [],
+  "examples": [
+   "Vorsicht, das Wasser ist tief!"
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Tier, -e",
+  "forms": [],
+  "examples": [
+   "Wir dürfen keine Tiere in der Wohnung haben.",
+   "Meine Lieblingstiere sind Katzen."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Tipp, -s",
+  "forms": [],
+  "examples": [
+   "Kannst du mir einen guten Tipp geben?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Tisch, -e",
+  "forms": [],
+  "examples": [
+   "Das Essen steht schon auf dem Tisch."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Titel, -",
+  "forms": [],
+  "examples": [
+   "Wie heißt der Film? - Ich weiß den Titel nicht mehr."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Toilette, -n",
+  "forms": [],
+  "examples": [
+   "Wo ist die Toilette, bitte?"
+  ],
+  "page": 27
+ },
+ {
+  "head": "toll",
+  "forms": [],
+  "examples": [
+   "Der Urlaub war toll."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Tomate, -n",
+  "forms": [],
+  "examples": [
+   "Die Tomate ist noch grün."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Topf, ¨-e",
+  "forms": [],
+  "examples": [
+   "Hast du keinen größeren Topf? Ich möchte Kartoffeln kochen."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Torte, -n",
+  "forms": [],
+  "examples": [
+   "Zum Geburtstag backe ich dir eine Torte."
+  ],
+  "page": 27
+ },
+ {
+  "head": "tot",
+  "forms": [],
+  "examples": [
+   "Meine Großeltern sind schon lange tot."
+  ],
+  "page": 27
+ },
+ {
+  "head": "total",
+  "forms": [],
+  "examples": [
+   "Der Film ist total langweilig."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Tour, -en",
+  "forms": [],
+  "examples": [
+   "Wo kann ich eine Stadttour buchen?",
+   "Wir gehen am Wochenende wandern. Ich kenne eine schöne Tour in den Bergen."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Tourist, -en",
+  "forms": [],
+  "examples": [
+   "Im Sommer kommen viele Touristen in diese Stadt."
+  ],
+  "page": 27
+ },
+ {
+  "head": "die Touristin, -nen",
+  "forms": [],
+  "examples": [],
+  "page": 27
+ },
+ {
+  "head": "tragen",
+  "forms": [
+   "trägt",
+   "hat getragen"
+  ],
+  "examples": [
+   "Ich kann den Koffer nicht tragen, er ist zu schwer.",
+   "Er trägt heute einen blauen Anzug."
+  ],
+  "page": 27
+ },
+ {
+  "head": "trainieren",
+  "forms": [
+   "trainiert",
+   "hat trainiert"
+  ],
+  "examples": [
+   "Wir trainieren einmal pro Woche im Sportverein."
+  ],
+  "page": 27
+ },
+ {
+  "head": "das Training, -s",
+  "forms": [],
+  "examples": [
+   "Das Training ist immer dienstags.",
+   "Ich gehe jede Woche zum Training."
+  ],
+  "page": 27
+ },
+ {
+  "head": "der Traum, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich möchte eine eigene Firma, das ist mein Traum."
+  ],
+  "page": 27
+ },
+ {
+  "head": "trifft",
+  "forms": [
+   "hat getroffen"
+  ],
+  "examples": [
+   "Wir treffen uns immer freitags."
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Treppe, -n",
+  "forms": [],
+  "examples": [
+   "Ich nehme die Treppe, nicht den Aufzug.",
+   "Wo ist die Toilette? - Die Treppe hoch und dann links."
+  ],
+  "page": 28
+ },
+ {
+  "head": "trinken",
+  "forms": [
+   "trinkt",
+   "hat getrunken"
+  ],
+  "examples": [
+   "Möchtest du etwas trinken?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "trocken",
+  "forms": [],
+  "examples": [
+   "Die Wäsche ist bald trocken."
+  ],
+  "page": 28
+ },
+ {
+  "head": "tschüs",
+  "forms": [],
+  "examples": [
+   "Tschüs, bis morgen!"
+  ],
+  "page": 28
+ },
+ {
+  "head": "das T-Shirt, -s",
+  "forms": [],
+  "examples": [
+   "Haben Sie dieses T-Shirt auch in M?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "tun",
+  "forms": [
+   "tut",
+   "hat getan"
+  ],
+  "examples": [
+   "Mein Rücken tut weh.",
+   "Es tut mir leid, ich kann leider nicht kommen.",
+   "Was kann ich für Sie tun?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Tür, -en",
+  "forms": [],
+  "examples": [
+   "Mach bitte die Tür zu!"
+  ],
+  "page": 28
+ },
+ {
+  "head": "typisch",
+  "forms": [],
+  "examples": [
+   "Diese Musik ist typisch für dieses Land.",
+   "Typisch Anna, sie kommt natürlich wieder zu spät."
+  ],
+  "page": 28
+ },
+ {
+  "head": "üben",
+  "forms": [
+   "übt",
+   "hat geübt"
+  ],
+  "examples": [
+   "Ich lerne gerade Gitarre spielen. Ich übe jeden Tag zwei Stunden."
+  ],
+  "page": 28
+ },
+ {
+  "head": "über",
+  "forms": [],
+  "examples": [
+   "Gehen Sie lieber hier über die Straße.",
+   "Über uns wohnt Familie Schneider.",
+   "Sind Sie über 18?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "überall",
+  "forms": [],
+  "examples": [
+   "Ich habe überall gesucht, aber ich kann meine Brille nicht finden."
+  ],
+  "page": 28
+ },
+ {
+  "head": "übermorgen",
+  "forms": [],
+  "examples": [
+   "Morgen habe ich frei. Ich komme übermorgen wieder ins Büro."
+  ],
+  "page": 28
+ },
+ {
+  "head": "übernachten",
+  "forms": [
+   "übernachtet",
+   "hat übernachtet"
+  ],
+  "examples": [
+   "Du kannst bei mir übernachten."
+  ],
+  "page": 28
+ },
+ {
+  "head": "übersetzen",
+  "forms": [
+   "übersetzt",
+   "hat übersetzt"
+  ],
+  "examples": [
+   "Können Sie mir den Brief bitte übersetzen?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Übersetzung, -en",
+  "forms": [],
+  "examples": [
+   "Ich brauche eine Übersetzung von meinem Zeugnis."
+  ],
+  "page": 28
+ },
+ {
+  "head": "überweisen",
+  "forms": [
+   "überweist",
+   "hat überwiesen"
+  ],
+  "examples": [
+   "Sie können das Geld auch überweisen.",
+   "Ich überweise dir das Geld."
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Uhr, -en",
+  "forms": [],
+  "examples": [
+   "Es ist vier Uhr.",
+   "Geht deine Uhr richtig?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "um",
+  "forms": [],
+  "examples": [
+   "Er kommt um sieben Uhr.",
+   "Die Apotheke ist gleich um die Ecke."
+  ],
+  "page": 28
+ },
+ {
+  "head": "umsteigen",
+  "forms": [
+   "steigt um",
+   "ist umgestiegen"
+  ],
+  "examples": [
+   "Sie müssen in Mannheim umsteigen."
+  ],
+  "page": 28
+ },
+ {
+  "head": "umziehen",
+  "forms": [
+   "zieht um",
+   "unbedingt"
+  ],
+  "examples": [
+   "Nächsten Monat ziehen wir um.",
+   "Ich muss unbedingt mit dir sprechen."
+  ],
+  "page": 28
+ },
+ {
+  "head": "und",
+  "forms": [],
+  "examples": [
+   "Ich habe heute und morgen frei.",
+   "Ich kaufe ein und mein Mann kocht."
+  ],
+  "page": 28
+ },
+ {
+  "head": "der Unfall, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich hatte gestern einen Unfall.",
+   "Wie ist der Unfall passiert?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Universität, -en",
+  "forms": [],
+  "examples": [
+   "Er studiert an der Universität Freiburg."
+  ],
+  "page": 28
+ },
+ {
+  "head": "unten",
+  "forms": [],
+  "examples": [
+   "Er wohnt ganz unten im Haus."
+  ],
+  "page": 28
+ },
+ {
+  "head": "unter",
+  "forms": [],
+  "examples": [
+   "Unter uns wohnt eine Familie mit drei Kindern."
+  ],
+  "page": 28
+ },
+ {
+  "head": "unterhalten (sich)",
+  "forms": [
+   "unterhält",
+   "hat unterhalten"
+  ],
+  "examples": [
+   "Andreas und Nessrin unterhalten sich.",
+   "Wir haben uns über das Fußballspiel unterhalten."
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Unterkunft, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich suche noch eine Unterkunft in Basel. Kennst du ein günstiges Hotel?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "unternehmen",
+  "forms": [
+   "unternimmt",
+   "hat unternommen"
+  ],
+  "examples": [
+   "Wollen wir heute Abend etwas unternehmen?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "der Unterricht (Sg.)",
+  "forms": [],
+  "examples": [
+   "Der Unterricht dauert bis 19 Uhr."
+  ],
+  "page": 28
+ },
+ {
+  "head": "der Unterschied, -e",
+  "forms": [],
+  "examples": [
+   "Was ist der Unterschied zwischen den beiden Kursen? - Die Kurse sind gleich. Es gibt keinen Unterschied."
+  ],
+  "page": 28
+ },
+ {
+  "head": "unterschreiben",
+  "forms": [
+   "unterschreibt",
+   "hat unterschrieben"
+  ],
+  "examples": [
+   "Wo muss ich unterschreiben?"
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Unterschrift,-en",
+  "forms": [],
+  "examples": [
+   "Hier fehlt noch Ihre Unterschrift."
+  ],
+  "page": 28
+ },
+ {
+  "head": "untersuchen",
+  "forms": [
+   "untersucht",
+   "hat untersucht"
+  ],
+  "examples": [
+   "Der Arzt hat mich untersucht.",
+   "Der Arzt muss dein Bein untersuchen."
+  ],
+  "page": 28
+ },
+ {
+  "head": "unterwegs sein",
+  "forms": [
+   "ist unterwegs",
+   "war unterwegs",
+   "ist unterwegs gewesen"
+  ],
+  "examples": [
+   "Warte bitte auf mich. Ich bin unterwegs und komme gleich."
+  ],
+  "page": 28
+ },
+ {
+  "head": "der Urlaub, -e",
+  "forms": [],
+  "examples": [
+   "Ich nehme im September Urlaub."
+  ],
+  "page": 28
+ },
+ {
+  "head": "verabredet sein",
+  "forms": [
+   "ist verabredet",
+   "war verabredet",
+   "ist verabredet gewesen"
+  ],
+  "examples": [
+   "Ich bin mit meiner Freundin verabredet."
+  ],
+  "page": 28
+ },
+ {
+  "head": "die Veranstaltung, -en",
+  "forms": [],
+  "examples": [
+   "Am Samstag ist unser Restaurant geschlossen. Wir haben eine Veranstaltung."
+  ],
+  "page": 28
+ },
+ {
+  "head": "verbieten / verboten sein",
+  "forms": [],
+  "examples": [
+   "Hier ist Rauchen verboten."
+  ],
+  "page": 28
+ },
+ {
+  "head": "verdienen",
+  "forms": [
+   "verdient",
+   "hat verdient"
+  ],
+  "examples": [
+   "Ich verdiene 1.500 Euro im Monat."
+  ],
+  "page": 28
+ },
+ {
+  "head": "der Verein, -e",
+  "forms": [],
+  "examples": [
+   "Er ist seit vielen Jahren im Verein.",
+   "Es gibt einen neuen Sportverein in der Stadt."
+  ],
+  "page": 28
+ },
+ {
+  "head": "vergleichen",
+  "forms": [
+   "vergleicht",
+   "hat verglichen"
+  ],
+  "examples": [
+   "Vergleichen Sie die Angebote!",
+   "Können wir die Antworten vergleichen?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "verkaufen",
+  "forms": [
+   "verkauft",
+   "hat verkauft"
+  ],
+  "examples": [
+   "Er verkauft sein altes Auto."
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Verkehr (Sg.)",
+  "forms": [],
+  "examples": [
+   "Morgens gibt es hier immer viel Verkehr."
+  ],
+  "page": 29
+ },
+ {
+  "head": "das Verkehrsmittel, -",
+  "forms": [],
+  "examples": [
+   "Welche Verkehrsmittel benutzen Sie oft?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "verletzen (sich)",
+  "forms": [
+   "verletzt",
+   "hat verletzt"
+  ],
+  "examples": [
+   "Sind Sie verletzt? – Ja, am Bein.",
+   "Haben Sie sich verletzt?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "verlieben (sich)",
+  "forms": [
+   "verliebt",
+   "hat verliebt"
+  ],
+  "examples": [
+   "Ich bin total verliebt."
+  ],
+  "page": 29
+ },
+ {
+  "head": "verlieren",
+  "forms": [
+   "verliert",
+   "hat verloren"
+  ],
+  "examples": [
+   "Ich habe meinen Schlüssel verloren.",
+   "Michael hat seine Arbeit verloren.",
+   "Wir haben das Fußballspiel verloren."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vermieten",
+  "forms": [
+   "vermietet",
+   "hat vermietet"
+  ],
+  "examples": [
+   "Die Wohnung ist schon vermietet."
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Vermieter, - /",
+  "forms": [],
+  "examples": [
+   "Unser Vermieter ist nett."
+  ],
+  "page": 29
+ },
+ {
+  "head": "die Vermieterin, -nen",
+  "forms": [],
+  "examples": [],
+  "page": 29
+ },
+ {
+  "head": "verpassen",
+  "forms": [
+   "verpasst",
+   "hat verpasst"
+  ],
+  "examples": [
+   "Ich habe den Zug verpasst."
+  ],
+  "page": 29
+ },
+ {
+  "head": "verreisen",
+  "forms": [
+   "verreist",
+   "ist verreist"
+  ],
+  "examples": [
+   "Verreist ihr in den Ferien?",
+   "Frau Doktor Müller ist zur Zeit verreist. Sie kommt erst nächste Woche zurück."
+  ],
+  "page": 29
+ },
+ {
+  "head": "verschieben",
+  "forms": [
+   "verschiebt",
+   "hat verschoben"
+  ],
+  "examples": [
+   "Leider muss ich den Termin verschieben."
+  ],
+  "page": 29
+ },
+ {
+  "head": "verschieden",
+  "forms": [],
+  "examples": [
+   "Unsere beiden Kinder sind sehr verschieden.",
+   "Ich habe diese Schuhe in verschiedenen Farben."
+  ],
+  "page": 29
+ },
+ {
+  "head": "die Verspätung,-en",
+  "forms": [],
+  "examples": [
+   "Unser Zug hat leider 15 Minuten Verspätung."
+  ],
+  "page": 29
+ },
+ {
+  "head": "verstehen",
+  "forms": [
+   "versteht",
+   "hat verstanden"
+  ],
+  "examples": [
+   "Können Sie mich verstehen?",
+   "Ich verstehe diese Aufgabe nicht."
+  ],
+  "page": 29
+ },
+ {
+  "head": "versuchen",
+  "forms": [
+   "versucht",
+   "hat versucht"
+  ],
+  "examples": [
+   "Kann ich es auch einmal versuchen?",
+   "Haben Sie es schon einmal mit diesem Mittel versucht?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Vertrag, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich muss den Vertrag noch unterschreiben."
+  ],
+  "page": 29
+ },
+ {
+  "head": "viel",
+  "forms": [
+   "e"
+  ],
+  "examples": [
+   "Ich habe leider nicht viel Zeit.",
+   "Viel Spaß!",
+   "Im Winter sind viele Leute erkältet."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vielleicht",
+  "forms": [],
+  "examples": [
+   "Vielleicht bekomme ich diesen Job.",
+   "Er besucht uns vielleicht am Wochenende.",
+   "Kannst du mir vielleicht ein bisschen Geld leihen?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Volleyball, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich spiele gern Volleyball."
+  ],
+  "page": 29
+ },
+ {
+  "head": "von",
+  "forms": [],
+  "examples": [
+   "Das Auto von Felix ist kaputt.",
+   "Er kommt gerade von Köln/von zu Hause.",
+   "Die Brötchen sind leider von gestern."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vor",
+  "forms": [],
+  "examples": [
+   "Er ist vor einer Stunde gegangen.",
+   "Das Auto steht vor der Tür."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorbei",
+  "forms": [],
+  "examples": [
+   "Die Linie 8 fährt am Krankenhaus vorbei.",
+   "Kommst du morgen bei mir vorbei?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorbereiten",
+  "forms": [
+   "bereitet vor",
+   "hat vorbereitet"
+  ],
+  "examples": [
+   "Morgen mache ich eine Party. Ich muss noch viel dafür vorbereiten.",
+   "Ich muss mich auf meine Prüfung vorbereiten."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorgestern",
+  "forms": [],
+  "examples": [
+   "Er hat mich vorgestern angerufen."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorher",
+  "forms": [],
+  "examples": [
+   "Ich komme mit ins Café. Vorher muss ich aber noch zur Bank."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorn(e)",
+  "forms": [],
+  "examples": [
+   "Bitte vorn(e) einsteigen!"
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Vorname, -n",
+  "forms": [],
+  "examples": [
+   "Ich heiße Müller, mein Vorname ist Eva."
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Vorschlag, ¨-e",
+  "forms": [],
+  "examples": [
+   "Was machen wir am Wochenende? Hast du einen"
+  ],
+  "page": 29
+ },
+ {
+  "head": "(haben/machen)",
+  "forms": [],
+  "examples": [
+   "guten Vorschlag? - Wir können ins Kino gehen.",
+   "Was schenken wir Christina zur Hochzeit? - Wir haben doch schon so viele Vorschläge gemacht."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorsichtig",
+  "forms": [],
+  "examples": [
+   "Sei vorsichtig!",
+   "Du musst vorsichtig fahren, es ist neblig."
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorstellen (sich)",
+  "forms": [
+   "stellt vor",
+   "hat vorgestellt"
+  ],
+  "examples": [
+   "Wir wollen uns kennenlernen. Können Sie sich bitte vorstellen?",
+   "Darf ich Ihnen meine Frau vorstellen?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "vorwärts",
+  "forms": [],
+  "examples": [
+   "Fahren Sie bitte noch ein Stück vorwärts."
+  ],
+  "page": 29
+ },
+ {
+  "head": "wach",
+  "forms": [],
+  "examples": [
+   "Bist du schon lange wach?",
+   "Ich bin noch nicht ganz wach."
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Wagen, –",
+  "forms": [],
+  "examples": [
+   "Wo steht Ihr Wagen?",
+   "Im zweiten Wagen ist unser Zugrestaurant."
+  ],
+  "page": 29
+ },
+ {
+  "head": "wählen",
+  "forms": [
+   "wählt",
+   "hat gewählt"
+  ],
+  "examples": [
+   "Sie müssen erst eine Null wählen.",
+   "Wählen Sie bitte ein Getränk."
+  ],
+  "page": 29
+ },
+ {
+  "head": "wahr",
+  "forms": [],
+  "examples": [
+   "Das ist (nicht) wahr!"
+  ],
+  "page": 29
+ },
+ {
+  "head": "wahrscheinlich",
+  "forms": [],
+  "examples": [
+   "Wahrscheinlich mache ich im Herbst einen Deutschkurs.",
+   "Er kommt wahrscheinlich nicht."
+  ],
+  "page": 29
+ },
+ {
+  "head": "der Wald, ¨-er",
+  "forms": [],
+  "examples": [
+   "Im Wald ist es ruhig.",
+   "Ich gehe gern im Wald spazieren."
+  ],
+  "page": 29
+ },
+ {
+  "head": "wandern",
+  "forms": [
+   "wandert",
+   "ist gewandert"
+  ],
+  "examples": [
+   "Wir gehen oft wandern."
+  ],
+  "page": 29
+ },
+ {
+  "head": "wann",
+  "forms": [],
+  "examples": [
+   "Wann bist du fertig?",
+   "Wann kann ich Sie anrufen?"
+  ],
+  "page": 29
+ },
+ {
+  "head": "warm",
+  "forms": [],
+  "examples": [
+   "Hier ist es sehr warm.",
+   "Mittags esse ich oft ein warmes Essen."
+  ],
+  "page": 29
+ },
+ {
+  "head": "was",
+  "forms": [],
+  "examples": [
+   "Was ist das?",
+   "Was möchten Sie?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "die Wäsche, -n",
+  "forms": [],
+  "examples": [
+   "Ich muss noch Wäsche waschen."
+  ],
+  "page": 30
+ },
+ {
+  "head": "waschen (sich)",
+  "forms": [
+   "wäscht",
+   "hat gewaschen"
+  ],
+  "examples": [
+   "Wo kann ich mir die Hände waschen?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "das Wasser (Sg.)",
+  "forms": [],
+  "examples": [
+   "Ein Glas Wasser, bitte.",
+   "Gibt es hier kein warmes Wasser?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "die Webseite, -n",
+  "forms": [],
+  "examples": [
+   "Es gibt viele Webseiten mit Grammatikübungen."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wechseln",
+  "forms": [
+   "wechselt",
+   "hat gewechselt"
+  ],
+  "examples": [
+   "Wir müssen den Reifen wechseln.",
+   "Können Sie mir zehn Dollar wechseln?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wecken",
+  "forms": [
+   "weckt",
+   "hat geweckt"
+  ],
+  "examples": [
+   "Bitte wecken Sie mich morgen früh um fünf."
+  ],
+  "page": 30
+ },
+ {
+  "head": "weg/weg-",
+  "forms": [],
+  "examples": [
+   "Meine Brille ist weg. Ich finde sie nicht mehr."
+  ],
+  "page": 30
+ },
+ {
+  "head": "(wegbringen/ -fahren/-gehen/ -laufen/-machen/ -nehmen/-werfen)",
+  "forms": [],
+  "examples": [
+   "Bringst du bitte den Müll weg?",
+   "Können Sie Ihr Auto bitte wegfahren?",
+   "Ich gehe jetzt weg.",
+   "Unser Hund ist weggelaufen.",
+   "Kannst du das bitte wegmachen?",
+   "Warum hast du dem Kind den Ball weggenommen?",
+   "Sie können diese Papiere wegwerfen."
+  ],
+  "page": 30
+ },
+ {
+  "head": "der Weg, -e",
+  "forms": [],
+  "examples": [
+   "Das ist der kürzeste Weg.",
+   "Können Sie mir bitte den Weg zum Flughafen beschreiben?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wegen",
+  "forms": [],
+  "examples": [
+   "Wegen seiner Arbeit kann er leider nicht kommen.",
+   "Ich rufe wegen meiner Tochter an."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wehtun",
+  "forms": [
+   "tut weh",
+   "hat wehgetan"
+  ],
+  "examples": [
+   "Wo tut es weh?",
+   "Ich will dir nicht wehtun."
+  ],
+  "page": 30
+ },
+ {
+  "head": "weiblich",
+  "forms": [],
+  "examples": [
+   "Wählen Sie bitte: „weiblich“ oder „männlich“."
+  ],
+  "page": 30
+ },
+ {
+  "head": "weich",
+  "forms": [],
+  "examples": [
+   "Ich möchte zum Frühstück ein weiches Ei.",
+   "Das Bett im Hotel war zu weich."
+  ],
+  "page": 30
+ },
+ {
+  "head": "weil",
+  "forms": [],
+  "examples": [
+   "Ich kann nicht kommen, weil ich arbeiten muss."
+  ],
+  "page": 30
+ },
+ {
+  "head": "der Wein, -e",
+  "forms": [],
+  "examples": [
+   "Nein danke, ich möchte keinen Wein."
+  ],
+  "page": 30
+ },
+ {
+  "head": "weinen",
+  "forms": [
+   "weint",
+   "hat geweint"
+  ],
+  "examples": [
+   "Warum weint das Baby?",
+   "Weine bitte nicht!"
+  ],
+  "page": 30
+ },
+ {
+  "head": "weit",
+  "forms": [],
+  "examples": [
+   "Zum Bahnhof ist es nicht weit."
+  ],
+  "page": 30
+ },
+ {
+  "head": "weiter",
+  "forms": [],
+  "examples": [
+   "Der Bus fährt nicht weiter."
+  ],
+  "page": 30
+ },
+ {
+  "head": "(z. B. weitermachen/-helfen)",
+  "forms": [],
+  "examples": [
+   "Können wir jetzt weitermachen?",
+   "Entschuldigung, können Sie mir bitte weiterhelfen?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "welcher",
+  "forms": [
+   "-e",
+   "-s"
+  ],
+  "examples": [
+   "Welcher Tag ist heute?",
+   "Welchen Kurs möchtest du machen?",
+   "Welche Bluse nehmen Sie?",
+   "Welches Buch suchst du?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "die Welt, -en",
+  "forms": [],
+  "examples": [
+   "Ich möchte gern einmal um die Welt reisen.",
+   "Die Studenten kommen aus vielen Ländern. Sie"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wenn",
+  "forms": [],
+  "examples": [
+   "Wenn ich nicht arbeiten muss, komme ich."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wer (wen werden, wird, ist geworden",
+  "forms": [
+   "wem)"
+  ],
+  "examples": [
+   "Wer ist das?",
+   "Mein Sohn will Arzt werden.",
+   "Das Wetter am Wochenende wird gut. Das haben sie im Radio gesagt."
+  ],
+  "page": 30
+ },
+ {
+  "head": "die Werkstatt, ¨-en",
+  "forms": [],
+  "examples": [
+   "Mein Auto ist kaputt. Es ist in der Werkstatt."
+  ],
+  "page": 30
+ },
+ {
+  "head": "der Wettbewerb, -e",
+  "forms": [],
+  "examples": [
+   "Mein Sohn hat bei einem Wettbewerb gewonnen."
+  ],
+  "page": 30
+ },
+ {
+  "head": "das Wetter (Sg.)",
+  "forms": [],
+  "examples": [
+   "Heute ist das Wetter gut: Es ist sonnig und warm.",
+   "Wir hatten im Urlaub schlechtes Wetter."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wichtig",
+  "forms": [],
+  "examples": [
+   "Es ist wichtig, dass Sie auch kommen.",
+   "Morgen habe ich einen wichtigen Termin."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wie",
+  "forms": [],
+  "examples": [
+   "Wie heißt du?",
+   "Wie bitte? Können Sie das bitte wiederholen?",
+   "Er schreibt wie ein Kind.",
+   "Meine Frau ist so groß wie ich.",
+   "Wie groß ist die Wohnung?",
+   "Wie soll ich das machen?",
+   "Wie lange bist du schon hier?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wie viel",
+  "forms": [
+   "-e"
+  ],
+  "examples": [
+   "Wie viel kostet diese Hose?",
+   "Wie viele Kinder haben Sie?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wieder",
+  "forms": [],
+  "examples": [
+   "Stefan kann wieder zum Fußballtraining kommen.",
+   "Geht es dir wieder besser?",
+   "Du kommst schon wieder zu spät.",
+   "Wann kommst du wieder?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wiederholen",
+  "forms": [
+   "wiederholt",
+   "hat wiederholt"
+  ],
+  "examples": [
+   "Können Sie das bitte wiederholen?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "das Wiederhören, -",
+  "forms": [],
+  "examples": [
+   "Wir müssen jetzt Schluss machen. Also auf Wiederhören!"
+  ],
+  "page": 30
+ },
+ {
+  "head": "das Wiedersehen, -",
+  "forms": [],
+  "examples": [
+   "Auf Wiedersehen!"
+  ],
+  "page": 30
+ },
+ {
+  "head": "willkommen",
+  "forms": [],
+  "examples": [
+   "Herzlich willkommen in Berlin!"
+  ],
+  "page": 30
+ },
+ {
+  "head": "der Wind, -e",
+  "forms": [],
+  "examples": [
+   "Der Wind ist kalt."
+  ],
+  "page": 30
+ },
+ {
+  "head": "windig",
+  "forms": [],
+  "examples": [
+   "Heute ist es sehr windig."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wirklich",
+  "forms": [],
+  "examples": [
+   "Du glaubst mir nicht? Es ist aber wirklich so."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wissen",
+  "forms": [
+   "weiß",
+   "hat gewusst"
+  ],
+  "examples": [
+   "Weißt du, wie der Hausmeister heißt?",
+   "Woher wissen Sie das?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "der Witz, -e",
+  "forms": [],
+  "examples": [
+   "Wir haben Witze erzählt und viel gelacht."
+  ],
+  "page": 30
+ },
+ {
+  "head": "witzig",
+  "forms": [],
+  "examples": [
+   "Warum lachst du? Ich finde das nicht witzig."
+  ],
+  "page": 30
+ },
+ {
+  "head": "wo",
+  "forms": [],
+  "examples": [
+   "Wo waren Sie im Urlaub? - In Frankreich.",
+   "Wo ist meine Uhr?",
+   "Wo sind Sie geboren?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "woher",
+  "forms": [],
+  "examples": [
+   "Woher kommen Sie?",
+   "Woher wissen Sie das?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wohin",
+  "forms": [],
+  "examples": [
+   "Wohin fährt dieser Bus? - Nach Dresden.",
+   "Wohin wollen Sie am Wochenende gehen?"
+  ],
+  "page": 30
+ },
+ {
+  "head": "wohnen",
+  "forms": [
+   "wohnt",
+   "hat gewohnt"
+  ],
+  "examples": [
+   "Ich wohne in Kiel."
+  ],
+  "page": 30
+ },
+ {
+  "head": "die Wolke, -n",
+  "forms": [],
+  "examples": [
+   "Heute gibt es viele Wolken."
+  ],
+  "page": 31
+ },
+ {
+  "head": "wollen",
+  "forms": [
+   "will",
+   "wollte",
+   "hat gewollt"
+  ],
+  "examples": [
+   "Wollen Sie einen Kaffee trinken?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "(hat wollen als Modalverb)",
+  "forms": [],
+  "examples": [],
+  "page": 31
+ },
+ {
+  "head": "der Workshop, -s",
+  "forms": [],
+  "examples": [
+   "Das war ein toller Workshop. Ich habe viel gelernt.",
+   "Am Freitag gibt es einen Computer-Workshop in meiner Firma."
+  ],
+  "page": 31
+ },
+ {
+  "head": "das Wort,¨-er",
+  "forms": [],
+  "examples": [
+   "Ich kenne das Wort nicht.",
+   "Ich muss das Wort im Wörterbuch suchen."
+  ],
+  "page": 31
+ },
+ {
+  "head": "wunderbar",
+  "forms": [],
+  "examples": [
+   "Diese Schokolade schmeckt wunderbar.",
+   "Wir hatten im Urlaub wunderbares Wetter."
+  ],
+  "page": 31
+ },
+ {
+  "head": "der Wunsch, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich wünsche Ihnen alles Gute!",
+   "Sie wünschen? – Ich möchte ein halbes Kilo Äpfel, bitte.",
+   "Haben Sie noch einen Wunsch?",
+   "Was ist dein größter Wunsch?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "wünschen",
+  "forms": [],
+  "examples": [
+   "Ich wünsche mir eine Kamera zum Geburtstag."
+  ],
+  "page": 31
+ },
+ {
+  "head": "die Wurst, ¨-e",
+  "forms": [],
+  "examples": [
+   "Eine Wurst mit Pommes, bitte."
+  ],
+  "page": 31
+ },
+ {
+  "head": "die Zahl, -en",
+  "forms": [],
+  "examples": [
+   "Können Sie die Zahl bitte wiederholen?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "zahlen",
+  "forms": [
+   "zahlt",
+   "hat gezahlt"
+  ],
+  "examples": [
+   "Entschuldigung, zahlen bitte!"
+  ],
+  "page": 31
+ },
+ {
+  "head": "der Zahn, ¨-e",
+  "forms": [],
+  "examples": [
+   "Der Zahn tut mir schon seit einer Woche weh."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zeichnen",
+  "forms": [
+   "zeichnet",
+   "hat gezeichnet"
+  ],
+  "examples": [
+   "Caterina kann gut zeichnen. Sieh mal das Bild hier."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zeigen",
+  "forms": [
+   "zeigt",
+   "hat gezeigt"
+  ],
+  "examples": [
+   "Können Sie mir bitte den Weg zum Bahnhof zeigen?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "die Zeit, -en",
+  "forms": [],
+  "examples": [
+   "Ich habe heute keine Zeit."
+  ],
+  "page": 31
+ },
+ {
+  "head": "die Zeitschrift, -en",
+  "forms": [],
+  "examples": [
+   "Diese Zeitschrift kauft Andrea jede Woche."
+  ],
+  "page": 31
+ },
+ {
+  "head": "die Zeitung, -en",
+  "forms": [],
+  "examples": [
+   "Ich lese manchmal Zeitung.",
+   "Wo ist die Zeitung von heute?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "das Zelt, -e",
+  "forms": [],
+  "examples": [
+   "Im Sommer schlafen wir manchmal im Zelt."
+  ],
+  "page": 31
+ },
+ {
+  "head": "das Zentrum, -en",
+  "forms": [],
+  "examples": [
+   "Der Bahnhof ist im Stadtzentrum.",
+   "Wohnst du im Zentrum? - Nein, ich wohne nicht direkt in der Stadt."
+  ],
+  "page": 31
+ },
+ {
+  "head": "der Zettel, -",
+  "forms": [],
+  "examples": [
+   "Hast du einen Zettel für mich? Ich muss etwas notieren.",
+   "Schreiben Sie Ihre Telefonnummer bitte auf den Zettel."
+  ],
+  "page": 31
+ },
+ {
+  "head": "das Zeugnis, -se",
+  "forms": [],
+  "examples": [
+   "Morgen bekommen die Kinder ihr Zeugnis."
+  ],
+  "page": 31
+ },
+ {
+  "head": "(an-)/(aus)ziehen",
+  "forms": [
+   "zieht (an/aus)",
+   "hat/ist"
+  ],
+  "examples": [
+   "Ich ziehe (mir) eine Jacke an.",
+   "Er hat sein T-Shirt ausgezogen und ein Hemd angezogen."
+  ],
+  "page": 31
+ },
+ {
+  "head": "(an/aus)gezogen",
+  "forms": [],
+  "examples": [
+   "Die Nachbarn sind am Wochenende ausgezogen."
+  ],
+  "page": 31
+ },
+ {
+  "head": "das Zimmer, -",
+  "forms": [],
+  "examples": [
+   "Das Zimmer ist am größten.",
+   "Mach im Schlafzimmer das Fenster zu!",
+   "Die Wohnung hat drei Zimmer.",
+   "Ich habe im Hotel ein Zimmer bestellt."
+  ],
+  "page": 31
+ },
+ {
+  "head": "der Zirkus, -se",
+  "forms": [],
+  "examples": [
+   "Heute gehen wir mit den Kindern in den Zirkus."
+  ],
+  "page": 31
+ },
+ {
+  "head": "die Zitrone, -n",
+  "forms": [],
+  "examples": [
+   "Ich trinke den Tee mit Zitrone.",
+   "Lucia mag Zitroneneis."
+  ],
+  "page": 31
+ },
+ {
+  "head": "der Zoo, -s",
+  "forms": [],
+  "examples": [
+   "Am Sonntag gehen wir in den Zoo."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zu",
+  "forms": [],
+  "examples": [
+   "Der Bus fährt zum Bahnhof.",
+   "Ich gehe zu Fuß.",
+   "Ich bin zu Hause.",
+   "Das Kleid ist mir zu teuer.",
+   "Ich trinke zum Essen ein Bier."
+  ],
+  "page": 31
+ },
+ {
+  "head": "der Zucker (Sg.)",
+  "forms": [],
+  "examples": [
+   "Trinken Sie den Tee mit oder ohne Zucker?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "zuerst",
+  "forms": [],
+  "examples": [
+   "Zuerst müsst ihr die Hausaufgaben machen, dann könnt ihr spielen.",
+   "Zuerst hat mir die Arbeit gar nicht gefallen. Jetzt geht es besser."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zufrieden",
+  "forms": [],
+  "examples": [
+   "Ich bin mit der Wohnung zufrieden. Sie ist nicht groß, aber sie hat einen Balkon."
+  ],
+  "page": 31
+ },
+ {
+  "head": "der Zug, ¨-e",
+  "forms": [],
+  "examples": [
+   "Ich fahre gern mit dem Zug."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zuhören",
+  "forms": [
+   "hört zu",
+   "hat zugehört"
+  ],
+  "examples": [
+   "Hör mir doch mal zu! Ich rede mit dir."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zuletzt",
+  "forms": [],
+  "examples": [
+   "Wir haben uns vor drei Jahren zuletzt gesehen.",
+   "Diese Aufgabe machen wir zuletzt."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zum Beispiel",
+  "forms": [],
+  "examples": [
+   "Mein Freund hat viele Hobbys, zum Beispiel Kochen, Lesen und Tanzen."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zumachen",
+  "forms": [
+   "macht zu",
+   "hat zugemacht"
+  ],
+  "examples": [
+   "Machst du bitte das Fenster zu?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "zurück",
+  "forms": [],
+  "examples": [
+   "Eine Fahrkarte nach Frankfurt und zurück, bitte."
+  ],
+  "page": 31
+ },
+ {
+  "head": "zurück-",
+  "forms": [],
+  "examples": [
+   "Fahrt ihr nach der Party zurück nach Hause?"
+  ],
+  "page": 31
+ },
+ {
+  "head": "(fahren, geben, zusammen zwischen",
+  "forms": [
+   "gehen, kommen",
+   "laufen)"
+  ],
+  "examples": [
+   "Wann muss ich das Buch zurückgeben?",
+   "Wir gehen wieder zurück.",
+   "Wann kommst du zurück?",
+   "Ich habe mein Buch vergessen. Ich laufe schnell nach Hause zurück.",
+   "Wollen wir zusammen essen gehen?",
+   "Zahlen, bitte. – Zusammen oder getrennt?",
+   "Das macht zusammen 10 Euro 80.",
+   "Heidelberg liegt zwischen Frankfurt und Stuttgart.",
+   "Zwischen acht und zehn Uhr bin ich zu Hause."
+  ],
+  "page": 31
+ }
+]

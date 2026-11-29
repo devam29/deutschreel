@@ -205,7 +205,7 @@ export function starterListenSteps(): Extract<MissionStep, { kind: 'listen' }>[]
 
 const ROW_COLUMNS = `
   l.id, u.cefr_level, l.item_type, l.german_text, l.article_or_pos, l.plural_form,
-  l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf`;
+  l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf, l.ch_note`;
 
 export interface BuiltMission {
   steps: MissionStep[];
@@ -231,8 +231,8 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
 
   // ---- a) Reviews: due now, most overdue first ----
   const dueCount = await db.query<{ cnt: string }>(
-    `SELECT COUNT(*)::text AS cnt FROM user_memory_state
-     WHERE status IN ('learning','mastered','fast_tracked') AND next_review_at <= $1`,
+    `SELECT COUNT(*)::text AS cnt FROM user_memory_state m JOIN lexicon_items l ON l.id = m.item_id
+     WHERE m.status IN ('learning','mastered','fast_tracked') AND m.next_review_at <= $1 AND l.is_active`,
     [nowIso]
   );
   const dueRows = await db.query<LexiconRow>(
@@ -240,7 +240,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
      FROM user_memory_state m
      JOIN lexicon_items l ON l.id = m.item_id
      JOIN curriculum_units u ON u.id = l.unit_id
-     WHERE m.status IN ('learning','mastered','fast_tracked') AND m.next_review_at <= $1
+     WHERE m.status IN ('learning','mastered','fast_tracked') AND m.next_review_at <= $1 AND l.is_active
      ORDER BY m.next_review_at ASC, l.id ASC
      LIMIT 300`,
     [nowIso]
@@ -251,7 +251,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   // Headwords Dev already studied must not come back as "new".
   const known = await db.query<{ german_text: string }>(
     `SELECT l.german_text FROM user_memory_state m JOIN lexicon_items l ON l.id = m.item_id
-     WHERE m.status <> 'unseen'`
+     WHERE m.status <> 'unseen' AND l.is_active`
   );
   for (const k of known.rows) seen.add(fold(k.german_text.trim()));
 
@@ -275,6 +275,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
          LEFT JOIN user_memory_state m ON m.item_id = l.id
          WHERE (m.item_id IS NULL OR m.status = 'unseen')
            AND l.item_type IN ('word', 'phrase')
+           AND l.content_id IS NOT NULL AND l.is_active
            AND u.cefr_level = ANY($1::text[])
          ORDER BY array_position($1::text[], u.cefr_level), u.unit_order ASC, l.frequency_rank ASC, l.id ASC
          LIMIT ${PAGE} OFFSET ${offset}`,
@@ -313,7 +314,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
        FROM user_memory_state m
        JOIN lexicon_items l ON l.id = m.item_id
        JOIN curriculum_units u ON u.id = l.unit_id
-       WHERE m.status <> 'unseen' AND l.example_sentence_de <> '' AND l.example_sentence_en <> ''
+       WHERE m.status <> 'unseen' AND l.is_active AND l.example_sentence_de <> '' AND l.example_sentence_en <> ''
        ORDER BY m.last_reviewed_at DESC NULLS LAST
        LIMIT 60`
     );

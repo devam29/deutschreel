@@ -13,6 +13,27 @@ function shownStreak(row: { streak_days: number; streak_shields: number; last_st
   );
 }
 
+/**
+ * Goal progress against the REAL Goethe lists (step 4): A2 goal = all A1 + A2
+ * words, B1 goal = A1 + A2 + B1 words. Learned = mastered or fast-tracked.
+ */
+async function goalCounts(db: Awaited<ReturnType<typeof ensureDbReady>>) {
+  const r = await db.query<{ a2_total: string; a2_learned: string; b1_total: string; b1_learned: string }>(`
+    SELECT
+      COUNT(*) FILTER (WHERE l.source_pdf IN ('goethe-a1', 'goethe-a2'))::text AS a2_total,
+      COUNT(*) FILTER (WHERE l.source_pdf IN ('goethe-a1', 'goethe-a2') AND m.status IN ('mastered', 'fast_tracked'))::text AS a2_learned,
+      COUNT(*) FILTER (WHERE l.source_pdf LIKE 'goethe-%')::text AS b1_total,
+      COUNT(*) FILTER (WHERE l.source_pdf LIKE 'goethe-%' AND m.status IN ('mastered', 'fast_tracked'))::text AS b1_learned
+    FROM lexicon_items l LEFT JOIN user_memory_state m ON m.item_id = l.id
+    WHERE l.is_active AND l.content_id IS NOT NULL
+  `);
+  const x = r.rows[0];
+  return {
+    a2: { total: Number(x?.a2_total ?? 0), learned: Number(x?.a2_learned ?? 0) },
+    b1: { total: Number(x?.b1_total ?? 0), learned: Number(x?.b1_learned ?? 0) },
+  };
+}
+
 export async function GET() {
   try {
     const db = await ensureDbReady();
@@ -63,7 +84,7 @@ export async function GET() {
           COUNT(l.id) FILTER (WHERE m.status = 'fast_tracked')::text AS fast_tracked_items,
           COUNT(l.id) FILTER (WHERE m.status = 'learning')::text AS learning_items
         FROM curriculum_units u
-        LEFT JOIN lexicon_items l ON l.unit_id = u.id
+        LEFT JOIN lexicon_items l ON l.unit_id = u.id AND l.is_active
         LEFT JOIN user_memory_state m ON m.item_id = l.id
         GROUP BY u.id
         ORDER BY
@@ -83,7 +104,7 @@ export async function GET() {
         SELECT l.german_text, l.english_meaning, l.hindi_devanagari
         FROM lexicon_items l
         JOIN user_memory_state m ON m.item_id = l.id
-        WHERE m.status IN ('learning', 'fast_tracked', 'mastered')
+        WHERE m.status IN ('learning', 'fast_tracked', 'mastered') AND l.is_active
         ORDER BY m.updated_at DESC
         LIMIT 250
       `),
@@ -108,6 +129,7 @@ export async function GET() {
           )::text AS due_reviews_count
         FROM lexicon_items l
         LEFT JOIN user_memory_state m ON m.item_id = l.id
+        WHERE l.is_active
       `),
 
       db.query<{
@@ -171,6 +193,7 @@ export async function GET() {
     };
 
     const summary = memorySummaryRes.rows[0];
+    const goal = await goalCounts(db);
     const unlockedTokens = unlockedWordsRes.rows.map((r) =>
       r.german_text.replace(/^(der|die|das)\s+/i, '').trim()
     );
@@ -178,6 +201,7 @@ export async function GET() {
     return NextResponse.json({
       dbMode: getDbMode(),
       hasGeminiKey: hasGeminiKey(),
+      goal,
       stats: {
         xp: rawStats.xp,
         streakDays: shownStreak(rawStats),

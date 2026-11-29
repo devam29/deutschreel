@@ -115,7 +115,7 @@ export async function POST(req: NextRequest) {
     // Fetch unlocked vocabulary from Postgres so Gemini constrains its German strictly to familiar words!
     const vocabRes = await db.query<{ german_text: string; english_meaning: string }>(`
       SELECT l.german_text, l.english_meaning
-      FROM lexicon_items l
+      FROM (SELECT * FROM lexicon_items WHERE is_active) l
       JOIN user_memory_state m ON m.item_id = l.id
       WHERE m.status IN ('learning', 'fast_tracked', 'mastered')
       ORDER BY m.updated_at DESC

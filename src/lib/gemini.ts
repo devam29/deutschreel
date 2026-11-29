@@ -1,7 +1,8 @@
 import { GoogleGenAI } from '@google/genai';
 
+/** Set in .env.local (step 4: newest stable Flash on Dev's key). Fallback only if unset. */
 export const GEMINI_FLASH_MODEL =
-  process.env.GEMINI_FLASH_MODEL || 'gemini-2.5-flash';
+  process.env.GEMINI_FLASH_MODEL || 'gemini-3.8-flash';
 export const GEMINI_PRO_MODEL =
   process.env.GEMINI_PRO_MODEL || 'gemini-2.5-pro';
 

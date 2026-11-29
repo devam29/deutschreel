@@ -280,6 +280,8 @@ export interface ImportedPdfPack {
 export interface PersistentStatsPayload {
   dbMode: 'neon' | 'pglite';
   hasGeminiKey: boolean;
+  /** Step 4: progress against the official Goethe lists (A2 = A1+A2 words, B1 = A1+A2+B1). */
+  goal?: { a2: { total: number; learned: number }; b1: { total: number; learned: number } };
   stats: {
     xp: number;
     streakDays: number;

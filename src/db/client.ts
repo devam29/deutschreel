@@ -131,6 +131,10 @@ export async function ensureDbReady(): Promise<DbClient> {
         const { seedDatabase } = await import('./seed');
         await seedDatabase({ silent: true });
       }
+      // Step 4: vocabulary comes from content/vocab/*.json. Runs only when those files changed.
+      const { syncContentIfChanged } = await import('./content-sync');
+      const report = await syncContentIfChanged(db);
+      if (report) console.log(`[content] synced ${report.contentItems} items (version ${report.version}), progress matched ${report.matched}/${report.oldStudied}`);
     })();
   }
   await globalForDb.__deutschreelSchemaReady;

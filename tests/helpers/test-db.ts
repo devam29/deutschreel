@@ -43,6 +43,8 @@ export async function addItem(
     german_text: string; english_meaning: string; hindi_devanagari: string; plural_form: string;
     example_sentence_de: string; example_sentence_en: string; source_pdf: string | null;
     item_type: string; frequency_rank: number;
+    /** Step 4: new items come from content/vocab (content_id set). null = an OLD imported item. */
+    content_id: string | null;
   }> = {}
 ): Promise<number> {
   const n = ++itemCounter;
@@ -53,18 +55,19 @@ export async function addItem(
     plural_form: '',
     example_sentence_de: `Das Testwort${n} ist hier.`,
     example_sentence_en: `The test word ${n} is here.`,
-    source_pdf: 'goethe',
+    source_pdf: 'goethe-a1',
     item_type: 'word',
     frequency_rank: n,
+    content_id: `test-${n}` as string | null,
     ...over,
   };
   const r = await db.query<{ id: number }>(
     `INSERT INTO lexicon_items (unit_id, item_type, german_text, english_meaning, hindi_bridge_note,
        hindi_devanagari, plural_form, example_sentence_de, example_sentence_en, source_pdf,
-       frequency_rank, normalized_key)
-     VALUES ($1,$2,$3,$4,'',$5,$6,$7,$8,$9,$10,$11) RETURNING id`,
+       frequency_rank, normalized_key, content_id)
+     VALUES ($1,$2,$3,$4,'',$5,$6,$7,$8,$9,$10,$11,$12) RETURNING id`,
     [unitId, v.item_type, v.german_text, v.english_meaning, v.hindi_devanagari, v.plural_form,
-     v.example_sentence_de, v.example_sentence_en, v.source_pdf, v.frequency_rank, `k${n}`]
+     v.example_sentence_de, v.example_sentence_en, v.source_pdf, v.frequency_rank, `k${n}`, v.content_id]
   );
   return r.rows[0].id;
 }

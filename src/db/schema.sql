@@ -191,3 +191,25 @@ ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS last_streak_date TEXT;
 -- NULL = not offered yet, 'skipped' = Dev tapped Skip, 'done' = check finished.
 ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS placement_state TEXT;
 ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS placement_result_json JSONB;
+
+-- ==================== Step 4: content from content/vocab/*.json ====================
+-- content_id = the stable id from the JSON files (NULL for old imported items).
+-- is_active = FALSE for old imported items that were replaced (never deleted).
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS content_id TEXT;
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS is_active BOOLEAN NOT NULL DEFAULT TRUE;
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS pos TEXT NOT NULL DEFAULT '';
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS topics JSONB NOT NULL DEFAULT '[]'::jsonb;
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS ch_note TEXT NOT NULL DEFAULT '';
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS verb_forms JSONB NOT NULL DEFAULT '[]'::jsonb;
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS example_form TEXT NOT NULL DEFAULT '';
+-- Old item that Dev studied but that has no match in the new lists: kept active as a review.
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS is_legacy BOOLEAN NOT NULL DEFAULT FALSE;
+CREATE UNIQUE INDEX IF NOT EXISTS ux_lexicon_content_id ON lexicon_items (content_id);
+CREATE INDEX IF NOT EXISTS idx_lexicon_active ON lexicon_items (is_active);
+
+-- Which content version is in the DB + the log of each migration run.
+CREATE TABLE IF NOT EXISTS content_meta (
+  key TEXT PRIMARY KEY,
+  value TEXT NOT NULL,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

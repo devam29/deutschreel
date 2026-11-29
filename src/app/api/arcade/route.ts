@@ -33,7 +33,7 @@ export async function GET(req: NextRequest) {
         SELECT l.id, u.cefr_level, l.german_text, l.plural_form,
                l.english_meaning, l.hindi_devanagari, l.hindi_bridge_note,
                l.example_sentence_de, l.source_pdf
-        FROM lexicon_items l
+        FROM (SELECT * FROM lexicon_items WHERE is_active) l
         JOIN curriculum_units u ON u.id = l.unit_id
         WHERE ${levelClause}
           AND l.item_type = 'word'
@@ -85,7 +85,7 @@ export async function GET(req: NextRequest) {
              l.english_meaning, l.hindi_devanagari, l.hinglish_anchor, l.hindi_bridge_note,
              l.example_sentence_de, l.example_sentence_en, l.example_sentence_hi,
              l.source_pdf, COALESCE(m.status, 'unseen') AS status
-      FROM lexicon_items l
+      FROM (SELECT * FROM lexicon_items WHERE is_active) l
       JOIN curriculum_units u ON u.id = l.unit_id
       LEFT JOIN user_memory_state m ON m.item_id = l.id
       WHERE u.cefr_level IN ('A1.1', 'A1.2', 'A2.1')
