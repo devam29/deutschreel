@@ -1,0 +1,16 @@
+{
+ "note": "Old imported cards with wrong German (or a plural headword). Their progress moves to the correct new word. Left = old card exactly as stored, right = new word.",
+ "moves": {
+  "der Tasche": "die Tasche",
+  "der Zeitung": "die Zeitung",
+  "der Bahn": "die Bahn",
+  "der Post": "die Post",
+  "der Küche": "die Küche",
+  "der Kasse": "die Kasse",
+  "der Stunde": "die Stunde",
+  "der Haltestelle": "die Haltestelle",
+  "der Wohnung": "die Wohnung",
+  "die Zahlen": "die Zahl",
+  "die Fragen": "die Frage"
+ }
+}

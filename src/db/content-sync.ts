@@ -40,8 +40,16 @@ export function loadContentFiles(dir = path.join(process.cwd(), 'content', 'voca
   return out;
 }
 
-export function contentVersion(entries: VocabEntry[]): string {
-  return crypto.createHash('sha1').update(JSON.stringify(entries)).digest('hex').slice(0, 16);
+/** Hand-written moves for broken old cards: "der Tasche" → "die Tasche" (content/vocab/legacy-fixes.json). */
+export function loadLegacyFixes(dir = path.join(process.cwd(), 'content', 'vocab')): Record<string, string> {
+  const p = path.join(dir, 'legacy-fixes.json');
+  if (!fs.existsSync(p)) return {};
+  return (JSON.parse(fs.readFileSync(p, 'utf8')) as { moves?: Record<string, string> }).moves ?? {};
+}
+
+export function contentVersion(entries: VocabEntry[], fixes: Record<string, string> = loadLegacyFixes()): string {
+  const extra = Object.keys(fixes).length ? JSON.stringify(fixes) : '';
+  return crypto.createHash('sha1').update(JSON.stringify(entries) + extra).digest('hex').slice(0, 16);
 }
 
 export interface SyncReport {
@@ -52,6 +60,8 @@ export interface SyncReport {
   oldItems: number;
   oldStudied: number;
   matched: number;
+  /** Which old card moved to which new word in this run. */
+  moved: { from: string; to: string }[];
   statesCopied: number;
   mistakesMoved: number;
   missionsUpdated: number;
@@ -88,12 +98,17 @@ export function splitGermanText(text: string): { article: string | null; german:
   return m ? { article: m[1].toLowerCase(), german: m[2].trim() } : { article: null, german: text.trim() };
 }
 
-export async function syncContent(db: DbClient, entries: VocabEntry[], opts: { now?: Date } = {}): Promise<SyncReport> {
-  const version = contentVersion(entries);
+export async function syncContent(
+  db: DbClient,
+  entries: VocabEntry[],
+  opts: { now?: Date; legacyFixes?: Record<string, string> } = {}
+): Promise<SyncReport> {
+  const fixes = opts.legacyFixes ?? loadLegacyFixes();
+  const version = contentVersion(entries, fixes);
   const tx = db.mode === 'pglite';
   if (tx) await db.exec('BEGIN');
   try {
-    const report = await runSync(db, entries, version);
+    const report = await runSync(db, entries, version, fixes);
     if (tx) await db.exec('COMMIT');
     // Today's mission was built from the old word list: rebuild it if it hasn't been started.
     const { resetTodayMissionIfUntouched } = await import('@/lib/mission/store');
@@ -105,7 +120,12 @@ export async function syncContent(db: DbClient, entries: VocabEntry[], opts: { n
   }
 }
 
-async function runSync(db: DbClient, entries: VocabEntry[], version: string): Promise<SyncReport> {
+async function runSync(
+  db: DbClient,
+  entries: VocabEntry[],
+  version: string,
+  fixes: Record<string, string>
+): Promise<SyncReport> {
   // ---- 1. Units: one per (level, first topic) ----
   const unitKey = (e: VocabEntry) => `${e.level}|${e.topics[0] ?? 'alltag'}`;
   const unitIds = new Map<string, number>();
@@ -218,9 +238,14 @@ async function runSync(db: DbClient, entries: VocabEntry[], version: string): Pr
 
   const mapping = new Map<number, number>(); // old id → new id
   const unmatched: SyncReport['unmatchedKeptActive'] = [];
+  const moved: SyncReport['moved'] = [];
+  const germanById = new Map(newItems.rows.map((n) => [n.id, n.german_text]));
   for (const o of studied) {
     const { article, german } = splitGermanText(o.german_text);
-    let target = byKey.get(matchKey(german, article));
+    const fix = fixes[o.german_text.trim()];
+    const fixed = fix ? splitGermanText(fix) : null;
+    // A hand-written fix wins; if its target word is missing, the normal matching decides.
+    let target = (fixed ? byKey.get(matchKey(fixed.german, fixed.article)) : undefined) ?? byKey.get(matchKey(german, article));
     const loose = byLoose.get(looseKey(german, article)) ?? [];
     // An old card without umlauts ("die Kuche"): only if exactly one new word can be meant.
     if (!target && loose.length === 1 && !/[äöü]/i.test(german)) target = loose[0];
@@ -228,8 +253,10 @@ async function runSync(db: DbClient, entries: VocabEntry[], version: string): Pr
       const cands = byLemma.get(matchKey(german, null)) ?? [];
       if (cands.length === 1) target = cands[0]; // old item stored without its article
     }
-    if (target) mapping.set(o.id, target);
-    else unmatched.push({ id: o.id, german: o.german_text, status: o.status ?? (o.is_saved ? 'saved' : 'mistakes only') });
+    if (target) {
+      mapping.set(o.id, target);
+      moved.push({ from: o.german_text, to: germanById.get(target)! });
+    } else unmatched.push({ id: o.id, german: o.german_text, status: o.status ?? (o.is_saved ? 'saved' : 'mistakes only') });
   }
 
   // ---- 5. Copy review states (more advanced wins if several old items map to one new) ----
@@ -335,6 +362,7 @@ async function runSync(db: DbClient, entries: VocabEntry[], version: string): Pr
     oldItems: old.rows.length,
     oldStudied: studied.length,
     matched: mapping.size,
+    moved,
     statesCopied,
     mistakesMoved,
     missionsUpdated,

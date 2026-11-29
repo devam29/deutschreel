@@ -20,6 +20,8 @@ export interface LexiconRow {
   source_pdf: string | null;
   /** Step 4 content: Swiss usage note from content/vocab (empty for old items). */
   ch_note?: string;
+  /** Main topic of a content word ("essen", "verkehr" …), used to mix new words. */
+  topic?: string | null;
 }
 
 export type SkipReason = keyof SkipCounts;

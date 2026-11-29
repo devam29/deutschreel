@@ -1,0 +1,32 @@
+{
+ "note": "Words the A1/A2 lists print inside a combined or bracketed headword, e.g. \"(aus)tauschen\", \"(wegbringen/-fahren/...)\" or \"das (Fahr)Rad\". The PDF extractor cannot split these, so they are typed here by hand. Sentences in \"examples\" are copied from the same list entry.",
+ "words": [
+  { "list": "a2", "german": "tauschen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["tauscht", "hat getauscht"], "examples": ["Können wir bitte die Plätze tauschen?"], "printed": "(aus)tauschen" },
+  { "list": "a2", "german": "austauschen", "article": null, "plural": null, "pos": "verb", "topic": "kommunikation", "forms": ["tauscht aus", "hat ausgetauscht"], "examples": ["Können wir unsere Adressen austauschen?"], "printed": "(aus)tauschen" },
+  { "list": "a1", "german": "Kreditkarte", "article": "die", "plural": "Kreditkarten", "pos": "noun", "topic": "geld", "forms": [], "examples": [], "printed": "(Kredit)-Karte" },
+  { "list": "a2", "german": "Rad", "article": "das", "plural": "Räder", "pos": "noun", "topic": "verkehr", "forms": [], "examples": [], "printed": "das (Fahr)Rad" },
+  { "list": "a2", "german": "Mail", "article": "die", "plural": "Mails", "pos": "noun", "topic": "kommunikation", "forms": [], "examples": [], "printed": "die (E-)Mail" },
+  { "list": "a2", "german": "Feierabend", "article": "der", "plural": "Feierabende", "pos": "noun", "topic": "arbeit", "forms": [], "examples": [], "printed": "Feier- (z. B. Feierabend)" },
+  { "list": "a2", "german": "gefährlich", "article": null, "plural": null, "pos": "adjective", "topic": "alltag", "forms": [], "examples": ["Das ist gefährlich."], "printed": "gefährlich (merged line)" },
+  { "list": "a2", "german": "geehrt", "article": null, "plural": null, "pos": "adjective", "topic": "kommunikation", "forms": [], "examples": ["Sehr geehrte Damen und Herren, ..."], "printed": "geehrt (merged line)" },
+  { "list": "a2", "german": "mitspielen", "article": null, "plural": null, "pos": "verb", "topic": "freizeit", "forms": ["spielt mit", "hat mitgespielt"], "examples": ["Warum spielt ihr nicht mit?"], "printed": "mit (+ ... -spielen)" },
+  { "list": "a2", "german": "mitfahren", "article": null, "plural": null, "pos": "verb", "topic": "verkehr", "forms": ["fährt mit", "ist mitgefahren"], "examples": [], "printed": "mit (+ ... Fahren)" },
+  { "list": "a2", "german": "wegbringen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["bringt weg", "hat weggebracht"], "examples": ["Bringst du bitte den Müll weg?"], "printed": "(wegbringen/...)" },
+  { "list": "a2", "german": "wegfahren", "article": null, "plural": null, "pos": "verb", "topic": "verkehr", "forms": ["fährt weg", "ist weggefahren"], "examples": ["Können Sie Ihr Auto bitte wegfahren?"], "printed": "(.../-fahren/...)" },
+  { "list": "a2", "german": "weggehen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["geht weg", "ist weggegangen"], "examples": ["Ich gehe jetzt weg."], "printed": "(.../-gehen/...)" },
+  { "list": "a2", "german": "weglaufen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["läuft weg", "ist weggelaufen"], "examples": ["Unser Hund ist weggelaufen."], "printed": "(.../-laufen/...)" },
+  { "list": "a2", "german": "wegmachen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["macht weg", "hat weggemacht"], "examples": ["Kannst du das bitte wegmachen?"], "printed": "(.../-machen/...)" },
+  { "list": "a2", "german": "wegnehmen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["nimmt weg", "hat weggenommen"], "examples": ["Warum hast du dem Kind den Ball weggenommen?"], "printed": "(.../-nehmen/...)" },
+  { "list": "a2", "german": "wegwerfen", "article": null, "plural": null, "pos": "verb", "topic": "wohnen", "forms": ["wirft weg", "hat weggeworfen"], "examples": ["Sie können diese Papiere wegwerfen."], "printed": "(.../-werfen)" },
+  { "list": "a2", "german": "weitermachen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["macht weiter", "hat weitergemacht"], "examples": ["Können wir jetzt weitermachen?"], "printed": "(z. B. weitermachen/-helfen)" },
+  { "list": "a2", "german": "weiterhelfen", "article": null, "plural": null, "pos": "verb", "topic": "kommunikation", "forms": ["hilft weiter", "hat weitergeholfen"], "examples": ["Entschuldigung, können Sie mir bitte weiterhelfen?"], "printed": "(z. B. weitermachen/-helfen)" },
+  { "list": "a2", "german": "zurückfahren", "article": null, "plural": null, "pos": "verb", "topic": "verkehr", "forms": ["fährt zurück", "ist zurückgefahren"], "examples": [], "printed": "zurück- (fahren, ...)" },
+  { "list": "a2", "german": "zurückgeben", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["gibt zurück", "hat zurückgegeben"], "examples": ["Wann muss ich das Buch zurückgeben?"], "printed": "zurück- (..., geben, ...)" },
+  { "list": "a2", "german": "zurückgehen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["geht zurück", "ist zurückgegangen"], "examples": ["Wir gehen wieder zurück."], "printed": "zurück- (..., gehen, ...)" },
+  { "list": "a2", "german": "zurückkommen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["kommt zurück", "ist zurückgekommen"], "examples": ["Wann kommst du zurück?"], "printed": "zurück- (..., kommen, ...)" },
+  { "list": "a2", "german": "zurücklaufen", "article": null, "plural": null, "pos": "verb", "topic": "alltag", "forms": ["läuft zurück", "ist zurückgelaufen"], "examples": ["Ich laufe schnell nach Hause zurück."], "printed": "zurück- (..., laufen)" },
+  { "list": "a2", "german": "darauf", "article": null, "plural": null, "pos": "adverb", "topic": "grammatik", "forms": [], "examples": ["Darauf fällt mir keine Antwort ein."], "printed": "da(r) (Bsp. darauf, ...)" },
+  { "list": "a2", "german": "dabei", "article": null, "plural": null, "pos": "adverb", "topic": "grammatik", "forms": [], "examples": ["Hast du einen Stift dabei?"], "printed": "da(r) (..., dabei)" },
+  { "list": "a2", "german": "darüber", "article": null, "plural": null, "pos": "adverb", "topic": "grammatik", "forms": [], "examples": ["Darüber spreche ich nicht gern."], "printed": "da(r) (..., darüber)" }
+ ]
+}

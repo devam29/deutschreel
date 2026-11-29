@@ -14,6 +14,8 @@ export const NEW_PER_DAY = 12; // Dev's pace for A2 by mid-Feb
 export const MAX_DRILLS = 3;
 /** Words from below Dev's level that he hasn't learned yet ("gaps"), mixed in per mission. */
 export const MAX_GAPS_PER_MISSION = 4;
+/** Mix topics: at most this many new words from one topic in a mission. */
+export const MAX_NEW_PER_TOPIC = 3;
 export const LEVEL_ORDER = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1'] as const;
 /** A repeat card is quicker than a first look: see it, recall, rate. */
 export const REPEAT_SECONDS = 12;
@@ -43,7 +45,9 @@ export function selectItems(
   rows: LexiconRow[],
   n: number,
   seenHeadwords: Set<string> = new Set(),
-  check: (row: LexiconRow) => SkipReason | null = skipReason
+  check: (row: LexiconRow) => SkipReason | null = skipReason,
+  /** Words already picked per topic. When given, a topic never goes above MAX_NEW_PER_TOPIC. */
+  topicCounts?: Map<string, number>
 ): SelectResult {
   const picked: LexiconRow[] = [];
   const skipped = emptySkipCounts();
@@ -60,6 +64,12 @@ export function selectItems(
     if (seenHeadwords.has(key)) {
       skipped.duplicate += 1;
       continue;
+    }
+    if (topicCounts && row.topic) {
+      // Full topic: leave the word for another day (not "seen", not a quality skip).
+      const used = topicCounts.get(row.topic) ?? 0;
+      if (used >= MAX_NEW_PER_TOPIC) continue;
+      topicCounts.set(row.topic, used + 1);
     }
     seenHeadwords.add(key);
     picked.push(row);
@@ -205,7 +215,8 @@ export function starterListenSteps(): Extract<MissionStep, { kind: 'listen' }>[]
 
 const ROW_COLUMNS = `
   l.id, u.cefr_level, l.item_type, l.german_text, l.article_or_pos, l.plural_form,
-  l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf, l.ch_note`;
+  l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf, l.ch_note,
+  l.topics->>0 AS topic`;
 
 export interface BuiltMission {
   steps: MissionStep[];
@@ -264,7 +275,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   let newSkipped = emptySkipCounts();
   let newScanned = 0;
   const PAGE = 400;
-  const pickFrom = async (levels: string[], n: number): Promise<LexiconRow[]> => {
+  const pickFrom = async (levels: string[], n: number, topics?: Map<string, number>): Promise<LexiconRow[]> => {
     let picked: LexiconRow[] = [];
     if (levels.length === 0 || n <= 0) return picked;
     for (let offset = 0; picked.length < n; offset += PAGE) {
@@ -277,22 +288,30 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
            AND l.item_type IN ('word', 'phrase')
            AND l.content_id IS NOT NULL AND l.is_active
            AND u.cefr_level = ANY($1::text[])
-         ORDER BY array_position($1::text[], u.cefr_level), u.unit_order ASC, l.frequency_rank ASC, l.id ASC
+         ORDER BY array_position($1::text[], u.cefr_level),
+           -- Goethe and Swiss words are numbered separately: compare how far down its OWN list
+           -- each word is, so the small Swiss list is spread out instead of coming all at once.
+           percent_rank() OVER (PARTITION BY u.cefr_level, l.source_pdf = 'ch-layer' ORDER BY l.frequency_rank),
+           u.unit_order ASC, l.id ASC
          LIMIT ${PAGE} OFFSET ${offset}`,
         [levels]
       );
       if (page.rows.length === 0) break;
-      const sel = selectItems(page.rows, n - picked.length, seen);
+      const sel = selectItems(page.rows, n - picked.length, seen, skipReason, topics);
       picked = picked.concat(sel.picked);
       newSkipped = addSkips(newSkipped, sel.skipped);
       newScanned += sel.scanned;
     }
     return picked;
   };
-  const gapPool = await pickFrom(gapLevels, NEW_PER_DAY);
-  const main = await pickFrom(primaryLevels, NEW_PER_DAY - Math.min(MAX_GAPS_PER_MISSION, gapPool.length));
-  // If Dev's level runs out of clean words, fill up with more gaps.
-  const gaps = gapPool.slice(0, Math.max(Math.min(MAX_GAPS_PER_MISSION, gapPool.length), NEW_PER_DAY - main.length));
+  // One topic counter for the whole mission: gaps and level words share the limit of 3 per topic.
+  const topics = new Map<string, number>();
+  const gaps = await pickFrom(gapLevels, MAX_GAPS_PER_MISSION, topics);
+  const main = await pickFrom(primaryLevels, NEW_PER_DAY - gaps.length, topics);
+  // If Dev's level runs out of words, fill up with more gaps.
+  gaps.push(...(await pickFrom(gapLevels, NEW_PER_DAY - gaps.length - main.length, topics)));
+  // Only when no other topic has words left may a topic go above the limit (a short mission is worse).
+  main.push(...(await pickFrom([...primaryLevels, ...gapLevels], NEW_PER_DAY - gaps.length - main.length)));
   const newPicked = mixNewWords(main, gaps);
 
   // ---- c) Grammar bite at Dev's level (weak topics from below his level allowed) ----

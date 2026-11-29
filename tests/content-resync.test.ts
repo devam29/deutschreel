@@ -77,3 +77,36 @@ test('words that differ only by an umlaut are different words', () => {
   assert.equal(matchKey('sich freuen', null), matchKey('freuen', null));
   assert.equal(matchKey('Fußball', 'der'), matchKey('Fussball', 'der'));
 });
+
+test('broken old cards move to the right word and the stronger state wins', async () => {
+  const db = await createTestDb();
+  const unit = await addUnit(db, 'A1.1');
+  const state = (item: number, status: string, days: number) =>
+    db.query(`INSERT INTO user_memory_state (item_id, status, interval_days, repetitions) VALUES ($1, $2, $3, 2)`, [item, status, days]);
+  await state(await addItem(db, unit, { german_text: 'der Tasche', content_id: null }), 'fast_tracked', 21);
+  await state(await addItem(db, unit, { german_text: 'die Fragen', content_id: null }), 'learning', 1);
+  await state(await addItem(db, unit, { german_text: 'die Fragen', content_id: null }), 'mastered', 30);
+  const entries = [
+    entry('tasche', 'Tasche', { article: 'die' }),
+    entry('frage', 'Frage', { article: 'die' }),
+  ];
+
+  // First run without the fix list: both cards stay as old-style reviews.
+  const before = await syncContent(db, entries, { legacyFixes: {} });
+  assert.equal(before.unmatchedKeptActive.length, 3);
+
+  const report = await syncContent(db, entries, { legacyFixes: { 'der Tasche': 'die Tasche', 'die Fragen': 'die Frage' } });
+  assert.equal(report.matched, 3);
+  assert.deepEqual(report.moved.map((m) => `${m.from}>${m.to}`).sort(), [
+    'der Tasche>die Tasche', 'die Fragen>die Frage', 'die Fragen>die Frage',
+  ]);
+  const rows = (await db.query<{ content_id: string | null; is_active: boolean; status: string; interval_days: number }>(
+    `SELECT l.content_id, l.is_active, m.status, m.interval_days FROM lexicon_items l JOIN user_memory_state m ON m.item_id = l.id`
+  )).rows;
+  const by = (id: string) => rows.find((r) => r.content_id === id)!;
+  assert.equal(by('tasche').status, 'fast_tracked');
+  assert.equal(by('frage').status, 'mastered');
+  assert.equal(by('frage').interval_days, 30);
+  assert.ok(rows.filter((r) => r.content_id === null).every((r) => !r.is_active), 'old cards switched off, not deleted');
+  assert.equal(rows.filter((r) => r.content_id === null).length, 3);
+});

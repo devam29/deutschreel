@@ -191,6 +191,24 @@ export function buildCandidates() {
     }
   }
 
+  // Words printed inside a bracketed headword ("(aus)tauschen"). Appended last, same rule.
+  const bracketed = JSON.parse(fs.readFileSync(path.join(RAW, 'goethe-klammerwoerter.json'), 'utf8')) as {
+    words: { list: 'a1' | 'a2'; german: string; article: Candidate['article']; plural: string | null; pos: Pos; topic: Topic; forms: string[]; examples: string[] }[];
+  };
+  for (const w of bracketed.words) {
+    const k = `std|${matchKey(w.german, w.article)}`;
+    const prev = byKey.get(k);
+    if (prev && prev.list !== 'b1') continue;
+    const c: Candidate = {
+      key: '', list: w.list, order: order++, german: w.german, article: w.article, plural: w.plural, posHint: w.pos,
+      forms: w.forms, examples: [...w.examples, ...(prev?.examples ?? [])], chosenExample: null,
+      regionalNote: null, swissEquivalent: null, standardGerman: null, dialect: false, topicHint: w.topic,
+    };
+    if (prev) kept.splice(kept.indexOf(prev), 1);
+    byKey.set(k, c);
+    kept.push(c);
+  }
+
   // Stable keys + the official example that really contains the word
   for (const c of kept) {
     c.key = `${c.list}|${c.article ?? ''}|${c.german}|${c.plural ?? ''}`;

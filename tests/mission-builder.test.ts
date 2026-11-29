@@ -247,3 +247,35 @@ test('mission flow: saved per day, resumable, idempotent, streak + mistakes', as
 
   await db.close();
 });
+
+test('new words mix topics: at most 3 per topic, relaxed only when nothing else is left', async () => {
+  const db = await createTestDb();
+  const unit = await addUnit(db, 'A1.1', 1);
+  const add = async (topic: string, n: number) => {
+    for (let i = 0; i < n; i++) {
+      const id = await addItem(db, unit);
+      await db.query(`UPDATE lexicon_items SET topics = $1::jsonb WHERE id = $2`, [JSON.stringify([topic]), id]);
+    }
+  };
+  // "essen" comes first in rank order and has plenty of words
+  await add('essen', 20);
+  for (const t of ['verkehr', 'wohnen', 'arbeit']) await add(t, 5);
+  const topicsOf = async () => {
+    const ids = (await buildMission(db)).steps.flatMap((s) => (s.kind === 'new' ? [s.word.itemId] : []));
+    const r = await db.query<{ topic: string; n: number }>(
+      `SELECT topics->>0 AS topic, COUNT(*)::int AS n FROM lexicon_items WHERE id = ANY($1::int[]) GROUP BY 1`, [ids]
+    );
+    return { total: ids.length, per: Object.fromEntries(r.rows.map((x) => [x.topic, x.n])) };
+  };
+
+  const mixed = await topicsOf();
+  assert.equal(mixed.total, NEW_PER_DAY);
+  assert.deepEqual(mixed.per, { essen: 3, verkehr: 3, wohnen: 3, arbeit: 3 });
+
+  // Only one topic left: the mission stays full.
+  await db.query(`UPDATE lexicon_items SET is_active = FALSE WHERE topics->>0 <> 'essen'`);
+  const only = await topicsOf();
+  assert.equal(only.total, NEW_PER_DAY);
+  assert.deepEqual(only.per, { essen: NEW_PER_DAY });
+  await db.close();
+});
