@@ -23,7 +23,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { config as loadEnv } from 'dotenv';
 import { GoogleGenAI, Type } from '@google/genai';
-import { slugify } from '../src/lib/content/normalize';
+import { assignIds } from '../src/lib/content/ids';
 import { validateAll, validateEntry } from '../src/lib/content/validate';
 import { POS_VALUES, TOPICS, type VocabEntry } from '../src/lib/content/types';
 import {
@@ -206,6 +206,16 @@ async function enrich(cands: Candidate[], repairs = new Map<string, { previous: 
   await Promise.all(Array.from({ length: Math.max(1, concurrency) }, (_, i) => worker(i)));
 }
 
+/* --------------------------------------------------------------- stable ids */
+
+/** The files as they are now: their ids are already in the database. */
+function publishedEntries(): VocabEntry[] {
+  return ['a1.json', 'a2.json', 'b1.json', 'ch.json'].flatMap((f) => {
+    const p = path.join(VOCAB, f);
+    return fs.existsSync(p) ? (JSON.parse(fs.readFileSync(p, 'utf8')) as VocabEntry[]) : [];
+  });
+}
+
 /* ------------------------------------------------------------------ main */
 
 async function main() {
@@ -269,15 +279,7 @@ async function main() {
     }
   }
 
-  // Stable ids: slug of the word; homographs/duplicates get -2, -3 in list order
-  const used = new Set<string>();
-  for (const e of [...entries].sort((a, b) => a._order - b._order)) {
-    const base = slugify(`${e.source === 'ch-layer' ? 'ch-' : ''}${e.german}`) || 'word';
-    let id = base;
-    for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
-    used.add(id);
-    e.id = id;
-  }
+  assignIds(entries, publishedEntries());
 
   // Final validation: only valid entries are written
   const problems = validateAll(entries);

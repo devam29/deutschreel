@@ -198,16 +198,20 @@ async function runSync(db: DbClient, entries: VocabEntry[], version: string): Pr
 
   // ---- 4. Old items Dev studied ----
   const old = await db.query<{
-    id: number; german_text: string; status: string | null; mistakes: string; ease_factor: number; interval_days: number;
+    id: number; german_text: string; is_active: boolean; status: string | null; mistakes: string; ease_factor: number; interval_days: number;
     repetitions: number; next_review_at: string | null; mistake_count: number; is_saved: boolean | null; last_reviewed_at: string | null;
   }>(
-    `SELECT l.id, l.german_text, m.status, m.ease_factor, m.interval_days, m.repetitions, m.next_review_at,
+    `SELECT l.id, l.german_text, l.is_active, m.status, m.ease_factor, m.interval_days, m.repetitions, m.next_review_at,
             m.mistake_count, m.is_saved, m.last_reviewed_at,
             (SELECT COUNT(*) FROM mistakes x WHERE x.item_id = l.id)::text AS mistakes
      FROM lexicon_items l LEFT JOIN user_memory_state m ON m.item_id = l.id
      WHERE l.content_id IS NULL`
   );
-  const studied = old.rows.filter((o) => (o.status && o.status !== 'unseen') || o.is_saved || Number(o.mistakes) > 0);
+  // Only old items that are still active: not migrated yet (first run) or kept as legacy.
+  // A migrated item is inactive; copying it again would overwrite newer reviews.
+  const studied = old.rows.filter(
+    (o) => o.is_active && ((o.status && o.status !== 'unseen') || o.is_saved || Number(o.mistakes) > 0)
+  );
 
   const mapping = new Map<number, number>(); // old id → new id
   const unmatched: SyncReport['unmatchedKeptActive'] = [];
