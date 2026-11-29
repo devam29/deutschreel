@@ -47,7 +47,7 @@ Yes/no: verb first. W-question: question word, verb, subject.
 ## Drills
 gap | 1 | ___ wohnst du? In Oerlikon. | Where do you live? | Wo | A place: wo.
 gap | 1 | ___ kommst du? Aus Indien. | Where are you from? | Woher | Origin: woher.
-gap | 1 | ___ heißt du? Dev. | What is your name? | Wie | German asks "how are you called": wie.
+gap | 1 | ___ heißt du? Ravi. | What is your name? | Wie | German asks "how are you called": wie.
 gap | 2 | ___ fährst du? Nach Bern. | Where are you going? | Wohin | Direction: wohin.
 gap | 2 | ___ fährt der Zug? Um acht. | When does the train leave? | Wann | Time: wann.
 gap | 3 | ___ Gleis ist es? (which) | Which platform is it? | Welches | das Gleis → welches.

@@ -20,6 +20,9 @@ export type AiMode =
   | 'journal'
   | 'story'
   | 'pdf-import'
+  // grammar: the content review script, and judging a typed translation
+  | 'grammar-review'
+  | 'grammar-judge'
   | 'voice';
 
 export type CapReason = 'monthly-cap' | 'daily-cap' | 'voice-cap';
