@@ -35,6 +35,33 @@
           "text": ""
         }
       ]
+    },
+    {
+      "hash": "8acb5f98d0ea",
+      "at": "2026-11-29T14:26:23.275Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.02261025,
+      "inputTokens": 1932,
+      "outputTokens": 5643,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "indirect-questions.f63b2e82",
+          "where": "drill 5",
+          "severity": "minor",
+          "problem": "\"wieviel\" (written as a single word) is an officially recognized spelling variant and commonly used.",
+          "suggestion": "Add \"wieviel\" to accepted answers.",
+          "text": "5. [gap] task: Können Sie mir sagen, ___ das kostet? (how much)  (meaning: Can you tell me how much that costs?)\n   accepted: wie viel | was\n   explanation: wie viel / was + verb at the end."
+        },
+        {
+          "key": "indirect-questions.6c2fb292",
+          "where": "drill 16",
+          "severity": "minor",
+          "problem": "The valid spelling variant \"wieviel\" is missing.",
+          "suggestion": "Add \"Ich frage mich, wieviel Verspätung der Zug hat.\" to accepted answers.",
+          "text": "16. [transform] task: Wie viel Verspätung hat der Zug? → \"Ich frage mich, …\"  (meaning: I wonder how late the train is.)\n   accepted: Ich frage mich, wie viel Verspätung der Zug hat.\n   explanation: Verb at the end."
+        }
+      ]
     }
   ]
 }

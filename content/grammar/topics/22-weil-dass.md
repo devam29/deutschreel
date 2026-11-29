@@ -58,7 +58,7 @@ mc | 3 | …, weil ich gestern nicht ___ . | …because I couldn't come yesterda
 order | 1 | weil / ich / müde / bin | …because I am tired. | weil ich müde bin | Verb last.
 order | 2 | dass / du / morgen / kommst | …that you are coming tomorrow. | dass du morgen kommst | Verb last.
 order | 3 | weil / der / Bus / nicht / gefahren / ist | …because the bus didn't run. | weil der Bus nicht gefahren ist | Partizip, then ist.
-transform | 2 | Ich bleibe hier. Es regnet. → Join with "weil". | I stay here because it's raining. | Ich bleibe hier, weil es regnet. | weil … verb at the end.
+transform | 2 | Ich bleibe hier. Es regnet. → Join with "weil". | I stay here because it's raining. | Ich bleibe hier, weil es regnet.; Weil es regnet, bleibe ich hier. | weil … verb at the end.
 transform | 2 | Er kommt später. Er sagt das. → "Er sagt, dass …" | He says that he'll come later. | Er sagt, dass er später kommt. | dass + verb at the end.
 transform | 3 | Ich habe keine Zeit, weil ich lerne. → Start with "Weil …" | Because I'm studying, I have no time. | Weil ich lerne, habe ich keine Zeit. | Verb right after the comma.
 fix | 1 | Ich gehe, weil ich habe Hunger. | I'm leaving because I'm hungry. | Ich gehe, weil ich Hunger habe. | Verb to the end.

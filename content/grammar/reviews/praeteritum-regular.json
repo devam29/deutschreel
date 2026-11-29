@@ -51,6 +51,25 @@
           "text": ""
         }
       ]
+    },
+    {
+      "hash": "8e356d0c3e45",
+      "at": "2026-11-29T14:29:06.926Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0351525,
+      "inputTokens": 1740,
+      "outputTokens": 9026,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "other-1",
+          "where": "EXAMPLES",
+          "severity": "minor",
+          "problem": "In 'Wir dachten, der Laden ist zu', using present tense 'ist' after a past-tense matrix clause is colloquial and clashes with introducing Präteritum as written German.",
+          "suggestion": "Change the example to 'Wir dachten, der Laden war zu.' or 'Wir dachten, der Laden wäre geschlossen.'",
+          "text": ""
+        }
+      ]
     }
   ]
 }

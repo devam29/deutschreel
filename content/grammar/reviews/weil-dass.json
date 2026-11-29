@@ -35,6 +35,25 @@
           "text": ""
         }
       ]
+    },
+    {
+      "hash": "ecaaba94de01",
+      "at": "2026-11-29T14:27:44.760Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0584145,
+      "inputTokens": 2076,
+      "outputTokens": 15162,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "weil-dass.d8d5866f",
+          "where": "drill 14",
+          "severity": "minor",
+          "problem": "A learner might place the subordinate clause first ('Weil es regnet, bleibe ich hier.'), which is grammatically correct but would be marked wrong.",
+          "suggestion": "Add 'Weil es regnet, bleibe ich hier.' as an accepted answer, or start the prompt with 'Ich bleibe hier, weil …'.",
+          "text": "14. [transform] task: Ich bleibe hier. Es regnet. → Join with \"weil\".  (meaning: I stay here because it's raining.)\n   accepted: Ich bleibe hier, weil es regnet.\n   explanation: weil … verb at the end."
+        }
+      ]
     }
   ]
 }

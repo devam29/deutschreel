@@ -12,7 +12,7 @@ To use a German verb, take off the ending **-en** (or -n) to get the stem: wohne
 
 German has only one present tense. "Ich wohne in Zürich" means both "I live" and "I am living". It also talks about the near future: "Ich komme morgen" (I'm coming tomorrow).
 
-If the stem ends in **-t**, **-d** or a consonant + **m / n** (arbeiten, finden, öffnen), add an extra **e** before -st and -t, so you can say it: du arbeit**e**st, er find**e**t, sie öffn**e**t.
+If the stem ends in **-t** or **-d** (arbeiten, finden), and in a few verbs like öffnen and atmen, add an extra **e** before -st and -t, so you can say it: du arbeit**e**st, er find**e**t, sie öffn**e**t.
 
 If the stem ends in **-s, -ß** or **-z** (heißen, tanzen), du only adds -t: du heißt, du tanzt.
 
@@ -55,7 +55,7 @@ mc | 2 | Du ___ viel. | You work a lot. | *arbeitest; arbeitst; arbeitet | arbei
 order | 1 | Ich / kaufe / Brot / bei Migros | I buy bread at Migros. | Ich kaufe Brot bei Migros.; Bei Migros kaufe ich Brot.; Ich kaufe bei Migros Brot.; Brot kaufe ich bei Migros. | The verb is in second position.
 order | 2 | du / Wo / studierst / ? | Where do you study? | Wo studierst du? | Question word, then verb, then subject.
 transform | 1 | Ich spiele Badminton. → Start with "Er …" | He plays badminton. | Er spielt Badminton. | er: -t instead of -e.
-transform | 2 | Wir warten auf das Tram. → Start with "Du …" | You are waiting for the tram. | Du wartest auf das Tram. | wart- ends in t → -est.
+transform | 2 | Wir warten auf das Tram. → Start with "Du …" | You are waiting for the tram. | Du wartest auf das Tram.; Du wartest aufs Tram. | wart- ends in t → -est.
 fix | 1 | Ich bin lernen Deutsch. | I am learning German. | Ich lerne Deutsch. | One verb: ich lerne.
 fix | 2 | Der Zug komt um acht Uhr. | The train comes at eight. | Der Zug kommt um acht Uhr. | The stem is komm-: kommt.
 fix | 3 | Er findt die Wohnung schön. | He finds the flat nice. | Er findet die Wohnung schön. | find- ends in d → -et.

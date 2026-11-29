@@ -51,6 +51,33 @@
           "text": ""
         }
       ]
+    },
+    {
+      "hash": "aebc287ac596",
+      "at": "2026-11-29T14:25:32.687Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.06268125,
+      "inputTokens": 1960,
+      "outputTokens": 16323,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "other-1",
+          "where": "EXPLANATION and RULE",
+          "severity": "minor",
+          "problem": "Stating as an absolute rule that the conjugated verb is always second ignores yes/no questions and imperatives, which appear in the examples and Drill 12.",
+          "suggestion": "Clarify that the verb is in second position in statements and W-questions, but takes position 1 in yes/no questions and imperatives.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "EXAMPLES",
+          "severity": "minor",
+          "problem": "In Switzerland, 'Migros' is feminine and used with the definite article ('in der Migros' or 'bei der Migros'); 'bei Migros' without an article is typical of Germany.",
+          "suggestion": "Change the example to 'Wir kaufen am Samstag in der Migros ein.'",
+          "text": ""
+        }
+      ]
     }
   ]
 }

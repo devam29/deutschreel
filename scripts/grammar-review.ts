@@ -48,7 +48,8 @@ really holds; facts.
 
 How the app marks a typed answer: it ignores punctuation, extra spaces and the capital letter at the start
 of a sentence, and accepts ae/oe/ue/ss for ä/ö/ü/ß. Noun capitals, endings and word order must be exact.
-In "order" tasks capitalisation is ignored. A translation that matches none of the listed answers is passed
+In "order" tasks capitalisation is ignored. In a task that quotes a sentence with "…", typing only the
+missing part is also accepted. A translation that matches none of the listed answers is passed
 to an AI judge, so only a very common missing translation matters.
 
 For every drill check: every accepted answer is correct and fits the prompt; no answer a good learner could

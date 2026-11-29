@@ -27,6 +27,25 @@
           "text": "13. [order] task: Ich / jogge / , / um / fit / zu / bleiben  (meaning: I jog to stay fit.)\n   accepted: Ich jogge, um fit zu bleiben.\n   explanation: um … zu bleiben."
         }
       ]
+    },
+    {
+      "hash": "ad09f716335c",
+      "at": "2026-11-29T14:30:01.026Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.09499875,
+      "inputTokens": 2005,
+      "outputTokens": 24932,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "other-1",
+          "where": "EXAMPLES",
+          "severity": "minor",
+          "problem": "The example 'Ich schreibe es auf, damit ich es nicht vergesse.' has identical subjects ('ich' / 'ich'), which confuses learners right after the rule states that identical subjects require 'um … zu'.",
+          "suggestion": "Change the example to 'Ich schreibe es auf, um es nicht zu vergessen.' or use different subjects like 'Ich schreibe es auf, damit du es nicht vergisst.'",
+          "text": ""
+        }
+      ]
     }
   ]
 }

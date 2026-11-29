@@ -41,6 +41,16 @@ All applied, except:
   too, so the option became *bin*.
 - `two-part-connectors`: *zwar … aber* added to the table. No sixth example (topics have exactly five).
 
+## Round 2: re-check of 11 topics with rewritten sentences
+
+6 "error" and 12 "minor" flags.
+
+- 4 errors were real, all small, and fixed: the extra-e rule (it does not apply to *lernen*), a
+  choice drill where *meine Mitbewohner* was also correct, and two missing accepted answers.
+- 2 errors were already handled by the app (typing only the missing part of a sentence), which
+  Gemini had not been told about.
+- Minor: applied, except *bei Migros* (both forms are used in Switzerland) and *wieviel* (see above).
+
 ## Fixes in the app that came out of the review
 
 - Tasks such as *"Es gibt … Studenten."* now accept just the missing part (five flags).

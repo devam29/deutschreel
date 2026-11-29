@@ -11,7 +11,7 @@ All three express "something happens **anyway**". They differ in grammar.
 
 **obwohl** (although) starts a **subordinate clause**: verb at the **end**. Ich fahre mit dem Velo, **obwohl** es **regnet**.
 
-**trotzdem** (nevertheless) starts a **main clause** and takes position 1: verb **next**. Es regnet. **Trotzdem fahre** ich mit dem Velo.
+**trotzdem** (nevertheless) belongs to a **main clause**. In position 1 the verb comes **next** (it can also follow the verb: Ich gehe trotzdem). Es regnet. **Trotzdem fahre** ich mit dem Velo.
 
 **trotz** (despite) is a preposition + noun, usually with the **Genitiv**: **trotz des Regens**. In speech you also hear the Dativ.
 
@@ -57,7 +57,7 @@ mc | 3 | Obwohl es spät ist, ___ . | Although it's late, I'm still studying. | 
 order | 2 | obwohl / er / krank / ist | …although he is ill | obwohl er krank ist | Verb last.
 order | 2 | Trotzdem / bleibe / ich / hier | Still I'm staying here. | Trotzdem bleibe ich hier.; Ich bleibe trotzdem hier.; Hier bleibe ich trotzdem. | Verb second.
 transform | 2 | Es regnet. Ich nehme das Velo. → Start with "Obwohl …" | Although it's raining, I take the bike. | Obwohl es regnet, nehme ich das Velo. | Verb, comma, verb.
-transform | 2 | Ich gehe, obwohl ich müde bin. → "Ich bin müde. …" with trotzdem | I'm tired. Still I'm going. | Ich bin müde. Trotzdem gehe ich.; Ich bin müde, trotzdem gehe ich. | trotzdem + verb.
+transform | 2 | Ich gehe, obwohl ich müde bin. → "Ich bin müde. …" with trotzdem | I'm tired. Still I'm going. | Ich bin müde. Trotzdem gehe ich.; Ich bin müde, trotzdem gehe ich.; Ich bin müde. Ich gehe trotzdem. | trotzdem + verb.
 transform | 3 | Obwohl es schneit, fahren die Züge. → Use "trotz" + "der Schnee". | Despite the snow the trains run. | Trotz des Schnees fahren die Züge.; Die Züge fahren trotz des Schnees. | trotz + Genitiv.
 fix | 1 | Ich komme, obwohl ich habe wenig Zeit. | I'm coming although I have little time. | Ich komme, obwohl ich wenig Zeit habe. | Verb to the end.
 fix | 2 | Er ist reich, trotzdem er lebt einfach. | He is rich, yet he lives simply. | Er ist reich, trotzdem lebt er einfach.; Er ist reich, er lebt trotzdem einfach. | Verb right after trotzdem.

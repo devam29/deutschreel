@@ -53,7 +53,7 @@ gap | 3 | Habt ihr ___ Schlüssel? (your, ihr, one key) | Do you have your key? 
 mc | 1 | Das sind ___ Eltern. | Those are my parents. | *meine; mein; meinen | Plural → meine.
 mc | 2 | Tom ruft ___ Mutter an. | Tom calls his mother. | *seine; ihre; sein | Owner Tom → sein-, die Mutter → -e.
 mc | 2 | Frau Meier, ist das ___ Auto? | Ms Meier, is that your car? | *Ihr; Ihre; dein | Formal Sie → Ihr, neuter: no ending.
-mc | 3 | Ich mag ___ Mitbewohner. | I like my flatmate. | *meinen; mein; meine | Object, masculine → meinen.
+mc | 3 | Ich mag ___ Mitbewohner. | I like my flatmate. | *meinen; mein; meinem | Object, masculine → meinen.
 order | 1 | ist / mein / Das / Bruder | That is my brother. | Das ist mein Bruder.; Mein Bruder ist das. | Nominativ: mein.
 order | 2 | ihre / Sie / sucht / Brille | She is looking for her glasses. | Sie sucht ihre Brille.; Ihre Brille sucht sie. | die Brille → ihre.
 transform | 2 | Das ist der Koffer von Anna. → Start with "Das ist …" and use "her". | That is her suitcase. | Das ist ihr Koffer. | Female owner → ihr; masculine Nominativ.

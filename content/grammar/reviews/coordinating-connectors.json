@@ -35,6 +35,25 @@
           "text": "13. [order] task: trotzdem / sie / gut / schläft  (meaning: Still she sleeps well.)\n   accepted: Trotzdem schläft sie gut.\n   explanation: Position 1: verb next."
         }
       ]
+    },
+    {
+      "hash": "e367a3439a03",
+      "at": "2026-11-29T14:29:27.774Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.1038195,
+      "inputTokens": 1996,
+      "outputTokens": 27286,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "coordinating-connectors.43d7fd9f",
+          "where": "drill 11",
+          "severity": "minor",
+          "problem": "Only 'deshalb komme ich zu spät' is accepted, but 'ich komme deshalb zu spät' is also a natural and grammatically valid German word order for these tiles.",
+          "suggestion": "Add 'ich komme deshalb zu spät' to accepted answers (parallel to Drill 13, which accepts both positions).",
+          "text": "11. [order] task: deshalb / ich / zu / spät / komme  (meaning: …, that's why I'm late.)\n   accepted: deshalb komme ich zu spät\n   explanation: Verb after deshalb."
+        }
+      ]
     }
   ]
 }

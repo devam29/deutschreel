@@ -10,7 +10,7 @@ old: g-a11-separable-verbs
 ## Explanation
 Many verbs have a prefix that **splits off** and goes to the **end** of the sentence: **an**rufen → Ich **rufe** dich heute **an**.
 
-The conjugated verb stays second; the prefix waits at the end. Everything else goes in between.
+In a statement the conjugated verb stays second and the prefix waits at the end. Everything else goes in between.
 
 Common separable prefixes: **ab, an, auf, aus, ein, fern, mit, nach, um, vor, weg, zu, zurück**. Examples: aufstehen (get up), einkaufen (shop), abfahren (depart), ankommen (arrive), umsteigen (change trains), mitkommen (come along), fernsehen (watch TV).
 

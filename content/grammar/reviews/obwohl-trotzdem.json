@@ -43,6 +43,33 @@
           "text": "15. [transform] task: Obwohl es schneit, fahren die Züge. → Use \"trotz\" + \"der Schnee\".  (meaning: Despite the snow the trains run.)\n   accepted: Trotz des Schnees fahren die Züge.\n   explanation: trotz + Genitiv."
         }
       ]
+    },
+    {
+      "hash": "6f64bb364e83",
+      "at": "2026-11-29T14:29:42.462Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.086376,
+      "inputTokens": 2033,
+      "outputTokens": 22627,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "obwohl-trotzdem.a391935b",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "The prompt '→ \"Ich bin müde. …\" with trotzdem' suggests completing the sentence after the ellipsis, but typing only 'Trotzdem gehe ich.' will be marked wrong. Additionally, the completely natural word order 'Ich bin müde. Ich gehe trotzdem.' is missing from accepted answers.",
+          "suggestion": "Add 'Trotzdem gehe ich.', 'Ich gehe trotzdem.' and 'Ich bin müde. Ich gehe trotzdem.' to accepted answers, or change the prompt to 'Start with \"Ich bin müde. …\"'.",
+          "text": "14. [transform] task: Ich gehe, obwohl ich müde bin. → \"Ich bin müde. …\" with trotzdem  (meaning: I'm tired. Still I'm going.)\n   accepted: Ich bin müde. Trotzdem gehe ich. | Ich bin müde, trotzdem gehe ich.\n   explanation: trotzdem + verb."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The explanation states that 'trotzdem' starts a main clause and takes position 1, but as an adverbial connector it can also naturally sit in the Mittelfeld (as accepted in Drill 12).",
+          "suggestion": "Clarify that while 'trotzdem' typically occupies position 1 to connect thoughts (triggering inversion), it can also be placed after the finite verb in the Mittelfeld.",
+          "text": ""
+        }
+      ]
     }
   ]
 }

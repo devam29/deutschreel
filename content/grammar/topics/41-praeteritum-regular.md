@@ -32,7 +32,7 @@ Regular: -te. Irregular: new vowel, no ending for ich and er/sie/es.
 - Er studierte in Delhi und arbeitete dann in Pune. = He studied in Delhi and then worked in Pune.
 - Der Zug kam zu spät an. = The train arrived late.
 - Sie fand eine Wohnung in Oerlikon. = She found a flat in Oerlikon.
-- Wir dachten, der Laden ist zu. = We thought the shop was closed.
+- Wir dachten, der Laden war zu. = We thought the shop was closed.
 
 ## Mistakes
 - Er gehte nach Hause. => Er ging nach Hause. :: gehen is irregular.

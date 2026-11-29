@@ -51,6 +51,57 @@
           "text": ""
         }
       ]
+    },
+    {
+      "hash": "276971d22e75",
+      "at": "2026-11-29T14:26:24.811Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0660495,
+      "inputTokens": 2046,
+      "outputTokens": 17204,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "time-expressions.318d9f36",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "The prompt quotes 'Der Kurs begann vor …', which prompts the learner to type only the continuation, but accepted answers only allow full sentences.",
+          "suggestion": "Accept 'zwei Monaten' and '2 Monaten', or clarify the task prompt to require a full sentence.",
+          "text": "14. [transform] task: Jetzt ist Juli. Der Kurs begann im Mai. → \"Der Kurs begann vor …\" (months)  (meaning: The course began two months ago.)\n   accepted: Der Kurs begann vor zwei Monaten. | Der Kurs begann vor 2 Monaten.\n   explanation: vor + Dativ plural: Monaten."
+        },
+        {
+          "key": "time-expressions.27d01b91",
+          "where": "drill 15",
+          "severity": "error",
+          "problem": "The completely natural and standard word order 'Am Dienstag ist die Vorlesung um 14 Uhr.' is missing from accepted answers.",
+          "suggestion": "Add 'Am Dienstag ist die Vorlesung um 14 Uhr.' to accepted.",
+          "text": "15. [transform] task: Die Vorlesung ist Dienstag, 14 Uhr. → Full sentence with am and um.  (meaning: The lecture is on Tuesday at 2 pm.)\n   accepted: Die Vorlesung ist am Dienstag um 14 Uhr. | Am Dienstag um 14 Uhr ist die Vorlesung.\n   explanation: am for the day, um for the time."
+        },
+        {
+          "key": "time-expressions.eccb4370",
+          "where": "drill 16",
+          "severity": "minor",
+          "problem": "A learner correcting the sentence might invert the word order to 'Am Samstag sehen wir uns.'",
+          "suggestion": "Add 'Am Samstag sehen wir uns.' to accepted.",
+          "text": "16. [fix] task: Wir sehen uns in Samstag.  (meaning: See you on Saturday.)\n   accepted: Wir sehen uns am Samstag.\n   explanation: Day: am."
+        },
+        {
+          "key": "time-expressions.459d2024",
+          "where": "drill 17",
+          "severity": "error",
+          "problem": "The Swiss note explicitly mentions that 'im 2027' is used in Switzerland, yet Swiss Standard German answers with 'im 2027' are rejected.",
+          "suggestion": "Add 'Im 2027 mache ich den Abschluss.' and 'Ich mache im 2027 den Abschluss.' to accepted.",
+          "text": "17. [fix] task: In 2027 mache ich den Abschluss.  (meaning: In 2027 I'll graduate.)\n   accepted: 2027 mache ich den Abschluss. | Im Jahr 2027 mache ich den Abschluss. | Ich mache 2027 den Abschluss. | Ich mache im Jahr 2027 den Abschluss.\n   explanation: No \"in\" before a year: 2027 or im Jahr 2027."
+        },
+        {
+          "key": "time-expressions.716d61db",
+          "where": "drill 18",
+          "severity": "minor",
+          "problem": "Common natural word order variants such as 'Ich wohne hier seit einem Jahr.' and 'Seit einem Jahr wohne ich hier.' are not accepted.",
+          "suggestion": "Add 'Ich wohne hier seit einem Jahr.' and 'Seit einem Jahr wohne ich hier.' to accepted.",
+          "text": "18. [fix] task: Ich wohne vor einem Jahr hier.  (meaning: I've lived here for a year.)\n   accepted: Ich wohne seit einem Jahr hier.\n   explanation: Still true: seit."
+        }
+      ]
     }
   ]
 }

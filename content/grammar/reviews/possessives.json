@@ -43,6 +43,25 @@
           "text": ""
         }
       ]
+    },
+    {
+      "hash": "1beccdd03066",
+      "at": "2026-11-29T14:25:25.929Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.05701125,
+      "inputTokens": 1815,
+      "outputTokens": 14840,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "possessives.0ecdc9b4",
+          "where": "drill 11",
+          "severity": "error",
+          "problem": "The noun 'Mitbewohner' has identical singular and plural forms, making 'Ich mag meine Mitbewohner' ('I like my flatmates') a fully correct German sentence. Multiple choice therefore has two valid options instead of exactly one.",
+          "suggestion": "Add '(sg.)' to the task prompt, or replace the distractor 'meine' with an unambiguously incorrect form such as 'meinem'.",
+          "text": "11. [mc] task: Ich mag ___ Mitbewohner.  (meaning: I like my flatmate.)\n   options: [right] meinen / mein / meine\n   explanation: Object, masculine → meinen."
+        }
+      ]
     }
   ]
 }

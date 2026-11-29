@@ -49,7 +49,7 @@ mc | 1 | Willst du Tee ___ Kaffee? | Do you want tea or coffee? | *oder; aber; d
 mc | 2 | Ich habe Hunger, deshalb ___ . | I'm hungry, so I cook. | *koche ich; ich koche; ich kochen | Verb right after deshalb.
 mc | 2 | Ich lerne viel, denn ___ . | I study a lot because I have an exam. | *ich habe eine Prüfung; habe ich eine Prüfung; ich eine Prüfung habe | denn: normal order.
 mc | 3 | Beeil dich, ___ verpassen wir den Zug! | Hurry up, otherwise we'll miss the train! | *sonst; sondern; denn | sonst = otherwise, verb next.
-order | 2 | deshalb / ich / zu / spät / komme | …, that's why I'm late. | deshalb komme ich zu spät | Verb after deshalb.
+order | 2 | deshalb / ich / zu / spät / komme | …, that's why I'm late. | deshalb komme ich zu spät; ich komme deshalb zu spät | Verb after deshalb.
 order | 2 | aber / ich / keine / Zeit / habe | …, but I have no time. | aber ich habe keine Zeit | Normal order after aber.
 order | 3 | trotzdem / sie / gut / schläft | Still she sleeps well. | Trotzdem schläft sie gut.; Sie schläft trotzdem gut. | Position 1: verb next.
 transform | 2 | Ich bin müde. Ich gehe ins Bett. → Join with "deshalb". | I'm tired, so I go to bed. | Ich bin müde, deshalb gehe ich ins Bett. | deshalb + gehe ich.

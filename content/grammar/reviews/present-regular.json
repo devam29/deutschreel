@@ -43,6 +43,41 @@
           "text": ""
         }
       ]
+    },
+    {
+      "hash": "9992ce149a01",
+      "at": "2026-11-29T14:25:34.638Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.06332775,
+      "inputTokens": 1842,
+      "outputTokens": 16519,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "present-regular.22931763",
+          "where": "drill 12",
+          "severity": "minor",
+          "problem": "In Switzerland, Migros is feminine and always takes an article ('in der Migros' or 'bei der Migros'); bare 'bei Migros' is unnatural German-German usage.",
+          "suggestion": "Change 'bei Migros' to 'in der Migros' (or 'bei der Migros') in both the prompt chunks and the accepted answers.",
+          "text": "12. [order] task: Ich / kaufe / Brot / bei Migros  (meaning: I buy bread at Migros.)\n   accepted: Ich kaufe Brot bei Migros. | Bei Migros kaufe ich Brot. | Ich kaufe bei Migros Brot. | Brot kaufe ich bei Migros.\n   explanation: The verb is in second position."
+        },
+        {
+          "key": "present-regular.85f0ee8a",
+          "where": "drill 15",
+          "severity": "minor",
+          "problem": "A good learner could reasonably contract 'auf das' to 'aufs Tram', which would currently be marked wrong.",
+          "suggestion": "Add 'Du wartest aufs Tram.' to the accepted answers.",
+          "text": "15. [transform] task: Wir warten auf das Tram. → Start with \"Du …\"  (meaning: You are waiting for the tram.)\n   accepted: Du wartest auf das Tram.\n   explanation: wart- ends in t → -est."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "error",
+          "problem": "The rule states that stems ending in consonant + m/n insert an extra -e-, but fails to mention that this does not apply when the preceding consonant is l or r (e.g., lernen -> du lernst, filmen -> du filmst). As stated, the rule directly contradicts 'du lernst' in the examples and Drill 2.",
+          "suggestion": "Specify that the -e- insertion applies to stems ending in consonant + m/n except when preceded by l or r.",
+          "text": ""
+        }
+      ]
     }
   ]
 }

@@ -31,7 +31,7 @@ Same subject: um … zu + infinitive. Different subject: damit … verb at the e
 - Ich gehe früh los, um den Zug zu erreichen. = I leave early to catch the train.
 - Er spricht langsam, damit ich alles verstehe. = He speaks slowly so that I understand everything.
 - Wir sparen, um nach Indien zu fliegen. = We're saving to fly to India.
-- Ich schreibe es auf, damit ich es nicht vergesse. = I write it down so I don't forget it.
+- Ich schreibe es auf, damit du es nicht vergisst. = I write it down so you don't forget it.
 - Man braucht das Billett, um zu fahren. = You need the ticket to travel.
 
 ## Mistakes
