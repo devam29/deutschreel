@@ -1,0 +1,48 @@
+{
+  "topicId": "modal-verbs",
+  "rounds": [
+    {
+      "hash": "61891612e6fa",
+      "at": "2026-11-29T13:42:22.482Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0562305,
+      "inputTokens": 1874,
+      "outputTokens": 14620,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "modal-verbs.fe618220",
+          "where": "drill 9",
+          "severity": "minor",
+          "problem": "The distractor 'will nicht' accidentally includes 'nicht', which is already printed in the sentence right after the gap.",
+          "suggestion": "Change 'will nicht' to 'will'.",
+          "text": "9. [mc] task: Morgen ist Sonntag. Ich ___ nicht arbeiten.  (meaning: Tomorrow is Sunday. I don't have to work.)\n   options: [right] muss / darf / will nicht\n   explanation: \"Don't have to\" is nicht müssen."
+        },
+        {
+          "key": "modal-verbs.b361231c",
+          "where": "drill 13",
+          "severity": "error",
+          "problem": "Only 'Am Freitag muss ich die Miete bezahlen.' is accepted, but the canonical SVO order 'Ich muss am Freitag die Miete bezahlen.' uses the exact same words and is equally natural.",
+          "suggestion": "Add 'Ich muss am Freitag die Miete bezahlen.' to accepted.",
+          "text": "13. [order] task: muss / Am / Freitag / die / ich / Miete / bezahlen  (meaning: On Friday I have to pay the rent.)\n   accepted: Am Freitag muss ich die Miete bezahlen.\n   explanation: Modal second, infinitive last."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE present forms",
+          "severity": "minor",
+          "problem": "The pronoun rows 'ich / er' and 'wir / sie' omit 'sie/es' from the singular row and formal 'Sie' from the plural row, which can mislead learners into using plural forms for singular 'sie'.",
+          "suggestion": "Label the rows as 'ich / er / sie / es' and 'wir / sie / Sie'.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "TABLE present forms",
+          "severity": "minor",
+          "problem": "'sollen' is introduced in the explanation text and tested in Drill 15, but it is omitted from the conjugation table.",
+          "suggestion": "Add a column for 'sollen' (soll, sollst, sollen, sollt) to the table, or replace Drill 15 with a modal verb from the table.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

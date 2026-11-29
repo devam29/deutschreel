@@ -1,0 +1,56 @@
+{
+  "topicId": "separable-verbs",
+  "rounds": [
+    {
+      "hash": "05b8c617b499",
+      "at": "2026-11-29T13:42:04.452Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0624405,
+      "inputTokens": 1914,
+      "outputTokens": 16268,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "separable-verbs.6949963c",
+          "where": "drill 11",
+          "severity": "minor",
+          "problem": "The alternative valid word order 'Früh stehe ich auf.' is missing.",
+          "suggestion": "Add 'Früh stehe ich auf.' to accepted answers.",
+          "text": "11. [order] task: Ich / auf / früh / stehe  (meaning: I get up early.)\n   accepted: Ich stehe früh auf.\n   explanation: Prefix last."
+        },
+        {
+          "key": "separable-verbs.d9a9280d",
+          "where": "drill 12",
+          "severity": "minor",
+          "problem": "The English translation 'Are you coming today?' omits the meaning of the separable prefix 'mit'.",
+          "suggestion": "Change the English meaning to 'Are you coming along today?' or 'Are you coming with us today?'.",
+          "text": "12. [order] task: du / heute / mit / Kommst / ?  (meaning: Are you coming today?)\n   accepted: Kommst du heute mit?\n   explanation: Verb first, prefix last."
+        },
+        {
+          "key": "separable-verbs.b2580c7d",
+          "where": "drill 13",
+          "severity": "error",
+          "problem": "The task only accepts 'Morgen fährt der Zug um sieben ab.' and will mark the natural default word orders 'Der Zug fährt morgen um sieben ab.' and 'Morgen um sieben fährt der Zug ab.' wrong.",
+          "suggestion": "Add 'Der Zug fährt morgen um sieben ab.' and 'Morgen um sieben fährt der Zug ab.' to accepted answers.",
+          "text": "13. [order] task: Morgen / der / um / Zug / fährt / sieben / ab  (meaning: Tomorrow the train leaves at seven.)\n   accepted: Morgen fährt der Zug um sieben ab.\n   explanation: Verb second, prefix last."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE aufstehen",
+          "severity": "error",
+          "problem": "The table structure and header 'second place' are misleading: row 3 groups 'Ich muss' into column 1 and puts the adverbial 'um sieben' under 'second place', while rows 1 and 2 lump the verb and middle field together under 'second place'.",
+          "suggestion": "Structure the table into four columns: Position 1 (Ich / Wann / Ich), Position 2 (stehe / stehst / muss), Mittelfeld (um sieben / du / um sieben), and Satzende (auf / auf? / aufstehen).",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The list of common separable prefixes omits 'um' and 'fern', even though 'umsteigen' and 'fernsehen' are used as examples and tested in the drills.",
+          "suggestion": "Add 'um' and 'fern' to the list of common separable prefixes.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

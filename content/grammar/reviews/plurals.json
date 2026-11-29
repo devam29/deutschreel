@@ -1,0 +1,32 @@
+{
+  "topicId": "plurals",
+  "rounds": [
+    {
+      "hash": "231d9eb72672",
+      "at": "2026-11-29T13:38:56.815Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.07381875,
+      "inputTokens": 1765,
+      "outputTokens": 19332,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "plurals.892e8356",
+          "where": "drill 20",
+          "severity": "minor",
+          "problem": "While 'Heute sind die Läden/Geschäfte geschlossen' and 'Die Läden/Geschäfte sind heute zu' are accepted, the equally natural inverted variants with 'zu' are missing.",
+          "suggestion": "Add 'Heute sind die Läden zu.' and 'Heute sind die Geschäfte zu.' to the list of accepted answers.",
+          "text": "20. [translate] translate into German: The shops are closed today.\n   accepted: Die Läden sind heute geschlossen. | Die Geschäfte sind heute geschlossen. | Heute sind die Läden geschlossen. | Heute sind die Geschäfte geschlossen. | Die Läden sind heute zu. | Die Geschäfte sind heute zu.\n   explanation: die Läden or die Geschäfte; verb second."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION and RULE",
+          "severity": "minor",
+          "problem": "Stating categorically that 'Plural always takes die' or 'Every plural takes die' is an overgeneralization that will confuse learners as soon as they encounter the dative plural ('den Zügen').",
+          "suggestion": "Clarify that 'die' is the plural definite article in the nominative and accusative, or explain that gender distinctions disappear in the plural.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

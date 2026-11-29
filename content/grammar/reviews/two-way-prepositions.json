@@ -1,0 +1,40 @@
+{
+  "topicId": "two-way-prepositions",
+  "rounds": [
+    {
+      "hash": "44ba266cf42b",
+      "at": "2026-11-29T13:46:14.581Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.03996675,
+      "inputTokens": 1989,
+      "outputTokens": 10260,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "two-way-prepositions.dbee923e",
+          "where": "drill 13",
+          "severity": "error",
+          "problem": "The natural German word order starting with the prepositional phrase ('Vor das Haus stelle ich das Velo.') is missing and would be marked wrong.",
+          "suggestion": "Add 'Vor das Haus stelle ich das Velo.' to accepted.",
+          "text": "13. [order] task: stelle / Ich / Velo / das / vor / Haus / das  (meaning: I put the bike in front of the house.)\n   accepted: Ich stelle das Velo vor das Haus.\n   explanation: Wohin → das Haus (Akkusativ)."
+        },
+        {
+          "key": "two-way-prepositions.e761cdec",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "Coordinating 'Tom und mir' instead of 'mir und Tom' is completely natural and often even preferred in German etiquette, but it would currently be marked wrong.",
+          "suggestion": "Add 'Anna sitzt zwischen Tom und mir.' and 'Zwischen Tom und mir sitzt Anna.' to accepted.",
+          "text": "14. [order] task: zwischen / sitzt / Anna / und / mir / Tom  (meaning: Anna sits between me and Tom.)\n   accepted: Anna sitzt zwischen mir und Tom. | Zwischen mir und Tom sitzt Anna.\n   explanation: Position: Dativ (mir)."
+        },
+        {
+          "key": "two-way-prepositions.63add575",
+          "where": "drill 20",
+          "severity": "minor",
+          "problem": "English 'put' can translate to 'legen' as well as 'stellen', especially since learners practice both verbs in this lesson.",
+          "suggestion": "Add 'Leg die Taschen in die Küche.' and 'Lege die Taschen in die Küche.' to accepted.",
+          "text": "20. [translate] translate into German: Put (du) the bags in the kitchen.\n   accepted: Stell die Taschen in die Küche. | Stelle die Taschen in die Küche. | Bring die Taschen in die Küche. | Bringe die Taschen in die Küche.\n   explanation: Movement: in die Küche."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "topicId": "wenn-als",
+  "rounds": [
+    {
+      "hash": "e34b22a88bed",
+      "at": "2026-11-29T13:48:32.268Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0624015,
+      "inputTokens": 2002,
+      "outputTokens": 16240,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "wenn-als.46f30ed3",
+          "where": "drill 13",
+          "severity": "minor",
+          "problem": "The task only lists 'Wenn es regnet, nehme ich den Bus.', but 'Ich nehme den Bus, wenn es regnet.' is an equally natural and grammatically valid order using the provided tokens.",
+          "suggestion": "Add 'Ich nehme den Bus, wenn es regnet.' to the accepted answers.",
+          "text": "13. [order] task: Wenn / es / regnet / , / nehme / ich / den / Bus  (meaning: When it rains, I take the bus.)\n   accepted: Wenn es regnet, nehme ich den Bus.\n   explanation: Verb, comma, verb."
+        }
+      ]
+    }
+  ]
+}

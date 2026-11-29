@@ -1,0 +1,40 @@
+{
+  "topicId": "questions",
+  "rounds": [
+    {
+      "hash": "9ac4eabad875",
+      "at": "2026-11-29T13:39:58.650Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.06603825,
+      "inputTokens": 1816,
+      "outputTokens": 17247,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "questions.c96d12c4",
+          "where": "drill 7",
+          "severity": "error",
+          "problem": "The explanation 'Yes/no question: verb first' fails to explain why 'Hast' is correct over 'Bist', which is also a verb in first position.",
+          "suggestion": "Clarify that German expresses hunger with the idiom 'Hunger haben' (to have hunger), not 'Hunger sein'.",
+          "text": "7. [mc] task: ___ du Hunger?  (meaning: Are you hungry?)\n   options: [right] Hast / Bist / Was\n   explanation: Yes/no question: verb first."
+        },
+        {
+          "key": "other-1",
+          "where": "TYPICAL MISTAKES",
+          "severity": "error",
+          "problem": "The claim 'A written question starts with the verb' is false because W-questions start with a question word.",
+          "suggestion": "Change the note to specify yes/no questions: 'A written yes/no question starts with the verb.'",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "TABLE question types",
+          "severity": "minor",
+          "problem": "Listing 'wo' and 'wohin' as separate question types alongside 'W-question' is inconsistent, and placing 'du' under 'position 2' conflicts with the standard definition of position 2 as the verb slot.",
+          "suggestion": "Present 'wo' and 'wohin' as examples of W-questions and clarify that position 2 holds the verb in W-questions, not in yes/no questions.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

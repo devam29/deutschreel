@@ -1,0 +1,40 @@
+{
+  "topicId": "sein-haben",
+  "rounds": [
+    {
+      "hash": "6699a17122d7",
+      "at": "2026-11-29T13:37:30.155Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.04617075,
+      "inputTokens": 1791,
+      "outputTokens": 11954,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "sein-haben.efbd5100",
+          "where": "drill 12",
+          "severity": "minor",
+          "problem": "'Hast du Zeit heute?' is a common and natural word order in German that English speakers are very likely to form.",
+          "suggestion": "Add 'Hast du Zeit heute?' to the accepted answers.",
+          "text": "12. [order] task: du / hast / heute / Zeit / ?  (meaning: Do you have time today?)\n   accepted: Hast du heute Zeit?\n   explanation: In a yes/no question the verb comes first."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "Writing 'Sie ist' with a capital S while writing 'sie sind' with a small s falsely implies that the pronoun for 'she' is capitalised.",
+          "suggestion": "Write both in lowercase ('sie ist' is she, 'sie sind' is they) to maintain the contrast with formal 'Sie'.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "TYPICAL MISTAKES",
+          "severity": "error",
+          "problem": "'Ihr seid spät.' is an unidiomatic Anglicism. German requires 'Ihr seid zu spät.' or 'Ihr seid spät dran.'",
+          "suggestion": "Change the corrected sentence to 'Ihr seid zu spät.' or use another predicate like 'Ihr seid müde.'",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "topicId": "akkusativ",
+  "rounds": [
+    {
+      "hash": "b2f4db0ab617",
+      "at": "2026-11-29T13:35:37.829Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.057855,
+      "inputTokens": 1840,
+      "outputTokens": 15060,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "akkusativ.cd699e74",
+          "where": "drill 12",
+          "severity": "minor",
+          "problem": "The topicalised order 'Den Bus nehme ich.' is valid German, but only SVO is accepted.",
+          "suggestion": "Add 'Den Bus nehme ich.' to the accepted answers.",
+          "text": "12. [order] task: nehme / Ich / den / Bus  (meaning: I take the bus.)\n   accepted: Ich nehme den Bus.\n   explanation: Object after the verb."
+        },
+        {
+          "key": "akkusativ.932ab584",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "The neutral, standard SVO word order 'Ich treffe heute den Professor.' uses the provided words and is unmarked, but would be marked wrong.",
+          "suggestion": "Add 'Ich treffe heute den Professor.' and 'Ich treffe den Professor heute.' to the accepted answers.",
+          "text": "14. [order] task: den / Heute / ich / Professor / treffe  (meaning: Today I'm meeting the professor.)\n   accepted: Heute treffe ich den Professor.\n   explanation: Verb second; object masculine → den."
+        },
+        {
+          "key": "akkusativ.3e67a759",
+          "where": "drill 15",
+          "severity": "minor",
+          "problem": "The weak noun 'Automat' was not introduced in the explanation (which only lists Student, Kollege, Herr). An A1 learner following the lesson rule will naturally write 'einen Automat'.",
+          "suggestion": "Either use one of the introduced nouns (e.g., 'Da ist ein Kollege.') or add 'Automat' to the explanation's n-noun examples.",
+          "text": "15. [transform] task: Da ist ein Automat. → Start with \"Ich suche …\"  (meaning: I am looking for a machine.)\n   accepted: Ich suche einen Automaten.\n   explanation: der Automat is an n-noun: einen Automaten."
+        }
+      ]
+    }
+  ]
+}

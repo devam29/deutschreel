@@ -237,7 +237,13 @@ async function main() {
 
   await Promise.all(
     Array.from({ length: PARALLEL }, async () => {
-      for (let t = queue.shift(); t && !stopped; t = queue.shift()) await reviewOne(t);
+      for (let t = queue.shift(); t && !stopped; t = queue.shift()) {
+        // A network hiccup loses one topic, not the run.
+        await reviewOne(t).catch((e) => {
+          failed.push(t!.id);
+          console.log(`${t!.id}: ${e instanceof Error ? e.message : e}`);
+        });
+      }
     })
   );
 

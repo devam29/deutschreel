@@ -1,0 +1,15 @@
+{
+  "topicId": "reflexive-verbs",
+  "rounds": [
+    {
+      "hash": "58e02c7fe1cf",
+      "at": "2026-11-29T13:48:45.190Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.04346175,
+      "inputTokens": 1744,
+      "outputTokens": 11241,
+      "drillsChecked": 20,
+      "flags": []
+    }
+  ]
+}

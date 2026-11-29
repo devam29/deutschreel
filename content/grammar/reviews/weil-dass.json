@@ -1,0 +1,40 @@
+{
+  "topicId": "weil-dass",
+  "rounds": [
+    {
+      "hash": "3e89fbf312ad",
+      "at": "2026-11-29T13:47:08.350Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0452145,
+      "inputTokens": 2051,
+      "outputTokens": 11647,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "weil-dass.d23706c6",
+          "where": "drill 9",
+          "severity": "error",
+          "problem": "'Weil er spät ist' is an unidiomatic English calque. In German, a person being late is 'zu spät' or 'spät dran'.",
+          "suggestion": "Change the prompt to 'Weil er zu spät ist, ___ .'",
+          "text": "9. [mc] task: Weil er spät ist, ___ .  (meaning: Because he is late, we wait.)\n   options: [right] warten wir / wir warten / warten wir müssen\n   explanation: Verb first after the comma."
+        },
+        {
+          "key": "weil-dass.46f03748",
+          "where": "drill 20",
+          "severity": "minor",
+          "problem": "'das Geschäft' is accepted with 'öffnet' but misses the equally common colloquial verb 'aufmacht', which was only listed for 'der Laden'.",
+          "suggestion": "Add 'Ich weiß, dass das Geschäft um acht Uhr aufmacht.' and 'Ich weiß, dass das Geschäft um acht aufmacht.' to accepted answers.",
+          "text": "20. [translate] translate into German: I know that the shop opens at eight.\n   accepted: Ich weiß, dass der Laden um acht Uhr öffnet. | Ich weiß, dass der Laden um acht öffnet. | Ich weiß, dass das Geschäft um acht Uhr öffnet. | Ich weiß, dass das Geschäft um acht öffnet. | Ich weiß, dass der Laden um acht Uhr aufmacht. | Ich weiß, dass der Laden um acht aufmacht.\n   explanation: dass … verb at the end."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The rule 'Always put a comma before the subordinate clause' is inaccurate when the subordinate clause comes first, where the comma comes after it.",
+          "suggestion": "Rephrase to: 'Always separate the main clause and the subordinate clause with a comma.'",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

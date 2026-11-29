@@ -1,0 +1,24 @@
+{
+  "topicId": "dativ",
+  "rounds": [
+    {
+      "hash": "a7fb0c583183",
+      "at": "2026-11-29T13:44:42.887Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.07122525,
+      "inputTokens": 1837,
+      "outputTokens": 18626,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "dativ.66b7451b",
+          "where": "drill 20",
+          "severity": "error",
+          "problem": "'Ich schenke dem Kind etwas' means 'I give the child something', not 'a present'. Additionally, the natural variant using 'schenken' ('Ich schenke dem Kind ein Geschenk.') is not accepted.",
+          "suggestion": "Replace 'Ich schenke dem Kind etwas.' with 'Ich schenke dem Kind ein Geschenk.'",
+          "text": "20. [translate] translate into German: I give the child a present.\n   accepted: Ich gebe dem Kind ein Geschenk. | Ich schenke dem Kind etwas.\n   explanation: Receiver dem Kind, then the thing."
+        }
+      ]
+    }
+  ]
+}

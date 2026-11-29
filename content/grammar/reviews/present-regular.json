@@ -1,0 +1,48 @@
+{
+  "topicId": "present-regular",
+  "rounds": [
+    {
+      "hash": "160e1a825be7",
+      "at": "2026-11-29T13:37:10.737Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.03278625,
+      "inputTokens": 1810,
+      "outputTokens": 8381,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "present-regular.14442bbd",
+          "where": "drill 7",
+          "severity": "error",
+          "problem": "The verb 'nehmen' is irregular with a stem-vowel change ('du nimmst') and does not belong in an A1.1 unit on regular verbs.",
+          "suggestion": "Replace 'nehmen' with a regular verb, for example 'brauchen' ('Wann brauchst du den Bus?') or 'kaufen'.",
+          "text": "7. [gap] task: Wann ___ du den Bus? (nehmen)  (meaning: When do you take the bus?)\n   accepted: nimmst\n   explanation: nehmen changes: du nimmst."
+        },
+        {
+          "key": "present-regular.f44e1fc2",
+          "where": "drill 8",
+          "severity": "minor",
+          "problem": "'öffnen' requires an extra 'e' because its stem ends in a consonant + nasal, but the explanation only taught this rule for stems ending in -t and -d.",
+          "suggestion": "Either introduce the consonant + m/n rule in the lesson text, or replace 'öffnen' with a verb ending in -t/-d such as 'starten'.",
+          "text": "8. [mc] task: Die Mensa ___ um 11 Uhr.  (meaning: The canteen opens at 11.)\n   options: [right] öffnet / öffnt / öffnen\n   explanation: öffn- needs an e: öffnet."
+        },
+        {
+          "key": "present-regular.22931763",
+          "where": "drill 12",
+          "severity": "error",
+          "problem": "'Ich kaufe bei Migros Brot.' is a completely natural and common word order (prepositional phrase before an unarticulated object) and would be wrongly rejected.",
+          "suggestion": "Add 'Ich kaufe bei Migros Brot.' to the accepted answers.",
+          "text": "12. [order] task: Ich / kaufe / Brot / bei Migros  (meaning: I buy bread at Migros.)\n   accepted: Ich kaufe Brot bei Migros. | Bei Migros kaufe ich Brot.\n   explanation: The verb is in second position."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "The explanation states that an extra 'e' is added only for stems in -t and -d, but does not cover stems ending in a consonant + -m or -n (like 'öffnen', which appears in drill 8).",
+          "suggestion": "Mention that stems ending in consonant + m/n (e.g. öffnen, atmen) also insert an 'e' before -st and -t.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

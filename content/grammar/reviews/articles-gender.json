@@ -1,0 +1,32 @@
+{
+  "topicId": "articles-gender",
+  "rounds": [
+    {
+      "hash": "2648ee64c6b2",
+      "at": "2026-11-29T13:37:58.333Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0535185,
+      "inputTokens": 1723,
+      "outputTokens": 13927,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "articles-gender.fe6d219c",
+          "where": "drill 5",
+          "severity": "minor",
+          "problem": "Combining the German-German word 'Brötchen' with the Swiss currency 'Rappen' is unnatural in Switzerland, where 'Brötli' is standard.",
+          "suggestion": "Test '-chen' with a pan-German noun like 'Mädchen' (e.g. 'Das Mädchen lernt Deutsch.'), or introduce the Swiss diminutive '-li' (das Brötli).",
+          "text": "5. [gap] task: ___ Brötchen kostet 90 Rappen. (the)  (meaning: The roll costs 90 rappen.)\n   accepted: Das\n   explanation: -chen → das."
+        },
+        {
+          "key": "other-1",
+          "where": "SWISS NOTE",
+          "severity": "minor",
+          "problem": "'der Anke' is a dialect vocabulary item rather than a standard German noun with a different gender in Switzerland.",
+          "suggestion": "Clarify that 'Anke' is a dialect word contrasting with feminine 'Butter', or replace it with a true Swiss Standard German gender variation like 'das E-Mail'.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

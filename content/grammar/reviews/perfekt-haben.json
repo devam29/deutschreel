@@ -1,0 +1,32 @@
+{
+  "topicId": "perfekt-haben",
+  "rounds": [
+    {
+      "hash": "68dd96ab8381",
+      "at": "2026-11-29T13:45:26.608Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.04545375,
+      "inputTokens": 1850,
+      "outputTokens": 11751,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "perfekt-haben.a93b401f",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "The task only accepts the sentence starting with the time adjunct 'Am Wochenende', but 'Wir haben am Wochenende die Wohnung aufgeräumt.' is an equally natural and canonical word order formed from the exact same tokens.",
+          "suggestion": "Add 'Wir haben am Wochenende die Wohnung aufgeräumt.' to accepted answers.",
+          "text": "14. [order] task: haben / Am / Wochenende / wir / aufgeräumt / die / Wohnung  (meaning: At the weekend we tidied the flat.)\n   accepted: Am Wochenende haben wir die Wohnung aufgeräumt.\n   explanation: haben second, Partizip last."
+        },
+        {
+          "key": "other-1",
+          "where": "EXAMPLES",
+          "severity": "minor",
+          "problem": "In Switzerland, 'Migros' is feminine and consistently used with the definite article ('die Migros'), making 'in der Migros' the natural Swiss idiom rather than 'bei Migros'.",
+          "suggestion": "Change 'Wir haben bei Migros eingekauft.' to 'Wir haben in der Migros eingekauft.'",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

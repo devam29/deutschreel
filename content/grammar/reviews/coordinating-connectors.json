@@ -1,0 +1,40 @@
+{
+  "topicId": "coordinating-connectors",
+  "rounds": [
+    {
+      "hash": "e60b23077f1e",
+      "at": "2026-11-29T13:47:51.601Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.07214475,
+      "inputTokens": 1988,
+      "outputTokens": 18841,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "coordinating-connectors.a4d56861",
+          "where": "drill 2",
+          "severity": "minor",
+          "problem": "\"Er ist oft spät\" is an unnatural calque from English \"he is often late\". German uses \"er kommt oft zu spät\" or \"er ist oft spät dran\".",
+          "suggestion": "Change the prompt clause to \"er kommt oft zu spät\".",
+          "text": "2. [gap] task: Er ist nett, ___ er ist oft spät. (but)  (meaning: He is nice but often late.)\n   accepted: aber\n   explanation: aber = but."
+        },
+        {
+          "key": "coordinating-connectors.1d9334ed",
+          "where": "drill 11",
+          "severity": "minor",
+          "problem": "\"Spät kommen\" means arriving at a late hour rather than being unpunctual, which is \"zu spät kommen\". Additionally, having a loose comma tile is confusing in an order task.",
+          "suggestion": "Change \"spät\" to \"zu spät\" and remove the comma tile.",
+          "text": "11. [order] task: deshalb / ich / spät / komme / ,  (meaning: …, that's why I'm late.)\n   accepted: deshalb komme ich spät\n   explanation: Verb after deshalb."
+        },
+        {
+          "key": "coordinating-connectors.ed646107",
+          "where": "drill 13",
+          "severity": "error",
+          "problem": "\"Sie schläft trotzdem gut.\" is an equally natural and correct word order using the provided tiles, but it would be marked wrong.",
+          "suggestion": "Add \"Sie schläft trotzdem gut.\" to the accepted answers, or capitalize \"Trotzdem\" in the tile to force position 1.",
+          "text": "13. [order] task: trotzdem / sie / gut / schläft  (meaning: Still she sleeps well.)\n   accepted: Trotzdem schläft sie gut.\n   explanation: Position 1: verb next."
+        }
+      ]
+    }
+  ]
+}

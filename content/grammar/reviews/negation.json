@@ -1,0 +1,32 @@
+{
+  "topicId": "negation",
+  "rounds": [
+    {
+      "hash": "d66a00e888ec",
+      "at": "2026-11-29T13:39:43.612Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0541305,
+      "inputTokens": 1774,
+      "outputTokens": 14080,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "negation.b56403de",
+          "where": "drill 19",
+          "severity": "minor",
+          "problem": "'Ich habe keinen Fahrschein.' is a common standard German translation for 'I don't have a ticket.'",
+          "suggestion": "Add 'Ich habe keinen Fahrschein.' to accepted answers.",
+          "text": "19. [translate] translate into German: I don't have a ticket.\n   accepted: Ich habe kein Billett. | Ich habe kein Ticket. | Ich habe keine Fahrkarte.\n   explanation: ein → kein / keine."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE kein",
+          "severity": "minor",
+          "problem": "The table only lists nominative forms, but masculine accusative ('keinen') is explicitly tested in drills 8, 13, and 18.",
+          "suggestion": "Add an accusative row (e.g. 'accusative | keinen Zug | keine Zeit | kein Geld | keine Fragen') to explicitly illustrate the masculine accusative ending.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

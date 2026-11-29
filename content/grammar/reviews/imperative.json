@@ -1,0 +1,48 @@
+{
+  "topicId": "imperative",
+  "rounds": [
+    {
+      "hash": "3679e33afdf6",
+      "at": "2026-11-29T13:43:10.811Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0551655,
+      "inputTokens": 1879,
+      "outputTokens": 14335,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "imperative.2ee855e5",
+          "where": "drill 2",
+          "severity": "error",
+          "problem": "The valid imperative form 'Mache' is omitted, meaning a learner who writes it will be marked wrong.",
+          "suggestion": "Update accepted to 'Mach | Mache'.",
+          "text": "2. [gap] task: ___ bitte die Tür zu! (du, machen)  (meaning: Please close the door!)\n   accepted: Mach\n   explanation: du: machst without -st."
+        },
+        {
+          "key": "imperative.bc6db161",
+          "where": "drill 11",
+          "severity": "minor",
+          "problem": "The natural word order 'Warten Sie hier bitte.' is missing from the accepted list.",
+          "suggestion": "Add 'Warten Sie hier bitte.' to accepted.",
+          "text": "11. [order] task: Sie / bitte / Warten / hier  (meaning: Please wait here.)\n   accepted: Warten Sie bitte hier. | Bitte warten Sie hier.\n   explanation: Verb first (or after bitte)."
+        },
+        {
+          "key": "other-1",
+          "where": "TYPICAL MISTAKES",
+          "severity": "error",
+          "problem": "The correction 'Du komm hier! => Komm hier!' presents 'Komm hier!' as correct German, which is ungrammatical for movement toward the speaker.",
+          "suggestion": "Change the entry to 'Du komm her! => Komm her!' (or 'Komm hierher!').",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "EXAMPLES",
+          "severity": "minor",
+          "problem": "In Swiss Standard German, 'Tram' is strictly neuter ('das Tram'), not feminine ('die Tram').",
+          "suggestion": "Change 'Nehmt die Tram Nummer 9.' to 'Nehmt das Tram Nummer 9.'",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

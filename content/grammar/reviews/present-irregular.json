@@ -1,0 +1,40 @@
+{
+  "topicId": "present-irregular",
+  "rounds": [
+    {
+      "hash": "689d2c31e713",
+      "at": "2026-11-29T13:41:09.062Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.059913,
+      "inputTokens": 1784,
+      "outputTokens": 15620,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "present-irregular.221580af",
+          "where": "drill 11",
+          "severity": "minor",
+          "problem": "The English prompt gives 'runs', which contradicts the Swiss note right above stating that 'laufen' means 'to walk' in Switzerland.",
+          "suggestion": "Change the English translation to 'The child walks to school' to reflect Swiss usage.",
+          "text": "11. [mc] task: Das Kind ___ zur Schule.  (meaning: The child runs to school.)\n   options: [right] läuft / lauft / laufst\n   explanation: es: au → äu."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE vowel change",
+          "severity": "minor",
+          "problem": "The table cuts off after 'wir' and omits 'ihr' and 'sie/Sie', leaving the paradigm incomplete.",
+          "suggestion": "Add rows for 'ihr' (fahrt, sprecht, seht) and 'sie/Sie' (fahren, sprechen, sehen), especially since 'ihr' is tested in drill 10.",
+          "text": ""
+        },
+        {
+          "key": "other-2",
+          "where": "RULE",
+          "severity": "minor",
+          "problem": "Stating that only 'du and er/sie/es change the vowel' contradicts 'ich weiß', which is taught in the section just above it.",
+          "suggestion": "Clarify that the du/er rule applies to strong verbs, whereas 'wissen' is a special verb where the 'ich' form also changes.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

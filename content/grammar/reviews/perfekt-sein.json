@@ -1,0 +1,32 @@
+{
+  "topicId": "perfekt-sein",
+  "rounds": [
+    {
+      "hash": "9e2f8cd9c7f7",
+      "at": "2026-11-29T13:46:14.308Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.04443675,
+      "inputTokens": 1749,
+      "outputTokens": 11500,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "perfekt-sein.fe9cb3cb",
+          "where": "drill 12",
+          "severity": "error",
+          "problem": "The natural word order 'Viel ist gestern passiert.' is missing and will be marked wrong since order tasks are not evaluated by the AI judge.",
+          "suggestion": "Add 'Viel ist gestern passiert.' to the accepted answers.",
+          "text": "12. [order] task: ist / Gestern / viel / passiert  (meaning: A lot happened yesterday.)\n   accepted: Gestern ist viel passiert.\n   explanation: sein second."
+        },
+        {
+          "key": "other-1",
+          "where": "SWISS NOTE",
+          "severity": "minor",
+          "problem": "Stating that 'In Germany: Ich habe gesessen' is inaccurate because Southern Germany (like Austria and Switzerland) standardly uses 'sein' with sitzen, stehen, and liegen.",
+          "suggestion": "Clarify that 'haben' is used in Northern and Central Germany, whereas Switzerland, Austria, and Southern Germany use 'sein'.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

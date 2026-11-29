@@ -1,0 +1,40 @@
+{
+  "topicId": "praeteritum-sein-modals",
+  "rounds": [
+    {
+      "hash": "8ca6b615ccfa",
+      "at": "2026-11-29T13:47:51.020Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.04012725,
+      "inputTokens": 1768,
+      "outputTokens": 10347,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "praeteritum-sein-modals.0f8e1ef7",
+          "where": "drill 13",
+          "severity": "minor",
+          "problem": "The valid order with fronted adverbial 'Lange musste er warten.' is missing.",
+          "suggestion": "Add 'Lange musste er warten.' to accepted.",
+          "text": "13. [order] task: musste / Er / lange / warten  (meaning: He had to wait a long time.)\n   accepted: Er musste lange warten.\n   explanation: Infinitive last."
+        },
+        {
+          "key": "praeteritum-sein-modals.46283d17",
+          "where": "drill 14",
+          "severity": "error",
+          "problem": "The primary SVO order 'Ich konnte gestern nicht kommen.' is missing and would be marked wrong.",
+          "suggestion": "Change accepted to: 'Gestern konnte ich nicht kommen. | Ich konnte gestern nicht kommen.'",
+          "text": "14. [order] task: konnte / Gestern / ich / nicht / kommen  (meaning: Yesterday I couldn't come.)\n   accepted: Gestern konnte ich nicht kommen.\n   explanation: Verb second, infinitive last."
+        },
+        {
+          "key": "other-1",
+          "where": "EXPLANATION",
+          "severity": "minor",
+          "problem": "Stating that 'ich hatte, er hatte' has 'no ending' is confusing since the forms clearly end in '-e' / '-te'.",
+          "suggestion": "Clarify that 1st and 3rd person singular share the same form and take no additional personal ending (unlike du -st or ihr -t).",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "topicId": "akkusativ-prepositions",
+  "rounds": [
+    {
+      "hash": "041a60868d20",
+      "at": "2026-11-29T13:43:44.754Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.046929,
+      "inputTokens": 1782,
+      "outputTokens": 12158,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "akkusativ-prepositions.d0cd5bae",
+          "where": "drill 11",
+          "severity": "minor",
+          "problem": "The word order 'Für dich ist das.' is fully natural and grammatically valid in German, but it is missing from the accepted list.",
+          "suggestion": "Add 'Für dich ist das.' to the accepted answers.",
+          "text": "11. [order] task: ist / Das / für / dich  (meaning: That is for you.)\n   accepted: Das ist für dich.\n   explanation: für + dich."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE pronouns after these prepositions",
+          "severity": "minor",
+          "problem": "The table omits the third-person neuter pronoun 'es' as well as plural and formal 'sie/Sie', despite them being mentioned in the text right above.",
+          "suggestion": "Add 'es' (Akkusativ: 'es') and 'sie/Sie' (Akkusativ: 'sie/Sie') to the table to ensure completeness.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

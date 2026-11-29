@@ -1,0 +1,24 @@
+{
+  "topicId": "dativ-prepositions",
+  "rounds": [
+    {
+      "hash": "59f6b3e2d4cb",
+      "at": "2026-11-29T13:44:30.341Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.03904875,
+      "inputTokens": 1850,
+      "outputTokens": 10043,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "dativ-prepositions.63b7bc20",
+          "where": "drill 13",
+          "severity": "minor",
+          "problem": "Natural inverted orders such as 'Zu Fuß gehen wir zur Uni.' and 'Zur Uni gehen wir zu Fuß.' are missing.",
+          "suggestion": "Add 'Zu Fuß gehen wir zur Uni.' and 'Zur Uni gehen wir zu Fuß.' to accepted answers.",
+          "text": "13. [order] task: zur / Wir / Uni / gehen / Fuß / zu  (meaning: We walk to university.)\n   accepted: Wir gehen zu Fuß zur Uni. | Wir gehen zur Uni zu Fuß.\n   explanation: zur = zu der; zu Fuß = on foot."
+        }
+      ]
+    }
+  ]
+}

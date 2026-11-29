@@ -1,0 +1,48 @@
+{
+  "topicId": "possessives",
+  "rounds": [
+    {
+      "hash": "46e8aaf31180",
+      "at": "2026-11-29T13:42:34.841Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.0826455,
+      "inputTokens": 1804,
+      "outputTokens": 21678,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "possessives.02221290",
+          "where": "drill 12",
+          "severity": "minor",
+          "problem": "'Mein Bruder ist das.' is a natural and valid alternative word order in German (topicalization of the predicate noun).",
+          "suggestion": "Add 'Mein Bruder ist das.' to the accepted answers.",
+          "text": "12. [order] task: ist / mein / Das / Bruder  (meaning: That is my brother.)\n   accepted: Das ist mein Bruder.\n   explanation: Nominativ: mein."
+        },
+        {
+          "key": "possessives.2d7b91d7",
+          "where": "drill 17",
+          "severity": "error",
+          "problem": "The sentence 'Wir besuchen unsere Onkel in Bern.' has no grammatical mistake because 'Onkel' has a zero plural ('die Onkel'), making 'unsere Onkel' valid accusative plural.",
+          "suggestion": "Change 'Onkel' to a noun with an overt plural like 'Bruder' ('Wir besuchen unsere Bruder in Bern.') so the sentence actually contains a mistake.",
+          "text": "17. [fix] task: Wir besuchen unsere Onkel in Bern.  (meaning: We visit our uncle in Bern.)\n   accepted: Wir besuchen unseren Onkel in Bern.\n   explanation: One uncle, object → unseren."
+        },
+        {
+          "key": "possessives.01a2c7ce",
+          "where": "drill 20",
+          "severity": "error",
+          "problem": "'Ich telefoniere mit meinem Bruder' means 'I am talking on the phone with my brother' rather than 'I am calling my brother' (jemanden anrufen), and it introduces the dative case which is not part of this unit.",
+          "suggestion": "Remove 'Ich telefoniere mit meinem Bruder.' from the accepted answers and keep only 'Ich rufe meinen Bruder an.'.",
+          "text": "20. [translate] translate into German: I am calling my brother.\n   accepted: Ich rufe meinen Bruder an. | Ich telefoniere mit meinem Bruder.\n   explanation: anrufen + Akkusativ: meinen."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE endings like ein",
+          "severity": "minor",
+          "problem": "'ein' does not have a plural form, so including a 'plural' column under a table titled 'endings like ein' is grammatically imprecise.",
+          "suggestion": "Change the heading to 'TABLE endings like ein / kein:' to match the explanation text.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}

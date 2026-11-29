@@ -1,0 +1,40 @@
+{
+  "topicId": "word-order-v2",
+  "rounds": [
+    {
+      "hash": "58ee1d817988",
+      "at": "2026-11-29T13:40:15.160Z",
+      "model": "gemini-3.8-flash",
+      "costUsd": 0.07952925,
+      "inputTokens": 1869,
+      "outputTokens": 20834,
+      "drillsChecked": 20,
+      "flags": [
+        {
+          "key": "word-order-v2.58613618",
+          "where": "drill 5",
+          "severity": "minor",
+          "problem": "The infinitive for 'to get up' is 'aufstehen', not 'stehen'. Providing '(stehen)' gives an incorrect verb lemma.",
+          "suggestion": "Change the prompt infinitive from '(stehen)' to '(aufstehen)'.",
+          "text": "5. [gap] task: Um sieben Uhr ___ du auf. (stehen)  (meaning: At seven you get up.)\n   accepted: stehst\n   explanation: Verb second: du stehst … auf."
+        },
+        {
+          "key": "word-order-v2.01bf6c7f",
+          "where": "drill 10",
+          "severity": "error",
+          "problem": "'Ich koche heute.' is a completely natural and valid word order, but only 'Heute koche ich.' is accepted, so it would be marked wrong.",
+          "suggestion": "Add 'Ich koche heute.' to the accepted answers.",
+          "text": "10. [order] task: koche / Heute / ich  (meaning: Today I'm cooking.)\n   accepted: Heute koche ich.\n   explanation: Time, verb, subject."
+        },
+        {
+          "key": "other-1",
+          "where": "TABLE positions",
+          "severity": "minor",
+          "problem": "The third column is labeled 'middle', but in 'Um acht Uhr fährt der Zug ab', 'ab' is a separable prefix that sits at the end of the sentence (rechte Satzklammer), not in the Mittelfeld.",
+          "suggestion": "Label the column 'middle / end' (or 'rest') and briefly mention that separable prefixes go to the end of the clause.",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}
