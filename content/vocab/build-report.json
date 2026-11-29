@@ -1,11 +1,11 @@
 {
- "builtAt": "2026-11-29T05:59:44.410Z",
+ "builtAt": "2026-11-29T06:04:32.158Z",
  "b1": {
   "status": "not enriched yet",
-  "wordsWaiting": 1881,
+  "wordsWaiting": 1851,
   "raw": "content/vocab/raw/goethe-b1.json"
  },
- "candidates": 1329,
+ "candidates": 1492,
  "droppedInReview": [
   {
    "list": "a1",
@@ -744,16 +744,16 @@
  "notEnrichedYet": 0,
  "rejectedByValidation": 0,
  "written": {
-  "a1.json": 667,
-  "a2.json": 538,
+  "a1.json": 757,
+  "a2.json": 611,
   "b1.json": 0,
   "ch.json": 110
  },
  "perLevel": {
-  "A1.1": 334,
-  "A1.2": 333,
-  "A2.1": 269,
-  "A2.2": 269,
+  "A1.1": 379,
+  "A1.2": 378,
+  "A2.1": 306,
+  "A2.2": 305,
   "B1": 0
  },
  "chPerLevel": {
@@ -764,12 +764,12 @@
   "B1": 0
  },
  "examples": {
-  "goethe": 1165,
+  "goethe": 1177,
   "gemini": 1,
-  "claude": 149
+  "claude": 300
  },
- "hindiBridges": 232,
- "chNotes": 53,
+ "hindiBridges": 294,
+ "chNotes": 55,
  "thisRun": {
   "calls": 0,
   "failedCalls": 0,

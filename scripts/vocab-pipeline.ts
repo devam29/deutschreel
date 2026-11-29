@@ -167,6 +167,30 @@ export function buildCandidates() {
     kept.push(c);
   }
 
+  // Word groups (days, months, numbers, colours …). Appended AFTER the lists above, so
+  // no existing word changes. A word already in A1/A2/CH is left alone.
+  const groups = JSON.parse(fs.readFileSync(path.join(RAW, 'goethe-wortgruppen.json'), 'utf8')) as Record<
+    'a1' | 'a2',
+    [string, Candidate['article'], string | null, Topic][]
+  >;
+  for (const list of ['a1', 'a2'] as const) {
+    for (const [german, article, plural, topic] of groups[list]) {
+      const k = `std|${matchKey(german, article)}`;
+      const prev = byKey.get(k);
+      if (prev && prev.list !== 'b1') continue;
+      const c: Candidate = {
+        key: '', list, order: order++, german, article, plural,
+        posHint: article ? 'noun' : null,
+        forms: [], examples: prev?.examples ?? [], chosenExample: null,
+        regionalNote: null, swissEquivalent: null, standardGerman: null, dialect: false, topicHint: topic,
+      };
+      // The word belongs to A1/A2, so the later B1 copy goes.
+      if (prev) kept.splice(kept.indexOf(prev), 1);
+      byKey.set(k, c);
+      kept.push(c);
+    }
+  }
+
   // Stable keys + the official example that really contains the word
   for (const c of kept) {
     c.key = `${c.list}|${c.article ?? ''}|${c.german}|${c.plural ?? ''}`;
