@@ -64,6 +64,20 @@ test('a gap accepts the missing word or the whole sentence', () => {
   assert.equal(expectedText(drill(GAP)), 'Ich nehme den Zug.');
 });
 
+test('a sentence to complete accepts the whole sentence or just the missing part', () => {
+  const there = 'transform | 2 | Die Studenten sind neu. → "Es gibt … Studenten." | There are new students. | Es gibt neue Studenten. | -e.';
+  assert.equal(typed(there, 'neue').correct, true);
+  assert.equal(typed(there, 'Neue').correct, true, 'the phone capitalised it');
+  assert.equal(typed(there, 'Es gibt neue Studenten').correct, true);
+  assert.equal(typed(there, 'neuen').correct, false);
+  assert.equal(typed(there, 'neuen').expected, 'Es gibt neue Studenten.');
+  const plan = 'transform | 2 | Ich lerne. → "Ich plane, …" | I plan to learn German. | Ich plane, Deutsch zu lernen. | zu.';
+  assert.equal(typed(plan, 'Deutsch zu lernen').correct, true);
+  assert.equal(typed(plan, 'zu lernen Deutsch').correct, false);
+  const noFrame = 'transform | 2 | Er kommt. → Past | He came. | Er kam. | kam.';
+  assert.equal(typed(noFrame, 'kam').correct, false);
+});
+
 test('only an unmatched translation goes to the judge', () => {
   assert.equal(typed(TRANSLATE, 'Ich nehme die Bahn').needsJudge, true);
   assert.equal(typed(SENTENCE, 'Er ist gekommen').needsJudge, undefined);

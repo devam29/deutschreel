@@ -21,10 +21,10 @@ Put a comma before the indirect question. A question mark only if the main sente
 
 ## Table: direct to indirect
 | direct | indirect |
-| Wo ist das WC? | …, wo das WC ist? |
-| Wann fährt der Bus? | …, wann der Bus fährt? |
-| Ist der Laden offen? | …, ob der Laden offen ist? |
-| Kannst du kochen? | …, ob du kochen kannst? |
+| Wo ist das WC? | …, wo das WC ist |
+| Wann fährt der Bus? | …, wann der Bus fährt |
+| Ist der Laden offen? | …, ob der Laden offen ist |
+| Kannst du kochen? | …, ob du kochen kannst |
 
 ## Rule
 Question word or ob, subject, …, verb at the end.
@@ -57,7 +57,7 @@ order | 2 | wann / der / Kurs / beginnt | …when the course starts. | wann der 
 order | 3 | Wissen / Sie / , / wo / ich / bezahlen / kann / ? | Do you know where I can pay? | Wissen Sie, wo ich bezahlen kann? | Infinitive, then modal.
 transform | 2 | Wo wohnt Anna? → "Weißt du, …?" | Do you know where Anna lives? | Weißt du, wo Anna wohnt? | Verb at the end.
 transform | 2 | Ist der Platz frei? → "Wissen Sie, …?" | Do you know whether the seat is free? | Wissen Sie, ob der Platz frei ist? | ob + verb at the end.
-transform | 3 | Wann hat der Zug Verspätung? → "Ich frage mich, …" | I wonder when the train is late. | Ich frage mich, wann der Zug Verspätung hat. | Verb at the end.
+transform | 3 | Wie viel Verspätung hat der Zug? → "Ich frage mich, …" | I wonder how late the train is. | Ich frage mich, wie viel Verspätung der Zug hat. | Verb at the end.
 fix | 1 | Wissen Sie, wo ist die Post? | Do you know where the post office is? | Wissen Sie, wo die Post ist? | Verb at the end.
 fix | 2 | Ich weiß nicht, wenn er Zeit hat oder nicht. | I don't know whether he has time or not. | Ich weiß nicht, ob er Zeit hat oder nicht. | ob.
 translate | 2 | Do you (Sie) know when the train leaves? | - | Wissen Sie, wann der Zug fährt?; Wissen Sie, wann der Zug abfährt? | wann … verb at the end.

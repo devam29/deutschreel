@@ -9,9 +9,9 @@ requires: praeteritum-sein-modals, perfekt-sein
 ## Explanation
 The **Präteritum** is the past tense of **writing**: news, stories, reports, CVs. In speech Germans mostly use the Perfekt (Swiss people almost always).
 
-**Regular verbs**: stem + **-te** + ending: machen → **machte**, arbeiten → **arbeitete** (extra e after t, d).
+**Regular verbs** add **-te** (du -test, wir -ten): machen → **machte**, arbeiten → **arbeitete** (extra e after t, d).
 
-**Irregular verbs** change the vowel and take **no ending** for ich and er: gehen → **ging**, kommen → **kam**, fahren → **fuhr**, sehen → **sah**, finden → **fand**, geben → **gab**, nehmen → **nahm**, bleiben → **blieb**.
+**Irregular verbs** change the vowel and take **no ending** for ich and er/sie/es: gehen → **ging**, kommen → **kam**, fahren → **fuhr**, sehen → **sah**, finden → **fand**, geben → **gab**, nehmen → **nahm**, bleiben → **blieb**.
 
 A few are **mixed**: vowel change + -te: bringen → **brachte**, denken → **dachte**, wissen → **wusste**.
 
@@ -19,13 +19,13 @@ Separable verbs still split: Er **kam** um acht **an**.
 
 ## Table: endings
 | | machen | gehen |
-| ich / er | machte | ging |
+| ich / er / sie / es | machte | ging |
 | du | machtest | gingst |
-| wir / sie | machten | gingen |
+| wir / sie / Sie | machten | gingen |
 | ihr | machtet | gingt |
 
 ## Rule
-Regular: -te. Irregular: new vowel, no ending for ich and er.
+Regular: -te. Irregular: new vowel, no ending for ich and er/sie/es.
 
 ## Examples
 - 1855 begann an der ETH der Unterricht. = Teaching began at ETH in 1855.
@@ -45,7 +45,7 @@ In Swiss German dialect there is no Präteritum at all; you meet it mostly in wr
 ## Drills
 gap | 1 | Er ___ in Delhi. (wohnen) | He lived in Delhi. | wohnte | Regular: -te.
 gap | 1 | Wir ___ nach Bern. (fahren) | We went to Bern. | fuhren | fahren → fuhr.
-gap | 2 | Sie ___ lange im Labor. (arbeiten) | She worked in the lab for a long time. | arbeitete; arbeiteten | After t: -ete.
+gap | 2 | Sie ___ lange im Labor. (arbeiten) | She worked in the lab for a long time. | arbeitete | After t: -ete.
 gap | 2 | Der Zug ___ pünktlich. (kommen) | The train came on time. | kam | kommen → kam.
 gap | 2 | Ich ___ keine Antwort. (finden) | I found no answer. | fand | finden → fand.
 gap | 3 | Er ___ mir einen Kaffee. (bringen) | He brought me a coffee. | brachte | Mixed verb: brachte.
@@ -54,11 +54,11 @@ mc | 1 | Sie ___ um acht nach Hause. | She went home at eight. | *ging; gehte; g
 mc | 2 | Wir ___ den Film zweimal. | We saw the film twice. | *sahen; sehten; sah | wir sahen.
 mc | 2 | Der Student ___ viele Fragen. | The student asked many questions. | *stellte; stellt; gestellt | Regular: stellte.
 mc | 3 | Er ___ den Bus und fuhr los. | He took the bus and set off. | *nahm; nehmte; genommen | nehmen → nahm.
-order | 2 | blieb / Er / zu / Hause | He stayed at home. | Er blieb zu Hause. | Past verb second.
-order | 3 | kam / Der / Zug / spät / an | The train arrived late. | Der Zug kam spät an. | Separable: an at the end.
+order | 2 | blieb / Er / zu / Hause | He stayed at home. | Er blieb zu Hause.; Zu Hause blieb er. | Past verb second.
+order | 3 | kam / Der / Zug / spät / an | The train arrived late. | Der Zug kam spät an.; Spät kam der Zug an. | Separable: an at the end.
 transform | 2 | Er hat ein Zimmer gemietet. → Präteritum. | He rented a room. | Er mietete ein Zimmer. | -ete after t.
 transform | 2 | Sie ist nach Basel gefahren. → Präteritum. | She went to Basel. | Sie fuhr nach Basel. | fuhr.
-transform | 3 | Wir haben lange gedacht. → Präteritum. | We thought for a long time. | Wir dachten lange. | denken → dachten.
+transform | 3 | Wir haben an dich gedacht. → Präteritum. | We thought of you. | Wir dachten an dich. | denken → dachten.
 fix | 1 | Er kommte um neun. | He came at nine. | Er kam um neun. | Irregular: kam.
 fix | 2 | Ich machtete die Aufgabe. | I did the task. | Ich machte die Aufgabe. | machen → machte.
 translate | 2 | He worked in Zurich. | - | Er arbeitete in Zürich. | arbeitete.

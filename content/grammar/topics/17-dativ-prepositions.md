@@ -56,7 +56,7 @@ mc | 2 | Nach ___ Essen trinken wir Tee. | After the meal we drink tea. | *dem; 
 mc | 2 | Morgen gehe ich ___ Hause. (going home) | Tomorrow I'm going home. | *nach; zu; bei | Going home: nach Hause.
 mc | 3 | Er kommt ___ der Schweiz. | He comes from Switzerland. | *aus; von; nach | Origin from a country: aus.
 order | 1 | fahre / Ich / mit / dem / Velo | I go by bike. | Ich fahre mit dem Velo.; Mit dem Velo fahre ich. | mit + dem.
-order | 2 | zur / Wir / Uni / gehen / Fuß / zu | We walk to university. | Wir gehen zu Fuß zur Uni.; Wir gehen zur Uni zu Fuß. | zur = zu der; zu Fuß = on foot.
+order | 2 | zur / Wir / Uni / gehen / Fuß / zu | We walk to university. | Wir gehen zu Fuß zur Uni.; Wir gehen zur Uni zu Fuß.; Zu Fuß gehen wir zur Uni.; Zur Uni gehen wir zu Fuß. | zur = zu der; zu Fuß = on foot.
 transform | 2 | Ich nehme das Tram. → "Ich fahre mit …" | I go by tram. | Ich fahre mit dem Tram.; Ich fahre mit der Tram. | mit + Dativ.
 transform | 3 | Der Arzt wartet. Ich gehe hin. → "Ich gehe …" with zu. | I go to the doctor. | Ich gehe zum Arzt. | zu dem = zum.
 fix | 1 | Ich fahre mit die Bahn. | I go by train. | Ich fahre mit der Bahn. | die Bahn → der.

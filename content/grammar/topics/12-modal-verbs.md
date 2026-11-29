@@ -19,11 +19,11 @@ Watch the meaning: **nicht dürfen** means "must not": Hier darf man nicht rauch
 **möchte** is the polite way to order: Ich möchte einen Kaffee.
 
 ## Table: present forms
-| | können | müssen | dürfen | wollen | möchte |
-| ich / er | kann | muss | darf | will | möchte |
-| du | kannst | musst | darfst | willst | möchtest |
-| wir / sie | können | müssen | dürfen | wollen | möchten |
-| ihr | könnt | müsst | dürft | wollt | möchtet |
+| | können | müssen | dürfen | wollen | sollen | möchte |
+| ich / er / sie / es | kann | muss | darf | will | soll | möchte |
+| du | kannst | musst | darfst | willst | sollst | möchtest |
+| wir / sie / Sie | können | müssen | dürfen | wollen | sollen | möchten |
+| ihr | könnt | müsst | dürft | wollt | sollt | möchtet |
 
 ## Rule
 Modal second, infinitive at the end. ich and er: no ending.
@@ -52,11 +52,11 @@ gap | 2 | Wir ___ um sechs Uhr gehen. (müssen) | We have to leave at six. | mü
 gap | 2 | Ich möchte einen Kaffee ___. (bestellen) | I would like to order a coffee. | bestellen | Infinitive at the end.
 mc | 1 | Er ___ Deutsch sprechen. | He can speak German. | *kann; kannt; könnt | er: no ending.
 mc | 2 | Hier darf man nicht ___. | You may not smoke here. | *rauchen; raucht; zu rauchen | Infinitive without zu.
-mc | 2 | Morgen ist Sonntag. Ich ___ nicht arbeiten. | Tomorrow is Sunday. I don't have to work. | *muss; darf; will nicht | "Don't have to" is nicht müssen.
+mc | 2 | Morgen ist Sonntag. Ich ___ nicht arbeiten. | Tomorrow is Sunday. I don't have to work. | *muss; darf; bin | "Don't have to" is nicht müssen.
 mc | 3 | Das ist verboten: Man ___ hier nicht grillen. | It is forbidden: you may not barbecue here. | *darf; muss; möchte | Forbidden → nicht dürfen.
-order | 1 | kann / Ich / schwimmen | I can swim. | Ich kann schwimmen. | Infinitive last.
+order | 1 | kann / Ich / schwimmen | I can swim. | Ich kann schwimmen.; Schwimmen kann ich. | Infinitive last.
 order | 2 | du / Willst / mitkommen / heute / ? | Do you want to come along today? | Willst du heute mitkommen? | Infinitive at the end.
-order | 3 | muss / Am / Freitag / die / ich / Miete / bezahlen | On Friday I have to pay the rent. | Am Freitag muss ich die Miete bezahlen. | Modal second, infinitive last.
+order | 3 | muss / Am / Freitag / die / ich / Miete / bezahlen | On Friday I have to pay the rent. | Am Freitag muss ich die Miete bezahlen.; Ich muss am Freitag die Miete bezahlen.; Die Miete muss ich am Freitag bezahlen.; Ich muss die Miete am Freitag bezahlen. | Modal second, infinitive last.
 transform | 1 | Ich lerne Deutsch. → Add "müssen". | I have to learn German. | Ich muss Deutsch lernen. | muss second, lernen at the end.
 transform | 2 | Er räumt das Zimmer auf. → Add "sollen". | He should tidy the room. | Er soll das Zimmer aufräumen. | The separable verb stays whole.
 fix | 1 | Ich kann spreche Hindi. | I can speak Hindi. | Ich kann Hindi sprechen. | Infinitive at the end.

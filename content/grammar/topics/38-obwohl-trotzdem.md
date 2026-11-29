@@ -51,14 +51,14 @@ gap | 2 | Obwohl er viel arbeitet, ___ er wenig Geld. (haben) | Although he work
 gap | 2 | Er kommt, obwohl er keine Zeit ___. (haben) | He comes although he has no time. | hat | Verb at the end.
 gap | 3 | Trotz ___ Lärms schlafe ich gut. (der) | Despite the noise I sleep well. | des | trotz + Genitiv: des Lärms.
 mc | 1 | Sie isst das, ___ sie keinen Hunger hat. | She eats it although she isn't hungry. | *obwohl; trotzdem; trotz | Verb last → obwohl.
-mc | 2 | Der Bus war spät, ___ war ich pünktlich. | The bus was late, still I was on time. | *trotzdem; obwohl; trotz | Verb next → trotzdem.
+mc | 2 | Der Bus kam zu spät, ___ war ich pünktlich. | The bus was late, still I was on time. | *trotzdem; obwohl; trotz | Verb next → trotzdem.
 mc | 2 | ___ der Prüfung ging er feiern. | Despite the exam he went partying. | *Trotz; Obwohl; Trotzdem | Followed by a noun.
 mc | 3 | Obwohl es spät ist, ___ . | Although it's late, I'm still studying. | *lerne ich noch; ich lerne noch; noch ich lerne | Verb first after the comma.
 order | 2 | obwohl / er / krank / ist | …although he is ill | obwohl er krank ist | Verb last.
-order | 2 | Trotzdem / bleibe / ich / hier | Still I'm staying here. | Trotzdem bleibe ich hier. | Verb second.
+order | 2 | Trotzdem / bleibe / ich / hier | Still I'm staying here. | Trotzdem bleibe ich hier.; Ich bleibe trotzdem hier.; Hier bleibe ich trotzdem. | Verb second.
 transform | 2 | Es regnet. Ich nehme das Velo. → Start with "Obwohl …" | Although it's raining, I take the bike. | Obwohl es regnet, nehme ich das Velo. | Verb, comma, verb.
 transform | 2 | Ich gehe, obwohl ich müde bin. → "Ich bin müde. …" with trotzdem | I'm tired. Still I'm going. | Ich bin müde. Trotzdem gehe ich.; Ich bin müde, trotzdem gehe ich. | trotzdem + verb.
-transform | 3 | Obwohl es schneit, fahren die Züge. → Use "trotz" + "der Schnee". | Despite the snow the trains run. | Trotz des Schnees fahren die Züge. | trotz + Genitiv.
+transform | 3 | Obwohl es schneit, fahren die Züge. → Use "trotz" + "der Schnee". | Despite the snow the trains run. | Trotz des Schnees fahren die Züge.; Die Züge fahren trotz des Schnees. | trotz + Genitiv.
 fix | 1 | Ich komme, obwohl ich habe wenig Zeit. | I'm coming although I have little time. | Ich komme, obwohl ich wenig Zeit habe. | Verb to the end.
 fix | 2 | Er ist reich, trotzdem er lebt einfach. | He is rich, yet he lives simply. | Er ist reich, trotzdem lebt er einfach. | Verb right after trotzdem.
 fix | 3 | Trotzdem es kalt ist, schwimmt sie im See. | Although it's cold, she swims in the lake. | Obwohl es kalt ist, schwimmt sie im See. | Subordinate clause: obwohl.

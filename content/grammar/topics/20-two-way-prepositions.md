@@ -62,11 +62,11 @@ mc | 2 | Heute Abend gehe ich ___ Kino. | Tonight I'm going to the cinema. | *in
 mc | 2 | Leg den Schlüssel auf ___ Regal. | Put the key on the shelf. | *das; dem; der | legen: Akkusativ, das Regal.
 mc | 3 | Die Kinder spielen ___ Garten. | The children are playing in the garden. | *im; in den; ins | Playing inside one place: wo → im.
 order | 1 | liegt / Das / Handy / dem / Bett / auf | The phone is on the bed. | Das Handy liegt auf dem Bett.; Auf dem Bett liegt das Handy. | Wo → Dativ.
-order | 2 | stelle / Ich / Velo / das / vor / Haus / das | I put the bike in front of the house. | Ich stelle das Velo vor das Haus. | Wohin → das Haus (Akkusativ).
-order | 3 | zwischen / sitzt / Anna / und / mir / Tom | Anna sits between me and Tom. | Anna sitzt zwischen mir und Tom.; Zwischen mir und Tom sitzt Anna. | Position: Dativ (mir).
+order | 2 | stelle / Ich / Velo / das / vor / Haus / das | I put the bike in front of the house. | Ich stelle das Velo vor das Haus.; Vor das Haus stelle ich das Velo.; Das Velo stelle ich vor das Haus. | Wohin → das Haus (Akkusativ).
+order | 3 | zwischen / sitzt / Anna / und / mir / Tom | Anna sits between me and Tom. | Anna sitzt zwischen mir und Tom.; Zwischen mir und Tom sitzt Anna.; Anna sitzt zwischen Tom und mir.; Zwischen Tom und mir sitzt Anna. | Position: Dativ (mir).
 transform | 2 | Das Buch liegt auf dem Tisch. → "Ich lege …" | I lay the book on the table. | Ich lege das Buch auf den Tisch. | legen → Akkusativ.
 transform | 3 | Ich setze mich auf den Stuhl. → "Ich sitze …" | I am sitting on the chair. | Ich sitze auf dem Stuhl. | sitzen → Dativ, no mich.
 fix | 1 | Die Zeitung liegt auf den Tisch. | The newspaper is on the table. | Die Zeitung liegt auf dem Tisch. | liegen: Dativ.
 fix | 2 | Wir fahren in der Stadt. (to the city) | We are driving into town. | Wir fahren in die Stadt. | Movement: Akkusativ.
 translate | 2 | I'm in the supermarket. | - | Ich bin im Supermarkt.; Ich bin in dem Supermarkt. | Position: im.
-translate | 3 | Put (du) the bags in the kitchen. | - | Stell die Taschen in die Küche.; Stelle die Taschen in die Küche.; Bring die Taschen in die Küche.; Bringe die Taschen in die Küche. | Movement: in die Küche.
+translate | 3 | Put (du) the bags in the kitchen. | - | Stell die Taschen in die Küche.; Stelle die Taschen in die Küche.; Bring die Taschen in die Küche.; Bringe die Taschen in die Küche.; Leg die Taschen in die Küche.; Lege die Taschen in die Küche. | Movement: in die Küche.

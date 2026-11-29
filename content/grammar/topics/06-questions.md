@@ -20,11 +20,11 @@ Important question words: **wer** (who), **was** (what), **wo** (where), **wohin
 To answer "yes" to a negative question, say **doch**: "Kommst du nicht?" – "Doch!"
 
 ## Table: question types
-| type | position 1 | position 2 | rest |
-| yes/no | Kommst | du | heute? |
+| type | question word | verb | rest |
+| yes/no | – | Kommst | du heute? |
 | W-question | Wann | kommst | du? |
-| wo | Wo | wohnt | ihr? |
-| wohin | Wohin | fährst | du? |
+| W-question | Wo | wohnt | ihr? |
+| W-question | Wohin | fährst | du? |
 
 ## Rule
 Yes/no: verb first. W-question: question word, verb, subject.
@@ -39,7 +39,7 @@ Yes/no: verb first. W-question: question word, verb, subject.
 ## Mistakes
 - Wann du kommst? => Wann kommst du? :: The verb comes right after the question word.
 - Wo fährst du? => Wohin fährst du? :: Movement to a place asks with wohin.
-- Du hast Zeit? => Hast du Zeit? :: A written question starts with the verb.
+- Du hast Zeit? => Hast du Zeit? :: A yes/no question starts with the verb.
 
 ## Hindi
 हिंदी में प्रश्न-शब्द अक्सर बीच में रहता है ("तुम कब आओगे?"), पर जर्मन में सवाल का शब्द सबसे पहले आता है: Wann kommst du?
@@ -51,7 +51,7 @@ gap | 1 | ___ heißt du? Ravi. | What is your name? | Wie | German asks "how are
 gap | 2 | ___ fährst du? Nach Bern. | Where are you going? | Wohin | Direction: wohin.
 gap | 2 | ___ fährt der Zug? Um acht. | When does the train leave? | Wann | Time: wann.
 gap | 3 | ___ Gleis ist es? (which) | Which platform is it? | Welches | das Gleis → welches.
-mc | 1 | ___ du Hunger? | Are you hungry? | *Hast; Bist; Was | Yes/no question: verb first.
+mc | 1 | ___ du Hunger? | Are you hungry? | *Hast; Bist; Was | Hunger uses haben: Hast du Hunger?
 mc | 2 | ___ kostet das Billett? | How much is the ticket? | *Wie viel; Wie; Was viel | Price: wie viel.
 mc | 2 | Kommst du nicht? – ___, ich komme! | Aren't you coming? – Yes, I am! | *Doch; Ja; Nein | Contradicting a negative question: doch.
 mc | 3 | ___ Linie fährt zur ETH? | Which line goes to ETH? | *Welche; Welcher; Welches | die Linie → welche.

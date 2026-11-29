@@ -50,9 +50,9 @@ mc | 1 | Er schickt ___ eine Postkarte. | He sends us a postcard. | *uns; wir; u
 mc | 2 | Which is correct? | I show it to him. | *Ich zeige es ihm.; Ich zeige ihm es.; Ich zeige ihn es. | Two pronouns: es before ihm.
 mc | 2 | Die Lehrerin erklärt ___ die Regel. | The teacher explains the rule to them. | *ihnen; sie; ihn | Dativ plural: ihnen.
 mc | 3 | Which is correct? | I give the man the money. | *Ich gebe dem Mann das Geld.; Ich gebe der Mann das Geld.; Ich gebe den Mann das Geld. | Receiver dem Mann first.
-order | 1 | schicke / Ich / dir / die / Datei | I'll send you the file. | Ich schicke dir die Datei. | Pronoun before noun.
-order | 2 | zeigt / Er / dem / Gast / das / Zimmer | He shows the guest the room. | Er zeigt dem Gast das Zimmer. | Dativ before Akkusativ.
-order | 3 | leihe / Ich / es / dir | I'll lend it to you. | Ich leihe es dir. | es before dir.
+order | 1 | schicke / Ich / dir / die / Datei | I'll send you the file. | Ich schicke dir die Datei.; Die Datei schicke ich dir. | Pronoun before noun.
+order | 2 | zeigt / Er / dem / Gast / das / Zimmer | He shows the guest the room. | Er zeigt dem Gast das Zimmer.; Dem Gast zeigt er das Zimmer.; Das Zimmer zeigt er dem Gast. | Dativ before Akkusativ.
+order | 3 | leihe / Ich / es / dir | I'll lend it to you. | Ich leihe es dir.; Dir leihe ich es. | es before dir.
 transform | 2 | Ich gebe dem Kind den Apfel. → Replace "den Apfel" with a pronoun. | I give it to the child. | Ich gebe ihn dem Kind. | Pronoun comes first.
 transform | 3 | Sie erklärt mir die Aufgabe. → Replace "die Aufgabe" with a pronoun. | She explains it to me. | Sie erklärt sie mir. | Akkusativ pronoun before Dativ.
 fix | 1 | Kannst du mich die Adresse geben? | Can you give me the address? | Kannst du mir die Adresse geben? | Receiver: mir.

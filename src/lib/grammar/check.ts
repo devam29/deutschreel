@@ -5,6 +5,8 @@ import type { Drill, DrillResponse } from './types';
  *   Forgiven: extra spaces, punctuation, a missing capital at the start of a
  *             sentence, and ae/oe/ue/ss typed for ä/ö/ü/ß (with a note).
  *   Not forgiven: noun capitals, endings, word order, missing or extra words.
+ *   A task with a sentence to complete ("Es gibt … Studenten.") also accepts
+ *   just the part that goes into the "…".
  */
 
 export interface CheckResult {
@@ -98,6 +100,23 @@ export function filledSentence(prompt: string, answer: string): string {
   return prompt.replace('___', answer).replace(/\s*\([^()]*\)\s*$/, '').trim();
 }
 
+/**
+ * For a task such as `→ "Ich plane, …"`: the words of `answer` that go where the "…" is.
+ * null = the task has no sentence to complete, or this answer doesn't use it.
+ */
+export function completionOf(prompt: string, answer: string): string[] | null {
+  const frame = /["“„]([^"“”„]*?)…([^"“”„]*)["“”]/.exec(prompt);
+  if (!frame) return null;
+  const before = words(frame[1]);
+  const after = words(frame[2]);
+  const all = words(answer);
+  if (before.length === 0 || all.length <= before.length + after.length) return null;
+  const low = (w: string[]) => w.map((x) => x.toLowerCase());
+  const starts = same(low(all.slice(0, before.length)), low(before));
+  const ends = same(low(all.slice(all.length - after.length)), low(after));
+  return starts && ends ? all.slice(before.length, all.length - after.length) : null;
+}
+
 export function expectedText(drill: Drill, answer: string = drill.answers[0]): string {
   return drill.type === 'gap' ? filledSentence(drill.prompt, answer) : answer;
 }
@@ -130,8 +149,21 @@ export function checkAnswer(drill: Drill, response: DrillResponse): CheckResult 
       : [{ answer: a, w: words(a), start: true }]
   );
   // An exact match wins over a forgiven one (so no note is shown needlessly).
-  const found = candidates
-    .map((c) => ({ c, m: matches(given, c.w, c.start) }))
+  // Phone keyboards capitalise the first letter even in the middle of a sentence.
+  const unCapitalised = (w: string[], expected: string) =>
+    expected && expected[0] === expected[0].toLowerCase() ? lowerFirst(w) : w;
+  const completions =
+    drill.type === 'transform'
+      ? drill.answers.flatMap((a) => {
+          const w = completionOf(drill.prompt, a);
+          return w ? [{ answer: a, w }] : [];
+        })
+      : [];
+  const found = [
+    ...candidates,
+    ...completions.map((c) => ({ answer: c.answer, w: c.w, start: false })),
+  ]
+    .map((c) => ({ c, m: matches(c.start ? given : unCapitalised(given, c.w[0]), c.w, c.start) }))
     .filter((x) => x.m)
     .sort((a, b) => a.m!.note.length - b.m!.note.length)[0];
   if (found) return { correct: true, note: found.m!.note, expected: expectedText(drill, found.c.answer) };

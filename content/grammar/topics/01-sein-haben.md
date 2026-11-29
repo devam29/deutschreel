@@ -12,9 +12,9 @@ Every German sentence needs a verb, and the verb changes with the person. The tw
 
 German has three words for "you". Use **du** for one friend, fellow student or child. Use **ihr** for several of them. Use **Sie** (always with a capital S) for strangers, officials and most shop staff, one person or many.
 
-**sie** means "she" or "they": the verb tells you which. "Sie ist" is she, "sie sind" is they.
+**sie** means "she" or "they": the verb tells you which. **sie ist** is "she is", **sie sind** is "they are".
 
-German uses haben for some things English says with "be": Ich habe Hunger (I am hungry), Ich habe 25 Jahre is wrong, because age uses sein: Ich bin 25.
+German uses **haben** for some things English says with "be": Ich habe Hunger (I am hungry). Age is different: it uses **sein**, like English: Ich bin 25.
 
 ## Table: sein and haben
 | Pronoun | sein | haben |
@@ -38,7 +38,7 @@ wir, sie and Sie always share the same verb form. Sie (formal you) is written wi
 ## Mistakes
 - Ich habe 25 Jahre alt. => Ich bin 25 Jahre alt. :: Age uses sein.
 - Ich bin Hunger. => Ich habe Hunger. :: Hunger and thirst use haben.
-- Ihr sind spät. => Ihr seid spät. :: ihr takes seid.
+- Ihr sind müde. => Ihr seid müde. :: ihr takes seid.
 
 ## Hindi
 du, ihr और Sie लगभग हिंदी के "तुम", "तुम लोग" और "आप" जैसे हैं। अजनबी से हमेशा आप, यानी Sie.
@@ -58,7 +58,7 @@ mc | 1 | Frau Keller ___ im Büro. | Ms Keller is in the office. | *ist; bist; s
 mc | 1 | ___ du Hunger? | Are you hungry? | *Hast; Bist; Habt | Hunger uses haben: du hast.
 mc | 2 | Lena und Tom ___ eine neue Wohnung. | Lena and Tom have a new flat. | *haben; habt; hat | Two people = sie (they) → haben.
 mc | 3 | Entschuldigung, ___ Sie Herr Meier? | Excuse me, are you Mr Meier? | *sind; seid; ist | Formal Sie takes sind.
-order | 1 | du / hast / heute / Zeit / ? | Do you have time today? | Hast du heute Zeit? | In a yes/no question the verb comes first.
+order | 1 | du / hast / heute / Zeit / ? | Do you have time today? | Hast du heute Zeit?; Hast du Zeit heute? | In a yes/no question the verb comes first.
 order | 2 | ist / Die / Mensa / geschlossen / heute | The canteen is closed today. | Die Mensa ist heute geschlossen.; Heute ist die Mensa geschlossen. | The verb stays in second position.
 transform | 2 | Ich bin müde. → Start with "Wir …" | We are tired. | Wir sind müde. | wir takes sind.
 transform | 2 | Du hast eine Frage. → Say it to a stranger (Sie). | You have a question. | Sie haben eine Frage. | Sie takes haben.

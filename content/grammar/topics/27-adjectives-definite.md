@@ -8,7 +8,7 @@ old: g-a22-adjective-endings
 ---
 
 ## Explanation
-An adjective **before a noun** gets an ending. After a noun with **sein** it has none: Der Zug ist **neu**. But: der **neue** Zug.
+An adjective **before a noun** gets an ending. After **sein** it has none: Der Zug ist **neu**. But: der **neue** Zug.
 
 After **der, die, das** (also dieser, jeder, welcher) the article already shows the case, so the adjective only needs **-e** or **-en**.
 
@@ -19,7 +19,7 @@ After **der, die, das** (also dieser, jeder, welcher) the article already shows 
 Spelling: teuer → teure, hoch → hohe, dunkel → dunkle.
 
 ## Table: after der, die, das
-| | der word | die word | das word | plural |
+| | der (m) | die (f) | das (n) | plural |
 | Nominativ | -e | -e | -e | -en |
 | Akkusativ | -en | -e | -e | -en |
 | Dativ | -en | -en | -en | -en |
@@ -52,8 +52,8 @@ mc | 1 | Der ___ Mann ist mein Vermieter. | The old man is my landlord. | *alte;
 mc | 2 | Ich suche den ___ Schlüssel. | I'm looking for the small key. | *kleinen; kleine; kleiner | Akkusativ masculine: -en.
 mc | 2 | In der ___ Küche steht ein Tisch. | There is a table in the big kitchen. | *großen; große; großer | Dativ: -en.
 mc | 3 | Welcher ___ Film läuft heute? | Which new film is on today? | *neue; neuer; neuen | After welcher: like after der.
-order | 1 | ist / Der / rote / Koffer / schwer | The red suitcase is heavy. | Der rote Koffer ist schwer. | Nominativ -e.
-order | 2 | nehme / Ich / den / späten / Zug | I take the late train. | Ich nehme den späten Zug. | den + -en.
+order | 1 | ist / Der / rote / Koffer / schwer | The red suitcase is heavy. | Der rote Koffer ist schwer.; Schwer ist der rote Koffer. | Nominativ -e.
+order | 2 | nehme / Ich / den / späten / Zug | I take the late train. | Ich nehme den späten Zug.; Den späten Zug nehme ich. | den + -en.
 transform | 2 | Der Zug ist pünktlich. → "Der … Zug kommt." | The punctual train is coming. | Der pünktliche Zug kommt. | Before the noun: -e.
 transform | 3 | Das Velo ist neu. → "Ich fahre mit dem … Velo." | I ride the new bike. | Ich fahre mit dem neuen Velo. | Dativ: -en.
 fix | 1 | Der nächster Zug fährt um acht. | The next train leaves at eight. | Der nächste Zug fährt um acht. | After der: -e.

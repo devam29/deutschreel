@@ -18,7 +18,7 @@ German chooses the preposition by the **kind of time**:
 - **in** = in the future: in zwei Wochen
 - **von … bis** = from … to: von 9 bis 17 Uhr
 
-**Swiss time**: 8:30 is "halb neun" (half before nine).
+**Careful**: 8:30 is "halb neun" (half an hour before nine).
 
 With vor, nach, seit and in (time), nouns are in the **Dativ**: vor einem Monat.
 
@@ -43,10 +43,10 @@ um + clock, am + day, im + month or season. vor = ago, in = from now, seit = sin
 ## Mistakes
 - in Montag => am Montag :: Days take am.
 - am Januar => im Januar :: Months take im.
-- in 2027 => 2027 :: A year stands alone.
+- in 2027 => 2027 :: No "in" before a year: say 2027 or im Jahr 2027.
 
 ## CH
-The Swiss say "um halb neun" for 8:30, like in Germany; "viertel ab acht" (8:15) is typically Swiss.
+For 8:15 the Swiss often say "Viertel ab acht". In Switzerland you also read "im 2027"; in Germany it is "2027" or "im Jahr 2027".
 
 ## Drills
 gap | 1 | Der Kurs beginnt ___ 9 Uhr. | The course starts at 9. | um | Clock time: um.
@@ -62,10 +62,10 @@ mc | 2 | 8:30 ist … ? | 8:30 is … ? | *halb neun; halb acht; neun halb | hal
 mc | 3 | Der Mietvertrag läuft ___ 2025. | The lease has run since 2025. | *seit; vor; in | Since a start point: seit.
 order | 1 | Wir / Montag / treffen / uns / am | We meet on Monday. | Wir treffen uns am Montag.; Am Montag treffen wir uns. | am + day.
 order | 2 | in / Der / kommt / Zug / fünf / Minuten | The train comes in five minutes. | Der Zug kommt in fünf Minuten.; In fünf Minuten kommt der Zug. | Future: in.
-transform | 2 | Jetzt ist Juli. Der Kurs begann im Mai. → "Der Kurs begann vor …" (months) | The course began two months ago. | Der Kurs begann vor zwei Monaten. | vor + Dativ plural: Monaten.
-transform | 3 | Die Vorlesung ist Dienstag, 14 Uhr. → Full sentence with am and um. | The lecture is on Tuesday at 2 pm. | Die Vorlesung ist am Dienstag um 14 Uhr. | am for the day, um for the time.
+transform | 2 | Jetzt ist Juli. Der Kurs begann im Mai. → "Der Kurs begann vor …" (months) | The course began two months ago. | Der Kurs begann vor zwei Monaten.; Der Kurs begann vor 2 Monaten. | vor + Dativ plural: Monaten.
+transform | 3 | Die Vorlesung ist Dienstag, 14 Uhr. → Full sentence with am and um. | The lecture is on Tuesday at 2 pm. | Die Vorlesung ist am Dienstag um 14 Uhr.; Am Dienstag um 14 Uhr ist die Vorlesung. | am for the day, um for the time.
 fix | 1 | Wir sehen uns in Samstag. | See you on Saturday. | Wir sehen uns am Samstag. | Day: am.
-fix | 2 | Im 2027 mache ich den Abschluss. | In 2027 I'll graduate. | 2027 mache ich den Abschluss. | A year stands without im/in.
+fix | 2 | In 2027 mache ich den Abschluss. | In 2027 I'll graduate. | 2027 mache ich den Abschluss.; Im Jahr 2027 mache ich den Abschluss.; Ich mache 2027 den Abschluss.; Ich mache im Jahr 2027 den Abschluss. | No "in" before a year: 2027 or im Jahr 2027.
 fix | 3 | Ich wohne vor einem Jahr hier. | I've lived here for a year. | Ich wohne seit einem Jahr hier. | Still true: seit.
 translate | 2 | The shop opens at half past eight. | - | Der Laden öffnet um halb neun.; Das Geschäft öffnet um halb neun.; Der Laden macht um halb neun auf.; Das Geschäft macht um halb neun auf. | 8:30 = halb neun.
 translate | 3 | In March I have an exam. | - | Im März habe ich eine Prüfung.; Ich habe im März eine Prüfung. | im + month; verb second.

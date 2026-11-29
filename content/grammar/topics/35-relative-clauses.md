@@ -22,7 +22,7 @@ If the sentence continues after the clause, close it with a comma: Der Zug, der 
 English can drop "that" (the man I know). German **never** drops the relative word.
 
 ## Table: relative pronouns
-| | der word | die word | das word | plural |
+| | der (m) | die (f) | das (n) | plural |
 | Nominativ | der | die | das | die |
 | Akkusativ | den | die | das | die |
 
@@ -59,7 +59,7 @@ order | 2 | der / dort / wohnt | (The man,) who lives there | der dort wohnt | V
 order | 2 | die / ich / kenne | (The woman,) whom I know | die ich kenne | Verb last.
 order | 3 | den / wir / gestern / getroffen / haben | (The man,) whom we met yesterday | den wir gestern getroffen haben | Partizip, then haben.
 transform | 2 | Der Bus kommt. Er fährt zur ETH. → One sentence with "der". | The bus that goes to ETH is coming. | Der Bus, der zur ETH fährt, kommt. | Relative clause after the noun.
-transform | 3 | Der Kurs ist gut. Ich besuche ihn. → One sentence. | The course I attend is good. | Der Kurs, den ich besuche, ist gut. | Object: den.
+transform | 3 | Der Kurs ist gut. Ich besuche ihn. → One sentence. | The course I attend is good. | Der Kurs, den ich besuche, ist gut.; Der Kurs, welchen ich besuche, ist gut. | Object: den.
 fix | 1 | Die Frau, die wohnt oben, ist nett. | The woman who lives upstairs is nice. | Die Frau, die oben wohnt, ist nett. | Verb at the end.
 fix | 2 | Der Film, der ich sehe, ist gut. | The film I'm watching is good. | Der Film, den ich sehe, ist gut. | Object: den.
 fix | 3 | Das Zimmer, was ich miete, ist klein. | The room I rent is small. | Das Zimmer, das ich miete, ist klein. | After a noun use das, not was.

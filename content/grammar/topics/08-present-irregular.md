@@ -25,9 +25,11 @@ Watch out: **nehmen** → du nimmst, er nimmt. **essen** and **lesen** have the 
 | du | fährst | sprichst | siehst |
 | er / sie / es | fährt | spricht | sieht |
 | wir | fahren | sprechen | sehen |
+| ihr | fahrt | sprecht | seht |
+| sie / Sie | fahren | sprechen | sehen |
 
 ## Rule
-Only du and er/sie/es change the vowel. wir, ihr and Sie never do.
+Only du and er/sie/es change the vowel; wir, ihr and Sie never do. (wissen is special: ich weiß too.)
 
 ## Examples
 - Er fährt mit dem Velo zur ETH. = He cycles to ETH.
@@ -55,7 +57,7 @@ gap | 3 | Ich ___ das nicht. (wissen) | I don't know that. | weiß | wissen: ich
 mc | 1 | ___ du den Film? | Are you watching the film? | *Siehst; Sehst; Seht | du: e → ie.
 mc | 2 | Sie ___ ihrem Kollegen. | She helps her colleague. | *hilft; helft; helfet | er/sie: e → i.
 mc | 2 | Ihr ___ gut Deutsch. | You (all) speak good German. | *sprecht; spricht; sprichst | ihr never changes.
-mc | 3 | Das Kind ___ zur Schule. | The child runs to school. | *läuft; lauft; laufst | es: au → äu.
+mc | 3 | Das Kind ___ zur Schule. | The child walks to school. | *läuft; lauft; laufst | es: au → äu.
 order | 1 | fährt / Er / Velo / mit / dem | He goes by bike. | Er fährt mit dem Velo.; Mit dem Velo fährt er. | The verb is second.
 order | 2 | du / Wann / triffst / Anna / ? | When are you meeting Anna? | Wann triffst du Anna? | treffen: du triffst.
 transform | 1 | Ich nehme den Bus. → Start with "Er …" | He takes the bus. | Er nimmt den Bus. | nehmen → er nimmt.

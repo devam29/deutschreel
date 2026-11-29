@@ -17,7 +17,7 @@ For **sein**, **haben** and the **modal verbs**, German uses the simple past (**
 
 The modals **lose the umlaut** in the past.
 
-**ich** and **er/sie/es** have the same form with **no ending**: ich war, er war; ich hatte, er hatte.
+**ich** and **er/sie/es** always share one form: ich war, er war; ich hatte, er hatte.
 
 With a modal, the second verb stays in the infinitive at the end: Ich **musste** gestern lange **warten**.
 
@@ -25,13 +25,13 @@ With a modal, the second verb stays in the infinitive at the end: Ich **musste**
 
 ## Table: past forms
 | | sein | haben | können | müssen |
-| ich / er | war | hatte | konnte | musste |
+| ich / er / sie / es | war | hatte | konnte | musste |
 | du | warst | hattest | konntest | musstest |
-| wir / sie | waren | hatten | konnten | mussten |
+| wir / sie / Sie | waren | hatten | konnten | mussten |
 | ihr | wart | hattet | konntet | musstet |
 
 ## Rule
-war, hatte, konnte, musste …: use these instead of the Perfekt. ich and er have no extra ending.
+war, hatte, konnte, musste …: use these instead of the Perfekt. ich and er/sie/es share one form.
 
 ## Examples
 - Gestern war ich in Bern. = Yesterday I was in Bern.
@@ -57,9 +57,9 @@ mc | 1 | ___ du schon einmal in Genf? | Have you ever been to Geneva? | *Warst; 
 mc | 2 | Wir ___ gestern leider nicht kommen. | Unfortunately we couldn't come. | *konnten; könnten; konnte | Past, wir: konnten.
 mc | 2 | Es ___ viele Leute am Bahnhof. | There were many people at the station. | *gab; gaben; war | es gab for "there were".
 mc | 3 | Ihr ___ Glück. | You (all) were lucky. | *hattet; hattest; hatten | ihr hattet.
-order | 1 | war / Ich / gestern / krank | I was ill yesterday. | Ich war gestern krank.; Gestern war ich krank. | war is second.
-order | 2 | musste / Er / lange / warten | He had to wait a long time. | Er musste lange warten. | Infinitive last.
-order | 3 | konnte / Gestern / ich / nicht / kommen | Yesterday I couldn't come. | Gestern konnte ich nicht kommen. | Verb second, infinitive last.
+order | 1 | war / Ich / gestern / krank | I was ill yesterday. | Ich war gestern krank.; Gestern war ich krank.; Krank war ich gestern. | war is second.
+order | 2 | musste / Er / lange / warten | He had to wait a long time. | Er musste lange warten.; Lange musste er warten. | Infinitive last.
+order | 3 | konnte / Gestern / ich / nicht / kommen | Yesterday I couldn't come. | Gestern konnte ich nicht kommen.; Ich konnte gestern nicht kommen. | Verb second, infinitive last.
 transform | 2 | Ich bin heute in Basel. → Past with "gestern". | Yesterday I was in Basel. | Ich war gestern in Basel.; Gestern war ich in Basel. | bin → war.
 transform | 2 | Er will nach Hause gehen. → Past. | He wanted to go home. | Er wollte nach Hause gehen. | will → wollte.
 fix | 1 | Wir waren keine Zeit. | We had no time. | Wir hatten keine Zeit. | Time uses haben: hatten.

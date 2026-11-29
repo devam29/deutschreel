@@ -42,7 +42,7 @@ Movement A → B, change of state, sein and bleiben: Perfekt with sein.
 - Wir sind Pizza gegessen. => Wir haben Pizza gegessen. :: essen takes haben.
 
 ## CH
-In Swiss Standard German stehen, sitzen and liegen often take sein: Ich bin gesessen. In Germany: Ich habe gesessen.
+In Switzerland, Austria and southern Germany, stehen, sitzen and liegen take sein (Ich bin gesessen); in northern Germany haben (Ich habe gesessen).
 
 ## Drills
 gap | 1 | Ich ___ nach Bern gefahren. (haben / sein) | I went to Bern. | bin | Movement: sein → bin.
@@ -55,8 +55,8 @@ mc | 1 | Wir ___ nach Indien geflogen. | We flew to India. | *sind; haben; seid 
 mc | 2 | Ich ___ Kaffee getrunken. | I drank coffee. | *habe; bin; ist | trinken has an object: haben.
 mc | 2 | Der Zug ___ pünktlich abgefahren. | The train left on time. | *ist; hat; sind | Movement: ist.
 mc | 3 | ___ du schon einmal in Genf gewesen? | Have you ever been to Geneva? | *Bist; Hast; Ist | sein uses sein: du bist.
-order | 1 | bin / Ich / gekommen / spät | I came late. | Ich bin spät gekommen. | Partizip last.
-order | 2 | ist / Gestern / viel / passiert | A lot happened yesterday. | Gestern ist viel passiert. | sein second.
+order | 1 | bin / Ich / gekommen / spät | I came late. | Ich bin spät gekommen.; Spät bin ich gekommen. | Partizip last.
+order | 2 | ist / Gestern / viel / passiert | A lot happened yesterday. | Gestern ist viel passiert.; Viel ist gestern passiert. | sein second.
 order | 3 | sind / Wir / in / umgestiegen / Olten | We changed in Olten. | Wir sind in Olten umgestiegen.; In Olten sind wir umgestiegen. | umsteigen takes sein.
 transform | 2 | Ich gehe ins Kino. → Perfekt. | I went to the cinema. | Ich bin ins Kino gegangen. | bin + gegangen.
 transform | 3 | Er schläft schnell ein. → Perfekt. | He fell asleep quickly. | Er ist schnell eingeschlafen. | Change of state: ist eingeschlafen.

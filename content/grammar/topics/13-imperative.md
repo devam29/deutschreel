@@ -37,11 +37,11 @@ Verb first. du: du form without -st (keep e→i, drop the umlaut). Prefix at the
 - Steigen Sie bitte hier ein. = Please get in here.
 - Komm doch heute Abend vorbei! = Do drop by tonight!
 - Mach bitte das Fenster zu. = Please close the window.
-- Nehmt die Tram Nummer 9. = Take tram number 9.
+- Nehmt das Tram Nummer 9. = Take tram number 9.
 - Seien Sie bitte pünktlich. = Please be on time.
 
 ## Mistakes
-- Du komm hier! => Komm hier! :: No "du" in the imperative.
+- Du komm her! => Komm her! :: No "du" in the imperative.
 - Fährst langsam! => Fahr langsam! :: Drop -st and the umlaut.
 - Nehm den Bus! => Nimm den Bus! :: nehmen keeps the vowel change: nimm.
 
@@ -50,7 +50,7 @@ Verb first. du: du form without -st (keep e→i, drop the umlaut). Prefix at the
 
 ## Drills
 gap | 1 | ___ Sie bitte hier! (warten) | Please wait here! | Warten | Sie form: verb + Sie.
-gap | 1 | ___ bitte die Tür zu! (du, machen) | Please close the door! | Mach | du: machst without -st.
+gap | 1 | ___ bitte die Tür zu! (du, machen) | Please close the door! | Mach; Mache | du: machst without -st.
 gap | 2 | ___ das Formular! (du, lesen) | Read the form! | Lies | e → ie stays: Lies.
 gap | 2 | ___ langsam! (du, fahren) | Drive slowly! | Fahr; Fahre | No umlaut in the du imperative.
 gap | 2 | ___ heute pünktlich! (ihr, sein) | Be on time today! | Seid | ihr of sein: seid.
@@ -59,7 +59,7 @@ mc | 1 | Which is correct? (du) | Come here! | *Komm her!; Kommst her!; Du komm 
 mc | 2 | ___ den Zug um acht! (du) | Take the eight o'clock train! | *Nimm; Nehm; Nimmst | nehmen → Nimm.
 mc | 2 | ___ mir bitte! (du) | Please help me! | *Hilf; Helf; Hilfst | e → i: Hilf.
 mc | 3 | ___ doch am Samstag! (ihr) | Come on Saturday! | *Kommt; Kommen; Kommst | ihr form without ihr.
-order | 1 | Sie / bitte / Warten / hier | Please wait here. | Warten Sie bitte hier.; Bitte warten Sie hier. | Verb first (or after bitte).
+order | 1 | Sie / bitte / Warten / hier | Please wait here. | Warten Sie bitte hier.; Bitte warten Sie hier.; Warten Sie hier bitte. | Verb first (or after bitte).
 order | 2 | das / Mach / aus / Licht | Turn off the light. | Mach das Licht aus. | Prefix at the end.
 transform | 1 | Du rufst mich an. → Imperative (du). | Call me! | Ruf mich an!; Rufe mich an! | Drop du and -st; an at the end.
 transform | 2 | Sie steigen in Bern um. → Imperative (Sie). | Change in Bern. | Steigen Sie in Bern um! | Verb first, prefix last.

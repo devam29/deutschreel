@@ -103,9 +103,8 @@
   "wandern",
   "wochenende"
  ],
- "present-regular.14442bbd": [
-  "bus",
-  "nehmen",
+ "present-regular.d5cfa0bc": [
+  "kommen",
   "wann"
  ],
  "present-regular.f44e1fc2": [
@@ -181,10 +180,9 @@
   "aufstehen",
   "einkaufen"
  ],
- "articles-gender.fe6d219c": [
-  "broetchen",
-  "ch-rappen",
-  "kosten"
+ "articles-gender.6cc2c216": [
+  "lernen",
+  "maedchen"
  ],
  "articles-gender.ccde193c": [
   "aufstehen",
@@ -350,7 +348,7 @@
   "fahren",
   "morgen-2"
  ],
- "word-order-v2.58613618": [
+ "word-order-v2.9d934a8c": [
   "aufstehen",
   "uhr",
   "umziehen"
@@ -433,7 +431,7 @@
   "kommen",
   "woher"
  ],
- "questions.0b52da85": [
+ "questions.e4decba5": [
   "heissen",
   "wie"
  ],
@@ -636,7 +634,7 @@
   "gut",
   "sprechen"
  ],
- "present-irregular.221580af": [
+ "present-irregular.2e2bdc69": [
   "kind",
   "laufen",
   "schule"
@@ -845,9 +843,9 @@
   "computer",
   "meinen"
  ],
- "possessives.2d7b91d7": [
+ "possessives.a42a7ea2": [
   "besuchen",
-  "onkel"
+  "bruder"
  ],
  "possessives.e8f4d3de": [
   "jacke",
@@ -862,9 +860,7 @@
   "anbieten",
   "anrufen",
   "bruder",
-  "meinen",
-  "mitbringen",
-  "telefonieren"
+  "meinen"
  ],
  "separable-verbs.b9ad8757": [
   "aufstehen",
@@ -924,7 +920,7 @@
   "aufstehen",
   "frueh"
  ],
- "separable-verbs.d9a9280d": [
+ "separable-verbs.04b37e57": [
   "heute",
   "kommen",
   "mitbringen"
@@ -932,6 +928,7 @@
  "separable-verbs.b2580c7d": [
   "abgeben",
   "fahren",
+  "morgen",
   "morgen-2",
   "umziehen",
   "zug"
@@ -1019,8 +1016,7 @@
   "duerfen",
   "morgen-2",
   "muessen",
-  "sonntag",
-  "wollen"
+  "sonntag"
  ],
  "modal-verbs.b6d187f1": [
   "aufstehen",
@@ -1342,7 +1338,8 @@
   "samstag",
   "sehen"
  ],
- "time-expressions.b41a2607": [
+ "time-expressions.459d2024": [
+  "jahr",
   "machen"
  ],
  "time-expressions.716d61db": [
@@ -1836,6 +1833,7 @@
  "two-way-prepositions.63add575": [
   "bringen",
   "kueche",
+  "legen",
   "sich-vorstellen",
   "stelle",
   "tasche"
@@ -1845,11 +1843,13 @@
   "kochen",
   "sich-waschen"
  ],
- "coordinating-connectors.a4d56861": [
+ "coordinating-connectors.7d7f0ac2": [
   "aufstehen",
+  "kommen",
   "nett",
   "oft",
-  "spaet"
+  "spaet",
+  "zumachen"
  ],
  "coordinating-connectors.680441ce": [
   "bleiben",
@@ -1897,12 +1897,13 @@
   "verpassen",
   "zug"
  ],
- "coordinating-connectors.1d9334ed": [
+ "coordinating-connectors.43d7fd9f": [
   "deshalb",
   "kommen",
-  "spaet"
+  "spaet",
+  "zumachen"
  ],
- "coordinating-connectors.a7b369bd": [
+ "coordinating-connectors.3f28da95": [
   "zeit"
  ],
  "coordinating-connectors.ed646107": [
@@ -1990,11 +1991,12 @@
   "laden",
   "zumachen"
  ],
- "weil-dass.d23706c6": [
+ "weil-dass.f9304090": [
   "aufstehen",
   "muessen",
   "spaet",
-  "warten"
+  "warten",
+  "zumachen"
  ],
  "weil-dass.91cfda79": [
   "gestern",
@@ -2370,7 +2372,7 @@
   "aufstehen",
   "weg-2"
  ],
- "comparison.64ff634b": [
+ "comparison.e5821f68": [
   "dort",
   "geben",
   "meiste",
@@ -3030,6 +3032,7 @@
   "koennen"
  ],
  "konjunktiv-polite.01237d99": [
+  "bitten",
   "einkaufen",
   "gern",
   "kaffee",
@@ -3136,11 +3139,12 @@
   "platz",
   "wissen"
  ],
- "indirect-questions.3c00e1aa": [
+ "indirect-questions.6c2fb292": [
   "beginnen",
   "fragen",
   "verspaetung",
-  "wann",
+  "viel",
+  "wie",
   "zug"
  ],
  "indirect-questions.19bbe790": [
@@ -3535,10 +3539,9 @@
   "umziehen",
   "zumachen"
  ],
- "um-zu-damit.0c892d10": [
+ "um-zu-damit.271ef4a5": [
   "gehen",
-  "umziehen",
-  "zumachen"
+  "umziehen"
  ],
  "um-zu-damit.9de24e40": [
   "erklaeren",
@@ -3675,10 +3678,12 @@
   "beginnen",
   "hunger"
  ],
- "obwohl-trotzdem.6701ce94": [
+ "obwohl-trotzdem.0a9fb70b": [
   "bus",
+  "mitkommen",
   "puenktlich",
-  "spaet"
+  "spaet",
+  "zumachen"
  ],
  "obwohl-trotzdem.b16777d8": [
   "feiern",
@@ -3755,7 +3760,8 @@
   "nur"
  ],
  "two-part-connectors.64fe0023": [
-  "sprechen"
+  "sprechen",
+  "wie"
  ],
  "two-part-connectors.9aa8b1d2": [
   "nervoes",
@@ -3980,9 +3986,9 @@
   "aufstehen",
   "fahren"
  ],
- "praeteritum-regular.d0ba3e98": [
-  "denken",
-  "lange"
+ "praeteritum-regular.3f72238e": [
+  "anbieten",
+  "denken"
  ],
  "praeteritum-regular.663203a4": [
   "kommen",

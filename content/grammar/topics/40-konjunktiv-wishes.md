@@ -13,7 +13,7 @@ For most verbs: **würde + infinitive**: Ich **würde** mehr **reisen**.
 
 For **sein, haben** and the modals use their own forms: **wäre, hätte, könnte, müsste, dürfte, wollte, sollte**. Common also: es **gäbe** (there would be).
 
-**Condition**: **Wenn** + subject … verb at the end, then verb first: **Wenn** ich Zeit **hätte, würde** ich dich besuchen. Do not use würde in both halves with haben or sein.
+**Condition**: **Wenn** + subject … verb at the end, then verb first: **Wenn** ich Zeit **hätte, würde** ich dich besuchen. With haben and sein, use no würde in either half: say hätte and wäre.
 
 **Wishes**: add **doch** or **nur**: Wenn ich **doch** mehr Zeit **hätte**! / **Hätte** ich **nur** mehr Zeit!
 
@@ -32,7 +32,7 @@ Unreal: würde + infinitive; wäre, hätte, könnte. Wenn-clause: verb last.
 - Wenn ich reich wäre, würde ich am Zürichsee wohnen. = If I were rich, I'd live on Lake Zurich.
 - Wenn ich mehr Zeit hätte, würde ich jeden Tag kochen. = If I had more time, I'd cook every day.
 - Ich würde gern in die Berge fahren. = I would love to go to the mountains.
-- Hätte ich doch früher gebucht! = If only I had booked earlier!
+- Wäre ich doch jetzt am Meer! = If only I were at the sea now!
 - An deiner Stelle würde ich die Verwaltung anrufen. = If I were you, I'd call the management.
 
 ## Mistakes
@@ -54,9 +54,9 @@ mc | 1 | Wenn ich ein Auto ___, würde ich nach Italien fahren. | If I had a car
 mc | 2 | Wenn das Wetter schön wäre, ___ . | If the weather were nice, we'd go for a walk. | *würden wir spazieren gehen; wir würden spazieren gehen; gehen wir spazieren würden | Verb first after the comma.
 mc | 2 | ___ ich nur mehr Geld! | If only I had more money! | *Hätte; Habe; Würde | Wish: Hätte ich nur …
 mc | 3 | Wenn er mehr lernen ___, wäre er besser. | If he studied more, he'd be better. | *würde; wäre; hätte | lernen würde.
-order | 2 | Ich / würde / gern / mitkommen | I'd like to come along. | Ich würde gern mitkommen. | Infinitive last.
+order | 2 | Ich / würde / gern / mitkommen | I'd like to come along. | Ich würde gern mitkommen.; Gern würde ich mitkommen. | Infinitive last.
 order | 2 | Wenn / ich / du / wäre | If I were you | Wenn ich du wäre | Verb last.
-order | 3 | Wenn / ich / Zeit / hätte / , / würde / ich / kommen | If I had time, I would come. | Wenn ich Zeit hätte, würde ich kommen. | Verb last, then verb first.
+order | 3 | Wenn / ich / Zeit / hätte / , / würde / ich / kommen | If I had time, I would come. | Wenn ich Zeit hätte, würde ich kommen.; Ich würde kommen, wenn ich Zeit hätte. | Verb last, then verb first.
 transform | 2 | Ich habe kein Velo. → "Wenn ich ein Velo …, würde ich damit fahren." Write the whole sentence. | If I had a bike, I'd ride it. | Wenn ich ein Velo hätte, würde ich damit fahren. | haben → hätte.
 transform | 3 | Er ist nicht hier. Er hilft uns nicht. → Start with "Wenn er hier wäre, …" | If he were here, he would help us. | Wenn er hier wäre, würde er uns helfen. | würde + helfen.
 fix | 1 | Wenn ich Zeit habe, würde ich mehr lesen. | If I had time, I'd read more. | Wenn ich Zeit hätte, würde ich mehr lesen. | Unreal: hätte.

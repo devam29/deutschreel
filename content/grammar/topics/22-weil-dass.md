@@ -10,7 +10,7 @@ old: g-a21-nebensaetze
 ## Explanation
 Words like **weil** (because) and **dass** (that) start a **subordinate clause**. In it, the conjugated verb goes to the **very end**: Ich bleibe zu Hause, **weil ich krank bin**.
 
-Always put a **comma** before the subordinate clause.
+A **comma** always separates the two clauses.
 
 With two verb parts, the conjugated one is last: …, weil ich heute lernen **muss**. …, dass er gekommen **ist**.
 
@@ -53,7 +53,7 @@ gap | 2 | Sie ist froh, weil sie die Prüfung bestanden ___. (haben) | She is ha
 gap | 3 | Weil es kalt ist, ___ wir zu Hause. (bleiben) | Because it's cold, we stay home. | bleiben | The main clause starts with the verb.
 mc | 1 | Ich lerne Deutsch, weil ich in Zürich ___ . | I learn German because I live in Zurich. | *wohne; wohnen ich; ich wohne | The verb is last.
 mc | 2 | Ich glaube, ___ . | I think the shop is closed. | *dass der Laden zu ist; dass ist der Laden zu; das der Laden zu ist | dass + verb at the end.
-mc | 2 | Weil er spät ist, ___ . | Because he is late, we wait. | *warten wir; wir warten; warten wir müssen | Verb first after the comma.
+mc | 2 | Weil er zu spät ist, ___ . | Because he is late, we wait. | *warten wir; wir warten; warten wir müssen | Verb first after the comma.
 mc | 3 | …, weil ich gestern nicht ___ . | …because I couldn't come yesterday. | *kommen konnte; konnte kommen; kommen können habe | Infinitive, then the conjugated modal.
 order | 1 | weil / ich / müde / bin | …because I am tired. | weil ich müde bin | Verb last.
 order | 2 | dass / du / morgen / kommst | …that you are coming tomorrow. | dass du morgen kommst | Verb last.
@@ -64,4 +64,4 @@ transform | 3 | Ich habe keine Zeit, weil ich lerne. → Start with "Weil …" |
 fix | 1 | Ich gehe, weil ich habe Hunger. | I'm leaving because I'm hungry. | Ich gehe, weil ich Hunger habe. | Verb to the end.
 fix | 2 | Ich finde, dass ist die Wohnung schön. | I find the flat nice. | Ich finde, dass die Wohnung schön ist. | dass: verb at the end.
 translate | 2 | I'm tired because I worked a lot. | - | Ich bin müde, weil ich viel gearbeitet habe. | weil … gearbeitet habe.
-translate | 3 | I know that the shop opens at eight. | - | Ich weiß, dass der Laden um acht Uhr öffnet.; Ich weiß, dass der Laden um acht öffnet.; Ich weiß, dass das Geschäft um acht Uhr öffnet.; Ich weiß, dass das Geschäft um acht öffnet.; Ich weiß, dass der Laden um acht Uhr aufmacht.; Ich weiß, dass der Laden um acht aufmacht. | dass … verb at the end.
+translate | 3 | I know that the shop opens at eight. | - | Ich weiß, dass der Laden um acht Uhr öffnet.; Ich weiß, dass der Laden um acht öffnet.; Ich weiß, dass das Geschäft um acht Uhr öffnet.; Ich weiß, dass das Geschäft um acht öffnet.; Ich weiß, dass der Laden um acht Uhr aufmacht.; Ich weiß, dass der Laden um acht aufmacht.; Ich weiß, dass das Geschäft um acht Uhr aufmacht.; Ich weiß, dass das Geschäft um acht aufmacht. | dass … verb at the end.

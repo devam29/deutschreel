@@ -58,7 +58,7 @@ mc | 2 | Wir haben das nicht ___. | We didn't understand that. | *verstanden; ge
 mc | 3 | Was hast du ___? | What did you eat? | *gegessen; geessen; gegesst | essen → gegessen.
 order | 1 | habe / Ich / gestern / gekocht | I cooked yesterday. | Ich habe gestern gekocht.; Gestern habe ich gekocht. | Partizip last.
 order | 2 | du / Hast / Miete / die / bezahlt / ? | Did you pay the rent? | Hast du die Miete bezahlt? | Partizip at the end.
-order | 3 | haben / Am / Wochenende / wir / aufgeräumt / die / Wohnung | At the weekend we tidied the flat. | Am Wochenende haben wir die Wohnung aufgeräumt. | haben second, Partizip last.
+order | 3 | haben / Am / Wochenende / wir / aufgeräumt / die / Wohnung | At the weekend we tidied the flat. | Am Wochenende haben wir die Wohnung aufgeräumt.; Wir haben am Wochenende die Wohnung aufgeräumt.; Wir haben die Wohnung am Wochenende aufgeräumt.; Die Wohnung haben wir am Wochenende aufgeräumt. | haben second, Partizip last.
 transform | 2 | Ich schreibe eine E-Mail. → Perfekt. | I wrote an email. | Ich habe eine E-Mail geschrieben. | schreiben → geschrieben.
 transform | 2 | Er kauft ein Velo. → Perfekt. | He bought a bike. | Er hat ein Velo gekauft. | hat + gekauft at the end.
 fix | 1 | Ich habe gemachen die Aufgabe. | I did the task. | Ich habe die Aufgabe gemacht. | gemacht, at the end.

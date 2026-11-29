@@ -19,8 +19,8 @@ Short forms are common: **durchs** (durch das), **fürs** (für das), **ums** (u
 **um** with times means "at": um acht Uhr. **gegen** with times means "about": gegen acht.
 
 ## Table: pronouns after these prepositions
-| Nominativ | ich | du | er | sie | wir | ihr |
-| Akkusativ | mich | dich | ihn | sie | uns | euch |
+| Nominativ | ich | du | er | sie | es | wir | ihr | sie / Sie |
+| Akkusativ | mich | dich | ihn | sie | es | uns | euch | sie / Sie |
 
 ## Rule
 durch, für, gegen, ohne, um, bis → always Akkusativ (den, einen, mich, ihn).
@@ -48,7 +48,7 @@ mc | 1 | Der Kaffee ist für ___. | The coffee is for me. | *mich; mir; ich | f�
 mc | 2 | Ohne ___ Pass geht es nicht. | It doesn't work without a passport. | *einen; einem; ein | der Pass → einen.
 mc | 2 | Der Kurs beginnt ___ neun Uhr. | The course starts at nine. | *um; gegen die; für | Clock time → um.
 mc | 3 | Wir gehen die Straße ___. | We walk along the street. | *entlang; durch; ohne | entlang follows the noun.
-order | 1 | ist / Das / für / dich | That is for you. | Das ist für dich. | für + dich.
+order | 1 | ist / Das / für / dich | That is for you. | Das ist für dich.; Für dich ist das. | für + dich.
 order | 2 | ohne / Ich / meine / gehe / Jacke / nicht | I don't go without my jacket. | Ich gehe nicht ohne meine Jacke.; Ohne meine Jacke gehe ich nicht. | ohne + Akkusativ.
 transform | 2 | Ich kaufe ein Geschenk. Es ist für den Vater. → One sentence with "für". | I buy a present for the father. | Ich kaufe ein Geschenk für den Vater.; Ich kaufe für den Vater ein Geschenk. | für + den.
 transform | 3 | Wir fahren nicht ohne Anna. → Replace "Anna" with a pronoun. | We don't go without her. | Wir fahren nicht ohne sie. | ohne + sie.

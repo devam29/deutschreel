@@ -12,7 +12,7 @@ To use a German verb, take off the ending **-en** (or -n) to get the stem: wohne
 
 German has only one present tense. "Ich wohne in Zürich" means both "I live" and "I am living". It also talks about the near future: "Ich komme morgen" (I'm coming tomorrow).
 
-If the stem ends in **-t** or **-d** (arbeiten, finden), add an extra **e** before -st and -t, so you can say it: du arbeit**e**st, er find**e**t.
+If the stem ends in **-t**, **-d** or a consonant + **m / n** (arbeiten, finden, öffnen), add an extra **e** before -st and -t, so you can say it: du arbeit**e**st, er find**e**t, sie öffn**e**t.
 
 If the stem ends in **-s, -ß** or **-z** (heißen, tanzen), du only adds -t: du heißt, du tanzt.
 
@@ -47,12 +47,12 @@ gap | 1 | Er ___ Reis. (kochen) | He cooks rice. | kocht | er: stem + t.
 gap | 2 | Anna ___ an der ETH. (arbeiten) | Anna works at ETH. | arbeitet | arbeit- ends in t → -et.
 gap | 2 | Wie ___ du? (heißen) | What is your name? | heißt | After ß, du only adds t.
 gap | 2 | Wir ___ am Wochenende. (wandern) | We hike at the weekend. | wandern | wir uses the infinitive form.
-gap | 3 | Wann ___ du den Bus? (nehmen) | When do you take the bus? | nimmst | nehmen changes: du nimmst.
+gap | 3 | Wann ___ du nach Hause? (kommen) | When do you come home? | kommst | du: stem + st.
 mc | 1 | Die Mensa ___ um 11 Uhr. | The canteen opens at 11. | *öffnet; öffnt; öffnen | öffn- needs an e: öffnet.
 mc | 1 | Ihr ___ gern Pizza. | You (all) like making pizza. | *macht; machen; machst | ihr: stem + t.
 mc | 2 | ___ Sie hier? | Do you live here? | *Wohnen; Wohnt; Wohnst | Sie takes -en.
 mc | 2 | Du ___ viel. | You work a lot. | *arbeitest; arbeitst; arbeitet | arbeit- + e + st.
-order | 1 | Ich / kaufe / Brot / bei Migros | I buy bread at Migros. | Ich kaufe Brot bei Migros.; Bei Migros kaufe ich Brot. | The verb is in second position.
+order | 1 | Ich / kaufe / Brot / bei Migros | I buy bread at Migros. | Ich kaufe Brot bei Migros.; Bei Migros kaufe ich Brot.; Ich kaufe bei Migros Brot.; Brot kaufe ich bei Migros. | The verb is in second position.
 order | 2 | du / Wo / studierst / ? | Where do you study? | Wo studierst du? | Question word, then verb, then subject.
 transform | 1 | Ich spiele Badminton. → Start with "Er …" | He plays badminton. | Er spielt Badminton. | er: -t instead of -e.
 transform | 2 | Wir warten auf das Tram. → Start with "Du …" | You are waiting for the tram. | Du wartest auf das Tram. | wart- ends in t → -est.

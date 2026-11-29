@@ -13,12 +13,12 @@ With a **preposition**, the preposition comes **first**, and it decides the case
 
 Only the plural Dativ looks new: **denen** (not "den"): die Leute, **mit denen** ich arbeite.
 
-For places you can often use **wo**: die Stadt, **wo** ich studiere.
+After a place name you can use **wo**: Zürich, **wo** ich studiere.
 
 Gender and number still come from the noun before; the case comes from the verb or preposition inside.
 
 ## Table: relative pronouns
-| | der word | die word | das word | plural |
+| | der (m) | die (f) | das (n) | plural |
 | Nominativ | der | die | das | die |
 | Akkusativ | den | die | das | die |
 | Dativ | dem | der | dem | denen |
@@ -39,7 +39,7 @@ Preposition + pronoun at the start, verb at the end. Dativ: dem, der, dem, denen
 - Der Mann, den ich helfe => Der Mann, dem ich helfe :: helfen takes the Dativ.
 
 ## Hindi
-"जिस घर में मैं रहता हूँ": जैसे "में" सर्वनाम के साथ आता है, वैसे ही जर्मन में preposition पहले आता है: das Haus, in dem ich wohne.
+हिंदी में "में" बाद में आता है ("जिस घर में"), जर्मन में पहले (in dem)। पर दोनों में वह अपने सर्वनाम के साथ रहता है, अंग्रेज़ी की तरह वाक्य के आख़िर में नहीं जाता: das Haus, in dem ich wohne.
 
 ## Drills
 gap | 1 | Der Freund, ___ ich helfe, zieht um. | The friend I'm helping is moving. | dem; welchem | helfen + Dativ, masculine.

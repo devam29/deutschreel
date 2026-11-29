@@ -26,8 +26,9 @@ In everyday speech **man** often does the same job: Man spricht hier Deutsch.
 | | present | past |
 | ich | werde | wurde |
 | du | wirst | wurdest |
-| er/es | wird | wurde |
-| wir / sie | werden | wurden |
+| er / sie / es | wird | wurde |
+| wir / sie / Sie | werden | wurden |
+| ihr | werdet | wurdet |
 
 ## Rule
 werden + Partizip II. Past: wurde. With modals: … Partizip II + werden.
@@ -60,7 +61,7 @@ mc | 2 | Wann ___ die Rechnung bezahlt? | When was the bill paid? | *wurde; wür
 mc | 2 | Der Brief wird ___ geschickt. | The letter is sent by the management. | *von der Verwaltung; von die Verwaltung; durch der Verwaltung | von + Dativ.
 mc | 3 | Der Müll muss getrennt ___ . | The rubbish must be separated. | *werden; wird; geworden | Modal + Partizip + werden.
 order | 2 | wird / Das / Auto / repariert | The car is being repaired. | Das Auto wird repariert. | Partizip last.
-order | 2 | wurde / Die / ETH / 1854 / gegründet | ETH was founded in 1854. | Die ETH wurde 1854 gegründet. | wurde + Partizip.
+order | 2 | wurde / Die / ETH / 1854 / gegründet | ETH was founded in 1854. | Die ETH wurde 1854 gegründet.; 1854 wurde die ETH gegründet. | wurde + Partizip.
 order | 3 | muss / Die / Miete / bezahlt / werden | The rent must be paid. | Die Miete muss bezahlt werden. | Partizip, then werden.
 transform | 2 | Man putzt die Küche. → Passive. | The kitchen is cleaned. | Die Küche wird geputzt. | Object becomes subject.
 transform | 3 | Man hat den Schlüssel gefunden. → Passive with "wurde". | The key was found. | Der Schlüssel wurde gefunden. | den → der.

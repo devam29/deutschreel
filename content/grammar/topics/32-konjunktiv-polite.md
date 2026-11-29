@@ -57,10 +57,10 @@ mc | 2 | Ich ___ gern bezahlen. | I would like to pay. | *würde; hätte; wäre 
 mc | 2 | Wir ___ gern einen Tisch für zwei. | We'd like a table for two. | *hätten; würden; wären | hätten gern + noun.
 mc | 3 | An deiner Stelle ___ ich die Miete heute zahlen. | If I were you, I'd pay the rent today. | *würde; werde; wurde | Advice: würde.
 order | 1 | Sie / mir / Könnten / helfen / ? | Could you help me? | Könnten Sie mir helfen? | Infinitive last.
-order | 2 | hätte / Ich / gern / ein / Brötchen | I'd like a roll. | Ich hätte gern ein Brötchen. | hätte gern.
-order | 3 | Würdest / du / bitte / das / Fenster / zumachen / ? | Would you please close the window? | Würdest du bitte das Fenster zumachen? | Infinitive last.
+order | 2 | hätte / Ich / gern / ein / Brötchen | I'd like a roll. | Ich hätte gern ein Brötchen.; Ein Brötchen hätte ich gern.; Gern hätte ich ein Brötchen. | hätte gern.
+order | 3 | Würdest / du / bitte / das / Fenster / zumachen / ? | Would you please close the window? | Würdest du bitte das Fenster zumachen?; Würdest du das Fenster bitte zumachen? | Infinitive last.
 transform | 2 | Helfen Sie mir! → Polite question with "Könnten". | Could you help me? | Könnten Sie mir helfen?; Könnten Sie mir bitte helfen? | Könnten Sie … + infinitive.
-transform | 3 | Ich will einen Kaffee. → Polite order with "hätte gern". | I'd like a coffee. | Ich hätte gern einen Kaffee. | hätte gern + Akkusativ.
+transform | 3 | Ich will einen Kaffee. → Polite order with "hätte gern". | I'd like a coffee. | Ich hätte gern einen Kaffee.; Ich hätte gerne einen Kaffee.; Ich hätte gern einen Kaffee, bitte. | hätte gern + Akkusativ.
 fix | 1 | Konnten Sie das bitte wiederholen? | Could you repeat that, please? | Könnten Sie das bitte wiederholen? | Umlaut: Könnten.
 fix | 2 | Würden Sie mir bitte schreibt? | Would you please write to me? | Würden Sie mir bitte schreiben? | Infinitive after würden.
 translate | 2 | Could you (Sie) repeat that, please? | - | Könnten Sie das bitte wiederholen?; Könnten Sie das wiederholen, bitte?; Würden Sie das bitte wiederholen? | Könnten Sie + infinitive.

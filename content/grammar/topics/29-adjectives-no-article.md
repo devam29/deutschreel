@@ -15,10 +15,10 @@ In the **Dativ**: de**m** → heiß**em** Kaffee, de**r** → frisch**er** Milch
 
 Plural without article: Nominativ and Akkusativ **-e** (nette Leute), Dativ **-en** with -n on the noun (mit netten Leute**n**).
 
-After **viele, einige, wenige** and numbers, use the plural ending **-e**: viele nette Leute. After **alle** use -en: alle netten Leute.
+In Nominativ and Akkusativ, **viele, einige, wenige** and numbers are followed by **-e**: viele nette Leute (Dativ: mit vielen netten Leuten). After **alle** use -en: alle netten Leute.
 
 ## Table: no article
-| | der word | die word | das word | plural |
+| | der (m) | die (f) | das (n) | plural |
 | Nominativ | -er | -e | -es | -e |
 | Akkusativ | -en | -e | -es | -e |
 | Dativ | -em | -er | -em | -en |
@@ -50,8 +50,8 @@ mc | 1 | Ich mag ___ Tee. | I like green tea. | *grünen; grüner; grünes | Akk
 mc | 2 | Hier gibt es ___ Wohnungen. | There are new flats here. | *neue; neuen; neuer | Plural: -e.
 mc | 2 | Wir sehen drei ___ Züge. | We see three long trains. | *lange; langen; langer | After a number: -e.
 mc | 3 | Mit ___ Grüßen | With kind regards | *freundlichen; freundliche; freundlicher | Dativ plural: -en.
-order | 2 | trinke / Ich / schwarzen / Kaffee | I drink black coffee. | Ich trinke schwarzen Kaffee. | der → -en.
-order | 2 | suchen / nette / Wir / Mitbewohner | We're looking for nice flatmates. | Wir suchen nette Mitbewohner. | Plural: -e.
+order | 2 | trinke / Ich / schwarzen / Kaffee | I drink black coffee. | Ich trinke schwarzen Kaffee.; Schwarzen Kaffee trinke ich. | der → -en.
+order | 2 | suchen / nette / Wir / Mitbewohner | We're looking for nice flatmates. | Wir suchen nette Mitbewohner.; Nette Mitbewohner suchen wir. | Plural: -e.
 transform | 2 | Das Bier ist kalt. → "Er trinkt …" (no article) | He drinks cold beer. | Er trinkt kaltes Bier. | das → -es.
 transform | 3 | Die Studenten sind neu. → "Es gibt … Studenten." | There are new students. | Es gibt neue Studenten. | Plural: -e.
 fix | 1 | Ich esse gern frische Brot. | I like fresh bread. | Ich esse gern frisches Brot. | das → -es.

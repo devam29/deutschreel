@@ -12,7 +12,7 @@ Many verbs need a **fixed preposition**, often not the one English uses. Learn t
 - **warten auf** (+ Akk): wait for
 - **sich freuen auf** (+ Akk): look forward to
 - **sich freuen über** (+ Akk): be happy about
-- **sich interessieren für** (+ Akk)
+- **sich interessieren für** (+ Akk): be interested in
 - **denken an** (+ Akk): think of
 - **sich bewerben um** (+ Akk): apply for
 - **teilnehmen an** (+ Dat): take part in
@@ -58,9 +58,9 @@ mc | 1 | Ich freue mich ___ das Geschenk. (already got it) | I'm happy about the
 mc | 2 | ___ denkst du? – An die Prüfung. | What are you thinking about? | *Woran; Worauf; Wofür | denken an → woran.
 mc | 2 | Auf ___ wartest du? – Auf Anna. | Who are you waiting for? | *wen; wem; was | warten auf + Akkusativ: wen.
 mc | 3 | Hast du dich um die Stelle ___? | Did you apply for the job? | *beworben; bewerben; gebewerbt | sich bewerben um → beworben.
-order | 2 | warte / Ich / auf / meine / Freundin | I'm waiting for my friend. | Ich warte auf meine Freundin. | auf + Akkusativ.
-order | 2 | interessiert / Sie / sich / für / Kunst | She's interested in art. | Sie interessiert sich für Kunst. | sich … für.
-transform | 2 | Ich warte auf den Zug. → Ask about the thing. | What are you waiting for? | Worauf wartest du? | wor + auf.
+order | 2 | warte / Ich / auf / meine / Freundin | I'm waiting for my friend. | Ich warte auf meine Freundin.; Auf meine Freundin warte ich. | auf + Akkusativ.
+order | 2 | interessiert / Sie / sich / für / Kunst | She's interested in art. | Sie interessiert sich für Kunst.; Für Kunst interessiert sie sich. | sich … für.
+transform | 2 | Ich warte auf den Zug. → Ask about the thing. | What are you waiting for? | Worauf wartest du?; Worauf warten Sie?; Worauf wartet ihr? | wor + auf.
 transform | 3 | Die Prüfung ist morgen. Ich denke daran. → Replace "daran" with the noun. | I think about the exam. | Ich denke an die Prüfung. | an + Akkusativ.
 fix | 1 | Ich warte für dich. | I'm waiting for you. | Ich warte auf dich. | warten auf.
 fix | 2 | Er interessiert sich an Musik. | He's interested in music. | Er interessiert sich für Musik. | für.

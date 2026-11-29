@@ -15,7 +15,7 @@ Some connectors come in **pairs**:
 - **entweder … oder**: either … or
 - **weder … noch**: neither … nor (already negative: no "nicht"!)
 - **zwar … aber**: it's true that … but
-- **je … desto**: the more … the more
+- **je … desto**: the … the (with comparatives)
 
 **je … desto** has a special order: after **je** + comparative the verb goes to the **end**; after **desto** + comparative the verb comes **next**: **Je mehr** ich **übe**, **desto besser spreche** ich.
 
@@ -29,6 +29,7 @@ Put a comma before **sondern**, **aber** and **desto**.
 | sowohl … als auch | both … and |
 | entweder … oder | either … or |
 | weder … noch | neither … nor |
+| zwar … aber | admittedly … but |
 | je … desto | the … the |
 
 ## Rule
@@ -53,7 +54,7 @@ Learn the pairs. je + comparative … verb last, desto + comparative + verb.
 gap | 1 | Ich habe weder Hunger ___ Durst. | I'm neither hungry nor thirsty. | noch | weder … noch.
 gap | 1 | Wir nehmen entweder das Tram ___ den Bus. | We take either the tram or the bus. | oder | entweder … oder.
 gap | 2 | Er ist nicht nur nett, ___ auch lustig. | He is not only nice but also funny. | sondern | nicht nur … sondern auch.
-gap | 2 | Sie spricht sowohl Deutsch ___ auch Französisch. | She speaks both German and French. | als | sowohl … als auch.
+gap | 2 | Sie spricht sowohl Deutsch ___ auch Französisch. | She speaks both German and French. | als; wie | sowohl … als auch.
 gap | 2 | Je länger ich warte, ___ nervöser werde ich. | The longer I wait, the more nervous I get. | desto; umso | je … desto / umso.
 gap | 3 | Die Wohnung ist zwar klein, ___ schön. | The flat is small, admittedly, but nice. | aber | zwar … aber.
 mc | 1 | Ich trinke weder Kaffee ___ Tee. | I drink neither coffee nor tea. | *noch; oder; und | weder … noch.

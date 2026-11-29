@@ -55,7 +55,7 @@ mc | 2 | Jedes Mal, ___ ich anrief, war besetzt. | Every time I called, it was b
 mc | 3 | Kannst du mir sagen, ___ die Prüfung ist? | Can you tell me when the exam is? | *wann; wenn; als | A question inside: wann.
 order | 1 | wenn / du / Zeit / hast | …if you have time. | wenn du Zeit hast | Verb last.
 order | 2 | als / ich / in / Delhi / wohnte | …when I lived in Delhi. | als ich in Delhi wohnte | Verb last.
-order | 3 | Wenn / es / regnet / , / nehme / ich / den / Bus | When it rains, I take the bus. | Wenn es regnet, nehme ich den Bus. | Verb, comma, verb.
+order | 3 | Wenn / es / regnet / , / nehme / ich / den / Bus | When it rains, I take the bus. | Wenn es regnet, nehme ich den Bus.; Ich nehme den Bus, wenn es regnet. | Verb, comma, verb.
 transform | 2 | Ich habe frei. Ich gehe an den See. → Start with "Wenn …" | When I'm free, I go to the lake. | Wenn ich frei habe, gehe ich an den See. | Verb at the end, then verb.
 transform | 3 | Ich kam an. Es war spät. → Start with "Als …" | When I arrived, it was late. | Als ich ankam, war es spät. | ankam together, then war.
 fix | 1 | Wann ich Hunger habe, esse ich einen Apfel. | When I'm hungry, I eat an apple. | Wenn ich Hunger habe, esse ich einen Apfel. | Not a question: wenn.

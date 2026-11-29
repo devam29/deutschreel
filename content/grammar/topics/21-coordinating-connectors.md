@@ -40,7 +40,7 @@ und, aber, oder, denn, sondern: nothing changes. deshalb, trotzdem, dann: verb c
 
 ## Drills
 gap | 1 | Ich koche, ___ er wäscht ab. (and) | I cook and he washes up. | und | und = and.
-gap | 1 | Er ist nett, ___ er ist oft spät. (but) | He is nice but often late. | aber | aber = but.
+gap | 1 | Er ist nett, ___ er kommt oft zu spät. (but) | He is nice but often late. | aber | aber = but.
 gap | 2 | Ich bleibe zu Hause, ___ ich bin krank. (because) | I stay home because I'm ill. | denn | denn keeps normal order.
 gap | 2 | Der Bus ist weg, ___ gehe ich zu Fuß. (that's why) | The bus is gone, so I walk. | deshalb; darum; deswegen | After deshalb the verb comes first.
 gap | 2 | Es ist kalt, ___ gehen wir spazieren. (still) | It is cold, still we go for a walk. | trotzdem | trotzdem + verb.
@@ -49,9 +49,9 @@ mc | 1 | Willst du Tee ___ Kaffee? | Do you want tea or coffee? | *oder; aber; d
 mc | 2 | Ich habe Hunger, deshalb ___ . | I'm hungry, so I cook. | *koche ich; ich koche; ich kochen | Verb right after deshalb.
 mc | 2 | Ich lerne viel, denn ___ . | I study a lot because I have an exam. | *ich habe eine Prüfung; habe ich eine Prüfung; ich eine Prüfung habe | denn: normal order.
 mc | 3 | Beeil dich, ___ verpassen wir den Zug! | Hurry up, otherwise we'll miss the train! | *sonst; sondern; denn | sonst = otherwise, verb next.
-order | 2 | deshalb / ich / spät / komme / , | …, that's why I'm late. | deshalb komme ich spät | Verb after deshalb.
-order | 2 | aber / ich / keine / Zeit / habe / , | …, but I have no time. | aber ich habe keine Zeit | Normal order after aber.
-order | 3 | trotzdem / sie / gut / schläft | Still she sleeps well. | Trotzdem schläft sie gut. | Position 1: verb next.
+order | 2 | deshalb / ich / zu / spät / komme | …, that's why I'm late. | deshalb komme ich zu spät | Verb after deshalb.
+order | 2 | aber / ich / keine / Zeit / habe | …, but I have no time. | aber ich habe keine Zeit | Normal order after aber.
+order | 3 | trotzdem / sie / gut / schläft | Still she sleeps well. | Trotzdem schläft sie gut.; Sie schläft trotzdem gut. | Position 1: verb next.
 transform | 2 | Ich bin müde. Ich gehe ins Bett. → Join with "deshalb". | I'm tired, so I go to bed. | Ich bin müde, deshalb gehe ich ins Bett. | deshalb + gehe ich.
 transform | 2 | Er lernt viel. Er hat eine Prüfung. → Join with "denn". | He studies a lot because he has an exam. | Er lernt viel, denn er hat eine Prüfung. | denn + normal order.
 fix | 1 | Es regnet, trotzdem ich gehe raus. | It's raining, still I go out. | Es regnet, trotzdem gehe ich raus. | Verb right after trotzdem.

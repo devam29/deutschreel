@@ -15,7 +15,7 @@ German never uses "more": say **teurer**, not "mehr teuer". (teuer → teurer, d
 **als** = than: Zürich ist größer **als** Bern.
 **so … wie** / **genauso … wie** = as … as: Er ist **so** groß **wie** ich.
 
-**Superlative**: **am** + adjective + **-sten**: am schnellsten. Add **-esten** after d, t, s, ß, z: am ältesten, am kürzesten. (groß → am größten)
+**Superlative**: **am** + adjective + **-sten**: am schnellsten. Add **-esten** after d, t, s, ß, z: am ältesten, am kürzesten (exception: am größten). Before a noun it takes an adjective ending: **der kürzeste** Weg.
 
 Irregular: gut → **besser** → am **besten**; viel → **mehr** → am **meisten**; gern → **lieber** → am **liebsten**; hoch → **höher** → am **höchsten**; nah → **näher** → am **nächsten**.
 
@@ -56,9 +56,9 @@ gap | 3 | Im Januar ist es am ___. (kalt) | In January it is coldest. | kältest
 mc | 1 | Coop ist ___ Lidl. | Coop is more expensive than Lidl. | *teurer als; mehr teuer als; teurer wie | teuer → teurer, + als.
 mc | 2 | Er ist so alt ___ ich. | He is as old as I am. | *wie; als; so | Equal: so … wie.
 mc | 2 | Der ___ Weg ist über Oerlikon. | The shortest way is via Oerlikon. | *kürzeste; kürzere als; am kürzesten | With an article: der kürzeste.
-mc | 3 | Hier gibt es ___ Studenten als dort. | There are more students here. | *mehr; vieler; meiste | viel → mehr.
+mc | 3 | Hier gibt es ___ Studenten als dort. | There are more students here than there. | *mehr; vieler; meiste | viel → mehr.
 order | 1 | ist / Bern / kleiner / Zürich / als | Bern is smaller than Zurich. | Bern ist kleiner als Zürich. | -er + als.
-order | 2 | mag / Ich / am / Sommer / den / liebsten | I like summer best. | Ich mag den Sommer am liebsten.; Am liebsten mag ich den Sommer. | am liebsten.
+order | 2 | mag / Ich / am / Sommer / den / liebsten | I like summer best. | Ich mag den Sommer am liebsten.; Am liebsten mag ich den Sommer.; Den Sommer mag ich am liebsten. | am liebsten.
 transform | 2 | Der Bus ist langsam. Der Zug ist nicht so langsam. → "Der Bus ist … als der Zug." | The bus is slower than the train. | Der Bus ist langsamer als der Zug. | -er + als.
 transform | 3 | Die Mensa ist billig. Nichts ist billiger. → "Die Mensa ist am …" | The canteen is the cheapest. | Die Mensa ist am billigsten. | am + -sten.
 fix | 1 | Das ist mehr billig. | That is cheaper. | Das ist billiger. | No mehr: billiger.

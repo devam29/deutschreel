@@ -14,7 +14,7 @@ Typical openers: **versuchen** (try), **vergessen** (forget), **anfangen / begin
 
 With **separable verbs**, zu goes **between** prefix and verb: an**zu**rufen, auf**zu**räumen, ein**zu**kaufen.
 
-**No zu** after modal verbs (können, müssen …), after **möchte**, **lassen**, **sehen**, **hören**, and usually after **gehen** (Ich gehe schwimmen).
+**No zu** after modal verbs (können, müssen …), after **möchte**, **lassen**, **sehen**, **hören** and **gehen** (Ich gehe schwimmen).
 
 A comma often marks the start of the zu-group.
 
@@ -53,7 +53,7 @@ mc | 2 | Ich gehe heute Abend ___. | I'm going swimming tonight. | *schwimmen; z
 mc | 3 | Sie plant, am Wochenende ___. | She plans to go shopping at the weekend. | *einzukaufen; zu einkaufen; einkaufen zu | ein-zu-kaufen.
 order | 2 | versuche / Ich / , / Deutsch / zu / sprechen | I try to speak German. | Ich versuche, Deutsch zu sprechen. | zu + infinitive last.
 order | 2 | ist / Es / wichtig / , / pünktlich / zu / sein | It's important to be on time. | Es ist wichtig, pünktlich zu sein. | zu sein at the end.
-order | 3 | habe / Ich / vergessen / , / die / Miete / zu / zahlen | I forgot to pay the rent. | Ich habe vergessen, die Miete zu zahlen. | zu zahlen last.
+order | 3 | habe / Ich / vergessen / , / die / Miete / zu / zahlen | I forgot to pay the rent. | Ich habe vergessen, die Miete zu zahlen.; Die Miete zu zahlen, habe ich vergessen. | zu zahlen last.
 transform | 2 | Ich lerne Deutsch. Das ist mein Plan. → "Ich plane, …" | I plan to learn German. | Ich plane, Deutsch zu lernen. | zu lernen.
 transform | 3 | Er räumt auf. Er hat keine Lust. → "Er hat keine Lust, …" | He doesn't feel like tidying up. | Er hat keine Lust, aufzuräumen. | auf-zu-räumen.
 fix | 1 | Ich kann nicht zu kommen. | I can't come. | Ich kann nicht kommen. | No zu after können.

@@ -16,10 +16,10 @@ Common verbs with an Akkusativ object: haben, brauchen, suchen, kaufen, nehmen, 
 
 After **sein** and **werden** there is no Akkusativ: Er ist **ein** guter Chef.
 
-Some masculine nouns also add **-n** or **-en** (n-nouns): den Studenten, den Kollegen, den Herrn.
+Some masculine nouns also add **-n** or **-en** (n-nouns): den Studenten, den Kollegen, den Herrn, den Automaten.
 
 ## Table: only masculine changes
-| | der word | die word | das word | plural |
+| | der (m) | die (f) | das (n) | plural |
 | Nominativ | der, ein | die, eine | das, ein | die |
 | Akkusativ | den, einen | die, eine | das, ein | die |
 
@@ -53,9 +53,9 @@ mc | 1 | Ich brauche ___ Computer. | I need a computer. | *einen; ein; einem | d
 mc | 2 | Das ist ___ guter Film. | That is a good film. | *ein; einen; einem | After sein: Nominativ → ein.
 mc | 2 | Wir suchen ___ Wohnung in Zürich. | We are looking for a flat in Zurich. | *eine; einen; ein | die Wohnung stays eine.
 mc | 3 | Kennst du ___ Herrn dort? | Do you know the man there? | *den; der; dem | Herr is masculine, object → den Herrn.
-order | 1 | nehme / Ich / den / Bus | I take the bus. | Ich nehme den Bus. | Object after the verb.
-order | 2 | gibt / Es / keinen / im / Lift / Haus | There is no lift in the building. | Es gibt keinen Lift im Haus.; Im Haus gibt es keinen Lift. | es gibt + keinen.
-order | 3 | den / Heute / ich / Professor / treffe | Today I'm meeting the professor. | Heute treffe ich den Professor. | Verb second; object masculine → den.
+order | 1 | nehme / Ich / den / Bus | I take the bus. | Ich nehme den Bus.; Den Bus nehme ich. | Object after the verb.
+order | 2 | gibt / Es / keinen / im / Lift / Haus | There is no lift in the building. | Es gibt keinen Lift im Haus.; Im Haus gibt es keinen Lift.; Keinen Lift gibt es im Haus. | es gibt + keinen.
+order | 3 | den / Heute / ich / Professor / treffe | Today I'm meeting the professor. | Heute treffe ich den Professor.; Ich treffe heute den Professor.; Ich treffe den Professor heute.; Den Professor treffe ich heute. | Verb second; object masculine → den.
 transform | 2 | Da ist ein Automat. → Start with "Ich suche …" | I am looking for a machine. | Ich suche einen Automaten. | der Automat is an n-noun: einen Automaten.
 transform | 2 | Der Kaffee ist heiß. → Start with "Ich trinke …" | I drink the coffee. | Ich trinke den Kaffee. | Object: den.
 fix | 1 | Ich kaufe ein Salat. | I'm buying a salad. | Ich kaufe einen Salat. | der Salat → einen.

@@ -14,18 +14,18 @@ This happens in three places:
 - Nominativ neuter: ein neu**es** Zimmer
 - Akkusativ neuter: ein neu**es** Zimmer
 
-Everywhere else it works as after der: **-e** for feminine (eine neue Wohnung), **-en** for Akkusativ masculine (einen neuen Zug), every Dativ (einem neuen Zug) and the plural with kein or mein (meine neuen Schuhe).
+Everywhere else it works as after der: **-e** for feminine Nominativ and Akkusativ (eine neue Wohnung), **-en** for Akkusativ masculine (einen neuen Zug), every Dativ (einem neuen Zug) and the plural with kein or mein (meine neuen Schuhe).
 
 Think: "someone has to show the gender". If ein doesn't, the adjective does.
 
 ## Table: after ein, kein, mein
-| | der word | die word | das word | plural |
+| | der (m) | die (f) | das (n) | plural |
 | Nominativ | -er | -e | -es | -en |
 | Akkusativ | -en | -e | -es | -en |
 | Dativ | -en | -en | -en | -en |
 
 ## Rule
-Where ein has no ending: adjective takes -er (der words) or -es (das words). Otherwise -e or -en.
+Where ein has no ending: adjective takes -er (masculine) or -es (neuter). Otherwise -e or -en.
 
 ## Examples
 - Das ist ein guter Film. = That is a good film.
@@ -52,8 +52,8 @@ mc | 1 | Das ist ein ___ Buch. | That is a good book. | *gutes; guter; gute | da
 mc | 2 | Hast du eine ___ Idee? | Do you have a good idea? | *gute; guten; guter | die: -e.
 mc | 2 | Ich trinke einen ___ Kaffee. | I'm drinking a hot coffee. | *heißen; heißer; heißes | Akkusativ masculine: -en.
 mc | 3 | Er ist ein ___ Student. | He is a good student. | *guter; guten; gutes | After sein: Nominativ, der → -er.
-order | 1 | ist / Das / ein / altes / Haus | That is an old house. | Das ist ein altes Haus. | das → -es.
-order | 2 | habe / Ich / einen / neuen / Mitbewohner | I have a new flatmate. | Ich habe einen neuen Mitbewohner. | einen + -en.
+order | 1 | ist / Das / ein / altes / Haus | That is an old house. | Das ist ein altes Haus.; Ein altes Haus ist das. | das → -es.
+order | 2 | habe / Ich / einen / neuen / Mitbewohner | I have a new flatmate. | Ich habe einen neuen Mitbewohner.; Einen neuen Mitbewohner habe ich. | einen + -en.
 transform | 2 | Der Film ist lustig. → "Das ist ein … Film." | That is a funny film. | Das ist ein lustiger Film. | Nominativ der → -er.
 transform | 3 | Die Tasche ist schwer. → "Ich trage eine … Tasche." | I carry a heavy bag. | Ich trage eine schwere Tasche. | die → -e.
 fix | 1 | Ich habe ein neuer Laptop. (der) | I have a new laptop. | Ich habe einen neuen Laptop. | Akkusativ masculine: einen neuen.

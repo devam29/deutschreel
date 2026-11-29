@@ -46,7 +46,7 @@ Same subject: um … zu + infinitive. Different subject: damit … verb at the e
 gap | 1 | Ich lerne viel, ___ die Prüfung zu bestehen. | I study a lot to pass the exam. | um | um … zu.
 gap | 1 | Er spricht laut, ___ alle ihn hören. | He speaks loudly so everyone hears him. | damit; sodass | Different subjects: damit.
 gap | 2 | Ich fahre nach Bern, um Anna ___. (besuchen) | I'm going to Bern to visit Anna. | zu besuchen | um … zu + infinitive.
-gap | 2 | Sie geht zu Migros, um ___. (einkaufen) | She goes to Migros to shop. | einzukaufen | ein-zu-kaufen.
+gap | 2 | Sie geht in die Migros, um ___. (einkaufen) | She goes to Migros to shop. | einzukaufen | ein-zu-kaufen.
 gap | 2 | Ich erkläre es, damit du es ___. (verstehen) | I explain it so that you understand it. | verstehst | Verb at the end, du form.
 gap | 3 | Wir brauchen Geld ___ Reisen. (zu + dem) | We need money for travelling. | zum | zum + noun.
 mc | 1 | Ich stehe früh auf, ___ pünktlich zu sein. | I get up early to be on time. | *um; damit; weil | zu-infinitive → um.
@@ -55,7 +55,7 @@ mc | 2 | Er spart, um ein Velo ___ . | He's saving to buy a bike. | *zu kaufen; 
 mc | 3 | Which is correct? | I work to pay the rent. | *Ich arbeite, um die Miete zu bezahlen.; Ich arbeite, um zu die Miete bezahlen.; Ich arbeite, damit die Miete zu bezahlen. | Same subject: um … zu at the end.
 order | 2 | um / Deutsch / zu / lernen | …in order to learn German | um Deutsch zu lernen | zu + infinitive last.
 order | 2 | damit / du / mich / verstehst | …so that you understand me | damit du mich verstehst | Verb last.
-order | 3 | Ich / jogge / , / um / fit / zu / bleiben | I jog to stay fit. | Ich jogge, um fit zu bleiben. | um … zu bleiben.
+order | 3 | Ich / jogge / , / um / fit / zu / bleiben | I jog to stay fit. | Ich jogge, um fit zu bleiben.; Um fit zu bleiben, jogge ich. | um … zu bleiben.
 transform | 2 | Ich spare. Ich will nach Japan reisen. → Use "um … zu". | I save to travel to Japan. | Ich spare, um nach Japan zu reisen. | No "will": um … zu.
 transform | 3 | Ich rufe ihn an. Er soll Bescheid wissen. → Use "damit". | I call him so that he knows. | Ich rufe ihn an, damit er Bescheid weiß. | damit … weiß, no modal.
 fix | 1 | Ich gehe in die Bibliothek, für zu lernen. | I go to the library to study. | Ich gehe in die Bibliothek, um zu lernen. | um zu, not für zu.

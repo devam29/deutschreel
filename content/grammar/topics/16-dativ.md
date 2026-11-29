@@ -19,7 +19,7 @@ Some verbs always take the Dativ: **helfen, danken, gefallen, gehören, passen, 
 Word order: Dativ **person** usually comes before the Akkusativ **thing**.
 
 ## Table: articles and pronouns
-| | der word | die word | das word | plural |
+| | der (m) | die (f) | das (n) | plural |
 | Dativ | dem, einem | der, einer | dem, einem | den + -n |
 | pronoun | ihm | ihr | ihm | ihnen |
 
@@ -53,12 +53,12 @@ mc | 1 | Ich antworte ___ Professor. | I answer the professor. | *dem; den; der 
 mc | 2 | Das Kleid passt ___ gut. | The dress suits her well. | *ihr; sie; ihm | passen + Dativ (she → ihr).
 mc | 2 | Wir schenken ___ Mutter Blumen. | We give mother flowers. | *der; die; dem | Receiver, die → der.
 mc | 3 | Er spricht mit den ___. | He speaks with the students. | *Studenten; Studentin; Student | Dativ plural: den Studenten.
-order | 2 | gebe / Ich / dem / Mann / das / Geld | I give the man the money. | Ich gebe dem Mann das Geld. | Person (Dativ) before thing.
+order | 2 | gebe / Ich / dem / Mann / das / Geld | I give the man the money. | Ich gebe dem Mann das Geld.; Dem Mann gebe ich das Geld.; Das Geld gebe ich dem Mann. | Person (Dativ) before thing.
 order | 2 | gefällt / Zürich / mir | I like Zurich. | Zürich gefällt mir.; Mir gefällt Zürich. | Verb second, mir is Dativ.
-order | 3 | ihm / Ich / die / schicke / Adresse | I send him the address. | Ich schicke ihm die Adresse. | Pronoun Dativ first.
+order | 3 | ihm / Ich / die / schicke / Adresse | I send him the address. | Ich schicke ihm die Adresse.; Die Adresse schicke ich ihm. | Pronoun Dativ first.
 transform | 2 | Ich mag den Film. → Start with "Der Film gefällt …" | I like the film. | Der Film gefällt mir. | gefallen + Dativ.
 transform | 3 | Er schreibt eine Karte. (an: die Oma) → "Er schreibt …" without "an" | He writes grandma a card. | Er schreibt der Oma eine Karte. | Dativ: der Oma, before the thing.
 fix | 1 | Kannst du mich helfen? | Can you help me? | Kannst du mir helfen? | helfen + mir.
 fix | 2 | Die Jacke gehört der Mann. | The jacket belongs to the man. | Die Jacke gehört dem Mann. | gehören + dem.
 translate | 2 | Can you (du) help me? | - | Kannst du mir helfen? | helfen takes mir.
-translate | 3 | I give the child a present. | - | Ich gebe dem Kind ein Geschenk.; Ich schenke dem Kind etwas. | Receiver dem Kind, then the thing.
+translate | 3 | I give the child a present. | - | Ich gebe dem Kind ein Geschenk.; Ich schenke dem Kind ein Geschenk. | Receiver dem Kind, then the thing.

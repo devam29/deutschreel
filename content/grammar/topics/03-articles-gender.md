@@ -37,22 +37,22 @@ Learn noun + article together. -ung, -heit, -keit, -ion → die. -chen, -lein �
 - der Mädchen => das Mädchen :: -chen is always das.
 
 ## CH
-Some genders differ in Switzerland: people say das Tram (in Germany often die Tram), and der Anke means butter in dialect.
+Some genders differ in Switzerland: people say das Tram (in Germany often die Tram) and das E-Mail (in Germany die E-Mail).
 
 ## Drills
 gap | 1 | ___ Zeitung ist neu. (the) | The newspaper is new. | Die | -ung → die.
 gap | 1 | ___ Zug kommt. (the) | The train is coming. | Der | Zug is masculine.
 gap | 1 | ___ Zimmer ist klein. (the) | The room is small. | Das | Zimmer is neuter.
 gap | 2 | Das ist ___ Bushaltestelle. (a) | That is a bus stop. | eine | The last part, die Haltestelle, decides.
-gap | 2 | ___ Brötchen kostet 90 Rappen. (the) | The roll costs 90 rappen. | Das | -chen → das.
+gap | 2 | ___ Mädchen lernt Deutsch. (the) | The girl is learning German. | Das | -chen is always das.
 gap | 2 | Das ist ___ Bahnhof. (a) | That is a station. | ein | der Bahnhof → ein.
 gap | 3 | ___ Freiheit ist wichtig. (the) | Freedom is important. | Die | -heit → die.
 mc | 1 | ___ Wohnung ist hell. | The flat is bright. | *Die; Der; Das | -ung → die.
 mc | 2 | ___ Montag ist stressig. | Monday is stressful. | *Der; Die; Das | Days are der.
 mc | 2 | Das ist ___ Universität. | That is a university. | *eine; ein; einen | -tät → die → eine.
 mc | 3 | Wo ist ___ Autoschlüssel? | Where is the car key? | *der; die; das | der Schlüssel decides, not das Auto.
-order | 1 | ist / Das / ein / Velo | That is a bike. | Das ist ein Velo. | das Velo → ein Velo.
-order | 2 | Die / sind / teuer / Billette | The tickets are expensive. | Die Billette sind teuer. | Plural takes die.
+order | 1 | ist / Das / ein / Velo | That is a bike. | Das ist ein Velo.; Ein Velo ist das. | das Velo → ein Velo.
+order | 2 | Die / sind / teuer / Billette | The tickets are expensive. | Die Billette sind teuer.; Teuer sind die Billette. | Plural takes die.
 transform | 1 | der Kaffee → make it "a coffee" | a coffee | ein Kaffee | der → ein.
 transform | 2 | die Frage → make it "a question" | a question | eine Frage | die → eine.
 fix | 1 | Das Küche ist sauber. | The kitchen is clean. | Die Küche ist sauber. | Küche is die.
