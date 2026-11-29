@@ -7,6 +7,9 @@ import { requireLogin } from '@/lib/auth/guard';
 
 const TTS_MODEL = 'gemini-2.5-flash-preview-tts';
 
+/** Studio voice: up to 15 seconds. */
+export const maxDuration = 30;
+
 /*
  * Studio voice for words and sentences. It costs money per play, so it goes
  * through the AI meter (own daily limit). Any failure → { audioBase64: null }

@@ -136,6 +136,24 @@ export function SyllabusImportModal({
           </button>
         </div>
 
+        {process.env.NEXT_PUBLIC_HOSTED === '1' ? (
+          <div className="space-y-3 pb-2">
+            <p className="text-sm text-[#52525B] leading-relaxed">
+              <b>PDF import works only on your laptop.</b> Course PDFs are too large and take too long for the free online server.
+            </p>
+            <p className="text-sm text-[#52525B] leading-relaxed">
+              On the laptop, run <code>npm run dev</code>, open the app and import the PDF there. It uses the same database, so the words appear on your phone too.
+            </p>
+            <button
+              type="button"
+              onClick={onClose}
+              className="w-full min-h-[48px] rounded-xl bg-[#18181B] text-white text-sm font-semibold cursor-pointer"
+            >
+              Close
+            </button>
+          </div>
+        ) : (
+          <>
         <p className="text-sm text-[#52525B] leading-relaxed">
           Reads your German course PDF page by page and adds its words (with der/die/das and plurals), example sentences and grammar to the app, with Hindi hints where they help.
         </p>
@@ -292,6 +310,8 @@ export function SyllabusImportModal({
               ))}
             </div>
           </div>
+        )}
+          </>
         )}
       </div>
     </div>

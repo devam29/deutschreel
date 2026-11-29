@@ -4,6 +4,9 @@ import { remember } from '@/lib/friday/brain';
 import { forgetFact } from '@/lib/friday/memory';
 import { requireLogin } from '@/lib/auth/guard';
 
+/** One small AI call, with a fallback. */
+export const maxDuration = 60;
+
 /*
  *   POST   { messages: string[] }  after a chat: keep a few durable facts from what Dev said
  *   DELETE ?id=12                  forget one fact

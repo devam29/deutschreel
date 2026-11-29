@@ -20,6 +20,9 @@ const wholeNumber = (v: unknown): number | undefined => {
   return typeof n === 'number' && Number.isInteger(n) && n >= 0 ? n : undefined;
 };
 
+/** A slow answer plus the fallback model can take well over a minute. */
+export const maxDuration = 120;
+
 export async function GET(req: NextRequest) {
   const denied = await requireLogin(req);
   if (denied) return denied;

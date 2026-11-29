@@ -16,6 +16,9 @@ interface DbWordRow {
   example_sentence_hi: string;
 }
 
+/** Writing a story takes up to 90 seconds. */
+export const maxDuration = 120;
+
 export async function POST(req: NextRequest) {
   const denied = await requireLogin(req);
   if (denied) return denied;

@@ -3,7 +3,8 @@ import { detectCefrFromFilename, ingestPdfBuffer } from '@/lib/pdf-ingest';
 import type { DbCefrLevel } from '@/db/seed-units';
 import { requireLogin } from '@/lib/auth/guard';
 
-export const maxDuration = 60;
+/** Only used on the laptop (see below). */
+export const maxDuration = 300;
 
 const VALID_LEVELS: DbCefrLevel[] = ['A1.1', 'A1.2', 'A2.1', 'A2.2', 'B1'];
 
@@ -17,6 +18,13 @@ function normalizeLevel(raw: string | undefined | null, fileName: string): DbCef
 export async function POST(req: NextRequest) {
   const denied = await requireLogin(req);
   if (denied) return denied;
+  // Online, course PDFs are too large (limit 4.5 MB) and too slow for the free server.
+  if (process.env.VERCEL) {
+    return NextResponse.json(
+      { error: 'PDF import works only on your laptop (npm run dev). It uses the same database, so the words appear here too.' },
+      { status: 501 }
+    );
+  }
   try {
     const contentType = req.headers.get('content-type') || '';
     let fileName = 'syllabus.pdf';

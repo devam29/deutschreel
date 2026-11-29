@@ -93,6 +93,9 @@ function buildLocalSpeakFallback(
   };
 }
 
+/** AI reply: up to 30 seconds. */
+export const maxDuration = 60;
+
 export async function POST(req: NextRequest) {
   const denied = await requireLogin(req);
   if (denied) return denied;
