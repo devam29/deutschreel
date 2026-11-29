@@ -1,5 +1,6 @@
 import type { Rating } from '@/lib/sm2-preview';
 import type { QuietMode } from '@/lib/friday/types';
+import type { ClientDrill, Drill, DrillFeedback, GrammarLevel, Lesson } from '@/lib/grammar/types';
 
 /* Data shapes for Today's Mission (stored as JSON in the `missions` table). */
 
@@ -45,7 +46,12 @@ export interface LearnInfo {
 
 export type MissionStep =
   | { kind: 'review'; word: WordCardData; learn?: LearnInfo }
+  /** Today's new grammar topic. */
+  | { kind: 'lesson'; topicId: string; title: string; level: GrammarLevel; lesson: Lesson }
+  /** One grammar drill. The stored copy has the answers; the browser gets them only after answering. */
+  | { kind: 'exercise'; topicId: string; topicTitle: string; drill: Drill; purpose: 'intro' | 'review' }
   | { kind: 'new'; word: WordCardData; canFastTrack: boolean }
+  // Missions built before step 7 (old Grammar Lab); kept so a started one can be finished.
   | {
       kind: 'grammar-intro';
       topicId: string;
@@ -69,6 +75,8 @@ export type StepKind = MissionStep['kind'];
 export type StepAnswer =
   | { kind: 'word'; rating: Rating }
   | { kind: 'grammar-intro' }
+  | { kind: 'lesson' }
+  | { kind: 'exercise'; text?: string; choice?: number }
   | { kind: 'choice'; choiceIndex: number };
 
 export interface StepResult {
@@ -79,6 +87,8 @@ export interface StepResult {
   graduated?: boolean;
   /** An old review card was forgotten and went back into learning. */
   lapse?: boolean;
+  /** Grammar drills: the right answer and why. */
+  feedback?: DrillFeedback;
 }
 
 export interface SkipCounts {
@@ -95,7 +105,7 @@ export interface MissionBuildStats {
   newScanned: number;
   reviewSkipped: SkipCounts;
   reviewsDueTotal: number;
-  grammarReason: 'mistakes' | 'rotation';
+  grammar: { minutes: number; lessonTopic: string | null; reviewTopics: string[] };
   listenSource: 'starter' | 'lexicon' | 'none';
 }
 
@@ -117,11 +127,18 @@ export interface MissionSummary {
   fridayLine: string;
 }
 
+type DistributeOmit<T, K extends string> = T extends unknown ? Omit<T, K> : never;
+
+/** A step as the browser gets it: drills without their answers. */
+export type ClientMissionStep =
+  | Exclude<MissionStep, { kind: 'exercise' }>
+  | (DistributeOmit<Extract<MissionStep, { kind: 'exercise' }>, 'drill'> & { drill: ClientDrill });
+
 /** What the browser receives. */
 export interface ClientMission {
   id: number;
   date: string;
-  steps: (MissionStep & {
+  steps: (ClientMissionStep & {
     intervals?: Record<'again' | 'hard' | 'good' | 'easy', string>;
     friday: string;
     /** Earlier mistakes on this word or topic. */
@@ -135,7 +152,7 @@ export interface ClientMission {
   currentIndex: number;
   total: number;
   estimatedMinutes: number;
-  counts: { reviews: number; newWords: number; grammarDrills: number; listening: number; repeats: number };
+  counts: { reviews: number; newWords: number; lessons: number; grammarDrills: number; listening: number; repeats: number };
   xpEarned: number;
   completed: boolean;
   summary: MissionSummary | null;

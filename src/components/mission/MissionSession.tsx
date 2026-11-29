@@ -10,14 +10,18 @@ import { useAppState } from '@/components/app/AppStateProvider';
 import { playSoftNudge, playSuccessChime, playTapClick } from '@/utils/sounds';
 import type { ClientMission, StepAnswer } from '@/lib/mission/types';
 import type { Rating } from '@/lib/sm2-preview';
-import { ChoiceStep, GrammarIntroStep, WordStep } from './steps';
+import { ChoiceStep, GrammarIntroStep, LessonStep, WordStep } from './steps';
 import { MissionComplete } from './MissionComplete';
 import { TypeIt } from '@/components/friday/TypeIt';
 import { useFridayComments } from '@/components/friday/useFridayComments';
+import { DrillCard } from '@/components/grammar/DrillCard';
+import type { DrillResponse } from '@/lib/grammar/types';
 
 const KICKER: Record<string, string> = {
   review: 'REVIEW',
   new: 'NEW WORD',
+  lesson: 'NEW GRAMMAR',
+  exercise: 'GRAMMAR',
   'grammar-intro': 'GRAMMAR BITE',
   'grammar-drill': 'GRAMMAR DRILL',
   listen: 'LISTENING',
@@ -95,13 +99,7 @@ export function MissionSession() {
     }
   };
 
-  const onChoose = async (i: number) => {
-    if (busy) return;
-    const card = mission?.steps[viewIndex];
-    if (card?.kind === 'grammar-drill') friday.onAnswered(i === card.drill.correctIndex);
-    else if (card?.kind === 'listen') friday.onAnswered(card.options[i].isCorrect);
-    const next = await submit({ kind: 'choice', choiceIndex: i }, false);
-    const correct = next?.results[viewIndex]?.correct;
+  const react = (correct: boolean | null | undefined) => {
     if (correct === true) {
       setCombo((c) => c + 1);
       playSuccessChime();
@@ -109,6 +107,24 @@ export function MissionSession() {
       setCombo(0);
       playSoftNudge();
     }
+  };
+
+  const onAnswerDrill = async (response: DrillResponse) => {
+    const next = await submit({ kind: 'exercise', ...response }, false);
+    const result = next?.results[viewIndex];
+    if (!result) return;
+    // Only the server knows whether it was right, so Friday hears about it now.
+    friday.onAnswered(result.correct, result.feedback?.expected);
+    react(result.correct);
+  };
+
+  const onChoose = async (i: number) => {
+    if (busy) return;
+    const card = mission?.steps[viewIndex];
+    if (card?.kind === 'grammar-drill') friday.onAnswered(i === card.drill.correctIndex);
+    else if (card?.kind === 'listen') friday.onAnswered(card.options[i].isCorrect);
+    const next = await submit({ kind: 'choice', choiceIndex: i }, false);
+    react(next?.results[viewIndex]?.correct);
   };
 
   if (error && !mission) {
@@ -175,7 +191,8 @@ export function MissionSession() {
           ? `${step.learn.origin === 'lapse' ? 'RELEARN' : 'AGAIN'} · CHECK ${step.learn.stage} OF 2`
           : KICKER[step.kind]}
         {word ? ` · ${word.level}` : ''}
-        {step.kind === 'grammar-drill' ? ` · ${step.topicTitle.split(/[(:]/)[0].trim().toUpperCase()}` : ''}
+        {step.kind === 'grammar-drill' || step.kind === 'exercise' ? ` · ${step.topicTitle.split(/[(:]/)[0].trim().toUpperCase()}` : ''}
+        {step.kind === 'lesson' ? ` · ${step.level}` : ''}
       </p>
 
       {/* Third time wrong: Friday wants it typed before the next card. */}
@@ -198,6 +215,21 @@ export function MissionSession() {
       <div className={`relative ${friday.comment?.typeThis ? 'hidden' : ''}`} key={viewIndex}>
         {(step.kind === 'review' || step.kind === 'new') && (
           <WordStep step={step} busy={busy} onReveal={friday.onReveal} onRate={(r) => void onRate(r)} />
+        )}
+        {step.kind === 'lesson' && (
+          <LessonStep step={step} busy={busy} onDone={() => void submit({ kind: 'lesson' }, true)} />
+        )}
+        {step.kind === 'exercise' && (
+          <DrillCard
+            drill={step.drill}
+            feedback={result?.feedback ?? null}
+            given={result?.answer.kind === 'exercise' ? result.answer : null}
+            busy={busy}
+            rightLabel={result?.xp ? `Richtig! +${result.xp} XP` : 'Richtig!'}
+            whyHref={result?.feedback?.answerId ? `/friday?mode=explain&answer=${result.feedback.answerId}&back=/mission` : null}
+            onSubmit={(r) => void onAnswerDrill(r)}
+            onContinue={() => setViewIndex(mission.currentIndex)}
+          />
         )}
         {step.kind === 'grammar-intro' && (
           <GrammarIntroStep step={step} busy={busy} onDone={() => void submit({ kind: 'grammar-intro' }, true)} />

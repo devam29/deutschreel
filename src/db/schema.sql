@@ -287,3 +287,33 @@ CREATE TABLE IF NOT EXISTS login_attempts (
   at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 CREATE INDEX IF NOT EXISTS idx_login_attempts_at ON login_attempts (at);
+
+-- ==================== Step 7: grammar track ====================
+-- How long the daily mission should be (15, 20, 30, 45 or 60 minutes).
+ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS daily_minutes INTEGER NOT NULL DEFAULT 20;
+
+-- One row per grammar topic Dev has met (topics live in content/grammar/topics).
+-- taught_on / due_on are learning days ('YYYY-MM-DD'). assumed = below his level, taken as known.
+CREATE TABLE IF NOT EXISTS grammar_topics_state (
+  topic_id TEXT PRIMARY KEY,
+  mastery DOUBLE PRECISION NOT NULL DEFAULT 0,
+  taught_on TEXT,
+  assumed BOOLEAN NOT NULL DEFAULT FALSE,
+  rusty BOOLEAN NOT NULL DEFAULT FALSE,
+  due_on TEXT,
+  answers INTEGER NOT NULL DEFAULT 0,
+  correct INTEGER NOT NULL DEFAULT 0,
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+-- Every grammar answer. correct = NULL: a free translation that could not be judged.
+CREATE TABLE IF NOT EXISTS grammar_answers (
+  id SERIAL PRIMARY KEY,
+  topic_id TEXT NOT NULL,
+  drill_id TEXT NOT NULL,
+  correct BOOLEAN,
+  typed TEXT NOT NULL DEFAULT '',
+  source TEXT NOT NULL DEFAULT 'practice',
+  at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_grammar_answers_topic ON grammar_answers (topic_id, at);

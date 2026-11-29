@@ -7,7 +7,12 @@ const nextConfig: NextConfig = {
   },
   // Files the server reads while running: they must travel with the deployment.
   outputFileTracingIncludes: {
-    '/api/**/*': ['./content/friday/**/*', './content/vocab/*.json', './src/db/schema.sql'],
+    '/api/**/*': [
+      './content/friday/**/*',
+      './content/grammar/**/*',
+      './content/vocab/*.json',
+      './src/db/schema.sql',
+    ],
   },
   // The local database engine and the course PDFs have no place online.
   outputFileTracingExcludes: {

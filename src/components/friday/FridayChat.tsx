@@ -67,6 +67,10 @@ export function FridayChat() {
   const params = useSearchParams();
   const fromMission = params.get('mission');
   const fromStep = params.get('step');
+  // "Why?" on a grammar answer. `back` is where it was asked (the mission, or a practice topic).
+  const fromAnswer = params.get('answer');
+  const back = params.get('back');
+  const backHref = back?.startsWith('/practice') ? back : fromMission || back === '/mission' ? '/mission' : '/';
 
   const [tab, setTab] = useState<Tab>(params.get('mode') === 'explain' ? 'explain' : 'ask');
   const [info, setInfo] = useState<{ level: string; scenes: Scene[]; card: CardSummary | null; hasKey: boolean } | null>(null);
@@ -84,7 +88,11 @@ export function FridayChat() {
 
   const scene = info?.scenes.find((s) => s.id === sceneId) ?? null;
   const threadKey =
-    tab === 'explain' ? `explain:${info?.card ? `${info.card.missionId}:${info.card.stepIndex}` : 'none'}` : tab === 'roleplay' ? `roleplay:${sceneId}` : tab;
+    tab === 'explain'
+      ? `explain:${info?.card ? (info.card.answerId ? `a${info.card.answerId}` : `${info.card.missionId}:${info.card.stepIndex}`) : 'none'}`
+      : tab === 'roleplay'
+        ? `roleplay:${sceneId}`
+        : tab;
   const messages = threads?.[threadKey] ?? [];
 
   useEffect(() => {
@@ -93,11 +101,12 @@ export function FridayChat() {
     const q = new URLSearchParams();
     if (fromMission) q.set('mission', fromMission);
     if (fromStep) q.set('step', fromStep);
+    if (fromAnswer) q.set('answer', fromAnswer);
     fetch(`/api/friday?${q}`, { cache: 'no-store' })
       .then((r) => r.json())
       .then((d) => (d.error ? setNote(d.error) : setInfo(d)))
       .catch(() => setNote('Friday is not reachable right now.'));
-  }, [fromMission, fromStep]);
+  }, [fromMission, fromStep, fromAnswer]);
 
   // After a chat: leaving the screen or the app hands her the new messages.
   useEffect(() => {
@@ -143,8 +152,9 @@ export function FridayChat() {
             chip: opts.chip,
             history,
             sceneId,
-            missionId: info?.card?.missionId,
-            stepIndex: info?.card?.stepIndex,
+            missionId: info?.card?.answerId ? undefined : info?.card?.missionId,
+            stepIndex: info?.card?.answerId ? undefined : info?.card?.stepIndex,
+            answerId: info?.card?.answerId,
           }),
         });
         const reply = (await res.json()) as FridayReply & { error?: string };
@@ -175,11 +185,11 @@ export function FridayChat() {
 
   // Opened from a mission card: she starts explaining it right away.
   useEffect(() => {
-    if (tab !== 'explain' || !threads || !info?.card || !fromMission) return;
+    if (tab !== 'explain' || !threads || !info?.card || !(fromMission || fromAnswer)) return;
     if (messages.length > 0 || explained.current.has(threadKey)) return;
     explained.current.add(threadKey);
     void send({ silent: true });
-  }, [tab, threads, info, fromMission, messages.length, threadKey, send]);
+  }, [tab, threads, info, fromMission, fromAnswer, messages.length, threadKey, send]);
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -246,8 +256,8 @@ export function FridayChat() {
     <div className="flex dr-screen-fixed flex-col">
       <header className="flex items-center gap-3 border-b border-[color:var(--line)] px-3 pt-4 pb-3">
         <Link
-          href={fromMission ? '/mission' : '/'}
-          aria-label={fromMission ? 'Back to the mission' : 'Back to Today'}
+          href={backHref}
+          aria-label={backHref === '/mission' ? 'Back to the mission' : backHref === '/' ? 'Back to Today' : 'Back to the practice'}
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] text-ink-3 hover:text-ink"
         >
           <ChevronLeft className="h-6 w-6" aria-hidden="true" />

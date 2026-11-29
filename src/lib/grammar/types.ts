@@ -67,6 +67,30 @@ export interface Topic {
   drills: Drill[];
 }
 
+/** The explanation of a topic, as shown on the lesson card and the topic page. */
+export type Lesson = Pick<Topic, 'explanation' | 'tables' | 'rule' | 'examples' | 'mistakes' | 'hindi' | 'ch'>;
+
+export const lessonOf = (t: Topic): Lesson => ({
+  explanation: t.explanation,
+  tables: t.tables,
+  rule: t.rule,
+  examples: t.examples,
+  mistakes: t.mistakes,
+  hindi: t.hindi,
+  ch: t.ch,
+});
+
+export const clientDrill = (d: Drill): ClientDrill => ({
+  id: d.id,
+  topicId: d.topicId,
+  type: d.type,
+  difficulty: d.difficulty,
+  prompt: d.prompt,
+  english: d.english,
+  ...(d.options ? { options: d.options } : {}),
+  ...(d.tiles ? { tiles: d.tiles } : {}),
+});
+
 /** What the phone gets: the question without the answers. */
 export interface ClientDrill {
   id: string;
@@ -88,6 +112,8 @@ export interface DrillFeedback {
   explanation: string;
   /** 'friday' = a free translation Friday judged; 'unjudged' = she couldn't, so it doesn't count. */
   judgedBy?: 'friday' | 'unjudged';
+  /** Row in grammar_answers, for "Why?". */
+  answerId?: number;
 }
 
 export interface DrillResponse {

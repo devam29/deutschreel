@@ -50,10 +50,15 @@ const BONUS_REELS = [
   },
 ];
 
-/** Short grammar topic name for Today, e.g. "Personal Pronouns". */
-function shortTopic(mission: ClientMission | null): string | null {
-  const intro = mission?.steps.find((s) => s.kind === 'grammar-intro');
-  return intro && intro.kind === 'grammar-intro' ? intro.title.split(/[(:,—]/)[0].trim() : null;
+const shortTitle = (title: string) => title.split(/[(:,—]/)[0].trim();
+
+/** Today's grammar in one line: the new topic, or the topics being practised. */
+function grammarLine(mission: ClientMission | null): string | null {
+  for (const s of mission?.steps ?? []) {
+    if (s.kind === 'lesson' || s.kind === 'grammar-intro') return `New grammar: ${shortTitle(s.title)}`;
+  }
+  const practised = [...new Set((mission?.steps ?? []).flatMap((s) => (s.kind === 'exercise' ? [shortTitle(s.topicTitle)] : [])))];
+  return practised.length ? `Grammar practice: ${practised.slice(0, 2).join(', ')}` : null;
 }
 
 export function TodayScreen() {
@@ -94,7 +99,7 @@ export function TodayScreen() {
 
   const due = mission ? mission.counts.reviews : statsData ? statsData.memorySummary.dueReviewsCount : null;
   const started = Boolean(mission && mission.currentIndex > 0 && !mission.completed);
-  const topic = shortTopic(mission);
+  const topic = grammarLine(mission);
 
   const chips = mission
     ? [
@@ -188,7 +193,7 @@ export function TodayScreen() {
             </span>
             <span className="font-display text-[26px] font-bold leading-tight">{headline}</span>
             {topic && !mission?.completed && (
-              <span className="text-[13px] font-bold text-on-primary-muted">Grammar: {topic}</span>
+              <span className="text-[13px] font-bold text-on-primary-muted">{topic}</span>
             )}
           </span>
           <span

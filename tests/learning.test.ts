@@ -41,6 +41,12 @@ function answerFor(step: MissionStep, rating: 'again' | 'hard' | 'good' | 'easy'
   if (step.kind === 'review' || step.kind === 'new') return { kind: 'word', rating };
   if (step.kind === 'grammar-intro') return { kind: 'grammar-intro' };
   if (step.kind === 'grammar-drill') return { kind: 'choice', choiceIndex: step.drill.correctIndex };
+  if (step.kind === 'lesson') return { kind: 'lesson' };
+  if (step.kind === 'exercise') {
+    return step.drill.type === 'mc'
+      ? { kind: 'exercise', choice: step.drill.correct }
+      : { kind: 'exercise', text: step.drill.answers[0] };
+  }
   return { kind: 'choice', choiceIndex: step.options.findIndex((o) => o.isCorrect) };
 }
 

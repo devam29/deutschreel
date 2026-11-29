@@ -26,6 +26,8 @@ export interface LexiconRow {
   fix_wrong?: string;
   fix_note?: string;
   fix_type?: string;
+  /** Stable id from content/vocab. */
+  content_id?: string | null;
 }
 
 export type SkipReason = keyof SkipCounts;

@@ -54,6 +54,7 @@ export function useFridayComments(mission: ClientMission | null, viewIndex: numb
   const carried = useRef<Prepared | null>(null);
   const typeNext = useRef<string | null>(null); // to be typed before the next card
   const done = useRef(false); // the card on screen has been revealed or answered
+  const reading = useRef(false); // a lesson card: reading is not hesitating
 
   const quiet = mission?.fridayInfo?.quiet ?? 'normal';
   const missionId = mission?.id ?? null;
@@ -133,13 +134,15 @@ export function useFridayComments(mission: ClientMission | null, viewIndex: numb
     if (fromBefore) show(fromBefore, viewIndex, typeThis);
 
     const step = mission.steps[viewIndex];
+    reading.current = step.kind === 'lesson';
     plan.current = planCard(engine.current, quiet, {
       isFirstInSession: firstCard.current,
       isLastCard: viewIndex === mission.steps.length - 1,
       isRepeatCard: step.kind === 'review' && Boolean(step.learn),
       lifeWord: Boolean(step.lifeWord),
       // An explanation card has no answer, so it can't be "wrong again".
-      mistakeCount: step.kind === 'grammar-intro' || step.kind === 'new' ? 0 : (step.mistakeCount ?? 0),
+      mistakeCount:
+        step.kind === 'grammar-intro' || step.kind === 'lesson' || step.kind === 'new' ? 0 : (step.mistakeCount ?? 0),
       daysSinceLastSession: mission.fridayInfo?.daysSinceLast ?? null,
       zurichHour: zurichHour(),
     });
@@ -160,7 +163,7 @@ export function useFridayComments(mission: ClientMission | null, viewIndex: numb
     if (missionId === null || quiet === 'off') return;
     let prepared: Prepared | null = null;
     const early = setTimeout(() => {
-      if (done.current || plan.current.now || document.hidden || index.current !== viewIndex) return;
+      if (done.current || reading.current || plan.current.now || document.hidden || index.current !== viewIndex) return;
       if (decide(engine.current, quiet, ['hesitation'])) prepared = request('hesitation', missionId, viewIndex);
     }, HESITATION_PREFETCH_SECONDS * 1000);
     const late = setTimeout(() => {
@@ -181,12 +184,12 @@ export function useFridayComments(mission: ClientMission | null, viewIndex: numb
 
   /** Call BEFORE the answer is sent, so the next card already knows about it. */
   const onAnswered = useCallback(
-    (correct: boolean | null) => {
+    (correct: boolean | null, expected?: string) => {
       done.current = true;
       if (quiet === 'off' || !mission) return;
       engine.current = onAnswer(engine.current, correct);
       const step = mission.steps[index.current];
-      if (mustType(quiet, step.kind, step.mistakeCount ?? 0, correct)) typeNext.current = typeTarget(step) ?? null;
+      if (mustType(quiet, step.kind, step.mistakeCount ?? 0, correct)) typeNext.current = expected ?? typeTarget(step) ?? null;
       const want = plan.current.pending;
       const p = pending.current;
       if (want && p && ((want.when === 'wrong' && correct === false) || (want.when === 'right' && correct === true))) {

@@ -1,9 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { exampleContainsWord, formatPlural, reviewSkipReason, skipReason, toWordCard, type LexiconRow } from '../src/lib/mission/quality';
-import { buildMission, estimateMinutes, NEW_PER_DAY, pickGrammarTopic, rotateBySeed, selectItems, starterListenSteps } from '../src/lib/mission/builder';
+import { buildMission, estimateMinutes, rotateBySeed, selectItems, starterListenSteps } from '../src/lib/mission/builder';
+import { missionSize } from '../src/lib/mission/size';
+import { fakeGemini, reply } from './helpers/fake-gemini';
 import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
-import { ALL_GRAMMAR_TOPICS } from '../src/data/grammar-curriculum';
 import { learningDate } from '../src/lib/zurich-date';
 import { addItem, addUnit, createTestDb, makeDue } from './helpers/test-db';
 
@@ -99,18 +100,6 @@ test('word card: plural shorthand expanded, Hindi only if real', () => {
   assert.equal(toWordCard(row({ hindi_devanagari: '' })).hindi, null);
 });
 
-test('grammar: prefers the topic with mistakes, else rotates', () => {
-  const a11 = ALL_GRAMMAR_TOPICS.filter((t) => t.level === 'A1.1');
-  const none = pickGrammarTopic(ALL_GRAMMAR_TOPICS, 'A1.1', new Map(), []);
-  assert.equal(none?.topic.id, a11[0].id);
-  assert.equal(none?.reason, 'rotation');
-  const rotated = pickGrammarTopic(ALL_GRAMMAR_TOPICS, 'A1.1', new Map(), [a11[0].id]);
-  assert.equal(rotated?.topic.id, a11[1].id);
-  const weak = pickGrammarTopic(ALL_GRAMMAR_TOPICS, 'A1.1', new Map([[a11[3].id, 4]]), []);
-  assert.equal(weak?.topic.id, a11[3].id);
-  assert.equal(weak?.reason, 'mistakes');
-});
-
 test('listening: the right answer does not always sit in the same place', () => {
   const starters = starterListenSteps();
   assert.ok(starters.every((s) => s.options[0].isCorrect), 'hand-written cards list the answer first');
@@ -132,7 +121,7 @@ test('buildMission: right counts, order and filters on a real schema', async () 
   const a21 = await addUnit(db, 'A2.1', 1);
   const b1 = await addUnit(db, 'B1', 1);
 
-  // 25 due reviews with different overdue times → max 20, most overdue first
+  // 25 due reviews with different overdue times → max 20 (at 20 minutes), most overdue first
   const dueIds: number[] = [];
   for (let i = 0; i < 25; i++) {
     const id = await addItem(db, a11);
@@ -143,9 +132,9 @@ test('buildMission: right counts, order and filters on a real schema', async () 
   await addItem(db, a11, { hindi_devanagari: 'Course word (शब्द)', frequency_rank: -5 });
   await addItem(db, a11, { source_pdf: 'expand-to-b1', frequency_rank: -4 });
   await addItem(db, a11, { german_text: 'der Mund', example_sentence_de: 'Wirf es in den Müll!', frequency_rank: -3 });
-  // 8 good A1 + 10 good A2 + 5 good B1 new items
+  // 3 good A1 + 10 good A2 + 5 good B1 new items
   const goodA1: number[] = [];
-  for (let i = 0; i < 8; i++) goodA1.push(await addItem(db, a11));
+  for (let i = 0; i < 3; i++) goodA1.push(await addItem(db, a11));
   for (let i = 0; i < 10; i++) await addItem(db, a21);
   for (let i = 0; i < 5; i++) await addItem(db, b1);
 
@@ -158,25 +147,27 @@ test('buildMission: right counts, order and filters on a real schema', async () 
   assert.equal(m.stats.reviewsDueTotal, 25);
   assert.equal(reviews[0].kind === 'review' && reviews[0].word.itemId, dueIds[24], 'most overdue first');
 
-  assert.equal(news.length, NEW_PER_DAY);
-  assert.equal(repeats.length, NEW_PER_DAY * 2, 'every new word has 2 learning steps planned');
+  const newWords = missionSize(20, true).newWords(20);
+  assert.equal(news.length, newWords);
+  assert.equal(repeats.length, newWords * 2, 'every new word has 2 learning steps planned');
   assert.deepEqual(
-    news.slice(0, 8).map((s) => s.kind === 'new' && s.word.itemId),
+    news.slice(0, 3).map((s) => s.kind === 'new' && s.word.itemId),
     goodA1,
     'all A1 items come before A2'
   );
-  assert.ok(news.slice(0, 8).every((s) => s.kind === 'new' && s.canFastTrack), 'A1 can be fast-tracked');
-  assert.ok(news.slice(8).every((s) => s.kind === 'new' && s.word.level === 'A2.1' && !s.canFastTrack), 'then A2, no B1');
+  assert.ok(news.slice(0, 3).every((s) => s.kind === 'new' && s.canFastTrack), 'A1 can be fast-tracked');
+  assert.ok(news.slice(3).every((s) => s.kind === 'new' && s.word.level === 'A2.1' && !s.canFastTrack), 'then A2, no B1');
 
   assert.equal(m.stats.newSkipped.hindiPlaceholder, 1);
   assert.equal(m.stats.newSkipped.templateScript, 1);
   assert.equal(m.stats.newSkipped.exampleMissingWord, 1);
 
   const kinds = m.steps.map((s) => s.kind);
-  assert.equal(kinds.filter((k) => k === 'grammar-intro').length, 1);
-  const drills = kinds.filter((k) => k === 'grammar-drill').length;
-  assert.ok(drills >= 1 && drills <= 3, '1-3 drills');
-  assert.ok(kinds.includes('listen'), 'listening is included');
+  assert.equal(kinds.filter((k) => k === 'lesson').length, 1);
+  // Nothing to review yet, so the new topic gets a few extra drills.
+  assert.equal(kinds.filter((k) => k === 'exercise').length, 6);
+  assert.equal(m.stats.grammar.lessonTopic, 'sein-haben', 'the first topic of the path');
+  assert.equal(kinds[kinds.length - 1], 'listen', 'listening closes the mission');
   assert.equal(m.stats.listenSource, 'starter');
   assert.equal(m.estimatedMinutes, estimateMinutes(m.steps));
 
@@ -211,18 +202,23 @@ test('mission flow: saved per day, resumable, idempotent, streak + mistakes', as
   assert.equal(resumed.total, total + 2);
 
   // Answer the rest: wrong drill answers on purpose
+  const friday = fakeGemini(() => reply({ correct: false, note: 'No.' }));
   while (!row.completed_at) {
     const i = row.current_index;
     const step = row.steps_json[i];
     const answer =
       step.kind === 'review' || step.kind === 'new'
         ? ({ kind: 'word', rating: step.kind === 'new' && step.canFastTrack && i % 2 ? 'know' : 'good' } as const)
-        : step.kind === 'grammar-intro'
-          ? ({ kind: 'grammar-intro' } as const)
-          : step.kind === 'grammar-drill'
-            ? ({ kind: 'choice', choiceIndex: (step.drill.correctIndex + 1) % step.drill.options.length } as const)
-            : ({ kind: 'choice', choiceIndex: step.options.findIndex((o) => o.isCorrect) } as const);
-    row = await answerStep(db, { missionId: row.id, stepIndex: i, answer });
+        : step.kind === 'lesson'
+          ? ({ kind: 'lesson' } as const)
+          : step.kind === 'exercise'
+            ? step.drill.type === 'mc'
+              ? ({ kind: 'exercise', choice: (step.drill.correct! + 1) % step.drill.options!.length } as const)
+              : ({ kind: 'exercise', text: 'falsch' } as const)
+            : step.kind === 'listen'
+              ? ({ kind: 'choice', choiceIndex: step.options.findIndex((o) => o.isCorrect) } as const)
+              : assert.fail(`unexpected step ${step.kind}`);
+    row = await answerStep(db, { missionId: row.id, stepIndex: i, answer }, new Date(), friday.transport);
   }
 
   assert.ok(row.completed_at, 'completed');
@@ -269,13 +265,15 @@ test('new words mix topics: at most 3 per topic, relaxed only when nothing else 
   };
 
   const mixed = await topicsOf();
-  assert.equal(mixed.total, NEW_PER_DAY);
-  assert.deepEqual(mixed.per, { essen: 3, verkehr: 3, wohnen: 3, arbeit: 3 });
+  const n = missionSize(20, true).newWords(0);
+  assert.equal(n, 10);
+  assert.equal(mixed.total, n);
+  assert.deepEqual(mixed.per, { essen: 3, verkehr: 3, wohnen: 3, arbeit: 1 });
 
   // Only one topic left: the mission stays full.
   await db.query(`UPDATE lexicon_items SET is_active = FALSE WHERE topics->>0 <> 'essen'`);
   const only = await topicsOf();
-  assert.equal(only.total, NEW_PER_DAY);
-  assert.deepEqual(only.per, { essen: NEW_PER_DAY });
+  assert.equal(only.total, n);
+  assert.deepEqual(only.per, { essen: n });
   await db.close();
 });

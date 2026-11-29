@@ -21,7 +21,7 @@ export const PRACTICE_SECTIONS = [
   {
     slug: 'grammar',
     title: 'Grammar',
-    description: 'Short rules, tables and drills',
+    description: '43 topics from A1 to B1, endless drills',
     Icon: Sparkles,
     tint: 'linear-gradient(180deg, #6B4E12, #3A2A08)',
     shadow: '#221804',

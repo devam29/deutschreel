@@ -1,38 +1,19 @@
 'use client';
 
 import { useState } from 'react';
-import { Check, Volume2, X } from 'lucide-react';
+import { Check, X } from 'lucide-react';
 import { ArticleTag } from '@/components/ui/ArticleTag';
+import { LessonView } from '@/components/grammar/LessonView';
 import { PressButton } from '@/components/ui/PressButton';
-import { playGermanAudio } from '@/utils/audio';
+import { AudioButton } from '@/components/ui/AudioButton';
 import type { ClientMission, StepResult } from '@/lib/mission/types';
 import type { Rating } from '@/lib/sm2-preview';
 
 type ClientStep = ClientMission['steps'][number];
 
-/* ---------- Small shared bits ---------- */
+export { AudioButton };
 
-export function AudioButton({ text, label, size = 52 }: { text: string; label: string; size?: number }) {
-  const [busy, setBusy] = useState(false);
-  return (
-    <button
-      type="button"
-      aria-label={label}
-      onClick={async () => {
-        setBusy(true);
-        try {
-          await playGermanAudio(text, 1.0);
-        } finally {
-          setBusy(false);
-        }
-      }}
-      className="flex shrink-0 cursor-pointer items-center justify-center rounded-full bg-primary text-on-primary shadow-[0_4px_0_var(--primary-shadow)] transition-transform active:translate-y-[4px] active:shadow-none"
-      style={{ width: size, height: size, opacity: busy ? 0.75 : 1 }}
-    >
-      <Volume2 className="h-[22px] w-[22px]" aria-hidden="true" />
-    </button>
-  );
-}
+/* ---------- Small shared bits ---------- */
 
 function StepCard({ children }: { children: React.ReactNode }) {
   return (
@@ -208,7 +189,31 @@ export function WordStep({
   );
 }
 
-/* ---------- Grammar explanation ---------- */
+/* ---------- Today's grammar lesson ---------- */
+
+export function LessonStep({
+  step,
+  busy,
+  onDone,
+}: {
+  step: Extract<ClientStep, { kind: 'lesson' }>;
+  busy: boolean;
+  onDone: () => void;
+}) {
+  return (
+    <div className="flex flex-col gap-4">
+      <StepCard>
+        <h2 className="font-display text-[26px] font-bold leading-tight text-ink">{step.title}</h2>
+        <LessonView lesson={step.lesson} />
+      </StepCard>
+      <PressButton size="lg" fullWidth disabled={busy} onClick={onDone}>
+        Got it, test me
+      </PressButton>
+    </div>
+  );
+}
+
+/* ---------- Grammar explanation (missions from before step 7) ---------- */
 
 export function GrammarIntroStep({
   step,

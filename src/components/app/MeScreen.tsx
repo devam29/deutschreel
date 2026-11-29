@@ -7,6 +7,7 @@ import { ProgressBar } from '@/components/ui/ProgressBar';
 import { PressButton } from '@/components/ui/PressButton';
 import { FridayCards } from '@/components/friday/FridayCards';
 import { useAppState } from './AppStateProvider';
+import { DailyTimeCard } from './DailyTimeCard';
 import { PageHeader } from './AppShell';
 import { goalProgress, wordsReviewed } from './progress';
 
@@ -74,6 +75,8 @@ export function MeScreen() {
           </p>
         </Card>
 
+        <DailyTimeCard />
+
         <Card className="flex flex-col gap-3">
           <h2 id="level-title" className="text-[18px] font-semibold text-ink">
             Your level
@@ -101,7 +104,7 @@ export function MeScreen() {
             })}
           </div>
           <p className="text-[13px] font-semibold text-ink-3">
-            Grammar bites and new words follow this level. If you haven&apos;t started today&apos;s mission, it updates right away.
+            Grammar topics and new words follow this level. If you haven&apos;t started today&apos;s mission, it updates right away.
           </p>
           {level === 'B1' && statsData?.goal?.b1.total === 0 && (
             <p className="text-[13px] font-semibold text-streak">

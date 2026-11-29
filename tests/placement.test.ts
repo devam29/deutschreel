@@ -12,7 +12,8 @@ import {
   type WordAnswer,
 } from '../src/lib/placement';
 import { PLACEMENT_GRAMMAR } from '../src/data/placement-grammar';
-import { buildMission, MAX_GAPS_PER_MISSION, mixNewWords, NEW_PER_DAY, splitLevels } from '../src/lib/mission/builder';
+import { buildMission, MAX_GAPS_PER_MISSION, mixNewWords, splitLevels } from '../src/lib/mission/builder';
+import { missionSize } from '../src/lib/mission/size';
 import { getOrCreateTodayMission } from '../src/lib/mission/store';
 import { addItem, addUnit, createTestDb } from './helpers/test-db';
 
@@ -150,19 +151,20 @@ test('placement on a real schema: sample, apply, and the next mission follows th
 
   // Weak topic recorded
   const mistakes = await db.query<{ topic_id: string }>(`SELECT topic_id FROM mistakes`);
-  assert.deepEqual(mistakes.rows.map((m) => m.topic_id), ['g-a12-dativ']);
+  assert.deepEqual(mistakes.rows.map((m) => m.topic_id), ['dativ']);
 
   // Untouched mission was rebuilt for the new level
   const after = await getOrCreateTodayMission(db);
   assert.notEqual(after.id, before.id, 'mission rebuilt');
   const news = after.steps_json.filter((s) => s.kind === 'new');
-  assert.equal(news.length, NEW_PER_DAY);
+  const newWords = missionSize(20, true).newWords(0);
+  assert.equal(news.length, newWords);
   const gaps = news.filter((s) => s.kind === 'new' && s.word.level.startsWith('A1'));
   assert.equal(gaps.length, 2, 'the 2 A1 words Dev missed are mixed in');
   assert.ok(gaps.length <= MAX_GAPS_PER_MISSION);
   assert.equal(news[0].kind === 'new' && news[0].word.level, 'A2.1', 'his level first');
-  const intro = after.steps_json.find((s) => s.kind === 'grammar-intro');
-  assert.equal(intro?.kind === 'grammar-intro' && intro.topicId, 'g-a12-dativ', 'grammar bite: the rusty Dativ');
+  const lesson = after.steps_json.find((s) => s.kind === 'lesson');
+  assert.equal(lesson?.kind === 'lesson' && lesson.topicId, 'dativ', 'the lesson is the rusty Dativ');
   await db.close();
 });
 
@@ -176,6 +178,6 @@ test('gaps are capped at 4 per mission', async () => {
   const m = await buildMission(db);
   const news = m.steps.filter((s) => s.kind === 'new');
   assert.equal(news.filter((s) => s.kind === 'new' && s.word.level === 'A1.1').length, MAX_GAPS_PER_MISSION);
-  assert.equal(news.length, NEW_PER_DAY);
+  assert.equal(news.length, missionSize(20, true).newWords(0));
   await db.close();
 });

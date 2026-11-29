@@ -4,6 +4,8 @@ import { hasGeminiKey } from '@/lib/gemini';
 import { effectiveStreak } from '@/lib/streak';
 import { learningDate } from '@/lib/zurich-date';
 import { resetTodayMissionIfUntouched } from '@/lib/mission/store';
+import { applyLevelToGrammar } from '@/lib/grammar/store';
+import type { GrammarLevel } from '@/lib/grammar/types';
 import { goalCounts } from '@/lib/goal';
 import { requireLogin } from '@/lib/auth/guard';
 
@@ -306,6 +308,8 @@ export async function PATCH(req: NextRequest) {
         `UPDATE user_stats SET current_active_level = $1, updated_at = NOW() WHERE id = 1`,
         [body.currentActiveLevel]
       );
+      // Grammar below the new level counts as known.
+      await applyLevelToGrammar(db, body.currentActiveLevel as GrammarLevel, []);
       // Today's mission follows the level: rebuild it if it hasn't been started.
       await resetTodayMissionIfUntouched(db);
     }

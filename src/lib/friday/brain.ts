@@ -5,6 +5,9 @@ import type { DbClient } from '@/db/client';
 import { aiCall, thinkingFor, type AiFailure, type ThinkingNeed, type Transport } from '@/lib/ai/gateway';
 import type { AiMode } from '@/lib/ai/meter';
 import { extractJsonObject, GEMINI_FLASH_MODEL } from '@/lib/gemini';
+import { expectedText } from '@/lib/grammar/check';
+import { grammar } from '@/lib/grammar/content';
+import { DRILL_TYPE_LABEL, type Drill } from '@/lib/grammar/types';
 import type { MissionStep, StepResult } from '@/lib/mission/types';
 import { learningDate } from '@/lib/zurich-date';
 import { buildContext, contextText, type FridayContext } from './context';
@@ -66,8 +69,31 @@ export function scenes(): Scene[] {
 
 /* ---------- The current mission card ---------- */
 
-function describeStep(step: MissionStep): { title: string; detail: string } {
+const plainTopic = (s: string) => s.replace(/\*\*/g, '');
+
+/** A drill without its answer (for nudges, and before Dev has answered). */
+function drillQuestion(topicTitle: string, d: Drill): string {
+  const task = d.type === 'translate' ? `Translate into German: "${d.prompt}"` : `Task: "${d.prompt}" (${d.english})`;
+  return `Grammar drill on "${topicTitle}", type "${DRILL_TYPE_LABEL[d.type]}". ${task}${d.options ? ` Options: ${d.options.join(', ')}.` : ''}`;
+}
+
+/** `answered` = false keeps the right answer out. */
+function describeStep(step: MissionStep, answered = true): { title: string; detail: string } {
   switch (step.kind) {
+    case 'lesson':
+      return {
+        title: step.title,
+        detail: `Grammar lesson "${step.title}". ${plainTopic(step.lesson.explanation)} Rule: ${step.lesson.rule} Examples: ${step.lesson.examples.map((e) => `${e.de} (${e.en})`).join(' | ')}`,
+      };
+    case 'exercise':
+      return {
+        title: step.topicTitle,
+        detail: `${drillQuestion(step.topicTitle, step.drill)}${
+          answered
+            ? ` Correct: "${step.drill.answers[0]}". Why: ${step.drill.explanation}`
+            : ' He has not answered yet: help him think it through, but do not say the answer.'
+        }`,
+      };
     case 'review':
     case 'new': {
       const w = step.word;
@@ -124,7 +150,32 @@ export async function cardFor(db: DbClient, missionId?: number, stepIndex?: numb
   if (!row) return null;
   const i = stepIndex ?? (row.completed_at ? -1 : row.current_index);
   const step = row.steps_json[i];
-  return step ? { missionId: Number(row.id), stepIndex: i, ...describeStep(step) } : null;
+  return step ? { missionId: Number(row.id), stepIndex: i, ...describeStep(step, Boolean(row.results_json[i])) } : null;
+}
+
+/** "Why?" after a grammar answer: the topic, the question, what Dev wrote and what is right. */
+export async function answerCard(db: DbClient, answerId: number): Promise<CardSummary | null> {
+  const r = await db.query<{ topic_id: string; drill_id: string; correct: boolean | null; typed: string }>(
+    `SELECT topic_id, drill_id, correct, typed FROM grammar_answers WHERE id = $1`,
+    [answerId]
+  );
+  const row = r.rows[0];
+  const topic = row && grammar().byId.get(row.topic_id);
+  const drill = topic?.drills.find((d) => d.id === row.drill_id);
+  if (!row || !topic || !drill) return null;
+  const outcome = row.correct === true ? 'marked right' : row.correct === false ? 'marked wrong' : 'not checked';
+  return {
+    missionId: 0,
+    stepIndex: 0,
+    answerId,
+    title: topic.title,
+    detail: [
+      drillQuestion(topic.title, drill),
+      `Dev answered: ${JSON.stringify(row.typed || '(nothing)')} (${outcome}).`,
+      `A correct answer: "${expectedText(drill)}". Note on this drill: ${drill.explanation}`,
+      `The topic as the app explains it: ${plainTopic(topic.explanation)} Rule: ${topic.rule}`,
+    ].join(' '),
+  };
 }
 
 /* ---------- Shared call helper ---------- */
@@ -252,7 +303,9 @@ async function eventText(db: DbClient, req: CommentRequest, row: MissionRowLite,
             : active.byItem.get(step.word.itemId)
           : step.kind === 'grammar-drill' || step.kind === 'grammar-intro'
             ? active.byType.get(mistakeTypeForCategory(step.category))
-            : 0;
+            : step.kind === 'exercise' || step.kind === 'lesson'
+              ? active.byType.get(grammar().byId.get(step.topicId)?.type ?? 'case')
+              : 0;
       const n = (before ?? 0) + 1; // this answer included
       const how = strictnessFor(n);
       return `Dev just got this wrong, for time number ${n}. ${card.detail}\nStrictness: ${how}.${
@@ -268,6 +321,8 @@ async function eventText(db: DbClient, req: CommentRequest, row: MissionRowLite,
           ? `German word on screen: "${card.title}".${step.word.exampleDe && !step.word.fix ? ` German example: "${step.word.exampleDe}"` : ''}`
           : step.kind === 'grammar-drill'
             ? `Grammar drill on "${step.topicTitle}": "${step.drill.promptDe}" Options: ${step.drill.options.join(', ')}.`
+            : step.kind === 'exercise'
+              ? drillQuestion(step.topicTitle, step.drill)
             : step.kind === 'listen'
               ? 'A listening card: he hears a German sentence and picks the meaning.'
               : `A grammar explanation: "${step.title}".`;
@@ -351,6 +406,8 @@ export interface ChatRequest {
   chip?: QuickChip;
   missionId?: number;
   stepIndex?: number;
+  /** Explain one grammar answer ("Why?"). */
+  answerId?: number;
   sceneId?: string;
 }
 
@@ -358,13 +415,16 @@ export async function chat(db: DbClient, req: ChatRequest, deps: BrainDeps = {})
   const now = deps.now ?? new Date();
   const mode = req.mode === 'explain' ? 'explain' : req.mode === 'roleplay' ? 'roleplay' : 'chat';
   const c = await buildContext(db, now);
-  const card = mode === 'explain' ? await cardFor(db, req.missionId, req.stepIndex) : null;
+  const card =
+    mode !== 'explain' ? null : req.answerId ? await answerCard(db, req.answerId) : await cardFor(db, req.missionId, req.stepIndex);
   const scene = mode === 'roleplay' ? scenes().find((s) => s.id === req.sceneId) : undefined;
   const chip = req.chip && req.chip !== 'slower' ? CHIP_TEXT[req.chip] : null;
   const said = chip ?? req.message?.trim().slice(0, MAX_INPUT.message) ?? '';
   const task =
     mode === 'explain'
-      ? `Dev wants this card explained. ${card ? card.detail : 'There is no card open: say so and ask which word or rule he means.'}\nExplain simply: meaning, how it is used, one thing to watch out for, one example.`
+      ? card?.answerId
+        ? `Dev tapped "Why?" on a grammar answer. ${card.detail}\nExplain in simple English why the correct answer is right, point at exactly what differs in his answer, and give one more short example. Use only the rule that matters here.`
+        : `Dev wants this card explained. ${card ? card.detail : 'There is no card open: say so and ask which word or rule he means.'}\nExplain simply: meaning, how it is used, one thing to watch out for, one example.`
       : mode === 'roleplay'
         ? `You are pausing a roleplay (${scene?.title ?? 'a scene'}) to help him, as yourself.`
         : 'Dev is asking you something about German, or just chatting. Answer him.';

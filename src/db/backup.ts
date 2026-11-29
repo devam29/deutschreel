@@ -3,7 +3,7 @@ import path from 'node:path';
 import { PGlite } from '@electric-sql/pglite';
 import type { DbClient } from './client';
 import { localClient } from './local-client';
-import { insertRows, snapshot, TABLES, tableNames } from './copy-database';
+import { insertRows, rowColumns, snapshot, TABLES, tableNames } from './copy-database';
 
 /*
  * Backups as plain files: one JSON line per row, one file per table, plus the
@@ -44,7 +44,9 @@ export async function openBackup(dir: string): Promise<DbClient> {
   await db.exec(fs.readFileSync(path.join(dir, 'schema.sql'), 'utf8'));
   await db.transaction(async (tx) => {
     await tx.query(`SET LOCAL TIME ZONE 'UTC'`);
-    for (const table of [...TABLES].reverse()) await tx.query(`DELETE FROM ${table}`).catch(() => {});
+    // (a backup from before a table existed doesn't define it)
+    const present = new Set(await tableNames(tx));
+    for (const table of [...TABLES].reverse()) if (present.has(table)) await tx.query(`DELETE FROM ${table}`);
     for (const table of TABLES) {
       if (!(table in manifest.tables)) continue;
       const rows = fs.readFileSync(path.join(dir, `${table}.jsonl`), 'utf8').split('\n').filter(Boolean);
@@ -54,6 +56,8 @@ export async function openBackup(dir: string): Promise<DbClient> {
       await insertRows(tx, table, rows);
     }
   });
+  // Bring it up to today's shape (new tables and columns), so it can be restored.
+  await db.exec(fs.readFileSync(schemaFile(), 'utf8'));
   return db;
 }
 
@@ -77,7 +81,7 @@ export async function makeBackup(db: DbClient, root: string, day: string): Promi
   await check.transaction(async (tx) => {
     await tx.query(`SET LOCAL TIME ZONE 'UTC'`);
     for (const [table, rows] of Object.entries(data)) {
-      const back = await snapshot(tx, table);
+      const back = await snapshot(tx, table, rowColumns(rows[0]));
       if (back.length !== rows.length || back.some((r, i) => r !== rows[i])) {
         throw new Error(`Backup check failed: ${table} does not read back identically.`);
       }

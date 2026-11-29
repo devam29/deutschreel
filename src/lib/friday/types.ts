@@ -70,6 +70,8 @@ export interface Scene {
 export interface CardSummary {
   missionId: number;
   stepIndex: number;
+  /** Set when the card is one grammar answer ("Why?"). */
+  answerId?: number;
   /** Short label, e.g. "die Miete" or "Dative after mit". */
   title: string;
   /** Everything Friday needs to explain it. */

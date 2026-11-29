@@ -25,6 +25,8 @@ export const TABLES = [
   'friday_memory',
   'friday_state',
   'login_attempts',
+  'grammar_topics_state',
+  'grammar_answers',
 ] as const;
 
 const CHUNK = 400;
@@ -36,18 +38,35 @@ export async function tableNames(db: DbClient): Promise<string[]> {
   return r.rows.map((x) => x.table_name);
 }
 
-/** Writes rows (JSON lines) into a table. */
+/** The column names a row (one JSON line) has. */
+export const rowColumns = (row: string | undefined): string[] => (row ? Object.keys(JSON.parse(row) as object) : []);
+
+/**
+ * Writes rows (JSON lines) into a table. Only the columns the rows have are named,
+ * so a column added to the table since the rows were saved gets its default.
+ */
 export async function insertRows(db: DbClient, table: string, rows: string[]): Promise<void> {
+  const columns = rowColumns(rows[0]).map((c) => `"${c.replace(/"/g, '""')}"`).join(', ');
   for (let i = 0; i < rows.length; i += CHUNK) {
-    await db.query(`INSERT INTO ${table} SELECT * FROM jsonb_populate_recordset(NULL::${table}, $1::jsonb)`, [
-      `[${rows.slice(i, i + CHUNK).join(',')}]`,
-    ]);
+    await db.query(
+      `INSERT INTO ${table} (${columns}) SELECT ${columns} FROM jsonb_populate_recordset(NULL::${table}, $1::jsonb)`,
+      [`[${rows.slice(i, i + CHUNK).join(',')}]`]
+    );
   }
 }
 
-/** Every row as one canonical line of JSON, sorted: two tables are equal when these lists are equal. */
-export async function snapshot(db: DbClient, table: string): Promise<string[]> {
-  const r = await db.query<{ row: string }>(`SELECT to_jsonb(t)::text AS row FROM ${table} t`);
+/**
+ * Every row as one canonical line of JSON, sorted: two tables are equal when these lists are equal.
+ * With `columns`, only those columns are compared.
+ */
+export async function snapshot(db: DbClient, table: string, columns?: string[]): Promise<string[]> {
+  const r = columns?.length
+    ? await db.query<{ row: string }>(
+        `SELECT (SELECT jsonb_object_agg(e.key, e.value) FROM jsonb_each(to_jsonb(t)) e WHERE e.key = ANY($1::text[]))::text AS row
+         FROM ${table} t`,
+        [columns]
+      )
+    : await db.query<{ row: string }>(`SELECT to_jsonb(t)::text AS row FROM ${table} t`);
   return r.rows.map((x) => x.row).sort();
 }
 

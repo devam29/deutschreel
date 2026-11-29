@@ -2,6 +2,7 @@
 
 import { CURRICULUM_TOPICS } from '@/data/curriculum';
 import { SyllabusMapView } from '@/components/SyllabusMapView';
+import { GrammarPath } from '@/components/grammar/GrammarPath';
 import { useAppState } from './AppStateProvider';
 import { PageHeader } from './AppShell';
 
@@ -10,7 +11,9 @@ export function PathScreen() {
   const { statsData, openMemoryCheck, practiceUnit, practiceLevel, openSyllabusImport } = useAppState();
   return (
     <>
-      <PageHeader title="Path" subtitle="A1 → A2 → B1, one unit at a time" />
+      <PageHeader title="Path" subtitle="A1 → A2 → B1: grammar and words" />
+      <GrammarPath />
+      <h2 className="px-5 text-[20px] font-bold text-ink">Words</h2>
       <SyllabusMapView
         statsData={statsData}
         topics={CURRICULUM_TOPICS}

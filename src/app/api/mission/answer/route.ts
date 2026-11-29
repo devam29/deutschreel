@@ -4,7 +4,8 @@ import { answerStep, MissionError, toClientMission } from '@/lib/mission/store';
 import type { StepAnswer } from '@/lib/mission/types';
 import { requireLogin } from '@/lib/auth/guard';
 
-// Body: { missionId, stepIndex, answer: { kind: 'word', rating } | { kind: 'choice', choiceIndex } | { kind: 'grammar-intro' } }
+// Body: { missionId, stepIndex, answer }, answer one of
+//   { kind: 'word', rating }  { kind: 'lesson' }  { kind: 'exercise', text | choice }  { kind: 'choice', choiceIndex }
 export async function POST(req: NextRequest) {
   const denied = await requireLogin(req);
   if (denied) return denied;

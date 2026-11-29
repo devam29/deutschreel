@@ -1,4 +1,8 @@
 import type { DbClient } from '@/db/client';
+import type { Transport } from '@/lib/ai/gateway';
+import { grammar } from '@/lib/grammar/content';
+import { currentTopicId, gradeDrill, markTaught, recordAnswer } from '@/lib/grammar/store';
+import { clientDrill } from '@/lib/grammar/types';
 import { addXp, applyReview, startLearning } from '@/lib/review';
 import { activeMistakes, mistakeTypeForCategory, recordMistake, recordRight, type MistakeType } from '@/lib/mistakes';
 import { RATING_QUALITY, ratingAction, type Rating } from '@/lib/sm2-preview';
@@ -15,6 +19,7 @@ import type { ClientMission, MissionBuildStats, MissionStep, MissionSummary, Ste
 
 export const COMPLETION_BONUS_XP = 50;
 const CHOICE_XP = 10;
+const MAX_TYPED = 400;
 const LEARN_XP = 5; // a passed repeat card, or meeting a new word
 const RATINGS: Rating[] = ['again', 'hard', 'good', 'easy', 'know'];
 
@@ -71,7 +76,9 @@ export async function getOrCreateTodayMission(db: DbClient, now: Date = new Date
 export async function answerStep(
   db: DbClient,
   input: { missionId: number; stepIndex: number; answer: StepAnswer },
-  now: Date = new Date()
+  now: Date = new Date(),
+  /** Tests inject a fake Friday here (typed translations). */
+  transport?: Transport
 ): Promise<MissionRow> {
   const res = await db.query<MissionRow>(`SELECT * FROM missions WHERE id = $1`, [input.missionId]);
   const row = res.rows[0];
@@ -135,6 +142,16 @@ export async function answerStep(
       ...(d.graduate ? { graduated: true } : {}),
       ...(d.lapse ? { lapse: true } : {}),
     };
+  } else if (step.kind === 'lesson') {
+    await markTaught(db, step.topicId, now);
+    result = { answer: { kind: 'lesson' }, correct: null, xp: 0 };
+  } else if (step.kind === 'exercise' && a.kind === 'exercise') {
+    const topic = grammar().byId.get(step.topicId);
+    if (!topic) throw new MissionError('This grammar topic no longer exists', 409);
+    const { feedback } = await gradeDrill(db, step.drill, topic, a, 'mission', now, transport);
+    const xp = feedback.correct ? CHOICE_XP : 0;
+    if (xp) await addXp(db, xp);
+    result = { answer: a, correct: feedback.judgedBy === 'unjudged' ? null : feedback.correct, xp, feedback };
   } else if (step.kind === 'grammar-intro') {
     result = { answer: { kind: 'grammar-intro' }, correct: null, xp: 0 };
   } else if ((step.kind === 'grammar-drill' || step.kind === 'listen') && a.kind === 'choice') {
@@ -144,7 +161,7 @@ export async function answerStep(
       if (step.kind === 'grammar-drill') {
         await recordMistake(
           db,
-          { topicId: step.topicId, type: mistakeTypeForCategory(step.category), label: step.topicTitle },
+          { topicId: currentTopicId(step.topicId), type: mistakeTypeForCategory(step.category), label: step.topicTitle },
           now
         );
       } else {
@@ -159,8 +176,15 @@ export async function answerStep(
     } else {
       await recordRight(db, { type: 'listening', itemId: step.itemId }, now);
     }
+    // A drill from an old-style mission still counts for its topic.
+    if (step.kind === 'grammar-drill') {
+      const topicId = currentTopicId(step.topicId);
+      if (grammar().byId.has(topicId)) {
+        await recordAnswer(db, { topicId, drillId: step.drill.id, difficulty: 1, correct, typed: '', source: 'mission' }, now);
+      }
+    }
     const xp = correct ? CHOICE_XP : 0;
-    if (xp) await db.query(`UPDATE user_stats SET xp = xp + $1, updated_at = NOW() WHERE id = 1`, [xp]);
+    if (xp) await addXp(db, xp);
     result = { answer: a, correct, xp };
   } else {
     throw new MissionError('Answer does not fit this step', 400); // unreachable after validateAnswer
@@ -198,7 +222,24 @@ export function validateAnswer(step: MissionStep, a: StepAnswer): void {
     }
     return;
   }
-  if (step.kind === 'grammar-intro') return;
+  if (step.kind === 'grammar-intro') {
+    if (a.kind !== 'grammar-intro') throw new MissionError('Answer does not fit this step', 400);
+    return;
+  }
+  if (step.kind === 'lesson') {
+    if (a.kind !== 'lesson') throw new MissionError('Answer does not fit this step', 400);
+    return;
+  }
+  if (step.kind === 'exercise') {
+    if (a.kind !== 'exercise') throw new MissionError('Expected an answer', 400);
+    if (step.drill.type === 'mc') {
+      const n = step.drill.options!.length;
+      if (!Number.isInteger(a.choice) || a.choice! < 0 || a.choice! >= n) throw new MissionError('Choice out of range', 400);
+    } else if (typeof a.text !== 'string' || a.text.length > MAX_TYPED) {
+      throw new MissionError('Expected a typed answer', 400);
+    }
+    return;
+  }
   if (a.kind !== 'choice') throw new MissionError('Expected a choice', 400);
   const n = step.kind === 'grammar-drill' ? step.drill.options.length : step.options.length;
   if (!Number.isInteger(a.choiceIndex) || a.choiceIndex < 0 || a.choiceIndex >= n) {
@@ -247,7 +288,7 @@ async function completeMission(
   const repeatsDone = row.steps_json.filter((st, i) => st.kind === 'review' && st.learn && results[i]).length;
   const choices = results.filter((r, i) => {
     const k = row.steps_json[i].kind;
-    return r && (k === 'grammar-drill' || k === 'listen');
+    return r && r.correct !== null && (k === 'exercise' || k === 'grammar-drill' || k === 'listen');
   });
 
   const partial = { streakAfter: next.streakDays, wordsLearned, streakChange: next.change, relearned };
@@ -303,11 +344,16 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
         lifeWord: !s.word.fix && isLifeWord(s.word.german, lifeWords),
       };
     }
-    const topicCount =
-      s.kind === 'grammar-intro' || s.kind === 'grammar-drill'
-        ? (mistakes.byType.get(mistakeTypeForCategory(s.category)) ?? 0)
-        : 0;
-    return { ...s, friday: fridayLineForStep(s, i, topicCount), mistakeCount: topicCount };
+    const type =
+      s.kind === 'lesson' || s.kind === 'exercise'
+        ? grammar().byId.get(s.topicId)?.type
+        : s.kind === 'grammar-intro' || s.kind === 'grammar-drill'
+          ? mistakeTypeForCategory(s.category)
+          : undefined;
+    const topicCount = type ? (mistakes.byType.get(type) ?? 0) : 0;
+    const extra = { friday: fridayLineForStep(s, i, topicCount), mistakeCount: topicCount };
+    // The answers stay on the server until Dev has answered.
+    return s.kind === 'exercise' ? { ...s, drill: clientDrill(s.drill), ...extra } : { ...s, ...extra };
   });
 
   return {
@@ -322,7 +368,8 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
       reviews: steps.filter((s) => s.kind === 'review' && !s.learn).length,
       repeats: steps.filter((s) => s.kind === 'review' && s.learn).length,
       newWords: steps.filter((s) => s.kind === 'new').length,
-      grammarDrills: steps.filter((s) => s.kind === 'grammar-drill').length,
+      lessons: steps.filter((s) => s.kind === 'lesson' || s.kind === 'grammar-intro').length,
+      grammarDrills: steps.filter((s) => s.kind === 'exercise' || s.kind === 'grammar-drill').length,
       listening: steps.filter((s) => s.kind === 'listen').length,
     },
     xpEarned: row.xp_earned,

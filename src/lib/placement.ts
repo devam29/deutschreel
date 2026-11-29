@@ -1,8 +1,9 @@
 import type { DbClient } from '@/db/client';
 import { computeSm2Update } from '@/db/sm2';
-import { ALL_GRAMMAR_TOPICS } from '@/data/grammar-curriculum';
 import { PLACEMENT_GRAMMAR, type PlacementQuestion } from '@/data/placement-grammar';
-import { mistakeTypeForCategory, recordMistake } from '@/lib/mistakes';
+import { grammar as grammarContent } from '@/lib/grammar/content';
+import { applyLevelToGrammar } from '@/lib/grammar/store';
+import { recordMistake } from '@/lib/mistakes';
 import { skipReason, toWordCard, type LexiconRow } from '@/lib/mission/quality';
 import { resetTodayMissionIfUntouched } from '@/lib/mission/store';
 import {
@@ -248,12 +249,16 @@ export async function applyPlacement(db: DbClient, sub: PlacementSubmission, now
   const allIds = [...new Set([...sampledKnown, ...bulkIds])];
   const changed = await fastTrackSpread(db, allIds);
 
-  // 3) Wrong grammar answers → weak topics (grammar bites will pick them first).
+  // 3) Wrong grammar answers → rusty topics (taught and drilled first).
+  const rusty: string[] = [];
   for (const g of grammarAnswers) {
     if (g.correct || !result.weakTopics.includes(g.label)) continue; // above his level = not a mistake
-    const topic = ALL_GRAMMAR_TOPICS.find((t) => t.id === g.q.topicId);
-    await recordMistake(db, { topicId: g.q.topicId, type: mistakeTypeForCategory(topic?.category ?? ''), label: topic?.title ?? g.label });
+    const topic = grammarContent().byId.get(g.q.topicId);
+    if (!topic) continue;
+    rusty.push(topic.id);
+    await recordMistake(db, { topicId: topic.id, type: topic.type, label: topic.title }, now);
   }
+  await applyLevelToGrammar(db, result.level, rusty, now);
 
   const outcome: PlacementOutcome = {
     ...result,

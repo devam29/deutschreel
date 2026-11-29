@@ -141,7 +141,7 @@ export const isLateNight = (hour: number) => hour >= 23 || hour < 3;
  * A new word has no "wrong" yet, and listening has nothing short to type.
  */
 export function mustType(quiet: QuietMode, kind: string, earlierMistakes: number, correct: boolean | null): boolean {
-  return quiet !== 'off' && correct === false && (kind === 'review' || kind === 'grammar-drill') && earlierMistakes + 1 >= 3;
+  return quiet !== 'off' && correct === false && (kind === 'review' || kind === 'grammar-drill' || kind === 'exercise') && earlierMistakes + 1 >= 3;
 }
 
 /** What to prepare while Dev looks at a new card. */

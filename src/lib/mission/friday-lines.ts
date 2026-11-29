@@ -80,6 +80,15 @@ export function fridayLineForStep(step: MissionStep, index: number, mistakeCount
       const pool = step.kind === 'review' ? REVIEW_LINES : NEW_LINES;
       return pool[index % pool.length];
     }
+    case 'lesson':
+      return mistakeCount >= 2
+        ? 'This one has been tripping you up. Today we sort it out.'
+        : 'New grammar. Two minutes of reading, then you try it. No skimming.';
+    case 'exercise':
+      if (mistakeCount >= 2) return `${ordinal(mistakeCount + 1)} time with ${step.topicTitle.split(/[(:]/)[0].trim()}. I believe in you. Mostly.`;
+      if (step.drill.type === 'translate') return 'Your own words now. I read every letter, including the capitals.';
+      if (step.drill.type === 'order') return 'Find the verb first. Everything else queues up around it.';
+      return 'Read the whole sentence first. The answer hides at the end.';
     case 'grammar-intro':
       return mistakeCount >= 2
         ? `${ordinal(mistakeCount + 1)} time with this rule. Today we break the curse.`

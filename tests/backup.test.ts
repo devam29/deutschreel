@@ -50,3 +50,19 @@ test('only the newest 8 backups are kept, and nothing else is touched', () => {
   for (const keep of ['data-before-step4', 'neon-2025-01-01', 'neon-notes', 'backup.log']) assert.ok(left.includes(keep), keep);
   fs.rmSync(root, { recursive: true, force: true });
 });
+
+test('a database older than the code still backs up and can be restored (the backup before a deploy)', async () => {
+  const db = await createTestDb();
+  await db.query(`INSERT INTO user_stats (id, xp) VALUES (1, 77) ON CONFLICT (id) DO UPDATE SET xp = 77`);
+  await db.exec('ALTER TABLE user_stats DROP COLUMN daily_minutes; DROP TABLE grammar_topics_state; DROP TABLE grammar_answers;');
+  const root = folder();
+  const { dir, manifest } = await makeBackup(db, root, '2026-12-06');
+  assert.equal('grammar_answers' in manifest.tables, false);
+  const copy = await openBackup(dir);
+  const stats = (await copy.query<{ xp: number; daily_minutes: number }>('SELECT xp, daily_minutes FROM user_stats')).rows[0];
+  assert.deepEqual([Number(stats.xp), Number(stats.daily_minutes)], [77, 20], 'old data, new column with its default');
+  assert.equal((await copy.query('SELECT * FROM grammar_answers')).rows.length, 0);
+  await copy.close();
+  fs.rmSync(root, { recursive: true, force: true });
+  await db.close();
+});

@@ -25,6 +25,11 @@ async function main() {
   await runMigrations();
   await assertOnlineDbReady(db);
   const report = await syncContentIfChanged(db);
+  const { migrateGrammar } = await import('../src/lib/grammar/migrate');
+  const moved = await migrateGrammar(db);
+  if (moved) {
+    console.log(`[db] grammar progress moved: ${moved.mistakesMoved} mistakes, ${moved.rusty.length} rusty topics, ${moved.assumed} known, ${moved.answersReplayed} old answers`);
+  }
   console.log(
     report
       ? `[db] tables up to date; words updated (${report.contentItems} items, ${report.matched} cards moved)`

@@ -214,6 +214,9 @@ export async function ensureDbReady(): Promise<DbClient> {
       // Step 4: vocabulary comes from content/vocab/*.json. Runs only when those files changed.
       const { syncContentIfChanged } = await import('./content-sync');
       const report = await syncContentIfChanged(db);
+      // Step 7, one time: old Grammar Lab progress and mistakes move to the new topics.
+      const { migrateGrammar } = await import('@/lib/grammar/migrate');
+      await migrateGrammar(db);
       if (report) console.log(`[content] synced ${report.contentItems} items (version ${report.version}), progress matched ${report.matched}/${report.oldStudied}`);
     })();
   }

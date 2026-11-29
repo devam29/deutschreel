@@ -1,13 +1,13 @@
 'use client';
 
-import { useEffect } from 'react';
+import { Suspense, useEffect } from 'react';
 import Link from 'next/link';
 import { ChevronLeft } from 'lucide-react';
 import { CURRICULUM_TOPICS } from '@/data/curriculum';
 import type { CefrLevel } from '@/types';
 import { FeedView } from '@/components/FeedView';
 import { ArcadeView } from '@/components/ArcadeView';
-import { GrammarLabView } from '@/components/GrammarLabView';
+import { GrammarView } from '@/components/grammar/GrammarView';
 import { VocabVaultView } from '@/components/VocabVaultView';
 import { SpeakView } from '@/components/SpeakView';
 import { ReadListenView } from '@/components/ReadListenView';
@@ -74,14 +74,12 @@ export function PracticeSection({ slug, title }: { slug: PracticeSlug; title: st
       view = <ArcadeView onGameEvent={s.gameEvent} onRefreshStats={refresh} />;
       break;
     case 'grammar':
-      view = (
-        <GrammarLabView
-          patterns={s.statsData?.grammarPatterns ?? []}
-          units={s.statsData?.units ?? []}
-          onEarnXp={s.earnXp}
-        />
+      // Reads ?topic= from the address, and brings its own header for topic pages.
+      return (
+        <Suspense fallback={null}>
+          <GrammarView />
+        </Suspense>
       );
-      break;
     case 'vault':
       view = <VocabVaultView onRefreshStats={refresh} />;
       break;
