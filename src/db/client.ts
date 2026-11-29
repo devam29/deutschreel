@@ -1,5 +1,4 @@
-import { neon } from '@neondatabase/serverless';
-import { PGlite } from '@electric-sql/pglite';
+import { neon, Pool } from '@neondatabase/serverless';
 import path from 'path';
 import fs from 'fs';
 
@@ -17,7 +16,26 @@ export interface DbClient {
     params?: unknown[]
   ): Promise<QueryResult<T>>;
   exec(sql: string): Promise<void>;
+  /** All queries made through `tx` happen together or not at all. */
+  transaction<T>(fn: (tx: DbClient) => Promise<T>): Promise<T>;
   close(): Promise<void>;
+}
+
+/** The client handed to code inside a transaction. */
+function inTransaction(
+  mode: DbMode,
+  run: (sql: string, params: unknown[]) => Promise<QueryResult<unknown>>
+): DbClient {
+  const tx: DbClient = {
+    mode,
+    query: <T,>(sql: string, params: unknown[] = []) => run(sql, params) as Promise<QueryResult<T>>,
+    exec: async (sql: string) => {
+      await run(sql, []);
+    },
+    transaction: (fn) => fn(tx), // already inside one
+    close: async () => {},
+  };
+  return tx;
 }
 
 const globalForDb = globalThis as unknown as {
@@ -56,6 +74,28 @@ function createNeonClient(databaseUrl: string): DbClient {
         await sqlClient.query(stmt, []);
       }
     },
+    async transaction<T>(fn: (tx: DbClient) => Promise<T>): Promise<T> {
+      // Single queries go over HTTP; a transaction needs one open connection (WebSocket).
+      const pool = new Pool({ connectionString: databaseUrl });
+      const connection = await pool.connect();
+      try {
+        await connection.query('BEGIN');
+        const out = await fn(
+          inTransaction('neon', async (sql, params) => {
+            const r = await connection.query(sql, params as unknown[]);
+            return { rows: r.rows, rowCount: r.rowCount ?? r.rows.length };
+          })
+        );
+        await connection.query('COMMIT');
+        return out;
+      } catch (e) {
+        await connection.query('ROLLBACK').catch(() => {});
+        throw e;
+      } finally {
+        connection.release();
+        await pool.end();
+      }
+    },
     async close(): Promise<void> {
       // HTTP neon driver is stateless
     },
@@ -69,6 +109,8 @@ async function createPgliteClient(): Promise<DbClient> {
   );
   fs.mkdirSync(path.dirname(dataDir), { recursive: true });
 
+  // Loaded only when used: the online app never needs the local database engine.
+  const { PGlite } = await import('@electric-sql/pglite');
   const pg = new PGlite(dataDir);
   await pg.waitReady;
 
@@ -87,6 +129,16 @@ async function createPgliteClient(): Promise<DbClient> {
     async exec(sql: string): Promise<void> {
       await pg.exec(sql);
     },
+    async transaction<T>(fn: (tx: DbClient) => Promise<T>): Promise<T> {
+      return (await pg.transaction((t) =>
+        fn(
+          inTransaction('pglite', async (sql, params) => {
+            const res = await t.query(sql, params);
+            return { rows: res.rows, rowCount: res.affectedRows ?? res.rows.length };
+          })
+        )
+      )) as T;
+    },
     async close(): Promise<void> {
       await pg.close();
       globalForDb.__deutschreelDbPromise = undefined;
@@ -101,6 +153,11 @@ export function getDbMode(): DbMode {
 }
 
 export async function getDb(): Promise<DbClient> {
+  // Safety net: tests use their own throw-away databases (tests/helpers/test-db.ts).
+  // They must never reach Dev's real data, local or online.
+  if (process.env.NODE_TEST_CONTEXT) {
+    throw new Error('Refusing to open the app database from a test run. Use createTestDb().');
+  }
   if (!globalForDb.__deutschreelDbPromise) {
     const databaseUrl = process.env.DATABASE_URL?.trim();
     if (databaseUrl && databaseUrl.startsWith('postgres')) {

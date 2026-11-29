@@ -1,7 +1,10 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { ensureDbReady } from '@/db/client';
+import { requireLogin } from '@/lib/auth/guard';
 
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const body = (await req.json()) as {
       unitId?: number;

@@ -105,19 +105,12 @@ export async function syncContent(
 ): Promise<SyncReport> {
   const fixes = opts.legacyFixes ?? loadLegacyFixes();
   const version = contentVersion(entries, fixes);
-  const tx = db.mode === 'pglite';
-  if (tx) await db.exec('BEGIN');
-  try {
-    const report = await runSync(db, entries, version, fixes);
-    if (tx) await db.exec('COMMIT');
-    // Today's mission was built from the old word list: rebuild it if it hasn't been started.
-    const { resetTodayMissionIfUntouched } = await import('@/lib/mission/store');
-    await resetTodayMissionIfUntouched(db, opts.now);
-    return report;
-  } catch (e) {
-    if (tx) await db.exec('ROLLBACK');
-    throw e;
-  }
+  // All or nothing, also on the online database.
+  const report = await db.transaction((tx) => runSync(tx, entries, version, fixes));
+  // Today's mission was built from the old word list: rebuild it if it hasn't been started.
+  const { resetTodayMissionIfUntouched } = await import('@/lib/mission/store');
+  await resetTodayMissionIfUntouched(db, opts.now);
+  return report;
 }
 
 async function runSync(

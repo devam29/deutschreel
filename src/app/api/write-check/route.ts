@@ -3,6 +3,7 @@ import { Type } from '@google/genai';
 import { ensureDbReady } from '@/db/client';
 import { extractJsonObject, GEMINI_FLASH_MODEL } from '@/lib/gemini';
 import { aiCall, thinkingFor, type AiFailure } from '@/lib/ai/gateway';
+import { requireLogin } from '@/lib/auth/guard';
 
 const OFFLINE_NOTE: Record<AiFailure, string> = {
   'no-key': 'लाइव Gemini AI फ़ीडबैक के लिए .env.local में GEMINI_API_KEY जोड़ें।',
@@ -62,6 +63,8 @@ function buildLocalWriteFeedback(myGerman: string, why: AiFailure) {
 }
 
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const body = (await req.json()) as {
       myGerman?: string;

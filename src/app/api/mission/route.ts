@@ -1,9 +1,12 @@
 import { NextResponse } from 'next/server';
 import { ensureDbReady } from '@/db/client';
 import { getOrCreateTodayMission, toClientMission } from '@/lib/mission/store';
+import { requireLogin } from '@/lib/auth/guard';
 
 // Today's mission (Europe/Zurich day). Created on first request of the day, then reused.
-export async function GET() {
+export async function GET(req: Request) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const row = await getOrCreateTodayMission(db);

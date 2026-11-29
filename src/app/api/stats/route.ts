@@ -5,6 +5,7 @@ import { effectiveStreak } from '@/lib/streak';
 import { learningDate } from '@/lib/zurich-date';
 import { resetTodayMissionIfUntouched } from '@/lib/mission/store';
 import { goalCounts } from '@/lib/goal';
+import { requireLogin } from '@/lib/auth/guard';
 
 /** Streak to show today: 0 if the run is broken (or never started since step 3). */
 function shownStreak(row: { streak_days: number; streak_shields: number; last_streak_date?: string | null }) {
@@ -14,7 +15,9 @@ function shownStreak(row: { streak_days: number; streak_shields: number; last_st
   );
 }
 
-export async function GET() {
+export async function GET(req: Request) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
 
@@ -269,6 +272,8 @@ export async function GET() {
 }
 
 export async function PATCH(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const body = (await req.json()) as {

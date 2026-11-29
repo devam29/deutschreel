@@ -278,3 +278,12 @@ INSERT INTO mistake_events (mistake_type, item_id, correct, at)
 SELECT m.mistake_type, m.item_id, FALSE, CASE WHEN n = 1 THEN m.first_seen ELSE m.last_seen END
 FROM mistakes m CROSS JOIN LATERAL generate_series(1, m.count) AS n
 WHERE EXISTS (SELECT 1 FROM claim);
+
+-- Brakes on password guessing (src/lib/auth/rate-limit.ts). address = fingerprint, not the real one.
+CREATE TABLE IF NOT EXISTS login_attempts (
+  id SERIAL PRIMARY KEY,
+  address TEXT NOT NULL,
+  ok BOOLEAN NOT NULL DEFAULT FALSE,
+  at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_login_attempts_at ON login_attempts (at);

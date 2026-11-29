@@ -19,7 +19,7 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { useRouter } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 import type {
   CefrLevel,
   GradedStory,
@@ -175,9 +175,11 @@ export function AppStateProvider({ children }: { children: ReactNode }) {
     [levelFilter, unitFilter]
   );
 
+  // Nothing to load on the login page (and the answer would be "please log in").
+  const onLogin = usePathname() === '/login';
   useEffect(() => {
-    void refreshStats();
-  }, [refreshStats]);
+    if (!onLogin) void refreshStats();
+  }, [refreshStats, onLogin]);
 
   // Load (and reload on filter change) only once the Reels page has been opened.
   useEffect(() => {

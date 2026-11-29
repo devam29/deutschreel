@@ -1,11 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { ensureDbReady } from '@/db/client';
 import { applyPlacement, buildPlacementCheck, skipPlacement, type PlacementSubmission } from '@/lib/placement';
+import { requireLogin } from '@/lib/auth/guard';
 
 export const dynamic = 'force-dynamic';
 
 /** State of the level check, plus a fresh set of questions. */
-export async function GET() {
+export async function GET(req: Request) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const s = await db.query<{ placement_state: string | null; placement_result_json: unknown; current_active_level: string }>(
@@ -26,6 +29,8 @@ export async function GET() {
 
 /** { action: 'skip' } or { action: 'submit', words, grammar }. */
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const body = (await req.json()) as { action?: string } & Partial<PlacementSubmission>;

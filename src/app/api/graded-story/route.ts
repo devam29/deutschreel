@@ -3,6 +3,7 @@ import { Type } from '@google/genai';
 import { ensureDbReady } from '@/db/client';
 import { extractJsonObject, GEMINI_FLASH_MODEL } from '@/lib/gemini';
 import { aiCall, thinkingFor } from '@/lib/ai/gateway';
+import { requireLogin } from '@/lib/auth/guard';
 
 interface DbWordRow {
   german_text: string;
@@ -16,6 +17,8 @@ interface DbWordRow {
 }
 
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const body = (await req.json().catch(() => ({}))) as {
       level?: string;

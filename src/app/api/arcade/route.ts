@@ -1,8 +1,11 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { ensureDbReady } from '@/db/client';
 import { cleanDisplayMeaning, formatFriendlySource } from '@/utils/formatting';
+import { requireLogin } from '@/lib/auth/guard';
 
 export async function GET(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const { searchParams } = new URL(req.url);

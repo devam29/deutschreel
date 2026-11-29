@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { detectCefrFromFilename, ingestPdfBuffer } from '@/lib/pdf-ingest';
 import type { DbCefrLevel } from '@/db/seed-units';
+import { requireLogin } from '@/lib/auth/guard';
 
 export const maxDuration = 60;
 
@@ -14,6 +15,8 @@ function normalizeLevel(raw: string | undefined | null, fileName: string): DbCef
 }
 
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const contentType = req.headers.get('content-type') || '';
     let fileName = 'syllabus.pdf';

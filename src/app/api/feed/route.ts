@@ -6,6 +6,7 @@ import {
   type FeedBucket,
 } from '@/lib/feed-mapper';
 import type { ReelCard } from '@/types';
+import { requireLogin } from '@/lib/auth/guard';
 
 const BASE_SELECT = `
   SELECT
@@ -27,6 +28,8 @@ const BASE_SELECT = `
 `;
 
 export async function GET(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const { searchParams } = new URL(req.url);

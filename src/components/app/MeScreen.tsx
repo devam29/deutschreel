@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { FileUp, Gauge, Volume2, VolumeX } from 'lucide-react';
+import { FileUp, Gauge, LogOut, Volume2, VolumeX } from 'lucide-react';
 import { Card } from '@/components/ui/Card';
 import { ProgressBar } from '@/components/ui/ProgressBar';
 import { PressButton } from '@/components/ui/PressButton';
@@ -21,6 +21,11 @@ function Stat({ value, label, color }: { value: string; label: string; color: st
       <span className="text-[14px] font-bold text-ink-3">{label}</span>
     </Card>
   );
+}
+
+async function logOut() {
+  await fetch('/api/logout', { method: 'POST' }).catch(() => null);
+  window.location.replace('/login');
 }
 
 export function MeScreen() {
@@ -143,6 +148,10 @@ export function MeScreen() {
             <PressButton variant="secondary" fullWidth onClick={openSyllabusImport}>
               <FileUp className="h-5 w-5" aria-hidden="true" />
               Import a syllabus PDF
+            </PressButton>
+            <PressButton variant="secondary" fullWidth onClick={() => void logOut()} className="mt-3">
+              <LogOut className="h-5 w-5" aria-hidden="true" />
+              Log out on this device
             </PressButton>
           </div>
         </Card>

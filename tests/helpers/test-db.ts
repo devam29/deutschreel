@@ -17,6 +17,23 @@ export async function createTestDb(): Promise<DbClient & { pg: PGlite }> {
     async exec(sql: string) {
       await pg.exec(sql);
     },
+    async transaction<T>(fn: (tx: DbClient) => Promise<T>): Promise<T> {
+      return (await pg.transaction((t) => {
+        const tx: DbClient = {
+          mode: 'pglite',
+          query: async <R,>(sql: string, params: unknown[] = []) => {
+            const res = await t.query<R>(sql, params);
+            return { rows: res.rows, rowCount: res.affectedRows ?? res.rows.length };
+          },
+          exec: async (sql: string) => {
+            await t.exec(sql);
+          },
+          transaction: (inner) => inner(tx),
+          close: async () => {},
+        };
+        return fn(tx);
+      })) as T;
+    },
     async close() {
       await pg.close();
     },

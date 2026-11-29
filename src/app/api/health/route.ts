@@ -1,8 +1,11 @@
 import { NextResponse } from 'next/server';
 import { ensureDbReady, getDbMode } from '@/db/client';
 import { hasGeminiKey } from '@/lib/gemini';
+import { requireLogin } from '@/lib/auth/guard';
 
-export async function GET() {
+export async function GET(req: Request) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const [unitsRes, itemsRes, grammarRes] = await Promise.all([

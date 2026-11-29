@@ -3,6 +3,7 @@ import { ensureDbReady } from '@/db/client';
 import { aiCall } from '@/lib/ai/gateway';
 import { toPlayableAudio } from '@/lib/ai/wav';
 import { hasGeminiKey } from '@/lib/gemini';
+import { requireLogin } from '@/lib/auth/guard';
 
 const TTS_MODEL = 'gemini-2.5-flash-preview-tts';
 
@@ -12,6 +13,8 @@ const TTS_MODEL = 'gemini-2.5-flash-preview-tts';
  * and the browser's free German voice takes over (see src/utils/audio.ts).
  */
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   const browserVoice = () => NextResponse.json({ audioBase64: null, mode: 'browser' });
   try {
     const body = (await req.json()) as { text?: string };

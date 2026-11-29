@@ -4,11 +4,14 @@ import { usageSummary } from '@/lib/ai/meter';
 import { listFacts } from '@/lib/friday/memory';
 import { QUIET_MODES, type QuietMode } from '@/lib/friday/types';
 import { hasGeminiKey } from '@/lib/gemini';
+import { requireLogin } from '@/lib/auth/guard';
 
 // Everything the Me tab shows about Friday: budget, quiet mode, memory.
 export const dynamic = 'force-dynamic';
 
-export async function GET() {
+export async function GET(req: Request) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const quiet = await db.query<{ friday_quiet: string }>(`SELECT friday_quiet FROM user_stats WHERE id = 1`);
@@ -24,6 +27,8 @@ export async function GET() {
 }
 
 export async function PATCH(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const body = (await req.json().catch(() => null)) as { quiet?: QuietMode } | null;
     if (!body?.quiet || !QUIET_MODES.includes(body.quiet)) {

@@ -4,6 +4,7 @@ import { usageSummary } from '@/lib/ai/meter';
 import { cardFor, chat, comment, roleplay, scenes, writeCheck, type ChatRequest } from '@/lib/friday/brain';
 import type { ChatTurn, QuickChip, Trigger } from '@/lib/friday/types';
 import { hasGeminiKey } from '@/lib/gemini';
+import { requireLogin } from '@/lib/auth/guard';
 
 /*
  * Friday's single door (server only: the Gemini key never reaches the browser).
@@ -20,6 +21,8 @@ const wholeNumber = (v: unknown): number | undefined => {
 };
 
 export async function GET(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const db = await ensureDbReady();
     const q = req.nextUrl.searchParams;
@@ -37,6 +40,8 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const body = (await req.json().catch(() => null)) as Record<string, unknown> | null;
     const mode = body?.mode;

@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { AppStateProvider } from './AppStateProvider';
 import { ShellChrome } from './ShellChrome';
+import { AuthWatch } from '@/components/auth/AuthWatch';
 
 /*
  * The frame around every page: a phone-width column (centred on a laptop),
@@ -11,6 +12,7 @@ import { ShellChrome } from './ShellChrome';
 export function AppShell({ children }: { children: ReactNode }) {
   return (
     <AppStateProvider>
+      <AuthWatch />
       <ShellChrome>{children}</ShellChrome>
     </AppStateProvider>
   );

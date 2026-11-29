@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { ensureDbReady } from '@/db/client';
 import { remember } from '@/lib/friday/brain';
 import { forgetFact } from '@/lib/friday/memory';
+import { requireLogin } from '@/lib/auth/guard';
 
 /*
  *   POST   { messages: string[] }  after a chat: keep a few durable facts from what Dev said
@@ -9,6 +10,8 @@ import { forgetFact } from '@/lib/friday/memory';
  */
 
 export async function POST(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const body = (await req.json().catch(() => null)) as { messages?: unknown } | null;
     const messages = Array.isArray(body?.messages) ? body.messages.filter((m): m is string => typeof m === 'string') : [];
@@ -21,6 +24,8 @@ export async function POST(req: NextRequest) {
 }
 
 export async function DELETE(req: NextRequest) {
+  const denied = await requireLogin(req);
+  if (denied) return denied;
   try {
     const id = Number(req.nextUrl.searchParams.get('id'));
     if (!Number.isInteger(id) || id <= 0) return NextResponse.json({ error: 'id is required' }, { status: 400 });

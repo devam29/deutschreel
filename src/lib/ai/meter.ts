@@ -43,8 +43,11 @@ export async function reserveCall(
 ): Promise<{ id: number } | { capped: CapReason }> {
   const day = learningDate(now);
   const month = `${day.slice(0, 7)}-%`;
-  // One statement = check and insert together, so parallel requests can't all slip past the cap.
-  const r = await db.query<{ id: number }>(
+  // Check and insert behind one lock, so parallel requests can't all slip past a cap
+  // (online, requests really do run side by side).
+  const r = await db.transaction(async (tx) => {
+    await tx.query(`SELECT pg_advisory_xact_lock(7002)`);
+    return tx.query<{ id: number }>(
     `INSERT INTO ai_calls (day, mode, model, status, cost_usd)
      SELECT $1::text, $2::text, $3::text, 'pending', $4::float8
      WHERE (SELECT COUNT(*) FROM ai_calls WHERE day = $1::text) < $5::int
@@ -52,7 +55,8 @@ export async function reserveCall(
        AND ($2::text <> 'voice' OR (SELECT COUNT(*) FROM ai_calls WHERE day = $1::text AND mode = 'voice') < $8::int)
      RETURNING id`,
     [day, call.mode, call.model, call.estimateUsd, dailyCallCap(), month, monthlyBudgetUsd(), voiceDailyCap()]
-  );
+    );
+  });
   if (r.rows[0]) return { id: Number(r.rows[0].id) };
   const u = await usageSummary(db, now);
   if (u.monthUsd + call.estimateUsd > u.budgetUsd) return { capped: 'monthly-cap' };
