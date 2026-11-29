@@ -31,6 +31,18 @@ const devanagari = Noto_Sans_Devanagari({
 export const metadata: Metadata = {
   title: 'DeutschReel',
   description: 'Your personal German tutor: one clear mission a day, from A1 to B1.',
+  applicationName: 'DeutschReel',
+  icons: {
+    icon: [
+      { url: '/icons/favicon-32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+    ],
+    apple: '/icons/apple-touch-icon.png',
+  },
+  // iPhone: open full screen from the Home Screen, content reaching under the status bar.
+  appleWebApp: { capable: true, title: 'Deutsch', statusBarStyle: 'black-translucent' },
+  other: { 'apple-mobile-web-app-capable': 'yes' },
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {

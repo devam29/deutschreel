@@ -13,7 +13,8 @@ export function ShellChrome({ children }: { children: ReactNode }) {
   const fullScreen = FULL_SCREEN.some((p) => pathname === p || pathname.startsWith(`${p}/`));
   return (
     <>
-      <div className="relative mx-auto min-h-dvh w-full max-w-[480px] overflow-x-clip">
+      <div aria-hidden="true" className="dr-status-bar" />
+      <div className="relative mx-auto min-h-dvh w-full max-w-[480px] overflow-x-clip pt-[var(--safe-top)]">
         <main className={fullScreen ? '' : 'pb-[calc(env(safe-area-inset-bottom,0px)+176px)]'}>{children}</main>
       </div>
       {!fullScreen && <FridayBubble />}

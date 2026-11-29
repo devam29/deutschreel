@@ -113,7 +113,7 @@ export function SyllabusImportModal({
       aria-labelledby="syllabus-modal-title"
       className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4"
     >
-      <div className="w-full sm:max-w-xl rounded-t-3xl sm:rounded-3xl bg-white border border-[#E5E3DC] p-6 space-y-5 max-h-[92vh] overflow-y-auto">
+      <div className="w-full sm:max-w-xl rounded-t-3xl sm:rounded-3xl bg-white border border-[#E5E3DC] p-6 pb-[calc(1.5rem+var(--safe-bottom))] sm:pb-6 space-y-5 max-h-[92dvh] overflow-y-auto">
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="text-xs font-medium text-[#1D4ED8]">

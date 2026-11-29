@@ -22,7 +22,7 @@ export function MissionComplete({
 
   const streakUp = summary.streakAfter > summary.streakBefore;
   return (
-    <div className="flex min-h-dvh flex-col items-center gap-6 px-5 pt-14 pb-10 text-center">
+    <div className="flex dr-screen flex-col items-center gap-6 px-5 pt-14 pb-[calc(2.5rem+var(--safe-bottom))] text-center">
       <div className="relative">
         <div
           aria-hidden="true"

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0D0F1E">
+<title>Offline · DeutschReel</title>
+<style>
+  html, body { margin: 0; background: #0D0F1E; color: #F4F1FF; font-family: Nunito, system-ui, sans-serif; }
+  main { min-height: 100dvh; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+         padding: calc(24px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom)); text-align: center; }
+  h1 { margin: 0; font-size: 28px; font-family: Fredoka, Nunito, system-ui, sans-serif; }
+  p { margin: 0; max-width: 300px; font-size: 16px; line-height: 1.5; color: #C9C5E6; font-weight: 600; }
+  button { min-height: 56px; min-width: 220px; border: 0; border-radius: 20px; background: #EDC85E; color: #1A1030; font: 800 17px/1 Nunito, system-ui, sans-serif;
+           box-shadow: 0 5px 0 #A8862F; cursor: pointer; }
+  button:active { transform: translateY(5px); box-shadow: none; }
+  button:focus-visible { outline: 3px solid #F4F1FF; outline-offset: 3px; }
+  .orb { width: 96px; height: 96px; border-radius: 999px; display: flex; align-items: center; justify-content: center;
+         background: radial-gradient(circle at 35% 30%, #FFB37F, #FF6B3D 70%); box-shadow: 0 0 0 3px rgba(255,179,127,.25), 0 0 32px rgba(255,107,61,.55); }
+</style>
+</head>
+<body>
+<main>
+  <div class="orb" aria-hidden="true">
+    <svg width="58" height="58" viewBox="0 0 44 44">
+      <ellipse cx="15" cy="19" rx="3.6" ry="4.4" fill="#1A1030"/><ellipse cx="29" cy="19" rx="3.6" ry="4.4" fill="#1A1030"/>
+      <circle cx="16.3" cy="17.4" r="1.3" fill="#fff"/><circle cx="30.3" cy="17.4" r="1.3" fill="#fff"/>
+      <path d="M15 31c4-3 10-3 14 0" stroke="#1A1030" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <h1>You're offline</h1>
+  <p lang="de">Kein Internet.</p>
+  <p>Your progress is safe. Connect to the internet and carry on where you left off.</p>
+  <button type="button" onclick="location.reload()">Try again</button>
+</main>
+<script>
+  // Back online: open the page by itself.
+  addEventListener('online', function () { location.reload(); });
+</script>
+</body>
+</html>

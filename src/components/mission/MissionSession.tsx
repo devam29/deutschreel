@@ -113,7 +113,7 @@ export function MissionSession() {
 
   if (error && !mission) {
     return (
-      <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
+      <div className="flex dr-screen flex-col items-center justify-center gap-4 px-6 text-center">
         <FridayOrb size="lg" />
         <p className="text-[16px] font-semibold text-ink">{error}</p>
         <PressButton onClick={() => void load()}>Try again</PressButton>
@@ -122,7 +122,7 @@ export function MissionSession() {
   }
   if (!mission) {
     return (
-      <div className="flex min-h-dvh items-center justify-center" role="status">
+      <div className="flex dr-screen items-center justify-center" role="status">
         <FridayOrb size="lg" animated label="Loading your mission" />
       </div>
     );
@@ -134,7 +134,7 @@ export function MissionSession() {
 
   if (mission.total === 0) {
     return (
-      <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
+      <div className="flex dr-screen flex-col items-center justify-center gap-4 px-6 text-center">
         <FridayOrb size="lg" />
         <p className="text-[16px] font-semibold text-ink">Nothing to do today. Enjoy Zürich!</p>
         <PressButton href="/">Back to Today</PressButton>
@@ -148,7 +148,7 @@ export function MissionSession() {
   const word = step.kind === 'review' || step.kind === 'new' ? step.word : null;
 
   return (
-    <div className="relative flex min-h-dvh flex-col gap-4 px-5 pt-6 pb-8">
+    <div className="relative flex dr-screen flex-col gap-4 px-5 pt-6 pb-[calc(2rem+var(--safe-bottom))]">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute top-[120px] left-[50px] h-[300px] w-[300px] rounded-full"

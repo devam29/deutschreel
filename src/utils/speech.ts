@@ -33,9 +33,18 @@ function recognitionClass(): (new () => Recognition) | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-/** The mic button is for the laptop (a phone keyboard already has its own). */
+/**
+ * iPhone/iPad app opened from the Home Screen. Apple's speech recognition does
+ * not work reliably there (it can listen forever and return nothing).
+ */
+export function isIosHomeScreenApp(): boolean {
+  return typeof navigator !== 'undefined' && (navigator as Navigator & { standalone?: boolean }).standalone === true;
+}
+
+export const IOS_MIC_HINT = 'In the iPhone app, tap into the text field and use the microphone on your keyboard.';
+
 export function micAvailable(): boolean {
-  return Boolean(recognitionClass()) && window.matchMedia('(pointer: fine)').matches;
+  return Boolean(recognitionClass()) && !isIosHomeScreenApp();
 }
 
 /** Listens for one sentence. Returns a stop function. */

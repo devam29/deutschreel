@@ -180,7 +180,7 @@ export function PlacementCheck() {
 
   if (phase === 'loading' || phase === 'saving') {
     return (
-      <div className="flex min-h-dvh flex-col items-center justify-center gap-4" role="status">
+      <div className="flex dr-screen flex-col items-center justify-center gap-4" role="status">
         <FridayOrb size="lg" animated label={phase === 'saving' ? 'Working out your level' : 'Loading the level check'} />
         {phase === 'saving' && <p className="text-[15px] font-bold text-ink-2">Working out your level…</p>}
       </div>
@@ -189,7 +189,7 @@ export function PlacementCheck() {
 
   if (phase === 'error' || !check) {
     return (
-      <div className="flex min-h-dvh flex-col items-center justify-center gap-4 px-6 text-center">
+      <div className="flex dr-screen flex-col items-center justify-center gap-4 px-6 text-center">
         <FridayOrb size="lg" />
         <p className="text-[16px] font-semibold text-ink">{error ?? 'Something went wrong.'}</p>
         <PressButton onClick={() => void load()}>Try again</PressButton>
@@ -202,7 +202,7 @@ export function PlacementCheck() {
 
   if (phase === 'intro') {
     return (
-      <div className="flex min-h-dvh flex-col gap-6 px-5 pt-14 pb-10">
+      <div className="flex dr-screen flex-col gap-6 px-5 pt-14 pb-[calc(2.5rem+var(--safe-bottom))]">
         <div className="flex items-end gap-3.5">
           <FridayOrb size="lg" />
           <p className="rounded-[20px_20px_20px_6px] border border-[color:var(--line)] bg-surface px-3.5 py-3 text-[15px] font-semibold leading-snug text-ink">
@@ -250,7 +250,7 @@ export function PlacementCheck() {
   if (phase === 'result' && result) {
     const moved = result.fastTracked.sampled + result.fastTracked.bulk;
     return (
-      <div className="flex min-h-dvh flex-col gap-6 px-5 pt-12 pb-10">
+      <div className="flex dr-screen flex-col gap-6 px-5 pt-12 pb-[calc(2.5rem+var(--safe-bottom))]">
         <div className="flex flex-col items-center gap-3 text-center">
           <FridayOrb size="lg" animated className="scale-110" />
           <p className="text-[12px] font-extrabold tracking-[0.08em] text-ink-3">YOUR LEVEL</p>
@@ -309,7 +309,7 @@ export function PlacementCheck() {
   const q = check.grammar[gi];
 
   return (
-    <div className="relative flex min-h-dvh flex-col gap-4 px-5 pt-6 pb-8">
+    <div className="relative flex dr-screen flex-col gap-4 px-5 pt-6 pb-[calc(2rem+var(--safe-bottom))]">
       <div className="relative flex items-center gap-3">
         <Link
           href="/"

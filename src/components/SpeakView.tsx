@@ -1,5 +1,6 @@
 'use client';
 
+import { IOS_MIC_HINT, isIosHomeScreenApp } from '@/utils/speech';
 import { useEffect, useRef, useState } from 'react';
 import { AlertCircle, Loader2, Mic, MicOff, Send, Volume2 } from 'lucide-react';
 import type { RoleplayMessage, RoleplayScenario, SpeakingMistakeLog } from '@/types';
@@ -73,6 +74,11 @@ export function SpeakView({
     if (isListening) {
       recognitionRef.current?.stop();
       setIsListening(false);
+      return;
+    }
+
+    if (isIosHomeScreenApp()) {
+      setErrorMsg(IOS_MIC_HINT);
       return;
     }
 

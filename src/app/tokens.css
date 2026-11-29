@@ -190,3 +190,24 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Installed phone app: stay clear of the notch and the home bar ---------- */
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+/* A full-height screen inside the shell (which already leaves the top free). */
+.dr-screen {
+  min-height: calc(100dvh - var(--safe-top));
+}
+.dr-screen-fixed {
+  height: calc(100dvh - var(--safe-top));
+}
+/* Covers the status bar area, so scrolled text doesn't run behind the clock. */
+.dr-status-bar {
+  position: fixed;
+  inset: 0 0 auto;
+  height: var(--safe-top);
+  background: var(--bg);
+  z-index: 60;
+}

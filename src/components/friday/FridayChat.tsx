@@ -243,7 +243,7 @@ export function FridayChat() {
   const locked = Boolean(mustType) && tab === 'roleplay';
 
   return (
-    <div className="flex h-dvh flex-col">
+    <div className="flex dr-screen-fixed flex-col">
       <header className="flex items-center gap-3 border-b border-[color:var(--line)] px-3 pt-4 pb-3">
         <Link
           href={fromMission ? '/mission' : '/'}
