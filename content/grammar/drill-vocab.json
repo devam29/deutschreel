@@ -2653,5 +2653,749 @@
   "guenstig",
   "suchen",
   "wohnung"
+ ],
+ "adjectives-no-article.118880e7": [
+  "kalt",
+  "trinken",
+  "wasser"
+ ],
+ "adjectives-no-article.95644ed9": [
+  "aufstehen",
+  "frisch",
+  "gesund",
+  "milch"
+ ],
+ "adjectives-no-article.2aaa9781": [
+  "gut",
+  "heiss",
+  "kaffee",
+  "schmecken"
+ ],
+ "adjectives-no-article.81d28431": [
+  "nachbar",
+  "nett"
+ ],
+ "adjectives-no-article.5a1c7dd4": [
+  "aufstehen",
+  "brot",
+  "frisch",
+  "gern"
+ ],
+ "adjectives-no-article.e1711033": [
+  "bleiben",
+  "schlecht",
+  "wetter",
+  "zumachen"
+ ],
+ "adjectives-no-article.9843231f": [
+  "mitbringen",
+  "sprechen"
+ ],
+ "adjectives-no-article.0ae7d589": [
+  "gruen",
+  "moegen",
+  "tee"
+ ],
+ "adjectives-no-article.62486721": [
+  "geben",
+  "neu",
+  "wohnung"
+ ],
+ "adjectives-no-article.05932cd5": [
+  "lang",
+  "lange",
+  "sehen",
+  "zug"
+ ],
+ "adjectives-no-article.180776ef": [
+  "freundlich",
+  "gruss",
+  "mitbringen"
+ ],
+ "adjectives-no-article.bc510722": [
+  "kaffee",
+  "schwarz",
+  "trinken"
+ ],
+ "adjectives-no-article.f49af39f": [
+  "nett",
+  "suchen"
+ ],
+ "adjectives-no-article.fc90b3a0": [
+  "aufstehen",
+  "bier",
+  "kalt",
+  "trinken"
+ ],
+ "adjectives-no-article.9eb663f7": [
+  "geben",
+  "neu",
+  "student"
+ ],
+ "adjectives-no-article.10745d89": [
+  "brot",
+  "essen",
+  "frisch",
+  "gern"
+ ],
+ "adjectives-no-article.39f9c647": [
+  "kaffee",
+  "kalt",
+  "trinken"
+ ],
+ "adjectives-no-article.b8035d7a": [
+  "kommen",
+  "neu",
+  "student"
+ ],
+ "adjectives-no-article.470f3ad1": [
+  "gern",
+  "heissen",
+  "moegen",
+  "tee",
+  "trinken"
+ ],
+ "adjectives-no-article.b0e6a5a2": [
+  "billig",
+  "ch-billett",
+  "fahrkarte",
+  "guenstig",
+  "ticket"
+ ],
+ "dative-verbs-objects.a266beb5": [
+  "blume",
+  "mutter",
+  "schenken"
+ ],
+ "dative-verbs-objects.72f2c101": [
+  "buch",
+  "koennen",
+  "leihen"
+ ],
+ "dative-verbs-objects.2bc2fad0": [
+  "aufgabe",
+  "erklaeren",
+  "student"
+ ],
+ "dative-verbs-objects.3f50c1df": [
+  "wohnung",
+  "zeigen"
+ ],
+ "dative-verbs-objects.a1aa661f": [
+  "bringen",
+  "gast",
+  "kaffee"
+ ],
+ "dative-verbs-objects.dbaf98e3": [
+  "aufstehen",
+  "geben",
+  "gleich",
+  "schluessel",
+  "wo"
+ ],
+ "dative-verbs-objects.9fc0de22": [
+  "einkaufen",
+  "postkarte",
+  "schicken"
+ ],
+ "dative-verbs-objects.defddf52": [
+  "aufstehen",
+  "zeigen"
+ ],
+ "dative-verbs-objects.ebb49ab3": [
+  "erklaeren"
+ ],
+ "dative-verbs-objects.0e8c0120": [
+  "aufstehen",
+  "geben",
+  "geld",
+  "mann"
+ ],
+ "dative-verbs-objects.ec3a0421": [
+  "datei",
+  "schicken"
+ ],
+ "dative-verbs-objects.1b102fba": [
+  "gast",
+  "zeigen",
+  "zimmer"
+ ],
+ "dative-verbs-objects.a5d7250e": [
+  "leihen"
+ ],
+ "dative-verbs-objects.9038f31a": [
+  "apfel",
+  "geben",
+  "kind"
+ ],
+ "dative-verbs-objects.d8310917": [
+  "aufgabe",
+  "erklaeren"
+ ],
+ "dative-verbs-objects.730a589f": [
+  "adresse",
+  "geben",
+  "koennen"
+ ],
+ "dative-verbs-objects.6343826c": [
+  "caf",
+  "empfehlen"
+ ],
+ "dative-verbs-objects.7c1ed680": [
+  "bringen",
+  "morgen"
+ ],
+ "dative-verbs-objects.c2d96242": [
+  "adresse",
+  "koennen",
+  "schicken"
+ ],
+ "dative-verbs-objects.22fb9a95": [
+  "gast",
+  "kueche",
+  "zeigen"
+ ],
+ "verbs-with-prepositions.bf3fe632": [
+  "aufstehen",
+  "bus",
+  "warten"
+ ],
+ "verbs-with-prepositions.044debcd": [
+  "physik",
+  "sich-anziehen",
+  "sich-interessieren"
+ ],
+ "verbs-with-prepositions.34206a63": [
+  "aufstehen",
+  "sich-freuen",
+  "wochenende"
+ ],
+ "verbs-with-prepositions.3e2d364b": [
+  "anbieten",
+  "denken"
+ ],
+ "verbs-with-prepositions.c5ec4750": [
+  "anbieten",
+  "kurs",
+  "nehmen",
+  "teilen"
+ ],
+ "verbs-with-prepositions.c50abbc0": [
+  "warten"
+ ],
+ "verbs-with-prepositions.07453c31": [
+  "traeumen",
+  "wohnung"
+ ],
+ "verbs-with-prepositions.e86200bc": [
+  "aufstehen",
+  "geschenk",
+  "sich-freuen"
+ ],
+ "verbs-with-prepositions.16e372f2": [
+  "denken",
+  "pruefung"
+ ],
+ "verbs-with-prepositions.d6a6770c": [
+  "aufstehen",
+  "warten"
+ ],
+ "verbs-with-prepositions.5a6c8034": [
+  "beginnen",
+  "sich-bewerben",
+  "stelle",
+  "umziehen"
+ ],
+ "verbs-with-prepositions.e8c09065": [
+  "aufstehen",
+  "freundin",
+  "meinen",
+  "warten"
+ ],
+ "verbs-with-prepositions.b7a9a5d3": [
+  "kunst",
+  "sich-anziehen",
+  "sich-interessieren"
+ ],
+ "verbs-with-prepositions.8f5f3109": [
+  "aufstehen",
+  "warten",
+  "zug"
+ ],
+ "verbs-with-prepositions.aad031af": [
+  "anbieten",
+  "aufstehen",
+  "denken",
+  "morgen",
+  "pruefung"
+ ],
+ "verbs-with-prepositions.a6dd86b1": [
+  "aufstehen",
+  "warten"
+ ],
+ "verbs-with-prepositions.a0a7b69a": [
+  "anbieten",
+  "musik",
+  "sich-anziehen",
+  "sich-interessieren"
+ ],
+ "verbs-with-prepositions.427dffc2": [
+  "aufstehen",
+  "ferien",
+  "sich-freuen"
+ ],
+ "verbs-with-prepositions.39985fec": [
+  "aufstehen",
+  "ch-tram",
+  "strassenbahn",
+  "warten"
+ ],
+ "verbs-with-prepositions.f7333dec": [
+  "aufstehen",
+  "ferien",
+  "sich-freuen",
+  "urlaub"
+ ],
+ "konjunktiv-polite.c81d22ff": [
+  "bitten",
+  "helfen",
+  "koennen"
+ ],
+ "konjunktiv-polite.1a3024cd": [
+  "einkaufen",
+  "gern",
+  "tee"
+ ],
+ "konjunktiv-polite.b15d9572": [
+  "ch-velo",
+  "leihen"
+ ],
+ "konjunktiv-polite.45e87a87": [
+  "frueher",
+  "kommen",
+  "moeglich",
+  "zumachen"
+ ],
+ "konjunktiv-polite.fbaac69f": [
+  "arzt",
+  "gehen"
+ ],
+ "konjunktiv-polite.6809839e": [
+  "bitten",
+  "unterschreiben"
+ ],
+ "konjunktiv-polite.62fedb5b": [
+  "duerfen",
+  "fragen",
+  "kurz"
+ ],
+ "konjunktiv-polite.adde25a2": [
+  "aufstehen",
+  "helfen",
+  "koennen"
+ ],
+ "konjunktiv-polite.1f9ee248": [
+  "bezahlen",
+  "gern"
+ ],
+ "konjunktiv-polite.bc4e87ce": [
+  "einkaufen",
+  "gern",
+  "tisch"
+ ],
+ "konjunktiv-polite.2a8e5d5b": [
+  "anbieten",
+  "heute",
+  "miete",
+  "stelle",
+  "zahlen"
+ ],
+ "konjunktiv-polite.f422271e": [
+  "helfen",
+  "koennen"
+ ],
+ "konjunktiv-polite.5de3e63d": [
+  "broetchen",
+  "einkaufen",
+  "gern"
+ ],
+ "konjunktiv-polite.1322e16f": [
+  "bitten",
+  "fenster",
+  "zumachen"
+ ],
+ "konjunktiv-polite.70721b82": [
+  "bitten",
+  "helfen",
+  "koennen"
+ ],
+ "konjunktiv-polite.01237d99": [
+  "einkaufen",
+  "gern",
+  "kaffee",
+  "wollen"
+ ],
+ "konjunktiv-polite.59662555": [
+  "bitten",
+  "koennen",
+  "wiederholen"
+ ],
+ "konjunktiv-polite.82421287": [
+  "bitten",
+  "schreiben"
+ ],
+ "konjunktiv-polite.8b216540": [
+  "bitten",
+  "koennen",
+  "wiederholen"
+ ],
+ "konjunktiv-polite.2cade372": [
+  "ch-billett",
+  "fahrkarte",
+  "gern",
+  "moechten",
+  "ticket"
+ ],
+ "indirect-questions.aea867f7": [
+  "kommen",
+  "weiss"
+ ],
+ "indirect-questions.a41b8d87": [
+  "aufstehen",
+  "bahnhof",
+  "wissen",
+  "wo"
+ ],
+ "indirect-questions.1782597e": [
+  "bus",
+  "fahren",
+  "wann",
+  "wissen"
+ ],
+ "indirect-questions.b6cfe81e": [
+  "fragen",
+  "zeit"
+ ],
+ "indirect-questions.f63b2e82": [
+  "koennen",
+  "kosten",
+  "sagen",
+  "viel",
+  "wie"
+ ],
+ "indirect-questions.5651e9b0": [
+  "ankommen",
+  "aufstehen",
+  "fragen"
+ ],
+ "indirect-questions.98585658": [
+  "aufstehen",
+  "laden",
+  "offen",
+  "wissen"
+ ],
+ "indirect-questions.29e84363": [
+  "aufstehen",
+  "toilette",
+  "wissen",
+  "wo"
+ ],
+ "indirect-questions.614275c1": [
+  "machen",
+  "warum",
+  "weiss"
+ ],
+ "indirect-questions.3755dd4a": [
+  "bitten",
+  "koennen",
+  "kommen",
+  "sagen"
+ ],
+ "indirect-questions.bae8bbac": [
+  "kommen"
+ ],
+ "indirect-questions.4abe7b95": [
+  "beginnen",
+  "kurs",
+  "wann"
+ ],
+ "indirect-questions.8e73d840": [
+  "bezahlen",
+  "koennen",
+  "wissen",
+  "wo"
+ ],
+ "indirect-questions.3b926431": [
+  "wissen",
+  "wo",
+  "wohnen"
+ ],
+ "indirect-questions.085623c4": [
+  "aufstehen",
+  "frei",
+  "platz",
+  "wissen"
+ ],
+ "indirect-questions.3c00e1aa": [
+  "beginnen",
+  "fragen",
+  "verspaetung",
+  "wann",
+  "zug"
+ ],
+ "indirect-questions.19bbe790": [
+  "aufstehen",
+  "post",
+  "wissen",
+  "wo"
+ ],
+ "indirect-questions.e3aebde4": [
+  "beginnen",
+  "weiss",
+  "zeit"
+ ],
+ "indirect-questions.3ed258eb": [
+  "abfahren",
+  "fahren",
+  "wann",
+  "wissen",
+  "zug"
+ ],
+ "indirect-questions.2274d32b": [
+  "aufstehen",
+  "geoeffnet",
+  "heute",
+  "offen",
+  "weiss"
+ ],
+ "zu-infinitive.5131724e": [
+  "kochen",
+  "zeit",
+  "zumachen"
+ ],
+ "zu-infinitive.89574f1f": [
+  "frueh",
+  "versuchen"
+ ],
+ "zu-infinitive.af66a65b": [
+  "vergessen"
+ ],
+ "zu-infinitive.a0b72311": [
+  "aufstehen",
+  "schoen",
+  "sehen",
+  "zumachen"
+ ],
+ "zu-infinitive.c21c7aae": [
+  "anbieten",
+  "putzen",
+  "wohnung",
+  "zumachen"
+ ],
+ "zu-infinitive.af5cfe30": [
+  "beginnen",
+  "heute",
+  "lust"
+ ],
+ "zu-infinitive.198561c0": [
+  "moechten",
+  "schlafen",
+  "zumachen"
+ ],
+ "zu-infinitive.92e0c66c": [
+  "aufstehen",
+  "hoeren",
+  "rauchen",
+  "zumachen"
+ ],
+ "zu-infinitive.ae60cd44": [
+  "abend",
+  "gehen",
+  "heute",
+  "schwimmen",
+  "zumachen"
+ ],
+ "zu-infinitive.954c31fa": [
+  "einkaufen",
+  "planen",
+  "wochenende",
+  "zumachen"
+ ],
+ "zu-infinitive.c0d4aaf0": [
+  "sprechen",
+  "versuchen",
+  "zumachen"
+ ],
+ "zu-infinitive.44945247": [
+  "aufstehen",
+  "puenktlich",
+  "wichtig",
+  "zumachen"
+ ],
+ "zu-infinitive.e774dfb0": [
+  "miete",
+  "vergessen",
+  "zahlen",
+  "zumachen"
+ ],
+ "zu-infinitive.c89a6396": [
+  "aufstehen",
+  "lernen",
+  "meinen",
+  "plan",
+  "planen",
+  "zumachen"
+ ],
+ "zu-infinitive.d9bbd8a6": [
+  "aufraeumen",
+  "aufstehen",
+  "beginnen",
+  "lust"
+ ],
+ "zu-infinitive.d921cbfa": [
+  "koennen",
+  "kommen",
+  "zumachen"
+ ],
+ "zu-infinitive.5e76a6ed": [
+  "anrufen",
+  "vergessen",
+  "zumachen"
+ ],
+ "zu-infinitive.4443db4c": [
+  "aufstehen",
+  "frueh",
+  "versuchen",
+  "zumachen"
+ ],
+ "zu-infinitive.4ad92169": [
+  "kochen",
+  "zeit",
+  "zumachen"
+ ],
+ "zu-infinitive.e68ae073": [
+  "aufstehen",
+  "einkaufen",
+  "finden",
+  "schwer",
+  "schwierig",
+  "wohnung",
+  "zumachen"
+ ],
+ "relative-clauses.eb065c53": [
+  "aufstehen",
+  "fahren",
+  "voll",
+  "zug"
+ ],
+ "relative-clauses.e2da5db4": [
+  "billig",
+  "sollen",
+  "suchen",
+  "wohnung"
+ ],
+ "relative-clauses.22e4d0f4": [
+  "aufstehen",
+  "kennen",
+  "kollege",
+  "neu"
+ ],
+ "relative-clauses.26cc98e1": [
+  "aufstehen",
+  "buch",
+  "hoeren",
+  "liegen",
+  "tisch"
+ ],
+ "relative-clauses.21c8bcac": [
+  "ausmachen",
+  "kommen",
+  "lernen",
+  "student"
+ ],
+ "relative-clauses.d8d562df": [
+  "film",
+  "lang",
+  "sehen"
+ ],
+ "relative-clauses.de6e631e": [
+  "aufstehen",
+  "dort",
+  "mann",
+  "meinen",
+  "vermieter"
+ ],
+ "relative-clauses.4511dd1c": [
+  "aufstehen",
+  "schluessel",
+  "suchen",
+  "weg"
+ ],
+ "relative-clauses.e9d3238a": [
+  "aufstehen",
+  "benutzen",
+  "tag"
+ ],
+ "relative-clauses.3eae6187": [
+  "aufstehen",
+  "draussen",
+  "kind",
+  "laut",
+  "spielen"
+ ],
+ "relative-clauses.588ac6c7": [
+  "dort",
+  "wohnen"
+ ],
+ "relative-clauses.acaf7a72": [
+  "kennen"
+ ],
+ "relative-clauses.360f7b5f": [
+  "gestern",
+  "sich-treffen"
+ ],
+ "relative-clauses.0f035b11": [
+  "bus",
+  "fahren",
+  "kommen"
+ ],
+ "relative-clauses.d8af867d": [
+  "aufstehen",
+  "besuchen",
+  "gut",
+  "kurs"
+ ],
+ "relative-clauses.bd9b9c98": [
+  "aufstehen",
+  "frau",
+  "nett",
+  "oben",
+  "wohnen"
+ ],
+ "relative-clauses.12a6ca9f": [
+  "aufstehen",
+  "film",
+  "gut",
+  "sehen"
+ ],
+ "relative-clauses.083e0db1": [
+  "aufstehen",
+  "klein",
+  "mieten",
+  "zimmer"
+ ],
+ "relative-clauses.12450105": [
+  "aufstehen",
+  "freundlich",
+  "leben",
+  "mann",
+  "nett",
+  "wohnen"
+ ],
+ "relative-clauses.93e63cfd": [
+  "aufstehen",
+  "klein",
+  "mieten",
+  "wohnung"
  ]
 }
