@@ -54,11 +54,11 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
         <div key={t.title} className="flex flex-col gap-2">
           <Label>{t.title}</Label>
           <div className="overflow-x-auto rounded-[16px] bg-inner">
-            <table className="w-full border-collapse text-left text-[14px]">
+            <table className="w-full border-collapse text-left text-[13px]">
               <thead>
                 <tr>
                   {t.head.map((h, i) => (
-                    <th key={i} scope="col" className="px-3 py-2 font-extrabold text-ink-2">
+                    <th key={i} scope="col" className="px-2.5 py-2 font-extrabold text-ink-2">
                       {h}
                     </th>
                   ))}
@@ -69,11 +69,11 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
                   <tr key={i} className="border-t border-[color:var(--line)]">
                     {row.map((cell, k) =>
                       k === 0 ? (
-                        <th key={k} scope="row" className="px-3 py-2 font-bold text-ink-3">
+                        <th key={k} scope="row" className="px-2.5 py-2 font-bold text-ink-3">
                           {cell}
                         </th>
                       ) : (
-                        <td key={k} lang="de" className="px-3 py-2 font-semibold text-ink">
+                        <td key={k} lang="de" className="px-2.5 py-2 font-semibold text-ink">
                           {cell}
                         </td>
                       )

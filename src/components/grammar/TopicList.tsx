@@ -11,7 +11,7 @@ function note(t: TopicRow): { text: string; cls: string } {
   if (t.rusty) return { text: 'Needs work', cls: 'text-streak' };
   if (t.status === 'known') return { text: 'Solid', cls: 'text-das' };
   if (t.due) return { text: 'Review due', cls: 'text-cyan' };
-  if (t.status === 'learning') return { text: t.answers ? 'Learning' : 'From your level', cls: 'text-ink-3' };
+  if (t.status === 'learning') return { text: t.answers || !t.introduced ? 'Learning' : 'From your level', cls: 'text-ink-3' };
   return { text: 'Not started', cls: 'text-ink-3' };
 }
 

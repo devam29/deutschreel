@@ -57,6 +57,7 @@ test('wrong comes back tomorrow; a strong topic waits longer; "known" needs enou
   assert.equal(statusOf(state('x', { mastery: 90, answers: 3 })), 'learning');
   assert.equal(statusOf(state('x', { mastery: 90, answers: 8 })), 'known');
   assert.equal(statusOf(emptyState('x')), 'new');
+  assert.equal(statusOf(state('x', { rusty: true, mastery: 25 })), 'learning', 'a rusty topic shows its score');
 });
 
 /* ---------- Which lesson ---------- */

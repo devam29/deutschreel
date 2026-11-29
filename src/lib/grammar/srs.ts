@@ -64,7 +64,7 @@ export function intervalDays(mastery: number): number {
 
 export function statusOf(s: TopicState): TopicStatus {
   if (s.mastery >= KNOWN_MASTERY && s.answers >= KNOWN_ANSWERS) return 'known';
-  return s.answers > 0 || s.taughtOn || s.assumed ? 'learning' : 'new';
+  return s.answers > 0 || s.taughtOn || s.assumed || s.rusty ? 'learning' : 'new';
 }
 
 /** The topic's state after one judged answer. `wrongToday` = it was already missed today. */
