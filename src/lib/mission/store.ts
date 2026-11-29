@@ -1,6 +1,6 @@
 import type { DbClient } from '@/db/client';
 import { addXp, applyReview, startLearning } from '@/lib/review';
-import { mistakeTypeForCategory, recordMistake } from '@/lib/mistakes';
+import { activeMistakes, mistakeTypeForCategory, recordMistake, recordRight, type MistakeType } from '@/lib/mistakes';
 import { RATING_QUALITY, ratingAction, type Rating } from '@/lib/sm2-preview';
 import { applyMissionCompletion, effectiveStreak } from '@/lib/streak';
 import { learningDate } from '@/lib/zurich-date';
@@ -118,9 +118,14 @@ export async function answerStep(
       xp = a.rating === 'again' && !d.startsLearning ? 0 : LEARN_XP;
       await addXp(db, xp);
     }
+    // A correction card keeps its kind ("case", "verb" …); other cards are vocabulary.
+    const type = (step.word.fix?.type as MistakeType | undefined) ?? 'vocab';
     if (d.mistake) {
       const label = `${step.word.article ? `${step.word.article} ` : ''}${step.word.german}`;
-      await recordMistake(db, { itemId: step.word.itemId, type: 'vocab', label });
+      await recordMistake(db, { itemId: step.word.itemId, type, label }, now);
+    } else if (step.kind === 'review' && !step.learn && a.rating !== 'again') {
+      // Only spaced reviews count as "got it right": a repeat a few cards later proves little.
+      await recordRight(db, { type, itemId: step.word.itemId }, now);
     }
     ({ steps, results } = reschedule(steps, results, input.stepIndex, d.needs, a.rating));
     result = {
@@ -137,19 +142,22 @@ export async function answerStep(
       step.kind === 'grammar-drill' ? a.choiceIndex === step.drill.correctIndex : step.options[a.choiceIndex].isCorrect;
     if (!correct) {
       if (step.kind === 'grammar-drill') {
-        await recordMistake(db, {
-          topicId: step.topicId,
-          type: mistakeTypeForCategory(step.category),
-          label: step.topicTitle,
-        });
+        await recordMistake(
+          db,
+          { topicId: step.topicId, type: mistakeTypeForCategory(step.category), label: step.topicTitle },
+          now
+        );
       } else {
-        await recordMistake(db, {
-          itemId: step.itemId,
-          topicId: step.itemId ? null : `listen:${step.sourceId}`,
-          type: 'listening',
-          label: step.audioText,
-        });
+        await recordMistake(
+          db,
+          { itemId: step.itemId, topicId: step.itemId ? null : `listen:${step.sourceId}`, type: 'listening', label: step.audioText },
+          now
+        );
       }
+    } else if (step.kind === 'grammar-drill') {
+      await recordRight(db, { type: mistakeTypeForCategory(step.category) }, now);
+    } else {
+      await recordRight(db, { type: 'listening', itemId: step.itemId }, now);
     }
     const xp = correct ? CHOICE_XP : 0;
     if (xp) await db.query(`UPDATE user_stats SET xp = xp + $1, updated_at = NOW() WHERE id = 1`, [xp]);
@@ -275,15 +283,8 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
     for (const x of r.rows) states.set(Number(x.item_id), x);
   }
 
-  const mistakeRows = await db.query<{ item_id: number | null; topic_id: string | null; count: number }>(
-    `SELECT item_id, topic_id, count FROM mistakes`
-  );
-  const byItem = new Map<number, number>();
-  const byTopic = new Map<string, number>();
-  for (const m of mistakeRows.rows) {
-    if (m.item_id) byItem.set(Number(m.item_id), (byItem.get(Number(m.item_id)) ?? 0) + Number(m.count));
-    if (m.topic_id) byTopic.set(m.topic_id, (byTopic.get(m.topic_id) ?? 0) + Number(m.count));
-  }
+  // Only mistakes that still count (last 30 days, not cooled down): per word, per grammar type.
+  const mistakes = await activeMistakes(db, now);
 
   const lifeWords = lifeWordSet((await listFacts(db)).map((f) => f.fact));
   const quietRow = await db.query<{ friday_quiet: string }>(`SELECT friday_quiet FROM user_stats WHERE id = 1`);
@@ -291,7 +292,9 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
 
   const clientSteps = steps.map((s, i) => {
     if (s.kind === 'review' || s.kind === 'new') {
-      const mistakeCount = byItem.get(s.word.itemId) ?? 0;
+      const mistakeCount = s.word.fix?.type
+        ? (mistakes.byType.get(s.word.fix.type as MistakeType) ?? 0)
+        : (mistakes.byItem.get(s.word.itemId) ?? 0);
       return {
         ...s,
         intervals: previewForStep(s, states.get(s.word.itemId), appearancesUpTo(steps, i), now),
@@ -300,7 +303,10 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
         lifeWord: !s.word.fix && isLifeWord(s.word.german, lifeWords),
       };
     }
-    const topicCount = s.kind === 'grammar-intro' || s.kind === 'grammar-drill' ? (byTopic.get(s.topicId) ?? 0) : 0;
+    const topicCount =
+      s.kind === 'grammar-intro' || s.kind === 'grammar-drill'
+        ? (mistakes.byType.get(mistakeTypeForCategory(s.category)) ?? 0)
+        : 0;
     return { ...s, friday: fridayLineForStep(s, i, topicCount), mistakeCount: topicCount };
   });
 

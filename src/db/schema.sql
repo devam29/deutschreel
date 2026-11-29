@@ -254,3 +254,27 @@ ALTER TABLE user_stats ADD COLUMN IF NOT EXISTS friday_quiet TEXT NOT NULL DEFAU
 -- Review cards made from Friday's corrections (source_pdf = 'friday').
 ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS fix_wrong TEXT NOT NULL DEFAULT '';
 ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS fix_note TEXT NOT NULL DEFAULT '';
+
+-- ==================== Step 6: mistakes that fade ====================
+-- Every wrong and right answer with its time. Strictness = wrong answers of the last 30 days,
+-- wiped for a word/type after 3 right answers in a row (src/lib/mistakes.ts).
+CREATE TABLE IF NOT EXISTS mistake_events (
+  id SERIAL PRIMARY KEY,
+  mistake_type TEXT NOT NULL,
+  item_id INTEGER REFERENCES lexicon_items(id) ON DELETE CASCADE,
+  correct BOOLEAN NOT NULL,
+  at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_mistake_events_at ON mistake_events (at);
+
+ALTER TABLE lexicon_items ADD COLUMN IF NOT EXISTS fix_type TEXT NOT NULL DEFAULT '';
+
+-- One time only: older mistakes become events, dated when they happened.
+WITH claim AS (
+  INSERT INTO friday_state (key, value) VALUES ('mistake_events_backfilled', '1')
+  ON CONFLICT (key) DO NOTHING RETURNING key
+)
+INSERT INTO mistake_events (mistake_type, item_id, correct, at)
+SELECT m.mistake_type, m.item_id, FALSE, CASE WHEN n = 1 THEN m.first_seen ELSE m.last_seen END
+FROM mistakes m CROSS JOIN LATERAL generate_series(1, m.count) AS n
+WHERE EXISTS (SELECT 1 FROM claim);

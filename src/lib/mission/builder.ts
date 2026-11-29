@@ -216,7 +216,7 @@ export function starterListenSteps(): Extract<MissionStep, { kind: 'listen' }>[]
 const ROW_COLUMNS = `
   l.id, u.cefr_level, l.item_type, l.german_text, l.article_or_pos, l.plural_form,
   l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf, l.ch_note,
-  l.topics->>0 AS topic, l.fix_wrong, l.fix_note`;
+  l.topics->>0 AS topic, l.fix_wrong, l.fix_note, l.fix_type`;
 
 export interface BuiltMission {
   steps: MissionStep[];

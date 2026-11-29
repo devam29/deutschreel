@@ -1,7 +1,7 @@
 import crypto from 'node:crypto';
 import type { DbClient } from '@/db/client';
 import { computeSm2Update } from '@/db/sm2';
-import { recordMistake, type MistakeType } from '@/lib/mistakes';
+import { activeMistakes, recordMistake, recordRight, type MistakeType } from '@/lib/mistakes';
 import { plain } from './diff';
 import { strictnessFor, type Fix } from './types';
 
@@ -78,32 +78,45 @@ async function fixUnit(db: DbClient): Promise<number> {
 
 async function upsertFixCard(
   db: DbClient,
-  card: { sentence: string; english: string; wrong: string; note: string }
+  card: { sentence: string; english: string; wrong: string; note: string; type: string }
 ): Promise<number> {
   const key = `friday:${crypto.createHash('sha1').update(plain(card.sentence)).digest('hex').slice(0, 20)}`;
   const r = await db.query<{ id: number }>(
     `INSERT INTO lexicon_items (unit_id, item_type, german_text, article_or_pos, english_meaning, hindi_bridge_note,
-       frequency_rank, source_pdf, normalized_key, fix_wrong, fix_note)
-     VALUES ($1, 'sentence', $2, 'correction', $3, '', 100000, 'friday', $4, $5, $6)
+       frequency_rank, source_pdf, normalized_key, fix_wrong, fix_note, fix_type)
+     VALUES ($1, 'sentence', $2, 'correction', $3, '', 100000, 'friday', $4, $5, $6, $7)
      ON CONFLICT (normalized_key) DO UPDATE SET english_meaning = EXCLUDED.english_meaning,
-       fix_wrong = EXCLUDED.fix_wrong, fix_note = EXCLUDED.fix_note, is_active = TRUE
+       fix_wrong = EXCLUDED.fix_wrong, fix_note = EXCLUDED.fix_note, fix_type = EXCLUDED.fix_type, is_active = TRUE
      RETURNING id`,
-    [await fixUnit(db), card.sentence, card.english, key, card.wrong, card.note]
+    [await fixUnit(db), card.sentence, card.english, key, card.wrong, card.note, card.type]
   );
   return r.rows[0].id;
 }
 
-/** How often this KIND of mistake has happened altogether (CLAUDE.md: count per mistake type). */
-async function typeTotal(db: DbClient, type: MistakeType): Promise<number> {
-  const r = await db.query<{ n: number }>(`SELECT COALESCE(SUM(count), 0)::int AS n FROM mistakes WHERE mistake_type = $1`, [type]);
-  return Number(r.rows[0]?.n ?? 0);
+/** A kind counts as "right" only if the same message has no correction of that kind. */
+async function saveRights(db: DbClient, fixes: unknown, gotRight: unknown, now: Date): Promise<void> {
+  if (!Array.isArray(gotRight)) return;
+  const wrong = new Set((Array.isArray(fixes) ? (fixes as RawFix[]) : []).map((f) => text(f?.type, 20).toLowerCase()));
+  const right = new Set(gotRight.map((t) => text(t, 20).toLowerCase()));
+  for (const t of right) {
+    if (!FIX_TYPES.includes(t) || t === 'word choice' || wrong.has(t)) continue;
+    await recordRight(db, { type: t as MistakeType }, now);
+  }
 }
 
 /**
  * Checks the AI's corrections against what Dev actually wrote, saves the real
- * ones, and returns them for the "small fixes" card.
+ * ones, and returns them for the "small fixes" card. `gotRight` = kinds of
+ * grammar the AI saw him use correctly (3 in a row cool a mistake down).
  */
-export async function saveFixes(db: DbClient, raw: unknown, userText: string, now: Date = new Date()): Promise<Fix[]> {
+export async function saveFixes(
+  db: DbClient,
+  raw: unknown,
+  userText: string,
+  now: Date = new Date(),
+  gotRight: unknown = []
+): Promise<Fix[]> {
+  await saveRights(db, raw, gotRight, now);
   if (!Array.isArray(raw)) return [];
   const said = ` ${plain(userText)} `;
   const done = new Set<string>();
@@ -135,9 +148,8 @@ export async function saveFixes(db: DbClient, raw: unknown, userText: string, no
 
     const word = text(r.word, 60);
     const item = word && WORD_TYPES.has(type) ? await findWordItem(db, word) : null;
-    let itemCount = 0;
     if (item) {
-      itemCount = await recordMistake(db, { itemId: item.id, type, label: item.german_text });
+      await recordMistake(db, { itemId: item.id, type, label: item.german_text }, now);
       if (!scheduled.has(item.id)) await scheduleAgain(db, item.id, now);
       scheduled.add(item.id);
       fix.saved = 'word';
@@ -148,14 +160,17 @@ export async function saveFixes(db: DbClient, raw: unknown, userText: string, no
         english: text(r.english, 200) || `Correct this: ${wrong}`,
         wrong,
         note: reason,
+        type,
       });
       if (!scheduled.has(cardId)) await scheduleAgain(db, cardId, now);
       scheduled.add(cardId);
       // One row per mistake type ("topic:friday:case"): its count drives Friday's strictness.
-      itemCount = await recordMistake(db, { topicId: 'friday', type, label: `${wrong} → ${right}` });
+      await recordMistake(db, { topicId: 'friday', type, label: `${wrong} → ${right}` }, now);
       fix.saved = 'card';
     }
-    fix.count = type === 'vocab' ? itemCount : await typeTotal(db, type);
+    // Count per mistake type; a word-choice slip on a known word counts for that word.
+    const active = await activeMistakes(db, now);
+    fix.count = type === 'vocab' && item ? (active.byItem.get(item.id) ?? 1) : (active.byType.get(type) ?? 1);
     fix.strictness = strictnessFor(fix.count);
     if (fix.strictness === 'firm') fix.typeThis = right;
     out.push(fix);

@@ -8,7 +8,8 @@ import { extractJsonObject, GEMINI_FLASH_MODEL } from '@/lib/gemini';
 import type { MissionStep, StepResult } from '@/lib/mission/types';
 import { learningDate } from '@/lib/zurich-date';
 import { buildContext, contextText, type FridayContext } from './context';
-import { saveFixes } from './fixes';
+import { FIX_TYPES, saveFixes } from './fixes';
+import { activeMistakes, mistakeTypeForCategory, type MistakeType } from '@/lib/mistakes';
 import { addFacts, listFacts, MAX_NEW_PER_CHAT } from './memory';
 import { CAP_NOTICE, offlineLine } from './static-lines';
 import {
@@ -236,20 +237,23 @@ export interface CommentRequest {
   stepIndex: number;
 }
 
-async function eventText(db: DbClient, req: CommentRequest, row: MissionRowLite, c: FridayContext): Promise<string | null> {
+async function eventText(db: DbClient, req: CommentRequest, row: MissionRowLite, c: FridayContext, now: Date): Promise<string | null> {
   const step = row.steps_json[req.stepIndex];
   if (!step) return null;
   const card = describeStep(step);
   const hidden = `The card on screen is about "${card.title}".`;
   switch (req.trigger) {
     case 'same-mistake': {
-      const r =
+      const active = await activeMistakes(db, now);
+      const before =
         step.kind === 'review' || step.kind === 'new'
-          ? await db.query<{ n: number }>(`SELECT COALESCE(SUM(count), 0)::int AS n FROM mistakes WHERE item_id = $1`, [step.word.itemId])
+          ? step.word.fix?.type
+            ? active.byType.get(step.word.fix.type as MistakeType)
+            : active.byItem.get(step.word.itemId)
           : step.kind === 'grammar-drill' || step.kind === 'grammar-intro'
-            ? await db.query<{ n: number }>(`SELECT COALESCE(SUM(count), 0)::int AS n FROM mistakes WHERE topic_id = $1`, [step.topicId])
-            : { rows: [{ n: 0 }] };
-      const n = Number(r.rows[0]?.n ?? 0) + 1; // this answer included
+            ? active.byType.get(mistakeTypeForCategory(step.category))
+            : 0;
+      const n = (before ?? 0) + 1; // this answer included
       const how = strictnessFor(n);
       return `Dev just got this wrong, for time number ${n}. ${card.detail}\nStrictness: ${how}.${
         how === 'firm' ? ' Call it out and tell him to type the correct German in the box under your comment.' : ''
@@ -295,7 +299,7 @@ export async function comment(db: DbClient, req: CommentRequest, deps: BrainDeps
   const row = await missionRow(db, req.missionId, now);
   if (!row) return { ai: false, lines: [] };
   const c = await buildContext(db, now);
-  const event = await eventText(db, req, row, c);
+  const event = await eventText(db, req, row, c, now);
   if (!event) return { ai: false, lines: [] };
 
   const answer = await ask<string>(
@@ -392,6 +396,12 @@ export async function chat(db: DbClient, req: ChatRequest, deps: BrainDeps = {})
 
 /* ---------- 3. Roleplay ---------- */
 
+const RIGHT_SCHEMA: Schema = {
+  type: Type.ARRAY,
+  items: { type: Type.STRING, enum: FIX_TYPES.filter((t) => t !== 'word choice') },
+};
+const RIGHT_RULE = `In "right", list the kinds of grammar (same names as "type") that this message clearly tested AND he got right, e.g. a correct dative after "mit" = "case". Be strict: only what is really in the message, never a kind you also corrected. Often the list is empty.`;
+
 const FIXES_SCHEMA: Schema = {
   type: Type.ARRAY,
   items: {
@@ -428,7 +438,7 @@ export async function roleplay(db: DbClient, req: ChatRequest, deps: BrainDeps =
   if (!scene || !message) return { ai: false, lines: [{ lang: 'en', text: 'Pick a scene and say something in German.' }] };
   const c = await buildContext(db, now);
 
-  const answer = await ask<{ de: string; en: string; fixes: unknown }>(
+  const answer = await ask<{ de: string; en: string; fixes: unknown; right: unknown }>(
     db,
     'roleplay',
     {
@@ -438,22 +448,23 @@ You are now playing a role: ${scene.role} Address him with "${scene.register}".
 Stay in the role. Reply in German only, 1 or 2 short sentences at level ${c.level}, and keep the scene moving with a question when it fits.
 Then, separately, check Dev's last message for mistakes.
 ${FIX_RULES}
-Answer as JSON {"de": "your reply in role", "en": "its English meaning", "fixes": [...]}.`,
+${RIGHT_RULE}
+Answer as JSON {"de": "your reply in role", "en": "its English meaning", "fixes": [...], "right": [...]}.`,
       user: `${contextText(c)}\n\nScene: ${scene.setting}\nYou opened with: ${scene.opening.de}\n${transcript(req.history)}\nDev now says: ${message}`,
     },
     {
       type: Type.OBJECT,
-      properties: { de: { type: Type.STRING }, en: { type: Type.STRING }, fixes: FIXES_SCHEMA },
-      required: ['de', 'en', 'fixes'],
+      properties: { de: { type: Type.STRING }, en: { type: Type.STRING }, fixes: FIXES_SCHEMA, right: RIGHT_SCHEMA },
+      required: ['de', 'en', 'fixes', 'right'],
     },
     (res) => {
-      const r = json<{ de: string; en: string; fixes: unknown }>(res);
-      return r.de?.trim() ? { de: r.de.trim(), en: r.en?.trim() ?? '', fixes: r.fixes } : null;
+      const r = json<{ de: string; en: string; fixes: unknown; right: unknown }>(res);
+      return r.de?.trim() ? { de: r.de.trim(), en: r.en?.trim() ?? '', fixes: r.fixes, right: r.right } : null;
     },
     deps
   );
   if (!answer.ok) return offline(db, 'roleplay', answer.reason, deps);
-  const fixes = await saveFixes(db, answer.value.fixes, message, now);
+  const fixes = await saveFixes(db, answer.value.fixes, message, now, answer.value.right);
   const lines: Line[] = [{ lang: 'de', text: answer.value.de }];
   if (answer.value.en) lines.push({ lang: 'en', text: answer.value.en });
   return { ai: true, lines, fixes, model: answer.model };
@@ -467,7 +478,7 @@ export async function writeCheck(db: DbClient, req: { message?: string }, deps: 
   if (!message) return { ai: false, lines: [{ lang: 'en', text: 'Write one or two German sentences first.' }] };
   const c = await buildContext(db, now);
 
-  const answer = await ask<{ corrected: string; note: string; fixes: unknown }>(
+  const answer = await ask<{ corrected: string; note: string; fixes: unknown; right: unknown }>(
     db,
     'write-check',
     {
@@ -477,22 +488,25 @@ Dev wrote some German and wants it checked.
 Give the corrected text: change only what is wrong, keep his meaning, words and level.
 ${FIX_RULES}
 Then one short note in your voice (what is solid, or the one pattern to watch).
-Answer as JSON {"corrected": "...", "fixes": [...], "note": "..."}.`,
+${RIGHT_RULE}
+Answer as JSON {"corrected": "...", "fixes": [...], "note": "...", "right": [...]}.`,
       user: `${contextText(c)}\n\nDev's text:\n${message}`,
     },
     {
       type: Type.OBJECT,
-      properties: { corrected: { type: Type.STRING }, fixes: FIXES_SCHEMA, note: { type: Type.STRING } },
-      required: ['corrected', 'fixes', 'note'],
+      properties: { corrected: { type: Type.STRING }, fixes: FIXES_SCHEMA, note: { type: Type.STRING }, right: RIGHT_SCHEMA },
+      required: ['corrected', 'fixes', 'note', 'right'],
     },
     (res) => {
-      const r = json<{ corrected: string; note: string; fixes: unknown }>(res);
-      return r.corrected?.trim() ? { corrected: r.corrected.trim(), note: r.note?.trim() ?? '', fixes: r.fixes } : null;
+      const r = json<{ corrected: string; note: string; fixes: unknown; right: unknown }>(res);
+      return r.corrected?.trim()
+        ? { corrected: r.corrected.trim(), note: r.note?.trim() ?? '', fixes: r.fixes, right: r.right }
+        : null;
     },
     deps
   );
   if (!answer.ok) return offline(db, 'write-check', answer.reason, deps);
-  const fixes = await saveFixes(db, answer.value.fixes, message, now);
+  const fixes = await saveFixes(db, answer.value.fixes, message, now, answer.value.right);
   return {
     ai: true,
     corrected: answer.value.corrected,

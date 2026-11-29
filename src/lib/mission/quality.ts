@@ -25,6 +25,7 @@ export interface LexiconRow {
   /** Friday's correction cards (source_pdf 'friday'). */
   fix_wrong?: string;
   fix_note?: string;
+  fix_type?: string;
 }
 
 export type SkipReason = keyof SkipCounts;
@@ -175,7 +176,7 @@ export function toWordCard(row: LexiconRow): WordCardData {
       exampleEn: '',
       chNote: null,
       level: row.cefr_level,
-      fix: { wrong: row.fix_wrong ?? '', note: row.fix_note ?? '' },
+      fix: { wrong: row.fix_wrong ?? '', note: row.fix_note ?? '', type: row.fix_type || undefined },
     };
   }
   const m = row.german_text.trim().match(ARTICLE_RE);

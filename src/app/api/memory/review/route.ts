@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { ensureDbReady } from '@/db/client';
 import { applyReview } from '@/lib/review';
-import { recordMistake } from '@/lib/mistakes';
+import { recordMistake, recordRight } from '@/lib/mistakes';
 
 export async function POST(req: NextRequest) {
   try {
@@ -48,6 +48,8 @@ export async function POST(req: NextRequest) {
         [itemId]
       );
       await recordMistake(db, { itemId, type: 'vocab', label: word.rows[0]?.german_text ?? '' });
+    } else if (body.action === 'mastered' || body.action === 'fast_tracked') {
+      await recordRight(db, { type: 'vocab', itemId });
     }
 
     return NextResponse.json({ ok: true, itemId, ...result });

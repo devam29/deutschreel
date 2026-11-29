@@ -2,6 +2,7 @@ import type { DbClient } from '@/db/client';
 import { goalCounts } from '@/lib/goal';
 import { effectiveStreak } from '@/lib/streak';
 import { daysBetween, learningDate } from '@/lib/zurich-date';
+import { activeMistakes, type MistakeType } from '@/lib/mistakes';
 import { listFacts } from './memory';
 import { strictnessFor } from './types';
 
@@ -36,9 +37,22 @@ export async function buildContext(db: DbClient, now: Date = new Date()): Promis
   );
   const stats = s.rows[0];
   const goal = await goalCounts(db);
-  const mistakes = await db.query<{ label: string; mistake_type: string; count: number }>(
-    `SELECT label, mistake_type, count FROM mistakes ORDER BY count DESC, last_seen DESC LIMIT 5`
+  // Only mistakes that still count (30 days, not cooled down), most repeated first.
+  const active = await activeMistakes(db, now);
+  const rows = await db.query<{ label: string; mistake_type: MistakeType; item_id: number | null }>(
+    `SELECT label, mistake_type, item_id FROM mistakes ORDER BY last_seen DESC`
   );
+  const seen = new Set<string>();
+  const mistakes = rows.rows
+    .flatMap((m) => {
+      const key = m.item_id === null ? m.mistake_type : `item:${m.item_id}`;
+      const count = (m.item_id === null ? active.byType.get(m.mistake_type) : active.byItem.get(Number(m.item_id))) ?? 0;
+      if (seen.has(key) || count === 0) return [];
+      seen.add(key);
+      return [{ label: m.label.slice(0, 80), type: m.mistake_type, count }];
+    })
+    .sort((a, b) => b.count - a.count)
+    .slice(0, 5);
   const facts = await listFacts(db);
   return {
     level: stats?.current_active_level ?? 'A1.1',
@@ -51,7 +65,7 @@ export async function buildContext(db: DbClient, now: Date = new Date()): Promis
       : 0,
     zurichTime: new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Zurich', weekday: 'long', hour: '2-digit', minute: '2-digit' }).format(now),
     daysSinceLast: await daysSinceLastSession(db, now),
-    mistakes: mistakes.rows.map((m) => ({ label: m.label.slice(0, 80), type: m.mistake_type, count: Number(m.count) })),
+    mistakes,
     facts: facts.slice(0, 10).map((f) => f.fact),
   };
 }

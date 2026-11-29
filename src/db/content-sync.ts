@@ -318,6 +318,10 @@ async function runSync(
     }
   }
 
+  for (const [oldId, newId] of mapping) {
+    await db.query(`UPDATE mistake_events SET item_id = $1 WHERE item_id = $2`, [newId, oldId]);
+  }
+
   // ---- 7. Re-point saved missions (learning steps live there) ----
   let missionsUpdated = 0;
   if (mapping.size) {

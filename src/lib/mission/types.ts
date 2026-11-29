@@ -15,7 +15,7 @@ export interface WordCardData {
   chNote: string | null;
   level: string;
   /** A correction card from Friday: show the English first, ask for the German. */
-  fix?: { wrong: string; note: string };
+  fix?: { wrong: string; note: string; /** Kind of mistake, e.g. "case". */ type?: string };
 }
 
 export interface GrammarDrill {
