@@ -31,13 +31,22 @@ const CHUNK = 400;
 
 export async function tableNames(db: DbClient): Promise<string[]> {
   const r = await db.query<{ table_name: string }>(
-    `SELECT table_name FROM information_schema.tables WHERE table_schema = 'public' AND table_type = 'BASE TABLE' ORDER BY 1`
+    `SELECT table_name FROM information_schema.tables WHERE table_schema = current_schema() AND table_type = 'BASE TABLE' ORDER BY 1`
   );
   return r.rows.map((x) => x.table_name);
 }
 
+/** Writes rows (JSON lines) into a table. */
+export async function insertRows(db: DbClient, table: string, rows: string[]): Promise<void> {
+  for (let i = 0; i < rows.length; i += CHUNK) {
+    await db.query(`INSERT INTO ${table} SELECT * FROM jsonb_populate_recordset(NULL::${table}, $1::jsonb)`, [
+      `[${rows.slice(i, i + CHUNK).join(',')}]`,
+    ]);
+  }
+}
+
 /** Every row as one canonical line of JSON, sorted: two tables are equal when these lists are equal. */
-async function snapshot(db: DbClient, table: string): Promise<string[]> {
+export async function snapshot(db: DbClient, table: string): Promise<string[]> {
   const r = await db.query<{ row: string }>(`SELECT to_jsonb(t)::text AS row FROM ${table} t`);
   return r.rows.map((x) => x.row).sort();
 }
@@ -77,11 +86,7 @@ export async function copyDatabase(
       const report: TableReport[] = [];
       for (const table of TABLES) {
         const rows = await snapshot(from, table);
-        for (let i = 0; i < rows.length; i += CHUNK) {
-          await to.query(`INSERT INTO ${table} SELECT * FROM jsonb_populate_recordset(NULL::${table}, $1::jsonb)`, [
-            `[${rows.slice(i, i + CHUNK).join(',')}]`,
-          ]);
-        }
+        await insertRows(to, table, rows);
         const arrived = await snapshot(to, table);
         report.push({
           table,
@@ -94,7 +99,7 @@ export async function copyDatabase(
       // New rows must continue after the copied ids.
       const serial = await to.query<{ table_name: string; column_name: string }>(
         `SELECT table_name, column_name FROM information_schema.columns
-         WHERE table_schema = 'public' AND column_default LIKE 'nextval(%'`
+         WHERE table_schema = current_schema() AND column_default LIKE 'nextval(%'`
       );
       for (const s of serial.rows) {
         await to.query(
