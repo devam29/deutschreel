@@ -81,7 +81,7 @@
    "verkehr"
   ],
   "english": "to pick up; to collect",
-  "hindi": "लेना",
+  "hindi": "लेने आना; ले आना",
   "hindi_bridge": "",
   "example_de": "Wann kann ich den Schrank bei dir abholen?",
   "example_en": "When can I pick up the cupboard from your place?",
@@ -152,8 +152,8 @@
   "english": "all; everyone",
   "hindi": "सब",
   "hindi_bridge": "",
-  "example_de": "Alles Gute!",
-  "example_en": "All the best!",
+  "example_de": "Sind alle da?",
+  "example_en": "Is everyone here?",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "Alles",
@@ -651,12 +651,12 @@
   "english": "doctor",
   "hindi": "डॉक्टर",
   "hindi_bridge": "डॉक्टर",
-  "example_de": "Morgen habe ich einen Termin bei meiner Ärztin.",
-  "example_en": "Tomorrow I have an appointment with my doctor.",
+  "example_de": "Morgen habe ich einen Termin beim Arzt.",
+  "example_en": "Tomorrow I have a doctor's appointment.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "Ärztin",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "auch",
@@ -917,12 +917,12 @@
   "english": "foreigner",
   "hindi": "विदेशी",
   "hindi_bridge": "",
-  "example_de": "SInd Sie Ausländerin?",
+  "example_de": "Sind Sie Ausländer?",
   "example_en": "Are you a foreigner?",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "Ausländerin",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "ausmachen",
@@ -2351,14 +2351,14 @@
    "grammatik"
   ],
   "english": "the",
-  "hindi": "वह",
+  "hindi": "",
   "hindi_bridge": "",
   "example_de": "Das ist der Mann und das ist die Frau.",
   "example_en": "That is the man and that is the woman.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "der, die, das",
-  "example_source": "gemini"
+  "example_source": "claude"
  },
  {
   "id": "dich",
@@ -2530,7 +2530,7 @@
   ],
   "english": "through",
   "hindi": "के ज़रिए; से होकर",
-  "hindi_bridge": "द्वार",
+  "hindi_bridge": "",
   "example_de": "Am besten gehen Sie durch die Breite Straße.",
   "example_en": "It is best to go through Breite Strasse.",
   "ch_note": "",
@@ -3195,7 +3195,7 @@
    "reisen"
   ],
   "english": "to drive; to go",
-  "hindi": "सवारी करना",
+  "hindi": "गाड़ी चलाना; (गाड़ी से) जाना",
   "hindi_bridge": "",
   "example_de": "Ich fahre mit dem Auto zur Arbeit.",
   "example_en": "I drive to work by car.",
@@ -3373,7 +3373,7 @@
    "alltag"
   ],
   "english": "to find; to think",
-  "hindi": "ढूंढना",
+  "hindi": "पाना; ढूँढ निकालना",
   "hindi_bridge": "",
   "example_de": "Wir müssen den Schlüssel finden.",
   "example_en": "We have to find the key.",
@@ -3799,7 +3799,7 @@
   ],
   "english": "to go; to walk",
   "hindi": "जाना",
-  "hindi_bridge": "गा",
+  "hindi_bridge": "",
   "example_de": "Ich weiß nicht, wie das geht.",
   "example_en": "I don't know how that works.",
   "ch_note": "",
@@ -4000,7 +4000,7 @@
   ],
   "english": "yesterday",
   "hindi": "कल",
-  "hindi_bridge": "ह्यस्",
+  "hindi_bridge": "",
   "example_de": "Gestern war ich krank.",
   "example_en": "Yesterday I was sick.",
   "ch_note": "",
@@ -5386,12 +5386,12 @@
   "english": "teacher",
   "hindi": "शिक्षक; अध्यापक",
   "hindi_bridge": "",
-  "example_de": "Unsere Deutschlehrerin heißt Frau Müller.",
-  "example_en": "Our German teacher is called Ms Müller.",
+  "example_de": "Unser Deutschlehrer heißt Herr Müller.",
+  "example_en": "Our German teacher is called Mr Müller.",
   "ch_note": "",
   "source": "goethe-a1",
-  "example_form": "",
-  "example_source": "goethe"
+  "example_form": "Deutschlehrer",
+  "example_source": "claude"
  },
  {
   "id": "leider",
@@ -6176,7 +6176,7 @@
    "grammatik"
   ],
   "english": "already",
-  "hindi": "पहले ही; क्या ... हो गया",
+  "hindi": "पहले ही; अब तक",
   "hindi_bridge": "",
   "example_de": "Ist das Essen schon fertig?",
   "example_en": "Is the food ready yet?",
@@ -6363,9 +6363,9 @@
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "zieht an",
-   "zog an",
-   "hat angezogen"
+   "zieht sich an",
+   "zog sich an",
+   "hat sich angezogen"
   ],
   "example_form": "mich … anziehen",
   "example_source": "goethe"
@@ -6385,16 +6385,16 @@
   "english": "to shower",
   "hindi": "नहाना",
   "hindi_bridge": "",
-  "example_de": "Ich bade nicht so gern, ich dusche lieber.",
-  "example_en": "I do not really like taking a bath, I prefer to take a shower.",
+  "example_de": "Ich dusche mich jeden Morgen.",
+  "example_en": "I shower every morning.",
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "duscht",
-   "hat geduscht"
+   "duscht sich",
+   "hat sich geduscht"
   ],
   "example_form": "dusche",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "sie",
@@ -8204,12 +8204,12 @@
   "english": "civil servant; official",
   "hindi": "सरकारी कर्मचारी",
   "hindi_bridge": "",
-  "example_de": "Fragen Sie die Beamtin an Schalter acht!",
+  "example_de": "Fragen Sie den Beamten an Schalter acht!",
   "example_en": "Ask the official at counter eight!",
   "ch_note": "",
   "source": "goethe-a1",
-  "example_form": "Beamtin",
-  "example_source": "goethe"
+  "example_form": "Beamten",
+  "example_source": "claude"
  },
  {
   "id": "bein",
@@ -8466,12 +8466,12 @@
   "english": "postage stamp",
   "hindi": "डाक टिकट",
   "hindi_bridge": "",
-  "example_de": "Kaufst du bitte Briefmarken bei der Post.",
+  "example_de": "Kaufst du bitte Briefmarken bei der Post?",
   "example_en": "Could you please buy stamps at the post office.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "Briefmarken",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "cd",
@@ -8509,12 +8509,12 @@
   "english": "boss; manager",
   "hindi": "बॉस",
   "hindi_bridge": "",
-  "example_de": "Wir haben eine neue Chefin.",
-  "example_en": "We have a new female boss.",
+  "example_de": "Wir haben einen neuen Chef.",
+  "example_en": "We have a new boss.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "Chefin",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "dame",
@@ -8573,12 +8573,12 @@
   "english": "disco; club",
   "hindi": "डिस्को",
   "hindi_bridge": "डिस्को",
-  "example_de": "Heute abend gehen wir in die Disco tanzen.",
+  "example_de": "Heute Abend gehen wir in die Disco tanzen.",
   "example_en": "Tonight we are going dancing at the disco.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "Disco",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "doktor",
@@ -9784,7 +9784,7 @@
   ],
   "english": "homework",
   "hindi": "गृहकार्य; होमवर्क",
-  "hindi_bridge": "गृह",
+  "hindi_bridge": "",
   "example_de": "Kannst du mir bei den Hausaufgaben helfen?",
   "example_en": "Can you help me with my homework?",
   "ch_note": "",
@@ -10279,12 +10279,12 @@
   "english": "colleague",
   "hindi": "सहकर्मी",
   "hindi_bridge": "",
-  "example_de": "Wie heißt die neue Kollegin?",
+  "example_de": "Wie heißt der neue Kollege?",
   "example_en": "What is the new colleague's name?",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "konto",
@@ -10412,12 +10412,12 @@
   "english": "customer",
   "hindi": "ग्राहक",
   "hindi_bridge": "",
-  "example_de": "Einen Moment, bitte. Ich habe eine Kundin.",
+  "example_de": "Einen Moment, bitte. Ich habe einen Kunden.",
   "example_en": "One moment, please. I have a customer.",
   "ch_note": "",
   "source": "goethe-a1",
-  "example_form": "",
-  "example_source": "goethe"
+  "example_form": "Kunden",
+  "example_source": "claude"
  },
  {
   "id": "kurs",
@@ -11657,12 +11657,12 @@
   "english": "partner",
   "hindi": "साथी; पार्टनर",
   "hindi_bridge": "पार्टनर",
-  "example_de": "Veronika ist meine Partnerin.",
-  "example_en": "Veronika is my partner.",
+  "example_de": "Peter ist mein Partner.",
+  "example_en": "Peter is my partner.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "partnerin",
@@ -12968,7 +12968,7 @@
    "arbeit"
   ],
   "english": "self-employed; independent",
-  "hindi": "स्वरोज़गार; आत्मनिर्भर",
+  "hindi": "स्वनियोजित; आत्मनिर्भर",
   "hindi_bridge": "",
   "example_de": "Er ist selbstständig.",
   "example_en": "He is self-employed.",
@@ -12997,8 +12997,8 @@
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "meldet an",
-   "hat angemeldet"
+   "meldet sich an",
+   "hat sich angemeldet"
   ],
   "example_form": "mich anmelden",
   "example_source": "goethe"
@@ -13017,17 +13017,17 @@
   "english": "to undress; to take off",
   "hindi": "कपड़े उतारना",
   "hindi_bridge": "",
-  "example_de": "Zieh die Schuhe aus, bitte!",
-  "example_en": "Take off your shoes, please!",
+  "example_de": "Er zieht sich schnell aus.",
+  "example_en": "He gets undressed quickly.",
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "zieht aus",
-   "zog aus",
-   "hat/ist ausgezogen"
+   "zieht sich aus",
+   "zog sich aus",
+   "hat sich ausgezogen"
   ],
-  "example_form": "Zieh … aus",
-  "example_source": "goethe"
+  "example_form": "zieht aus",
+  "example_source": "claude"
  },
  {
   "id": "sich-freuen",
@@ -13048,8 +13048,8 @@
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "freut",
-   "hat gefreut"
+   "freut sich",
+   "hat sich gefreut"
   ],
   "example_form": "freue mich",
   "example_source": "goethe"
@@ -13074,8 +13074,8 @@
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "kümmert",
-   "hat gekümmert"
+   "kümmert sich",
+   "hat sich gekümmert"
   ],
   "example_form": "",
   "example_source": "goethe"
@@ -13095,17 +13095,17 @@
   "english": "to meet",
   "hindi": "मिलना",
   "hindi_bridge": "",
-  "example_de": "Ich treffe in der Stadt einen Kollegen.",
-  "example_en": "I meet a colleague in town.",
+  "example_de": "Wir treffen uns in der Stadt.",
+  "example_en": "We're meeting in town.",
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "trifft",
-   "traf",
-   "hat getroffen"
+   "trifft sich",
+   "traf sich",
+   "hat sich getroffen"
   ],
   "example_form": "treffe",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "sich-vorstellen",
@@ -13127,8 +13127,8 @@
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "stellt vor",
-   "hat vorgestellt"
+   "stellt sich vor",
+   "hat sich vorgestellt"
   ],
   "example_form": "vorstellen",
   "example_source": "goethe"
@@ -13153,8 +13153,8 @@
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "wäscht",
-   "hat gewaschen"
+   "wäscht sich",
+   "hat sich gewaschen"
   ],
   "example_form": "waschen",
   "example_source": "goethe"
@@ -13308,7 +13308,7 @@
   ],
   "english": "menu",
   "hindi": "मेन्यू",
-  "hindi_bridge": "मेन्यू",
+  "hindi_bridge": "",
   "example_de": "Bringen Sie mir die Speisekarte, bitte.",
   "example_en": "Please bring me the menu.",
   "ch_note": "",
@@ -13423,7 +13423,7 @@
   ],
   "english": "tram",
   "hindi": "ट्राम",
-  "hindi_bridge": "ट्राम",
+  "hindi_bridge": "",
   "example_de": "Wo fährt die Straßenbahn ab?",
   "example_en": "Where does the tram leave from?",
   "ch_note": "In Switzerland: das Tram.",
@@ -13445,12 +13445,12 @@
   "english": "student",
   "hindi": "विद्यार्थी; छात्र",
   "hindi_bridge": "स्टूडेंट",
-  "example_de": "Ich bin Studentin.",
+  "example_de": "Ich bin Student.",
   "example_en": "I'm a student.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "studieren",
@@ -14213,12 +14213,12 @@
   "english": "shop assistant; salesperson",
   "hindi": "विक्रेता",
   "hindi_bridge": "",
-  "example_de": "Meine Mutter ist Verkäuferin im Kaufhaus.",
-  "example_en": "My mother is a sales assistant in a department store.",
+  "example_de": "Mein Vater ist Verkäufer im Kaufhaus.",
+  "example_en": "My father is a sales assistant in a department store.",
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "",
-  "example_source": "goethe"
+  "example_source": "claude"
  },
  {
   "id": "verkaufen",

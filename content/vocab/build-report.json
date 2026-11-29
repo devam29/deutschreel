@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-29T05:54:44.501Z",
+ "builtAt": "2026-11-29T05:57:45.295Z",
  "b1": {
   "status": "not enriched yet",
   "wordsWaiting": 1881,
@@ -16,6 +16,11 @@
    "list": "a2",
    "word": "hat angeboten",
    "why": "same verb as \"anbieten\" in the A1 list"
+  },
+  {
+   "list": "a2",
+   "word": "Disko",
+   "why": "second spelling of \"die Disco\", which is already in the A1 list"
   },
   {
    "list": "a2",
@@ -740,14 +745,14 @@
  "rejectedByValidation": 0,
  "written": {
   "a1.json": 667,
-  "a2.json": 539,
+  "a2.json": 538,
   "b1.json": 0,
   "ch.json": 110
  },
  "perLevel": {
   "A1.1": 334,
   "A1.2": 333,
-  "A2.1": 270,
+  "A2.1": 269,
   "A2.2": 269,
   "B1": 0
  },
@@ -759,11 +764,11 @@
   "B1": 0
  },
  "examples": {
-  "goethe": 1184,
-  "gemini": 2,
-  "claude": 130
+  "goethe": 1165,
+  "gemini": 1,
+  "claude": 149
  },
- "hindiBridges": 244,
+ "hindiBridges": 232,
  "chNotes": 53,
  "thisRun": {
   "calls": 0,

@@ -290,10 +290,19 @@ export function cleanForms(raw: string[]): string[] | undefined {
   return parts.length >= 2 && parts.length <= 3 && plain && endsInPerfect ? parts : undefined;
 }
 
-function verbForms(c: Candidate, g: GeminiItem): string[] {
+/** The Goethe lists print "(sich) ärgern … hat geärgert": a learner needs "hat sich geärgert". */
+export function reflexiveForm(form: string): string {
+  if (/sich/.test(form)) return form;
+  const perfect = /^(?:hat\/ist|ist\/hat|hat|ist) (.+)$/.exec(form);
+  if (perfect) return `hat sich ${perfect[1]}`;
+  const [verb, ...rest] = form.split(' ');
+  return [verb, 'sich', ...rest].join(' ');
+}
+
+function verbForms(c: Candidate, g: GeminiItem, reflexive: boolean): string[] {
   const own = (g.forms ?? []).map((f) => f.trim()).filter(Boolean);
-  if (g.forms_fix?.length) return g.forms_fix;
-  return cleanForms(c.forms) ?? own;
+  const forms = g.forms_fix?.length ? g.forms_fix : (cleanForms(c.forms) ?? own);
+  return reflexive ? forms.map(reflexiveForm) : forms;
 }
 
 export function toEntry(c: Candidate, g: GeminiItem): VocabEntry & { _score: number; _order: number } {
@@ -327,7 +336,7 @@ export function toEntry(c: Candidate, g: GeminiItem): VocabEntry & { _score: num
     example_en: (g.example_en ?? '').trim(),
     ch_note: chNote,
     source: c.list === 'ch' ? 'ch-layer' : `goethe-${c.list}`,
-    ...(pos === 'verb' ? { forms: verbForms(c, g) } : {}),
+    ...(pos === 'verb' ? { forms: verbForms(c, g, german.startsWith('sich ')) } : {}),
     example_form: (g.example_form ?? '').trim(),
     example_source: officialEx || c.examples.includes((g.example_de ?? '').trim()) ? 'goethe' : (g.author ?? 'gemini'),
     ...(c.list === 'ch' && cleanStandard(c.standardGerman) ? { standard_german: cleanStandard(c.standardGerman) } : {}),
