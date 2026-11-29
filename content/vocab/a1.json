@@ -23,7 +23,7 @@
  },
  {
   "id": "abend",
-  "rank": 225,
+  "rank": 229,
   "german": "Abend",
   "article": "der",
   "plural": "Abende",
@@ -65,7 +65,7 @@
  },
  {
   "id": "abgeben",
-  "rank": 262,
+  "rank": 266,
   "german": "abgeben",
   "article": null,
   "plural": null,
@@ -91,7 +91,7 @@
  },
  {
   "id": "abholen",
-  "rank": 263,
+  "rank": 267,
   "german": "abholen",
   "article": null,
   "plural": null,
@@ -117,7 +117,7 @@
  },
  {
   "id": "acht",
-  "rank": 50,
+  "rank": 52,
   "german": "acht",
   "article": null,
   "plural": null,
@@ -138,7 +138,7 @@
  },
  {
   "id": "achtung",
-  "rank": 56,
+  "rank": 58,
   "german": "Achtung",
   "article": null,
   "plural": null,
@@ -160,7 +160,7 @@
  },
  {
   "id": "adresse",
-  "rank": 57,
+  "rank": 59,
   "german": "Adresse",
   "article": "die",
   "plural": "Adressen",
@@ -203,7 +203,7 @@
  },
  {
   "id": "allein",
-  "rank": 264,
+  "rank": 268,
   "german": "allein",
   "article": null,
   "plural": null,
@@ -224,7 +224,7 @@
  },
  {
   "id": "also",
-  "rank": 265,
+  "rank": 269,
   "german": "also",
   "article": null,
   "plural": null,
@@ -246,7 +246,7 @@
  },
  {
   "id": "alt",
-  "rank": 58,
+  "rank": 60,
   "german": "alt",
   "article": null,
   "plural": null,
@@ -268,7 +268,7 @@
  },
  {
   "id": "alter",
-  "rank": 266,
+  "rank": 270,
   "german": "Alter",
   "article": "das",
   "plural": "no plural",
@@ -311,7 +311,7 @@
  },
  {
   "id": "an-sein",
-  "rank": 275,
+  "rank": 279,
   "german": "an sein",
   "article": null,
   "plural": null,
@@ -333,7 +333,7 @@
  },
  {
   "id": "anbieten",
-  "rank": 267,
+  "rank": 271,
   "german": "anbieten",
   "article": null,
   "plural": null,
@@ -352,7 +352,6 @@
   "source": "goethe-a1",
   "forms": [
    "bietet an",
-   "bot an",
    "hat angeboten"
   ],
   "example_form": "anbieten",
@@ -360,7 +359,7 @@
  },
  {
   "id": "andere",
-  "rank": 59,
+  "rank": 61,
   "german": "andere",
   "article": null,
   "plural": null,
@@ -381,7 +380,7 @@
  },
  {
   "id": "anfang",
-  "rank": 270,
+  "rank": 274,
   "german": "Anfang",
   "article": "der",
   "plural": "Anfänge",
@@ -403,7 +402,7 @@
  },
  {
   "id": "anfangen",
-  "rank": 269,
+  "rank": 273,
   "german": "anfangen",
   "article": null,
   "plural": null,
@@ -429,7 +428,7 @@
  },
  {
   "id": "angebot",
-  "rank": 268,
+  "rank": 272,
   "german": "Angebot",
   "article": "das",
   "plural": "Angebote",
@@ -451,7 +450,7 @@
  },
  {
   "id": "anmachen",
-  "rank": 271,
+  "rank": 275,
   "german": "anmachen",
   "article": null,
   "plural": null,
@@ -477,7 +476,7 @@
  },
  {
   "id": "anruf",
-  "rank": 273,
+  "rank": 277,
   "german": "Anruf",
   "article": "der",
   "plural": "Anrufe",
@@ -498,7 +497,7 @@
  },
  {
   "id": "anrufen",
-  "rank": 272,
+  "rank": 276,
   "german": "anrufen",
   "article": null,
   "plural": null,
@@ -523,7 +522,7 @@
  },
  {
   "id": "anschluss",
-  "rank": 274,
+  "rank": 278,
   "german": "Anschluss",
   "article": "der",
   "plural": "Anschlüsse",
@@ -545,7 +544,7 @@
  },
  {
   "id": "antwort",
-  "rank": 277,
+  "rank": 281,
   "german": "Antwort",
   "article": "die",
   "plural": "Antworten",
@@ -566,7 +565,7 @@
  },
  {
   "id": "antworten",
-  "rank": 276,
+  "rank": 280,
   "german": "antworten",
   "article": null,
   "plural": null,
@@ -591,7 +590,7 @@
  },
  {
   "id": "apfel",
-  "rank": 279,
+  "rank": 283,
   "german": "Apfel",
   "article": "der",
   "plural": "Äpfel",
@@ -613,7 +612,7 @@
  },
  {
   "id": "appetit",
-  "rank": 280,
+  "rank": 284,
   "german": "Appetit",
   "article": "der",
   "plural": "no plural",
@@ -634,7 +633,7 @@
  },
  {
   "id": "arbeit",
-  "rank": 234,
+  "rank": 238,
   "german": "Arbeit",
   "article": "die",
   "plural": "Arbeiten",
@@ -655,7 +654,7 @@
  },
  {
   "id": "arbeiten",
-  "rank": 233,
+  "rank": 237,
   "german": "arbeiten",
   "article": null,
   "plural": null,
@@ -680,7 +679,7 @@
  },
  {
   "id": "arzt",
-  "rank": 235,
+  "rank": 239,
   "german": "Arzt",
   "article": "der",
   "plural": "Ärzte",
@@ -702,7 +701,7 @@
  },
  {
   "id": "auch",
-  "rank": 60,
+  "rank": 62,
   "german": "auch",
   "article": null,
   "plural": null,
@@ -744,7 +743,7 @@
  },
  {
   "id": "auf-sein",
-  "rank": 282,
+  "rank": 286,
   "german": "auf sein",
   "article": null,
   "plural": null,
@@ -766,7 +765,7 @@
  },
  {
   "id": "aufhoeren",
-  "rank": 281,
+  "rank": 285,
   "german": "aufhören",
   "article": null,
   "plural": null,
@@ -791,7 +790,7 @@
  },
  {
   "id": "aufstehen",
-  "rank": 61,
+  "rank": 63,
   "german": "aufstehen",
   "article": null,
   "plural": null,
@@ -809,7 +808,6 @@
   "source": "goethe-a1",
   "forms": [
    "steht auf",
-   "stand auf",
    "ist aufgestanden"
   ],
   "example_form": "aufstehen",
@@ -817,7 +815,7 @@
  },
  {
   "id": "aufzug",
-  "rank": 283,
+  "rank": 287,
   "german": "Aufzug",
   "article": "der",
   "plural": "Aufzüge",
@@ -838,7 +836,7 @@
  },
  {
   "id": "auge",
-  "rank": 236,
+  "rank": 240,
   "german": "Auge",
   "article": "das",
   "plural": "Augen",
@@ -880,7 +878,7 @@
  },
  {
   "id": "aus-sein",
-  "rank": 290,
+  "rank": 294,
   "german": "aus sein",
   "article": null,
   "plural": null,
@@ -902,7 +900,7 @@
  },
  {
   "id": "ausgang",
-  "rank": 284,
+  "rank": 288,
   "german": "Ausgang",
   "article": "der",
   "plural": "Ausgänge",
@@ -924,7 +922,7 @@
  },
  {
   "id": "auskunft",
-  "rank": 285,
+  "rank": 289,
   "german": "Auskunft",
   "article": "die",
   "plural": "Auskünfte",
@@ -946,7 +944,7 @@
  },
  {
   "id": "auslaender",
-  "rank": 286,
+  "rank": 290,
   "german": "Ausländer",
   "article": "der",
   "plural": "Ausländer",
@@ -968,7 +966,7 @@
  },
  {
   "id": "ausmachen",
-  "rank": 287,
+  "rank": 291,
   "german": "ausmachen",
   "article": null,
   "plural": null,
@@ -994,7 +992,7 @@
  },
  {
   "id": "aussage",
-  "rank": 288,
+  "rank": 292,
   "german": "Aussage",
   "article": "die",
   "plural": "Aussagen",
@@ -1016,7 +1014,7 @@
  },
  {
   "id": "aussehen",
-  "rank": 289,
+  "rank": 293,
   "german": "aussehen",
   "article": null,
   "plural": null,
@@ -1041,7 +1039,7 @@
  },
  {
   "id": "ausweis",
-  "rank": 62,
+  "rank": 64,
   "german": "Ausweis",
   "article": "der",
   "plural": "Ausweise",
@@ -1063,7 +1061,7 @@
  },
  {
   "id": "auto",
-  "rank": 237,
+  "rank": 241,
   "german": "Auto",
   "article": "das",
   "plural": "Autos",
@@ -1084,7 +1082,7 @@
  },
  {
   "id": "automat",
-  "rank": 291,
+  "rank": 295,
   "german": "Automat",
   "article": "der",
   "plural": "Automaten",
@@ -1106,7 +1104,7 @@
  },
  {
   "id": "baby",
-  "rank": 292,
+  "rank": 296,
   "german": "Baby",
   "article": "das",
   "plural": "Babys",
@@ -1128,7 +1126,7 @@
  },
  {
   "id": "bad",
-  "rank": 63,
+  "rank": 65,
   "german": "Bad",
   "article": "das",
   "plural": "Bäder",
@@ -1149,7 +1147,7 @@
  },
  {
   "id": "baeckerei",
-  "rank": 293,
+  "rank": 297,
   "german": "Bäckerei",
   "article": "die",
   "plural": "Bäckereien",
@@ -1171,7 +1169,7 @@
  },
  {
   "id": "bahn",
-  "rank": 238,
+  "rank": 242,
   "german": "Bahn",
   "article": "die",
   "plural": "Bahnen",
@@ -1192,7 +1190,7 @@
  },
  {
   "id": "bahnhof",
-  "rank": 239,
+  "rank": 243,
   "german": "Bahnhof",
   "article": "der",
   "plural": "Bahnhöfe",
@@ -1213,7 +1211,7 @@
  },
  {
   "id": "bald",
-  "rank": 64,
+  "rank": 66,
   "german": "bald",
   "article": null,
   "plural": null,
@@ -1234,7 +1232,7 @@
  },
  {
   "id": "balkon",
-  "rank": 294,
+  "rank": 298,
   "german": "Balkon",
   "article": "der",
   "plural": "Balkone",
@@ -1255,7 +1253,7 @@
  },
  {
   "id": "banane",
-  "rank": 295,
+  "rank": 299,
   "german": "Banane",
   "article": "die",
   "plural": "Bananen",
@@ -1277,7 +1275,7 @@
  },
  {
   "id": "bank",
-  "rank": 65,
+  "rank": 67,
   "german": "Bank",
   "article": "die",
   "plural": "Banken",
@@ -1299,7 +1297,7 @@
  },
  {
   "id": "bar",
-  "rank": 296,
+  "rank": 300,
   "german": "bar",
   "article": null,
   "plural": null,
@@ -1321,7 +1319,7 @@
  },
  {
   "id": "bedeuten",
-  "rank": 66,
+  "rank": 68,
   "german": "bedeuten",
   "article": null,
   "plural": null,
@@ -1339,7 +1337,6 @@
   "source": "goethe-a1",
   "forms": [
    "bedeutet",
-   "bedeutete",
    "hat bedeutet"
   ],
   "example_form": "bedeutet",
@@ -1347,7 +1344,7 @@
  },
  {
   "id": "beginnen",
-  "rank": 67,
+  "rank": 69,
   "german": "beginnen",
   "article": null,
   "plural": null,
@@ -1393,7 +1390,7 @@
  },
  {
   "id": "beide",
-  "rank": 68,
+  "rank": 70,
   "german": "beide",
   "article": null,
   "plural": null,
@@ -1414,7 +1411,7 @@
  },
  {
   "id": "beispiel",
-  "rank": 69,
+  "rank": 71,
   "german": "Beispiel",
   "article": "das",
   "plural": "Beispiele",
@@ -1436,7 +1433,7 @@
  },
  {
   "id": "bekommen",
-  "rank": 71,
+  "rank": 73,
   "german": "bekommen",
   "article": null,
   "plural": null,
@@ -1461,7 +1458,7 @@
  },
  {
   "id": "benutzen",
-  "rank": 297,
+  "rank": 301,
   "german": "benutzen",
   "article": null,
   "plural": null,
@@ -1486,7 +1483,7 @@
  },
  {
   "id": "beruf",
-  "rank": 240,
+  "rank": 244,
   "german": "Beruf",
   "article": "der",
   "plural": "Berufe",
@@ -1507,7 +1504,7 @@
  },
  {
   "id": "besetzt",
-  "rank": 298,
+  "rank": 302,
   "german": "besetzt",
   "article": null,
   "plural": null,
@@ -1529,7 +1526,7 @@
  },
  {
   "id": "besser",
-  "rank": 241,
+  "rank": 245,
   "german": "besser",
   "article": null,
   "plural": null,
@@ -1551,7 +1548,7 @@
  },
  {
   "id": "beste",
-  "rank": 72,
+  "rank": 74,
   "german": "beste",
   "article": null,
   "plural": null,
@@ -1572,7 +1569,7 @@
  },
  {
   "id": "bestellen",
-  "rank": 73,
+  "rank": 75,
   "german": "bestellen",
   "article": null,
   "plural": null,
@@ -1598,7 +1595,7 @@
  },
  {
   "id": "besuchen",
-  "rank": 74,
+  "rank": 76,
   "german": "besuchen",
   "article": null,
   "plural": null,
@@ -1624,7 +1621,7 @@
  },
  {
   "id": "bett",
-  "rank": 75,
+  "rank": 77,
   "german": "Bett",
   "article": "das",
   "plural": "Betten",
@@ -1646,7 +1643,7 @@
  },
  {
   "id": "bezahlen",
-  "rank": 76,
+  "rank": 78,
   "german": "bezahlen",
   "article": null,
   "plural": null,
@@ -1672,7 +1669,7 @@
  },
  {
   "id": "bier",
-  "rank": 299,
+  "rank": 303,
   "german": "Bier",
   "article": "das",
   "plural": "Biere",
@@ -1694,7 +1691,7 @@
  },
  {
   "id": "bild",
-  "rank": 242,
+  "rank": 246,
   "german": "Bild",
   "article": "das",
   "plural": "Bilder",
@@ -1712,6 +1709,28 @@
   "ch_note": "",
   "source": "goethe-a1",
   "example_form": "Bild",
+  "example_source": "goethe"
+ },
+ {
+  "id": "billig",
+  "rank": 304,
+  "german": "billig",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A1.1",
+  "topics": [
+   "einkaufen",
+   "geld"
+  ],
+  "english": "cheap",
+  "hindi": "सस्ता",
+  "hindi_bridge": "",
+  "example_de": "Das ist aber billig!",
+  "example_en": "That really is cheap!",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
   "example_source": "goethe"
  },
  {
@@ -1779,7 +1798,7 @@
  },
  {
   "id": "bitte-2",
-  "rank": 300,
+  "rank": 305,
   "german": "Bitte",
   "article": "die",
   "plural": "Bitten",
@@ -1800,7 +1819,7 @@
  },
  {
   "id": "bitten",
-  "rank": 301,
+  "rank": 306,
   "german": "bitten",
   "article": null,
   "plural": null,
@@ -1825,7 +1844,7 @@
  },
  {
   "id": "blau",
-  "rank": 229,
+  "rank": 233,
   "german": "blau",
   "article": null,
   "plural": null,
@@ -1847,7 +1866,7 @@
  },
  {
   "id": "bleiben",
-  "rank": 77,
+  "rank": 79,
   "german": "bleiben",
   "article": null,
   "plural": null,
@@ -1873,7 +1892,7 @@
  },
  {
   "id": "blick",
-  "rank": 302,
+  "rank": 307,
   "german": "Blick",
   "article": "der",
   "plural": "Blicke",
@@ -1895,7 +1914,7 @@
  },
  {
   "id": "brauchen",
-  "rank": 78,
+  "rank": 80,
   "german": "brauchen",
   "article": null,
   "plural": null,
@@ -1920,7 +1939,7 @@
  },
  {
   "id": "brief",
-  "rank": 303,
+  "rank": 308,
   "german": "Brief",
   "article": "der",
   "plural": "Briefe",
@@ -1941,7 +1960,7 @@
  },
  {
   "id": "bringen",
-  "rank": 79,
+  "rank": 81,
   "german": "bringen",
   "article": null,
   "plural": null,
@@ -1966,7 +1985,7 @@
  },
  {
   "id": "broetchen",
-  "rank": 304,
+  "rank": 309,
   "german": "Brötchen",
   "article": "das",
   "plural": "Brötchen",
@@ -1987,7 +2006,7 @@
  },
  {
   "id": "brot",
-  "rank": 80,
+  "rank": 82,
   "german": "Brot",
   "article": "das",
   "plural": "Brote",
@@ -2008,7 +2027,7 @@
  },
  {
   "id": "bruder",
-  "rank": 81,
+  "rank": 83,
   "german": "Bruder",
   "article": "der",
   "plural": "Brüder",
@@ -2029,7 +2048,7 @@
  },
  {
   "id": "buch",
-  "rank": 243,
+  "rank": 247,
   "german": "Buch",
   "article": "das",
   "plural": "Bücher",
@@ -2051,7 +2070,7 @@
  },
  {
   "id": "buchstabe",
-  "rank": 305,
+  "rank": 310,
   "german": "Buchstabe",
   "article": "der",
   "plural": "Buchstaben",
@@ -2073,7 +2092,7 @@
  },
  {
   "id": "buchstabieren",
-  "rank": 306,
+  "rank": 311,
   "german": "buchstabieren",
   "article": null,
   "plural": null,
@@ -2098,7 +2117,7 @@
  },
  {
   "id": "bus",
-  "rank": 244,
+  "rank": 248,
   "german": "Bus",
   "article": "der",
   "plural": "Busse",
@@ -2119,7 +2138,7 @@
  },
  {
   "id": "butter",
-  "rank": 307,
+  "rank": 312,
   "german": "Butter",
   "article": "die",
   "plural": "no plural",
@@ -2140,7 +2159,7 @@
  },
  {
   "id": "caf",
-  "rank": 308,
+  "rank": 313,
   "german": "Café",
   "article": "das",
   "plural": "Cafés",
@@ -2162,7 +2181,7 @@
  },
  {
   "id": "circa",
-  "rank": 309,
+  "rank": 314,
   "german": "circa",
   "article": null,
   "plural": null,
@@ -2184,7 +2203,7 @@
  },
  {
   "id": "computer",
-  "rank": 245,
+  "rank": 249,
   "german": "Computer",
   "article": "der",
   "plural": "Computer",
@@ -2206,7 +2225,7 @@
  },
  {
   "id": "da",
-  "rank": 82,
+  "rank": 84,
   "german": "da",
   "article": null,
   "plural": null,
@@ -2227,7 +2246,7 @@
  },
  {
   "id": "dank",
-  "rank": 84,
+  "rank": 86,
   "german": "Dank",
   "article": "der",
   "plural": "no plural",
@@ -2269,7 +2288,7 @@
  },
  {
   "id": "danken",
-  "rank": 83,
+  "rank": 85,
   "german": "danken",
   "article": null,
   "plural": null,
@@ -2294,7 +2313,7 @@
  },
  {
   "id": "dann",
-  "rank": 85,
+  "rank": 87,
   "german": "dann",
   "article": null,
   "plural": null,
@@ -2316,7 +2335,7 @@
  },
  {
   "id": "datum",
-  "rank": 310,
+  "rank": 315,
   "german": "Datum",
   "article": "das",
   "plural": "Daten",
@@ -2338,7 +2357,7 @@
  },
  {
   "id": "dauern",
-  "rank": 311,
+  "rank": 316,
   "german": "dauern",
   "article": null,
   "plural": null,
@@ -2384,7 +2403,7 @@
  },
  {
   "id": "denn",
-  "rank": 86,
+  "rank": 88,
   "german": "denn",
   "article": null,
   "plural": null,
@@ -2426,7 +2445,7 @@
  },
  {
   "id": "deutsch",
-  "rank": 227,
+  "rank": 231,
   "german": "deutsch",
   "article": null,
   "plural": null,
@@ -2469,7 +2488,7 @@
  },
  {
   "id": "dienstag",
-  "rank": 218,
+  "rank": 222,
   "german": "Dienstag",
   "article": "der",
   "plural": "Dienstage",
@@ -2532,7 +2551,7 @@
  },
  {
   "id": "donnerstag",
-  "rank": 220,
+  "rank": 224,
   "german": "Donnerstag",
   "article": "der",
   "plural": "Donnerstage",
@@ -2553,7 +2572,7 @@
  },
  {
   "id": "dorf",
-  "rank": 312,
+  "rank": 317,
   "german": "Dorf",
   "article": "das",
   "plural": "Dörfer",
@@ -2575,7 +2594,7 @@
  },
  {
   "id": "dort",
-  "rank": 313,
+  "rank": 318,
   "german": "dort",
   "article": null,
   "plural": null,
@@ -2597,7 +2616,7 @@
  },
  {
   "id": "draussen",
-  "rank": 314,
+  "rank": 319,
   "german": "draußen",
   "article": null,
   "plural": null,
@@ -2619,7 +2638,7 @@
  },
  {
   "id": "drei",
-  "rank": 45,
+  "rank": 47,
   "german": "drei",
   "article": null,
   "plural": null,
@@ -2640,7 +2659,7 @@
  },
  {
   "id": "dreissig",
-  "rank": 207,
+  "rank": 211,
   "german": "dreißig",
   "article": null,
   "plural": null,
@@ -2661,7 +2680,7 @@
  },
  {
   "id": "dreizehn",
-  "rank": 206,
+  "rank": 210,
   "german": "dreizehn",
   "article": null,
   "plural": null,
@@ -2682,7 +2701,7 @@
  },
  {
   "id": "duerfen",
-  "rank": 87,
+  "rank": 89,
   "german": "dürfen",
   "article": null,
   "plural": null,
@@ -2731,7 +2750,7 @@
  },
  {
   "id": "durst",
-  "rank": 315,
+  "rank": 320,
   "german": "Durst",
   "article": "der",
   "plural": "no plural",
@@ -2753,7 +2772,7 @@
  },
  {
   "id": "dusche",
-  "rank": 317,
+  "rank": 322,
   "german": "Dusche",
   "article": "die",
   "plural": "Duschen",
@@ -2775,7 +2794,7 @@
  },
  {
   "id": "e-mail",
-  "rank": 91,
+  "rank": 93,
   "german": "E-Mail",
   "article": "die",
   "plural": "E-Mails",
@@ -2797,7 +2816,7 @@
  },
  {
   "id": "ecke",
-  "rank": 318,
+  "rank": 323,
   "german": "Ecke",
   "article": "die",
   "plural": "Ecken",
@@ -2819,7 +2838,7 @@
  },
  {
   "id": "ehefrau",
-  "rank": 319,
+  "rank": 324,
   "german": "Ehefrau",
   "article": "die",
   "plural": "Ehefrauen",
@@ -2841,7 +2860,7 @@
  },
  {
   "id": "ehemann",
-  "rank": 320,
+  "rank": 325,
   "german": "Ehemann",
   "article": "der",
   "plural": "Ehemänner",
@@ -2863,7 +2882,7 @@
  },
  {
   "id": "ei",
-  "rank": 321,
+  "rank": 326,
   "german": "Ei",
   "article": "das",
   "plural": "Eier",
@@ -2885,7 +2904,7 @@
  },
  {
   "id": "eilig",
-  "rank": 322,
+  "rank": 327,
   "german": "eilig",
   "article": null,
   "plural": null,
@@ -2928,7 +2947,7 @@
  },
  {
   "id": "einfach",
-  "rank": 246,
+  "rank": 250,
   "german": "einfach",
   "article": null,
   "plural": null,
@@ -2950,7 +2969,7 @@
  },
  {
   "id": "eingang",
-  "rank": 323,
+  "rank": 328,
   "german": "Eingang",
   "article": "der",
   "plural": "Eingänge",
@@ -2972,7 +2991,7 @@
  },
  {
   "id": "einkaufen",
-  "rank": 88,
+  "rank": 90,
   "german": "einkaufen",
   "article": null,
   "plural": null,
@@ -2991,7 +3010,6 @@
   "source": "goethe-a1",
   "forms": [
    "kauft ein",
-   "kaufte ein",
    "hat eingekauft"
   ],
   "example_form": "einkaufen",
@@ -2999,7 +3017,7 @@
  },
  {
   "id": "einladen",
-  "rank": 324,
+  "rank": 329,
   "german": "einladen",
   "article": null,
   "plural": null,
@@ -3025,7 +3043,7 @@
  },
  {
   "id": "einmal",
-  "rank": 89,
+  "rank": 91,
   "german": "einmal",
   "article": null,
   "plural": null,
@@ -3047,7 +3065,7 @@
  },
  {
   "id": "eins",
-  "rank": 43,
+  "rank": 45,
   "german": "eins",
   "article": null,
   "plural": null,
@@ -3068,7 +3086,7 @@
  },
  {
   "id": "elf",
-  "rank": 53,
+  "rank": 55,
   "german": "elf",
   "article": null,
   "plural": null,
@@ -3089,7 +3107,7 @@
  },
  {
   "id": "eltern",
-  "rank": 90,
+  "rank": 92,
   "german": "Eltern",
   "article": "die",
   "plural": "plural only",
@@ -3111,7 +3129,7 @@
  },
  {
   "id": "empfehlen",
-  "rank": 325,
+  "rank": 330,
   "german": "empfehlen",
   "article": null,
   "plural": null,
@@ -3137,7 +3155,7 @@
  },
  {
   "id": "ende",
-  "rank": 327,
+  "rank": 332,
   "german": "Ende",
   "article": "das",
   "plural": "Enden",
@@ -3159,7 +3177,7 @@
  },
  {
   "id": "enden",
-  "rank": 326,
+  "rank": 331,
   "german": "enden",
   "article": null,
   "plural": null,
@@ -3184,7 +3202,7 @@
  },
  {
   "id": "entschuldigen",
-  "rank": 92,
+  "rank": 94,
   "german": "entschuldigen",
   "article": null,
   "plural": null,
@@ -3211,7 +3229,7 @@
  },
  {
   "id": "entschuldigung",
-  "rank": 93,
+  "rank": 95,
   "german": "Entschuldigung",
   "article": "die",
   "plural": "Entschuldigungen",
@@ -3255,7 +3273,7 @@
  },
  {
   "id": "erklaeren",
-  "rank": 328,
+  "rank": 333,
   "german": "erklären",
   "article": null,
   "plural": null,
@@ -3281,7 +3299,7 @@
  },
  {
   "id": "erste",
-  "rank": 210,
+  "rank": 214,
   "german": "erste",
   "article": null,
   "plural": null,
@@ -3302,7 +3320,7 @@
  },
  {
   "id": "erwachsene",
-  "rank": 329,
+  "rank": 334,
   "german": "Erwachsene",
   "article": "der",
   "plural": "Erwachsenen",
@@ -3324,7 +3342,7 @@
  },
  {
   "id": "erzaehlen",
-  "rank": 330,
+  "rank": 335,
   "german": "erzählen",
   "article": null,
   "plural": null,
@@ -3371,7 +3389,7 @@
  },
  {
   "id": "essen",
-  "rank": 94,
+  "rank": 96,
   "german": "essen",
   "article": null,
   "plural": null,
@@ -3396,7 +3414,7 @@
  },
  {
   "id": "essen-2",
-  "rank": 95,
+  "rank": 97,
   "german": "Essen",
   "article": "das",
   "plural": "Essen",
@@ -3438,7 +3456,7 @@
  },
  {
   "id": "euro",
-  "rank": 261,
+  "rank": 265,
   "german": "Euro",
   "article": "der",
   "plural": "Euros",
@@ -3459,7 +3477,7 @@
  },
  {
   "id": "fahren",
-  "rank": 247,
+  "rank": 251,
   "german": "fahren",
   "article": null,
   "plural": null,
@@ -3486,7 +3504,7 @@
  },
  {
   "id": "fahrrad",
-  "rank": 248,
+  "rank": 252,
   "german": "Fahrrad",
   "article": "das",
   "plural": "Fahrräder",
@@ -3507,7 +3525,7 @@
  },
  {
   "id": "falsch",
-  "rank": 96,
+  "rank": 98,
   "german": "falsch",
   "article": null,
   "plural": null,
@@ -3528,7 +3546,7 @@
  },
  {
   "id": "familie",
-  "rank": 97,
+  "rank": 99,
   "german": "Familie",
   "article": "die",
   "plural": "Familien",
@@ -3549,7 +3567,7 @@
  },
  {
   "id": "familienname",
-  "rank": 331,
+  "rank": 336,
   "german": "Familienname",
   "article": "der",
   "plural": "Familiennamen",
@@ -3571,7 +3589,7 @@
  },
  {
   "id": "farbe",
-  "rank": 332,
+  "rank": 337,
   "german": "Farbe",
   "article": "die",
   "plural": "Farben",
@@ -3592,7 +3610,7 @@
  },
  {
   "id": "fehlen",
-  "rank": 333,
+  "rank": 338,
   "german": "fehlen",
   "article": null,
   "plural": null,
@@ -3617,7 +3635,7 @@
  },
  {
   "id": "fertig",
-  "rank": 98,
+  "rank": 100,
   "german": "fertig",
   "article": null,
   "plural": null,
@@ -3638,7 +3656,7 @@
  },
  {
   "id": "finden",
-  "rank": 99,
+  "rank": 101,
   "german": "finden",
   "article": null,
   "plural": null,
@@ -3663,7 +3681,7 @@
  },
  {
   "id": "flasche",
-  "rank": 334,
+  "rank": 339,
   "german": "Flasche",
   "article": "die",
   "plural": "Flaschen",
@@ -3685,7 +3703,7 @@
  },
  {
   "id": "fleisch",
-  "rank": 335,
+  "rank": 340,
   "german": "Fleisch",
   "article": "das",
   "plural": "no plural",
@@ -3706,7 +3724,7 @@
  },
  {
   "id": "frage",
-  "rank": 101,
+  "rank": 103,
   "german": "Frage",
   "article": "die",
   "plural": "Fragen",
@@ -3727,7 +3745,7 @@
  },
  {
   "id": "fragen",
-  "rank": 100,
+  "rank": 102,
   "german": "fragen",
   "article": null,
   "plural": null,
@@ -3752,7 +3770,7 @@
  },
  {
   "id": "frau",
-  "rank": 102,
+  "rank": 104,
   "german": "Frau",
   "article": "die",
   "plural": "Frauen",
@@ -3774,7 +3792,7 @@
  },
  {
   "id": "frei",
-  "rank": 336,
+  "rank": 341,
   "german": "frei",
   "article": null,
   "plural": null,
@@ -3795,7 +3813,7 @@
  },
  {
   "id": "freitag",
-  "rank": 221,
+  "rank": 225,
   "german": "Freitag",
   "article": "der",
   "plural": "Freitage",
@@ -3816,7 +3834,7 @@
  },
  {
   "id": "fremd",
-  "rank": 337,
+  "rank": 342,
   "german": "fremd",
   "article": null,
   "plural": null,
@@ -3837,7 +3855,7 @@
  },
  {
   "id": "freund",
-  "rank": 103,
+  "rank": 105,
   "german": "Freund",
   "article": "der",
   "plural": "Freunde",
@@ -3859,7 +3877,7 @@
  },
  {
   "id": "frueher",
-  "rank": 338,
+  "rank": 343,
   "german": "früher",
   "article": null,
   "plural": null,
@@ -3880,7 +3898,7 @@
  },
  {
   "id": "fruehstueck",
-  "rank": 340,
+  "rank": 345,
   "german": "Frühstück",
   "article": "das",
   "plural": "no plural",
@@ -3902,7 +3920,7 @@
  },
  {
   "id": "fruehstuecken",
-  "rank": 339,
+  "rank": 344,
   "german": "frühstücken",
   "article": null,
   "plural": null,
@@ -3928,7 +3946,7 @@
  },
  {
   "id": "fuenf",
-  "rank": 47,
+  "rank": 49,
   "german": "fünf",
   "article": null,
   "plural": null,
@@ -3970,7 +3988,7 @@
  },
  {
   "id": "garten",
-  "rank": 341,
+  "rank": 346,
   "german": "Garten",
   "article": "der",
   "plural": "Gärten",
@@ -3992,7 +4010,7 @@
  },
  {
   "id": "gast",
-  "rank": 342,
+  "rank": 347,
   "german": "Gast",
   "article": "der",
   "plural": "Gäste",
@@ -4014,7 +4032,7 @@
  },
  {
   "id": "geben",
-  "rank": 104,
+  "rank": 106,
   "german": "geben",
   "article": null,
   "plural": null,
@@ -4039,7 +4057,7 @@
  },
  {
   "id": "geboren",
-  "rank": 343,
+  "rank": 348,
   "german": "geboren",
   "article": null,
   "plural": null,
@@ -4061,7 +4079,7 @@
  },
  {
   "id": "geburtstag",
-  "rank": 344,
+  "rank": 349,
   "german": "Geburtstag",
   "article": "der",
   "plural": "Geburtstage",
@@ -4083,7 +4101,7 @@
  },
  {
   "id": "gegen",
-  "rank": 105,
+  "rank": 107,
   "german": "gegen",
   "article": null,
   "plural": null,
@@ -4104,7 +4122,7 @@
  },
  {
   "id": "gehen",
-  "rank": 106,
+  "rank": 108,
   "german": "gehen",
   "article": null,
   "plural": null,
@@ -4130,7 +4148,7 @@
  },
  {
   "id": "gehoeren",
-  "rank": 345,
+  "rank": 350,
   "german": "gehören",
   "article": null,
   "plural": null,
@@ -4156,7 +4174,7 @@
  },
  {
   "id": "geld",
-  "rank": 249,
+  "rank": 253,
   "german": "Geld",
   "article": "das",
   "plural": "no plural",
@@ -4176,8 +4194,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "gemuese",
+  "rank": 351,
+  "german": "Gemüse",
+  "article": "das",
+  "plural": "no plural",
+  "pos": "noun",
+  "level": "A1.1",
+  "topics": [
+   "essen",
+   "einkaufen"
+  ],
+  "english": "vegetables",
+  "hindi": "सब्ज़ी",
+  "hindi_bridge": "",
+  "example_de": "Wir kaufen das Gemüse immer auf dem Markt.",
+  "example_en": "We always buy our vegetables at the market.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "gerade",
-  "rank": 346,
+  "rank": 352,
   "german": "gerade",
   "article": null,
   "plural": null,
@@ -4198,7 +4238,7 @@
  },
  {
   "id": "gern",
-  "rank": 107,
+  "rank": 109,
   "german": "gern",
   "article": null,
   "plural": null,
@@ -4220,7 +4260,7 @@
  },
  {
   "id": "geschaeft",
-  "rank": 347,
+  "rank": 353,
   "german": "Geschäft",
   "article": "das",
   "plural": "Geschäfte",
@@ -4242,7 +4282,7 @@
  },
  {
   "id": "geschenk",
-  "rank": 348,
+  "rank": 354,
   "german": "Geschenk",
   "article": "das",
   "plural": "Geschenke",
@@ -4264,7 +4304,7 @@
  },
  {
   "id": "geschwister",
-  "rank": 349,
+  "rank": 355,
   "german": "Geschwister",
   "article": "die",
   "plural": "plural only",
@@ -4285,7 +4325,7 @@
  },
  {
   "id": "gespraech",
-  "rank": 350,
+  "rank": 356,
   "german": "Gespräch",
   "article": "das",
   "plural": "Gespräche",
@@ -4306,7 +4346,7 @@
  },
  {
   "id": "gestern",
-  "rank": 108,
+  "rank": 110,
   "german": "gestern",
   "article": null,
   "plural": null,
@@ -4327,7 +4367,7 @@
  },
  {
   "id": "getraenk",
-  "rank": 351,
+  "rank": 357,
   "german": "Getränk",
   "article": "das",
   "plural": "Getränke",
@@ -4348,7 +4388,7 @@
  },
  {
   "id": "glas",
-  "rank": 352,
+  "rank": 358,
   "german": "Glas",
   "article": "das",
   "plural": "Gläser",
@@ -4370,7 +4410,7 @@
  },
  {
   "id": "glauben",
-  "rank": 353,
+  "rank": 359,
   "german": "glauben",
   "article": null,
   "plural": null,
@@ -4396,7 +4436,7 @@
  },
  {
   "id": "gleich",
-  "rank": 354,
+  "rank": 360,
   "german": "gleich",
   "article": null,
   "plural": null,
@@ -4417,7 +4457,7 @@
  },
  {
   "id": "glueckwunsch",
-  "rank": 355,
+  "rank": 361,
   "german": "Glückwunsch",
   "article": "der",
   "plural": "Glückwünsche",
@@ -4439,7 +4479,7 @@
  },
  {
   "id": "gratulieren",
-  "rank": 356,
+  "rank": 362,
   "german": "gratulieren",
   "article": null,
   "plural": null,
@@ -4464,7 +4504,7 @@
  },
  {
   "id": "groesse",
-  "rank": 357,
+  "rank": 363,
   "german": "Größe",
   "article": "die",
   "plural": "Größen",
@@ -4486,7 +4526,7 @@
  },
  {
   "id": "gross",
-  "rank": 109,
+  "rank": 111,
   "german": "groß",
   "article": null,
   "plural": null,
@@ -4507,7 +4547,7 @@
  },
  {
   "id": "grosseltern",
-  "rank": 358,
+  "rank": 364,
   "german": "Großeltern",
   "article": "die",
   "plural": "plural only",
@@ -4528,7 +4568,7 @@
  },
  {
   "id": "grossmutter",
-  "rank": 359,
+  "rank": 365,
   "german": "Großmutter",
   "article": "die",
   "plural": "Großmütter",
@@ -4549,7 +4589,7 @@
  },
  {
   "id": "grossvater",
-  "rank": 360,
+  "rank": 366,
   "german": "Großvater",
   "article": "der",
   "plural": "Großväter",
@@ -4570,7 +4610,7 @@
  },
  {
   "id": "gruen",
-  "rank": 230,
+  "rank": 234,
   "german": "grün",
   "article": null,
   "plural": null,
@@ -4592,7 +4632,7 @@
  },
  {
   "id": "gruppe",
-  "rank": 361,
+  "rank": 367,
   "german": "Gruppe",
   "article": "die",
   "plural": "Gruppen",
@@ -4614,7 +4654,7 @@
  },
  {
   "id": "gruss",
-  "rank": 362,
+  "rank": 368,
   "german": "Gruß",
   "article": "der",
   "plural": "Grüße",
@@ -4635,7 +4675,7 @@
  },
  {
   "id": "guenstig",
-  "rank": 363,
+  "rank": 369,
   "german": "günstig",
   "article": null,
   "plural": null,
@@ -4657,7 +4697,7 @@
  },
  {
   "id": "gut",
-  "rank": 110,
+  "rank": 112,
   "german": "gut",
   "article": null,
   "plural": null,
@@ -4678,7 +4718,7 @@
  },
  {
   "id": "haben",
-  "rank": 111,
+  "rank": 113,
   "german": "haben",
   "article": null,
   "plural": null,
@@ -4703,8 +4743,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "hallo",
+  "rank": 23,
+  "german": "hallo",
+  "article": null,
+  "plural": null,
+  "pos": "interjection",
+  "level": "A1.1",
+  "topics": [
+   "kommunikation"
+  ],
+  "english": "hello",
+  "hindi": "नमस्ते; हैलो",
+  "hindi_bridge": "हैलो",
+  "example_de": "Hallo Inge! Wie geht’s?",
+  "example_en": "Hello Inge! How are you?",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "hand",
-  "rank": 250,
+  "rank": 254,
   "german": "Hand",
   "article": "die",
   "plural": "Hände",
@@ -4725,7 +4786,7 @@
  },
  {
   "id": "handy",
-  "rank": 251,
+  "rank": 255,
   "german": "Handy",
   "article": "das",
   "plural": "Handys",
@@ -4746,7 +4807,7 @@
  },
  {
   "id": "haus",
-  "rank": 112,
+  "rank": 114,
   "german": "Haus",
   "article": "das",
   "plural": "Häuser",
@@ -4767,7 +4828,7 @@
  },
  {
   "id": "heissen",
-  "rank": 113,
+  "rank": 115,
   "german": "heißen",
   "article": null,
   "plural": null,
@@ -4792,7 +4853,7 @@
  },
  {
   "id": "helfen",
-  "rank": 114,
+  "rank": 116,
   "german": "helfen",
   "article": null,
   "plural": null,
@@ -4818,7 +4879,7 @@
  },
  {
   "id": "herr",
-  "rank": 115,
+  "rank": 117,
   "german": "Herr",
   "article": "der",
   "plural": "Herren",
@@ -4840,7 +4901,7 @@
  },
  {
   "id": "herzlich",
-  "rank": 364,
+  "rank": 370,
   "german": "herzlich",
   "article": null,
   "plural": null,
@@ -4862,7 +4923,7 @@
  },
  {
   "id": "heute",
-  "rank": 116,
+  "rank": 118,
   "german": "heute",
   "article": null,
   "plural": null,
@@ -4883,7 +4944,7 @@
  },
  {
   "id": "hier",
-  "rank": 117,
+  "rank": 119,
   "german": "hier",
   "article": null,
   "plural": null,
@@ -4904,7 +4965,7 @@
  },
  {
   "id": "hilfe",
-  "rank": 118,
+  "rank": 120,
   "german": "Hilfe",
   "article": "die",
   "plural": "no plural",
@@ -4925,7 +4986,7 @@
  },
  {
   "id": "hoeren",
-  "rank": 119,
+  "rank": 121,
   "german": "hören",
   "article": null,
   "plural": null,
@@ -4950,7 +5011,7 @@
  },
  {
   "id": "holen",
-  "rank": 365,
+  "rank": 371,
   "german": "holen",
   "article": null,
   "plural": null,
@@ -4975,7 +5036,7 @@
  },
  {
   "id": "hotel",
-  "rank": 252,
+  "rank": 256,
   "german": "Hotel",
   "article": "das",
   "plural": "Hotels",
@@ -4996,7 +5057,7 @@
  },
  {
   "id": "hundert",
-  "rank": 208,
+  "rank": 212,
   "german": "hundert",
   "article": null,
   "plural": null,
@@ -5018,7 +5079,7 @@
  },
  {
   "id": "hunger",
-  "rank": 120,
+  "rank": 122,
   "german": "Hunger",
   "article": "der",
   "plural": "no plural",
@@ -5039,7 +5100,7 @@
  },
  {
   "id": "ich",
-  "rank": 23,
+  "rank": 24,
   "german": "ich",
   "article": null,
   "plural": null,
@@ -5060,7 +5121,7 @@
  },
  {
   "id": "immer",
-  "rank": 121,
+  "rank": 123,
   "german": "immer",
   "article": null,
   "plural": null,
@@ -5081,7 +5142,7 @@
  },
  {
   "id": "in",
-  "rank": 24,
+  "rank": 25,
   "german": "in",
   "article": null,
   "plural": null,
@@ -5102,7 +5163,7 @@
  },
  {
   "id": "information",
-  "rank": 366,
+  "rank": 372,
   "german": "Information",
   "article": "die",
   "plural": "Informationen",
@@ -5124,7 +5185,7 @@
  },
  {
   "id": "ja",
-  "rank": 25,
+  "rank": 26,
   "german": "ja",
   "article": null,
   "plural": null,
@@ -5145,7 +5206,7 @@
  },
  {
   "id": "jahr",
-  "rank": 214,
+  "rank": 218,
   "german": "Jahr",
   "article": "das",
   "plural": "Jahre",
@@ -5166,7 +5227,7 @@
  },
  {
   "id": "jeder",
-  "rank": 26,
+  "rank": 27,
   "german": "jeder",
   "article": null,
   "plural": null,
@@ -5187,7 +5248,7 @@
  },
  {
   "id": "jetzt",
-  "rank": 122,
+  "rank": 124,
   "german": "jetzt",
   "article": null,
   "plural": null,
@@ -5208,7 +5269,7 @@
  },
  {
   "id": "jung",
-  "rank": 367,
+  "rank": 373,
   "german": "jung",
   "article": null,
   "plural": null,
@@ -5229,7 +5290,7 @@
  },
  {
   "id": "junge",
-  "rank": 368,
+  "rank": 374,
   "german": "Junge",
   "article": "der",
   "plural": "Jungen",
@@ -5251,7 +5312,7 @@
  },
  {
   "id": "kaffee",
-  "rank": 123,
+  "rank": 125,
   "german": "Kaffee",
   "article": "der",
   "plural": "Kaffees",
@@ -5272,7 +5333,7 @@
  },
  {
   "id": "kaputt",
-  "rank": 369,
+  "rank": 375,
   "german": "kaputt",
   "article": null,
   "plural": null,
@@ -5293,7 +5354,7 @@
  },
  {
   "id": "karte",
-  "rank": 370,
+  "rank": 376,
   "german": "Karte",
   "article": "die",
   "plural": "Karten",
@@ -5315,7 +5376,7 @@
  },
  {
   "id": "kartoffel",
-  "rank": 371,
+  "rank": 377,
   "german": "Kartoffel",
   "article": "die",
   "plural": "Kartoffeln",
@@ -5336,7 +5397,7 @@
  },
  {
   "id": "kasse",
-  "rank": 372,
+  "rank": 378,
   "german": "Kasse",
   "article": "die",
   "plural": "Kassen",
@@ -5357,7 +5418,7 @@
  },
  {
   "id": "kaufen",
-  "rank": 124,
+  "rank": 126,
   "german": "kaufen",
   "article": null,
   "plural": null,
@@ -5382,7 +5443,7 @@
  },
  {
   "id": "kein",
-  "rank": 27,
+  "rank": 28,
   "german": "kein",
   "article": null,
   "plural": null,
@@ -5403,7 +5464,7 @@
  },
  {
   "id": "kennen",
-  "rank": 125,
+  "rank": 127,
   "german": "kennen",
   "article": null,
   "plural": null,
@@ -5429,7 +5490,7 @@
  },
  {
   "id": "kennenlernen",
-  "rank": 373,
+  "rank": 379,
   "german": "kennenlernen",
   "article": null,
   "plural": null,
@@ -5455,7 +5516,7 @@
  },
  {
   "id": "kind",
-  "rank": 126,
+  "rank": 128,
   "german": "Kind",
   "article": "das",
   "plural": "Kinder",
@@ -5476,7 +5537,7 @@
  },
  {
   "id": "klar",
-  "rank": 374,
+  "rank": 380,
   "german": "klar",
   "article": null,
   "plural": null,
@@ -5497,7 +5558,7 @@
  },
  {
   "id": "klein",
-  "rank": 127,
+  "rank": 129,
   "german": "klein",
   "article": null,
   "plural": null,
@@ -5518,7 +5579,7 @@
  },
  {
   "id": "kochen",
-  "rank": 128,
+  "rank": 130,
   "german": "kochen",
   "article": null,
   "plural": null,
@@ -5544,7 +5605,7 @@
  },
  {
   "id": "koennen",
-  "rank": 130,
+  "rank": 132,
   "german": "können",
   "article": null,
   "plural": null,
@@ -5570,7 +5631,7 @@
  },
  {
   "id": "kommen",
-  "rank": 129,
+  "rank": 131,
   "german": "kommen",
   "article": null,
   "plural": null,
@@ -5596,7 +5657,7 @@
  },
  {
   "id": "kosten",
-  "rank": 131,
+  "rank": 133,
   "german": "kosten",
   "article": null,
   "plural": null,
@@ -5615,7 +5676,6 @@
   "source": "goethe-a1",
   "forms": [
    "kostet",
-   "kostete",
    "hat gekostet"
   ],
   "example_form": "",
@@ -5623,7 +5683,7 @@
  },
  {
   "id": "krank",
-  "rank": 253,
+  "rank": 257,
   "german": "krank",
   "article": null,
   "plural": null,
@@ -5644,7 +5704,7 @@
  },
  {
   "id": "kueche",
-  "rank": 375,
+  "rank": 381,
   "german": "Küche",
   "article": "die",
   "plural": "Küchen",
@@ -5665,7 +5725,7 @@
  },
  {
   "id": "kuehlschrank",
-  "rank": 376,
+  "rank": 382,
   "german": "Kühlschrank",
   "article": "der",
   "plural": "Kühlschränke",
@@ -5687,7 +5747,7 @@
  },
  {
   "id": "kurz",
-  "rank": 377,
+  "rank": 383,
   "german": "kurz",
   "article": null,
   "plural": null,
@@ -5709,7 +5769,7 @@
  },
  {
   "id": "laden",
-  "rank": 378,
+  "rank": 384,
   "german": "Laden",
   "article": "der",
   "plural": "Läden",
@@ -5730,7 +5790,7 @@
  },
  {
   "id": "lang",
-  "rank": 132,
+  "rank": 134,
   "german": "lang",
   "article": null,
   "plural": null,
@@ -5752,7 +5812,7 @@
  },
  {
   "id": "lange",
-  "rank": 379,
+  "rank": 385,
   "german": "lange",
   "article": null,
   "plural": null,
@@ -5773,7 +5833,7 @@
  },
  {
   "id": "langsam",
-  "rank": 133,
+  "rank": 135,
   "german": "langsam",
   "article": null,
   "plural": null,
@@ -5794,7 +5854,7 @@
  },
  {
   "id": "leben",
-  "rank": 134,
+  "rank": 136,
   "german": "leben",
   "article": null,
   "plural": null,
@@ -5820,7 +5880,7 @@
  },
  {
   "id": "lehrer",
-  "rank": 254,
+  "rank": 258,
   "german": "Lehrer",
   "article": "der",
   "plural": "Lehrer",
@@ -5841,7 +5901,7 @@
  },
  {
   "id": "leider",
-  "rank": 135,
+  "rank": 137,
   "german": "leider",
   "article": null,
   "plural": null,
@@ -5862,7 +5922,7 @@
  },
  {
   "id": "lernen",
-  "rank": 255,
+  "rank": 259,
   "german": "lernen",
   "article": null,
   "plural": null,
@@ -5887,7 +5947,7 @@
  },
  {
   "id": "lesen",
-  "rank": 256,
+  "rank": 260,
   "german": "lesen",
   "article": null,
   "plural": null,
@@ -5913,7 +5973,7 @@
  },
  {
   "id": "lieben",
-  "rank": 136,
+  "rank": 138,
   "german": "lieben",
   "article": null,
   "plural": null,
@@ -5939,7 +5999,7 @@
  },
  {
   "id": "links",
-  "rank": 257,
+  "rank": 261,
   "german": "links",
   "article": null,
   "plural": null,
@@ -5960,7 +6020,7 @@
  },
  {
   "id": "machen",
-  "rank": 137,
+  "rank": 139,
   "german": "machen",
   "article": null,
   "plural": null,
@@ -5985,7 +6045,7 @@
  },
  {
   "id": "maedchen",
-  "rank": 138,
+  "rank": 140,
   "german": "Mädchen",
   "article": "das",
   "plural": "Mädchen",
@@ -6007,7 +6067,7 @@
  },
  {
   "id": "man",
-  "rank": 139,
+  "rank": 141,
   "german": "man",
   "article": null,
   "plural": null,
@@ -6028,7 +6088,7 @@
  },
  {
   "id": "mann",
-  "rank": 140,
+  "rank": 142,
   "german": "Mann",
   "article": "der",
   "plural": "Männer",
@@ -6050,7 +6110,7 @@
  },
  {
   "id": "mehr",
-  "rank": 28,
+  "rank": 29,
   "german": "mehr",
   "article": null,
   "plural": null,
@@ -6071,7 +6131,7 @@
  },
  {
   "id": "mein",
-  "rank": 29,
+  "rank": 30,
   "german": "mein",
   "article": null,
   "plural": null,
@@ -6093,7 +6153,7 @@
  },
  {
   "id": "milch",
-  "rank": 141,
+  "rank": 143,
   "german": "Milch",
   "article": "die",
   "plural": "no plural",
@@ -6114,7 +6174,7 @@
  },
  {
   "id": "minute",
-  "rank": 211,
+  "rank": 215,
   "german": "Minute",
   "article": "die",
   "plural": "Minuten",
@@ -6135,7 +6195,7 @@
  },
  {
   "id": "mit",
-  "rank": 30,
+  "rank": 31,
   "german": "mit",
   "article": null,
   "plural": null,
@@ -6156,7 +6216,7 @@
  },
  {
   "id": "mittwoch",
-  "rank": 219,
+  "rank": 223,
   "german": "Mittwoch",
   "article": "der",
   "plural": "Mittwoche",
@@ -6177,7 +6237,7 @@
  },
  {
   "id": "moechten",
-  "rank": 142,
+  "rank": 144,
   "german": "möchten",
   "article": null,
   "plural": null,
@@ -6204,7 +6264,7 @@
  },
  {
   "id": "moegen",
-  "rank": 143,
+  "rank": 145,
   "german": "mögen",
   "article": null,
   "plural": null,
@@ -6231,7 +6291,7 @@
  },
  {
   "id": "monat",
-  "rank": 215,
+  "rank": 219,
   "german": "Monat",
   "article": "der",
   "plural": "Monate",
@@ -6252,7 +6312,7 @@
  },
  {
   "id": "montag",
-  "rank": 217,
+  "rank": 221,
   "german": "Montag",
   "article": "der",
   "plural": "Montage",
@@ -6273,7 +6333,7 @@
  },
  {
   "id": "morgen",
-  "rank": 144,
+  "rank": 146,
   "german": "morgen",
   "article": null,
   "plural": null,
@@ -6294,7 +6354,7 @@
  },
  {
   "id": "morgen-2",
-  "rank": 224,
+  "rank": 228,
   "german": "Morgen",
   "article": "der",
   "plural": "Morgen",
@@ -6315,7 +6375,7 @@
  },
  {
   "id": "muessen",
-  "rank": 145,
+  "rank": 147,
   "german": "müssen",
   "article": null,
   "plural": null,
@@ -6341,7 +6401,7 @@
  },
  {
   "id": "mutter",
-  "rank": 146,
+  "rank": 148,
   "german": "Mutter",
   "article": "die",
   "plural": "Mütter",
@@ -6362,7 +6422,7 @@
  },
  {
   "id": "nach",
-  "rank": 31,
+  "rank": 32,
   "german": "nach",
   "article": null,
   "plural": null,
@@ -6383,7 +6443,7 @@
  },
  {
   "id": "nacht",
-  "rank": 226,
+  "rank": 230,
   "german": "Nacht",
   "article": "die",
   "plural": "Nächte",
@@ -6404,7 +6464,7 @@
  },
  {
   "id": "name",
-  "rank": 147,
+  "rank": 149,
   "german": "Name",
   "article": "der",
   "plural": "Namen",
@@ -6425,7 +6485,7 @@
  },
  {
   "id": "nehmen",
-  "rank": 148,
+  "rank": 150,
   "german": "nehmen",
   "article": null,
   "plural": null,
@@ -6444,7 +6504,6 @@
   "source": "goethe-a1",
   "forms": [
    "nimmt",
-   "nahm",
    "hat genommen"
   ],
   "example_form": "nehme",
@@ -6452,7 +6511,7 @@
  },
  {
   "id": "nein",
-  "rank": 32,
+  "rank": 33,
   "german": "nein",
   "article": null,
   "plural": null,
@@ -6473,7 +6532,7 @@
  },
  {
   "id": "neu",
-  "rank": 149,
+  "rank": 151,
   "german": "neu",
   "article": null,
   "plural": null,
@@ -6494,7 +6553,7 @@
  },
  {
   "id": "neun",
-  "rank": 51,
+  "rank": 53,
   "german": "neun",
   "article": null,
   "plural": null,
@@ -6515,7 +6574,7 @@
  },
  {
   "id": "nicht",
-  "rank": 33,
+  "rank": 34,
   "german": "nicht",
   "article": null,
   "plural": null,
@@ -6536,7 +6595,7 @@
  },
  {
   "id": "nichts",
-  "rank": 150,
+  "rank": 152,
   "german": "nichts",
   "article": null,
   "plural": null,
@@ -6557,7 +6616,7 @@
  },
  {
   "id": "noch",
-  "rank": 151,
+  "rank": 153,
   "german": "noch",
   "article": null,
   "plural": null,
@@ -6579,7 +6638,7 @@
  },
  {
   "id": "null",
-  "rank": 205,
+  "rank": 209,
   "german": "null",
   "article": null,
   "plural": null,
@@ -6601,7 +6660,7 @@
  },
  {
   "id": "nur",
-  "rank": 152,
+  "rank": 154,
   "german": "nur",
   "article": null,
   "plural": null,
@@ -6622,7 +6681,7 @@
  },
  {
   "id": "oder",
-  "rank": 34,
+  "rank": 35,
   "german": "oder",
   "article": null,
   "plural": null,
@@ -6643,7 +6702,7 @@
  },
  {
   "id": "oft",
-  "rank": 153,
+  "rank": 155,
   "german": "oft",
   "article": null,
   "plural": null,
@@ -6664,7 +6723,7 @@
  },
  {
   "id": "ohne",
-  "rank": 154,
+  "rank": 156,
   "german": "ohne",
   "article": null,
   "plural": null,
@@ -6685,7 +6744,7 @@
  },
  {
   "id": "rechts",
-  "rank": 258,
+  "rank": 262,
   "german": "rechts",
   "article": null,
   "plural": null,
@@ -6706,7 +6765,7 @@
  },
  {
   "id": "rot",
-  "rank": 232,
+  "rank": 236,
   "german": "rot",
   "article": null,
   "plural": null,
@@ -6728,7 +6787,7 @@
  },
  {
   "id": "sagen",
-  "rank": 155,
+  "rank": 157,
   "german": "sagen",
   "article": null,
   "plural": null,
@@ -6753,7 +6812,7 @@
  },
  {
   "id": "samstag",
-  "rank": 222,
+  "rank": 226,
   "german": "Samstag",
   "article": "der",
   "plural": "Samstage",
@@ -6774,7 +6833,7 @@
  },
  {
   "id": "schlafen",
-  "rank": 156,
+  "rank": 158,
   "german": "schlafen",
   "article": null,
   "plural": null,
@@ -6793,7 +6852,6 @@
   "source": "goethe-a1",
   "forms": [
    "schläft",
-   "schlief",
    "hat geschlafen"
   ],
   "example_form": "",
@@ -6801,7 +6859,7 @@
  },
  {
   "id": "schnell",
-  "rank": 157,
+  "rank": 159,
   "german": "schnell",
   "article": null,
   "plural": null,
@@ -6822,8 +6880,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "schoen",
+  "rank": 161,
+  "german": "schön",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A1.1",
+  "topics": [
+   "alltag",
+   "gefühle"
+  ],
+  "english": "beautiful; nice",
+  "hindi": "सुंदर; अच्छा",
+  "hindi_bridge": "",
+  "example_de": "Schönen Urlaub!",
+  "example_en": "Have a nice holiday!",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "schon",
-  "rank": 158,
+  "rank": 160,
   "german": "schon",
   "article": null,
   "plural": null,
@@ -6844,8 +6924,34 @@
   "example_source": "goethe"
  },
  {
+  "id": "schreiben",
+  "rank": 162,
+  "german": "schreiben",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A1.1",
+  "topics": [
+   "schule",
+   "kommunikation"
+  ],
+  "english": "to write",
+  "hindi": "लिखना",
+  "hindi_bridge": "",
+  "example_de": "Ich schreibe dir eine E-Mail.",
+  "example_en": "I'll write you an e-mail.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "forms": [
+   "schreibt",
+   "hat geschrieben"
+  ],
+  "example_form": "schreibe",
+  "example_source": "goethe"
+ },
+ {
   "id": "schule",
-  "rank": 259,
+  "rank": 263,
   "german": "Schule",
   "article": "die",
   "plural": "Schulen",
@@ -6866,7 +6972,7 @@
  },
  {
   "id": "schwarz",
-  "rank": 228,
+  "rank": 232,
   "german": "schwarz",
   "article": null,
   "plural": null,
@@ -6888,7 +6994,7 @@
  },
  {
   "id": "schwester",
-  "rank": 159,
+  "rank": 163,
   "german": "Schwester",
   "article": "die",
   "plural": "Schwestern",
@@ -6909,7 +7015,7 @@
  },
  {
   "id": "sechs",
-  "rank": 48,
+  "rank": 50,
   "german": "sechs",
   "article": null,
   "plural": null,
@@ -6930,7 +7036,7 @@
  },
  {
   "id": "sehen",
-  "rank": 160,
+  "rank": 164,
   "german": "sehen",
   "article": null,
   "plural": null,
@@ -6956,7 +7062,7 @@
  },
  {
   "id": "sehr",
-  "rank": 161,
+  "rank": 165,
   "german": "sehr",
   "article": null,
   "plural": null,
@@ -6977,7 +7083,7 @@
  },
  {
   "id": "sein",
-  "rank": 162,
+  "rank": 166,
   "german": "sein",
   "article": null,
   "plural": null,
@@ -6994,16 +7100,16 @@
   "ch_note": "",
   "source": "goethe-a1",
   "forms": [
-   "ist einverstanden",
-   "war einverstanden",
-   "ist einverstanden gewesen"
+   "ist",
+   "war",
+   "ist gewesen"
   ],
   "example_form": "",
   "example_source": "goethe"
  },
  {
   "id": "seit",
-  "rank": 163,
+  "rank": 167,
   "german": "seit",
   "article": null,
   "plural": null,
@@ -7025,7 +7131,7 @@
  },
  {
   "id": "sich",
-  "rank": 164,
+  "rank": 168,
   "german": "sich",
   "article": null,
   "plural": null,
@@ -7046,7 +7152,7 @@
  },
  {
   "id": "sich-anziehen",
-  "rank": 278,
+  "rank": 282,
   "german": "sich anziehen",
   "article": null,
   "plural": null,
@@ -7073,7 +7179,7 @@
  },
  {
   "id": "sich-duschen",
-  "rank": 316,
+  "rank": 321,
   "german": "sich duschen",
   "article": null,
   "plural": null,
@@ -7099,7 +7205,7 @@
  },
  {
   "id": "sie",
-  "rank": 35,
+  "rank": 36,
   "german": "sie",
   "article": null,
   "plural": null,
@@ -7108,8 +7214,8 @@
   "topics": [
    "grammatik"
   ],
-  "english": "she; they",
-  "hindi": "वह (स्त्री); वे",
+  "english": "she; they; \"Sie\" = you (formal)",
+  "hindi": "वह (स्त्री); वे; आप",
   "hindi_bridge": "",
   "example_de": "Wie heißt sie?",
   "example_en": "What is her name?",
@@ -7120,7 +7226,7 @@
  },
  {
   "id": "sieben",
-  "rank": 49,
+  "rank": 51,
   "german": "sieben",
   "article": null,
   "plural": null,
@@ -7141,7 +7247,7 @@
  },
  {
   "id": "so",
-  "rank": 165,
+  "rank": 169,
   "german": "so",
   "article": null,
   "plural": null,
@@ -7162,7 +7268,7 @@
  },
  {
   "id": "sohn",
-  "rank": 166,
+  "rank": 170,
   "german": "Sohn",
   "article": "der",
   "plural": "Söhne",
@@ -7183,7 +7289,7 @@
  },
  {
   "id": "sonntag",
-  "rank": 216,
+  "rank": 220,
   "german": "Sonntag",
   "article": "der",
   "plural": "Sonntage",
@@ -7204,7 +7310,7 @@
  },
  {
   "id": "spaet",
-  "rank": 167,
+  "rank": 171,
   "german": "spät",
   "article": null,
   "plural": null,
@@ -7225,7 +7331,7 @@
  },
  {
   "id": "spielen",
-  "rank": 168,
+  "rank": 172,
   "german": "spielen",
   "article": null,
   "plural": null,
@@ -7244,7 +7350,6 @@
   "source": "goethe-a1",
   "forms": [
    "spielt",
-   "spielte",
    "hat gespielt"
   ],
   "example_form": "",
@@ -7252,7 +7357,7 @@
  },
  {
   "id": "sprache",
-  "rank": 169,
+  "rank": 173,
   "german": "Sprache",
   "article": "die",
   "plural": "Sprachen",
@@ -7274,7 +7379,7 @@
  },
  {
   "id": "sprechen",
-  "rank": 170,
+  "rank": 174,
   "german": "sprechen",
   "article": null,
   "plural": null,
@@ -7299,7 +7404,7 @@
  },
  {
   "id": "stadt",
-  "rank": 171,
+  "rank": 175,
   "german": "Stadt",
   "article": "die",
   "plural": "Städte",
@@ -7321,7 +7426,7 @@
  },
  {
   "id": "strasse",
-  "rank": 172,
+  "rank": 176,
   "german": "Straße",
   "article": "die",
   "plural": "Straßen",
@@ -7343,7 +7448,7 @@
  },
  {
   "id": "stunde",
-  "rank": 173,
+  "rank": 177,
   "german": "Stunde",
   "article": "die",
   "plural": "Stunden",
@@ -7364,7 +7469,7 @@
  },
  {
   "id": "tag",
-  "rank": 212,
+  "rank": 216,
   "german": "Tag",
   "article": "der",
   "plural": "Tage",
@@ -7385,7 +7490,7 @@
  },
  {
   "id": "tausend",
-  "rank": 209,
+  "rank": 213,
   "german": "tausend",
   "article": null,
   "plural": null,
@@ -7407,7 +7512,7 @@
  },
  {
   "id": "teuer",
-  "rank": 174,
+  "rank": 178,
   "german": "teuer",
   "article": null,
   "plural": null,
@@ -7429,7 +7534,7 @@
  },
  {
   "id": "tochter",
-  "rank": 175,
+  "rank": 179,
   "german": "Tochter",
   "article": "die",
   "plural": "Töchter",
@@ -7450,7 +7555,7 @@
  },
  {
   "id": "trinken",
-  "rank": 176,
+  "rank": 180,
   "german": "trinken",
   "article": null,
   "plural": null,
@@ -7475,7 +7580,7 @@
  },
  {
   "id": "tschuess",
-  "rank": 36,
+  "rank": 37,
   "german": "tschüss",
   "article": null,
   "plural": null,
@@ -7496,7 +7601,7 @@
  },
  {
   "id": "ueber",
-  "rank": 177,
+  "rank": 181,
   "german": "über",
   "article": null,
   "plural": null,
@@ -7517,7 +7622,7 @@
  },
  {
   "id": "uhr",
-  "rank": 178,
+  "rank": 182,
   "german": "Uhr",
   "article": "die",
   "plural": "Uhren",
@@ -7538,7 +7643,7 @@
  },
  {
   "id": "um",
-  "rank": 37,
+  "rank": 38,
   "german": "um",
   "article": null,
   "plural": null,
@@ -7559,8 +7664,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "und",
+  "rank": 39,
+  "german": "und",
+  "article": null,
+  "plural": null,
+  "pos": "conjunction",
+  "level": "A1.1",
+  "topics": [
+   "grammatik"
+  ],
+  "english": "and",
+  "hindi": "और",
+  "hindi_bridge": "",
+  "example_de": "Ich habe heute und morgen frei.",
+  "example_en": "I'm off today and tomorrow.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "unser",
-  "rank": 179,
+  "rank": 183,
   "german": "unser",
   "article": null,
   "plural": null,
@@ -7581,7 +7707,7 @@
  },
  {
   "id": "unter",
-  "rank": 180,
+  "rank": 184,
   "german": "unter",
   "article": null,
   "plural": null,
@@ -7602,7 +7728,7 @@
  },
  {
   "id": "vater",
-  "rank": 181,
+  "rank": 185,
   "german": "Vater",
   "article": "der",
   "plural": "Väter",
@@ -7623,7 +7749,7 @@
  },
  {
   "id": "verstehen",
-  "rank": 182,
+  "rank": 186,
   "german": "verstehen",
   "article": null,
   "plural": null,
@@ -7649,7 +7775,7 @@
  },
  {
   "id": "viel",
-  "rank": 183,
+  "rank": 187,
   "german": "viel",
   "article": null,
   "plural": null,
@@ -7670,7 +7796,7 @@
  },
  {
   "id": "vielleicht",
-  "rank": 184,
+  "rank": 188,
   "german": "vielleicht",
   "article": null,
   "plural": null,
@@ -7691,7 +7817,7 @@
  },
  {
   "id": "vier",
-  "rank": 46,
+  "rank": 48,
   "german": "vier",
   "article": null,
   "plural": null,
@@ -7712,7 +7838,7 @@
  },
  {
   "id": "von",
-  "rank": 38,
+  "rank": 40,
   "german": "von",
   "article": null,
   "plural": null,
@@ -7733,7 +7859,7 @@
  },
  {
   "id": "vor",
-  "rank": 185,
+  "rank": 189,
   "german": "vor",
   "article": null,
   "plural": null,
@@ -7755,7 +7881,7 @@
  },
  {
   "id": "wann",
-  "rank": 186,
+  "rank": 190,
   "german": "wann",
   "article": null,
   "plural": null,
@@ -7777,7 +7903,7 @@
  },
  {
   "id": "warten",
-  "rank": 187,
+  "rank": 191,
   "german": "warten",
   "article": null,
   "plural": null,
@@ -7795,7 +7921,6 @@
   "source": "goethe-a1",
   "forms": [
    "wartet",
-   "wartete",
    "hat gewartet"
   ],
   "example_form": "",
@@ -7803,7 +7928,7 @@
  },
  {
   "id": "warum",
-  "rank": 188,
+  "rank": 192,
   "german": "warum",
   "article": null,
   "plural": null,
@@ -7824,7 +7949,7 @@
  },
  {
   "id": "was",
-  "rank": 39,
+  "rank": 41,
   "german": "was",
   "article": null,
   "plural": null,
@@ -7845,7 +7970,7 @@
  },
  {
   "id": "wasser",
-  "rank": 189,
+  "rank": 193,
   "german": "Wasser",
   "article": "das",
   "plural": "no plural",
@@ -7866,7 +7991,7 @@
  },
  {
   "id": "weiss",
-  "rank": 231,
+  "rank": 235,
   "german": "weiß",
   "article": null,
   "plural": null,
@@ -7888,7 +8013,7 @@
  },
  {
   "id": "welcher",
-  "rank": 190,
+  "rank": 194,
   "german": "welcher",
   "article": null,
   "plural": null,
@@ -7909,7 +8034,7 @@
  },
  {
   "id": "wenig",
-  "rank": 191,
+  "rank": 195,
   "german": "wenig",
   "article": null,
   "plural": null,
@@ -7930,7 +8055,7 @@
  },
  {
   "id": "wer",
-  "rank": 40,
+  "rank": 42,
   "german": "wer",
   "article": null,
   "plural": null,
@@ -7951,7 +8076,7 @@
  },
  {
   "id": "werden",
-  "rank": 192,
+  "rank": 196,
   "german": "werden",
   "article": null,
   "plural": null,
@@ -7978,7 +8103,7 @@
  },
  {
   "id": "wie",
-  "rank": 193,
+  "rank": 197,
   "german": "wie",
   "article": null,
   "plural": null,
@@ -7999,7 +8124,7 @@
  },
  {
   "id": "wie-viel",
-  "rank": 194,
+  "rank": 198,
   "german": "wie viel",
   "article": null,
   "plural": null,
@@ -8021,7 +8146,7 @@
  },
  {
   "id": "wir",
-  "rank": 41,
+  "rank": 43,
   "german": "wir",
   "article": null,
   "plural": null,
@@ -8042,7 +8167,7 @@
  },
  {
   "id": "wissen",
-  "rank": 195,
+  "rank": 199,
   "german": "wissen",
   "article": null,
   "plural": null,
@@ -8068,7 +8193,7 @@
  },
  {
   "id": "wo",
-  "rank": 196,
+  "rank": 200,
   "german": "wo",
   "article": null,
   "plural": null,
@@ -8089,7 +8214,7 @@
  },
  {
   "id": "woche",
-  "rank": 213,
+  "rank": 217,
   "german": "Woche",
   "article": "die",
   "plural": "Wochen",
@@ -8110,7 +8235,7 @@
  },
  {
   "id": "wochenende",
-  "rank": 223,
+  "rank": 227,
   "german": "Wochenende",
   "article": "das",
   "plural": "Wochenenden",
@@ -8131,7 +8256,7 @@
  },
  {
   "id": "woher",
-  "rank": 197,
+  "rank": 201,
   "german": "woher",
   "article": null,
   "plural": null,
@@ -8153,7 +8278,7 @@
  },
  {
   "id": "wohnen",
-  "rank": 198,
+  "rank": 202,
   "german": "wohnen",
   "article": null,
   "plural": null,
@@ -8179,7 +8304,7 @@
  },
  {
   "id": "wohnung",
-  "rank": 199,
+  "rank": 203,
   "german": "Wohnung",
   "article": "die",
   "plural": "Wohnungen",
@@ -8200,7 +8325,7 @@
  },
  {
   "id": "wollen",
-  "rank": 200,
+  "rank": 204,
   "german": "wollen",
   "article": null,
   "plural": null,
@@ -8226,7 +8351,7 @@
  },
  {
   "id": "zahlen",
-  "rank": 201,
+  "rank": 205,
   "german": "zahlen",
   "article": null,
   "plural": null,
@@ -8252,7 +8377,7 @@
  },
  {
   "id": "zehn",
-  "rank": 52,
+  "rank": 54,
   "german": "zehn",
   "article": null,
   "plural": null,
@@ -8273,7 +8398,7 @@
  },
  {
   "id": "zeit",
-  "rank": 202,
+  "rank": 206,
   "german": "Zeit",
   "article": "die",
   "plural": "Zeiten",
@@ -8294,7 +8419,7 @@
  },
  {
   "id": "zimmer",
-  "rank": 203,
+  "rank": 207,
   "german": "Zimmer",
   "article": "das",
   "plural": "Zimmer",
@@ -8315,7 +8440,7 @@
  },
  {
   "id": "zu",
-  "rank": 42,
+  "rank": 44,
   "german": "zu",
   "article": null,
   "plural": null,
@@ -8336,7 +8461,7 @@
  },
  {
   "id": "zug",
-  "rank": 260,
+  "rank": 264,
   "german": "Zug",
   "article": "der",
   "plural": "Züge",
@@ -8357,7 +8482,7 @@
  },
  {
   "id": "zum-beispiel",
-  "rank": 70,
+  "rank": 72,
   "german": "zum Beispiel",
   "article": null,
   "plural": null,
@@ -8378,7 +8503,7 @@
  },
  {
   "id": "zwanzig",
-  "rank": 55,
+  "rank": 57,
   "german": "zwanzig",
   "article": null,
   "plural": null,
@@ -8399,7 +8524,7 @@
  },
  {
   "id": "zwei",
-  "rank": 44,
+  "rank": 46,
   "german": "zwei",
   "article": null,
   "plural": null,
@@ -8420,7 +8545,7 @@
  },
  {
   "id": "zwischen",
-  "rank": 204,
+  "rank": 208,
   "german": "zwischen",
   "article": null,
   "plural": null,
@@ -8441,7 +8566,7 @@
  },
  {
   "id": "zwoelf",
-  "rank": 54,
+  "rank": 56,
   "german": "zwölf",
   "article": null,
   "plural": null,
@@ -8462,7 +8587,7 @@
  },
  {
   "id": "abfahren",
-  "rank": 91,
+  "rank": 92,
   "german": "abfahren",
   "article": null,
   "plural": null,
@@ -8489,7 +8614,7 @@
  },
  {
   "id": "abfahrt",
-  "rank": 92,
+  "rank": 93,
   "german": "Abfahrt",
   "article": "die",
   "plural": "Abfahrten",
@@ -8511,7 +8636,7 @@
  },
  {
   "id": "abfliegen",
-  "rank": 133,
+  "rank": 134,
   "german": "abfliegen",
   "article": null,
   "plural": null,
@@ -8538,7 +8663,7 @@
  },
  {
   "id": "abflug",
-  "rank": 134,
+  "rank": 135,
   "german": "Abflug",
   "article": "der",
   "plural": "Abflüge",
@@ -8560,7 +8685,7 @@
  },
  {
   "id": "absender",
-  "rank": 197,
+  "rank": 199,
   "german": "Absender",
   "article": "der",
   "plural": "Absender",
@@ -8582,7 +8707,7 @@
  },
  {
   "id": "anklicken",
-  "rank": 293,
+  "rank": 299,
   "german": "anklicken",
   "article": null,
   "plural": null,
@@ -8609,7 +8734,7 @@
  },
  {
   "id": "ankommen",
-  "rank": 93,
+  "rank": 94,
   "german": "ankommen",
   "article": null,
   "plural": null,
@@ -8635,7 +8760,7 @@
  },
  {
   "id": "ankreuzen",
-  "rank": 294,
+  "rank": 300,
   "german": "ankreuzen",
   "article": null,
   "plural": null,
@@ -8662,7 +8787,7 @@
  },
  {
   "id": "ankunft",
-  "rank": 94,
+  "rank": 95,
   "german": "Ankunft",
   "article": "die",
   "plural": "Ankünfte",
@@ -8684,7 +8809,7 @@
  },
  {
   "id": "anmeldung",
-  "rank": 96,
+  "rank": 97,
   "german": "Anmeldung",
   "article": "die",
   "plural": "Anmeldungen",
@@ -8706,7 +8831,7 @@
  },
  {
   "id": "anrede",
-  "rank": 198,
+  "rank": 200,
   "german": "Anrede",
   "article": "die",
   "plural": "Anreden",
@@ -8727,7 +8852,7 @@
  },
  {
   "id": "anrufbeantworter",
-  "rank": 335,
+  "rank": 342,
   "german": "Anrufbeantworter",
   "article": "der",
   "plural": "Anrufbeantworter",
@@ -8748,7 +8873,7 @@
  },
  {
   "id": "ansage",
-  "rank": 199,
+  "rank": 201,
   "german": "Ansage",
   "article": "die",
   "plural": "Ansagen",
@@ -8770,7 +8895,7 @@
  },
  {
   "id": "anzeige",
-  "rank": 200,
+  "rank": 202,
   "german": "Anzeige",
   "article": "die",
   "plural": "Anzeigen",
@@ -8792,7 +8917,7 @@
  },
  {
   "id": "apartment",
-  "rank": 201,
+  "rank": 203,
   "german": "Apartment",
   "article": "das",
   "plural": "Apartments",
@@ -8813,7 +8938,7 @@
  },
  {
   "id": "april",
-  "rank": 77,
+  "rank": 78,
   "german": "April",
   "article": "der",
   "plural": "no plural",
@@ -8834,7 +8959,7 @@
  },
  {
   "id": "arbeitslos",
-  "rank": 97,
+  "rank": 98,
   "german": "arbeitslos",
   "article": null,
   "plural": null,
@@ -8855,7 +8980,7 @@
  },
  {
   "id": "arbeitsplatz",
-  "rank": 98,
+  "rank": 99,
   "german": "Arbeitsplatz",
   "article": "der",
   "plural": "Arbeitsplätze",
@@ -8876,7 +9001,7 @@
  },
  {
   "id": "arm",
-  "rank": 99,
+  "rank": 100,
   "german": "Arm",
   "article": "der",
   "plural": "Arme",
@@ -8897,7 +9022,7 @@
  },
  {
   "id": "aufgabe",
-  "rank": 100,
+  "rank": 101,
   "german": "Aufgabe",
   "article": "die",
   "plural": "Aufgaben",
@@ -8919,7 +9044,7 @@
  },
  {
   "id": "august",
-  "rank": 81,
+  "rank": 82,
   "german": "August",
   "article": "der",
   "plural": "no plural",
@@ -8940,7 +9065,7 @@
  },
  {
   "id": "ausflug",
-  "rank": 101,
+  "rank": 102,
   "german": "Ausflug",
   "article": "der",
   "plural": "Ausflüge",
@@ -8962,7 +9087,7 @@
  },
  {
   "id": "ausfuellen",
-  "rank": 102,
+  "rank": 103,
   "german": "ausfüllen",
   "article": null,
   "plural": null,
@@ -8988,7 +9113,7 @@
  },
  {
   "id": "auslaendisch",
-  "rank": 104,
+  "rank": 105,
   "german": "ausländisch",
   "article": null,
   "plural": null,
@@ -9009,7 +9134,7 @@
  },
  {
   "id": "ausland",
-  "rank": 103,
+  "rank": 104,
   "german": "Ausland",
   "article": "das",
   "plural": "no plural",
@@ -9030,7 +9155,7 @@
  },
  {
   "id": "aussteigen",
-  "rank": 105,
+  "rank": 106,
   "german": "aussteigen",
   "article": null,
   "plural": null,
@@ -9055,7 +9180,7 @@
  },
  {
   "id": "autobahn",
-  "rank": 107,
+  "rank": 108,
   "german": "Autobahn",
   "article": "die",
   "plural": "Autobahnen",
@@ -9076,7 +9201,7 @@
  },
  {
   "id": "automatisch",
-  "rank": 202,
+  "rank": 204,
   "german": "automatisch",
   "article": null,
   "plural": null,
@@ -9097,7 +9222,7 @@
  },
  {
   "id": "baden",
-  "rank": 108,
+  "rank": 109,
   "german": "baden",
   "article": null,
   "plural": null,
@@ -9123,7 +9248,7 @@
  },
  {
   "id": "bahnsteig",
-  "rank": 109,
+  "rank": 110,
   "german": "Bahnsteig",
   "article": "der",
   "plural": "Bahnsteige",
@@ -9145,7 +9270,7 @@
  },
  {
   "id": "bauch",
-  "rank": 110,
+  "rank": 111,
   "german": "Bauch",
   "article": "der",
   "plural": "Bäuche",
@@ -9167,7 +9292,7 @@
  },
  {
   "id": "baum",
-  "rank": 111,
+  "rank": 112,
   "german": "Baum",
   "article": "der",
   "plural": "Bäume",
@@ -9188,7 +9313,7 @@
  },
  {
   "id": "beamte",
-  "rank": 295,
+  "rank": 301,
   "german": "Beamte",
   "article": "der",
   "plural": "Beamten",
@@ -9210,7 +9335,7 @@
  },
  {
   "id": "bein",
-  "rank": 112,
+  "rank": 113,
   "german": "Bein",
   "article": "das",
   "plural": "Beine",
@@ -9232,7 +9357,7 @@
  },
  {
   "id": "bekannt",
-  "rank": 113,
+  "rank": 114,
   "german": "bekannt",
   "article": null,
   "plural": null,
@@ -9253,7 +9378,7 @@
  },
  {
   "id": "bekannte",
-  "rank": 203,
+  "rank": 205,
   "german": "Bekannte",
   "article": "der",
   "plural": "Bekannten",
@@ -9275,7 +9400,7 @@
  },
  {
   "id": "besichtigen",
-  "rank": 114,
+  "rank": 115,
   "german": "besichtigen",
   "article": null,
   "plural": null,
@@ -9301,7 +9426,7 @@
  },
  {
   "id": "birne",
-  "rank": 204,
+  "rank": 206,
   "german": "Birne",
   "article": "die",
   "plural": "Birnen",
@@ -9323,7 +9448,7 @@
  },
  {
   "id": "bitter",
-  "rank": 205,
+  "rank": 207,
   "german": "bitter",
   "article": null,
   "plural": null,
@@ -9344,7 +9469,7 @@
  },
  {
   "id": "bleistift",
-  "rank": 115,
+  "rank": 116,
   "german": "Bleistift",
   "article": "der",
   "plural": "Bleistifte",
@@ -9366,7 +9491,7 @@
  },
  {
   "id": "blume",
-  "rank": 116,
+  "rank": 117,
   "german": "Blume",
   "article": "die",
   "plural": "Blumen",
@@ -9387,7 +9512,7 @@
  },
  {
   "id": "boese",
-  "rank": 117,
+  "rank": 118,
   "german": "böse",
   "article": null,
   "plural": null,
@@ -9408,7 +9533,7 @@
  },
  {
   "id": "bogen",
-  "rank": 296,
+  "rank": 302,
   "german": "Bogen",
   "article": "der",
   "plural": "Bogen",
@@ -9430,7 +9555,7 @@
  },
  {
   "id": "braun",
-  "rank": 90,
+  "rank": 91,
   "german": "braun",
   "article": null,
   "plural": null,
@@ -9452,7 +9577,7 @@
  },
  {
   "id": "breit",
-  "rank": 206,
+  "rank": 208,
   "german": "breit",
   "article": null,
   "plural": null,
@@ -9473,7 +9598,7 @@
  },
  {
   "id": "briefmarke",
-  "rank": 207,
+  "rank": 209,
   "german": "Briefmarke",
   "article": "die",
   "plural": "Briefmarken",
@@ -9494,7 +9619,7 @@
  },
  {
   "id": "cd",
-  "rank": 355,
+  "rank": 362,
   "german": "CD",
   "article": "die",
   "plural": "CDs",
@@ -9516,7 +9641,7 @@
  },
  {
   "id": "cent",
-  "rank": 333,
+  "rank": 340,
   "german": "Cent",
   "article": "der",
   "plural": "Cents",
@@ -9537,7 +9662,7 @@
  },
  {
   "id": "chef",
-  "rank": 118,
+  "rank": 119,
   "german": "Chef",
   "article": "der",
   "plural": "Chefs",
@@ -9558,7 +9683,7 @@
  },
  {
   "id": "dame",
-  "rank": 208,
+  "rank": 210,
   "german": "Dame",
   "article": "die",
   "plural": "Damen",
@@ -9579,7 +9704,7 @@
  },
  {
   "id": "daneben",
-  "rank": 209,
+  "rank": 211,
   "german": "daneben",
   "article": null,
   "plural": null,
@@ -9601,7 +9726,7 @@
  },
  {
   "id": "deutsche",
-  "rank": 291,
+  "rank": 297,
   "german": "Deutsche",
   "article": "der",
   "plural": "Deutschen",
@@ -9622,7 +9747,7 @@
  },
  {
   "id": "deutschland",
-  "rank": 196,
+  "rank": 198,
   "german": "Deutschland",
   "article": null,
   "plural": null,
@@ -9643,7 +9768,7 @@
  },
  {
   "id": "dezember",
-  "rank": 85,
+  "rank": 86,
   "german": "Dezember",
   "article": "der",
   "plural": "no plural",
@@ -9664,7 +9789,7 @@
  },
  {
   "id": "disco",
-  "rank": 297,
+  "rank": 303,
   "german": "Disco",
   "article": "die",
   "plural": "Discos",
@@ -9685,7 +9810,7 @@
  },
  {
   "id": "doktor",
-  "rank": 119,
+  "rank": 120,
   "german": "Doktor",
   "article": "der",
   "plural": "Doktoren",
@@ -9706,7 +9831,7 @@
  },
  {
   "id": "doppelzimmer",
-  "rank": 210,
+  "rank": 212,
   "german": "Doppelzimmer",
   "article": "das",
   "plural": "Doppelzimmer",
@@ -9728,7 +9853,7 @@
  },
  {
   "id": "dritte",
-  "rank": 71,
+  "rank": 72,
   "german": "dritte",
   "article": null,
   "plural": null,
@@ -9749,7 +9874,7 @@
  },
  {
   "id": "drucken",
-  "rank": 298,
+  "rank": 304,
   "german": "drucken",
   "article": null,
   "plural": null,
@@ -9775,7 +9900,7 @@
  },
  {
   "id": "drucker",
-  "rank": 299,
+  "rank": 305,
   "german": "Drucker",
   "article": "der",
   "plural": "Drucker",
@@ -9796,8 +9921,34 @@
   "example_source": "goethe"
  },
  {
+  "id": "druecken",
+  "rank": 213,
+  "german": "drücken",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A1.2",
+  "topics": [
+   "alltag",
+   "medien"
+  ],
+  "english": "to press; to push",
+  "hindi": "दबाना",
+  "hindi_bridge": "",
+  "example_de": "Drück hier, dann geht der Computer an.",
+  "example_en": "Press here, then the computer will turn on.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "forms": [
+   "drückt",
+   "hat gedrückt"
+  ],
+  "example_form": "Drück",
+  "example_source": "goethe"
+ },
+ {
   "id": "durchsage",
-  "rank": 211,
+  "rank": 214,
   "german": "Durchsage",
   "article": "die",
   "plural": "Durchsagen",
@@ -9818,8 +9969,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "einladung",
+  "rank": 215,
+  "german": "Einladung",
+  "article": "die",
+  "plural": "Einladungen",
+  "pos": "noun",
+  "level": "A1.2",
+  "topics": [
+   "freizeit",
+   "kommunikation"
+  ],
+  "english": "invitation",
+  "hindi": "निमंत्रण; न्योता",
+  "hindi_bridge": "",
+  "example_de": "Danke für die Einladung zu deinem Geburtstag!",
+  "example_en": "Thank you for the invitation to your birthday!",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "einsteigen",
-  "rank": 120,
+  "rank": 121,
   "german": "einsteigen",
   "article": null,
   "plural": null,
@@ -9845,7 +10018,7 @@
  },
  {
   "id": "eintritt",
-  "rank": 121,
+  "rank": 122,
   "german": "Eintritt",
   "article": "der",
   "plural": "Eintritte",
@@ -9867,7 +10040,7 @@
  },
  {
   "id": "einzelzimmer",
-  "rank": 212,
+  "rank": 216,
   "german": "Einzelzimmer",
   "article": "das",
   "plural": "Einzelzimmer",
@@ -9889,7 +10062,7 @@
  },
  {
   "id": "empfaenger",
-  "rank": 213,
+  "rank": 217,
   "german": "Empfänger",
   "article": "der",
   "plural": "Empfänger",
@@ -9911,7 +10084,7 @@
  },
  {
   "id": "ergebnis",
-  "rank": 122,
+  "rank": 123,
   "german": "Ergebnis",
   "article": "das",
   "plural": "Ergebnisse",
@@ -9933,7 +10106,7 @@
  },
  {
   "id": "erlauben",
-  "rank": 123,
+  "rank": 124,
   "german": "erlauben",
   "article": null,
   "plural": null,
@@ -9959,7 +10132,7 @@
  },
  {
   "id": "europa",
-  "rank": 334,
+  "rank": 341,
   "german": "Europa",
   "article": null,
   "plural": null,
@@ -9980,7 +10153,7 @@
  },
  {
   "id": "europaeisch",
-  "rank": 378,
+  "rank": 385,
   "german": "europäisch",
   "article": null,
   "plural": null,
@@ -10001,7 +10174,7 @@
  },
  {
   "id": "fahrer",
-  "rank": 124,
+  "rank": 125,
   "german": "Fahrer",
   "article": "der",
   "plural": "Fahrer",
@@ -10022,7 +10195,7 @@
  },
  {
   "id": "fahrkarte",
-  "rank": 125,
+  "rank": 126,
   "german": "Fahrkarte",
   "article": "die",
   "plural": "Fahrkarten",
@@ -10044,7 +10217,7 @@
  },
  {
   "id": "familienstand",
-  "rank": 214,
+  "rank": 218,
   "german": "Familienstand",
   "article": "der",
   "plural": "no plural",
@@ -10066,7 +10239,7 @@
  },
  {
   "id": "fax",
-  "rank": 336,
+  "rank": 343,
   "german": "Fax",
   "article": "das",
   "plural": "Faxe",
@@ -10088,7 +10261,7 @@
  },
  {
   "id": "februar",
-  "rank": 75,
+  "rank": 76,
   "german": "Februar",
   "article": "der",
   "plural": "no plural",
@@ -10109,7 +10282,7 @@
  },
  {
   "id": "fehler",
-  "rank": 127,
+  "rank": 128,
   "german": "Fehler",
   "article": "der",
   "plural": "Fehler",
@@ -10131,7 +10304,7 @@
  },
  {
   "id": "feiern",
-  "rank": 126,
+  "rank": 127,
   "german": "feiern",
   "article": null,
   "plural": null,
@@ -10158,7 +10331,7 @@
  },
  {
   "id": "fernsehen",
-  "rank": 128,
+  "rank": 129,
   "german": "fernsehen",
   "article": null,
   "plural": null,
@@ -10184,7 +10357,7 @@
  },
  {
   "id": "feuer",
-  "rank": 215,
+  "rank": 219,
   "german": "Feuer",
   "article": "das",
   "plural": "Feuer",
@@ -10205,7 +10378,7 @@
  },
  {
   "id": "fieber",
-  "rank": 129,
+  "rank": 130,
   "german": "Fieber",
   "article": "das",
   "plural": "no plural",
@@ -10226,7 +10399,7 @@
  },
  {
   "id": "film",
-  "rank": 130,
+  "rank": 131,
   "german": "Film",
   "article": "der",
   "plural": "Filme",
@@ -10248,7 +10421,7 @@
  },
  {
   "id": "firma",
-  "rank": 131,
+  "rank": 132,
   "german": "Firma",
   "article": "die",
   "plural": "Firmen",
@@ -10268,8 +10441,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "fisch",
+  "rank": 220,
+  "german": "Fisch",
+  "article": "der",
+  "plural": "Fische",
+  "pos": "noun",
+  "level": "A1.2",
+  "topics": [
+   "essen",
+   "natur"
+  ],
+  "english": "fish",
+  "hindi": "मछली",
+  "hindi_bridge": "",
+  "example_de": "Ich esse gern Fisch. Fleisch mag ich nicht.",
+  "example_en": "I like eating fish. I don't like meat.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "fliegen",
-  "rank": 132,
+  "rank": 133,
   "german": "fliegen",
   "article": null,
   "plural": null,
@@ -10296,7 +10491,7 @@
  },
  {
   "id": "flughafen",
-  "rank": 135,
+  "rank": 136,
   "german": "Flughafen",
   "article": "der",
   "plural": "Flughäfen",
@@ -10318,7 +10513,7 @@
  },
  {
   "id": "flugzeug",
-  "rank": 136,
+  "rank": 137,
   "german": "Flugzeug",
   "article": "das",
   "plural": "Flugzeuge",
@@ -10340,7 +10535,7 @@
  },
  {
   "id": "formular",
-  "rank": 137,
+  "rank": 138,
   "german": "Formular",
   "article": "das",
   "plural": "Formulare",
@@ -10362,7 +10557,7 @@
  },
  {
   "id": "foto",
-  "rank": 138,
+  "rank": 139,
   "german": "Foto",
   "article": "das",
   "plural": "Fotos",
@@ -10384,7 +10579,7 @@
  },
  {
   "id": "freizeit",
-  "rank": 139,
+  "rank": 140,
   "german": "Freizeit",
   "article": "die",
   "plural": "no plural",
@@ -10405,7 +10600,7 @@
  },
  {
   "id": "fruehling",
-  "rank": 285,
+  "rank": 291,
   "german": "Frühling",
   "article": "der",
   "plural": "Frühlinge",
@@ -10427,7 +10622,7 @@
  },
  {
   "id": "fuehrung",
-  "rank": 300,
+  "rank": 306,
   "german": "Führung",
   "article": "die",
   "plural": "Führungen",
@@ -10449,7 +10644,7 @@
  },
  {
   "id": "fuss",
-  "rank": 141,
+  "rank": 142,
   "german": "Fuß",
   "article": "der",
   "plural": "Füße",
@@ -10471,7 +10666,7 @@
  },
  {
   "id": "fussball",
-  "rank": 142,
+  "rank": 143,
   "german": "Fußball",
   "article": "der",
   "plural": "Fußbälle",
@@ -10492,7 +10687,7 @@
  },
  {
   "id": "geburtsjahr",
-  "rank": 216,
+  "rank": 221,
   "german": "Geburtsjahr",
   "article": "das",
   "plural": "Geburtsjahre",
@@ -10514,7 +10709,7 @@
  },
  {
   "id": "geburtsort",
-  "rank": 217,
+  "rank": 222,
   "german": "Geburtsort",
   "article": "der",
   "plural": "Geburtsorte",
@@ -10536,7 +10731,7 @@
  },
  {
   "id": "gefallen",
-  "rank": 143,
+  "rank": 144,
   "german": "gefallen",
   "article": null,
   "plural": null,
@@ -10562,7 +10757,7 @@
  },
  {
   "id": "gelb",
-  "rank": 89,
+  "rank": 90,
   "german": "gelb",
   "article": null,
   "plural": null,
@@ -10584,7 +10779,7 @@
  },
  {
   "id": "geoeffnet",
-  "rank": 20,
+  "rank": 21,
   "german": "geöffnet",
   "article": null,
   "plural": null,
@@ -10606,7 +10801,7 @@
  },
  {
   "id": "gepaeck",
-  "rank": 144,
+  "rank": 145,
   "german": "Gepäck",
   "article": "das",
   "plural": "no plural",
@@ -10628,7 +10823,7 @@
  },
  {
   "id": "geradeaus",
-  "rank": 145,
+  "rank": 146,
   "german": "geradeaus",
   "article": null,
   "plural": null,
@@ -10649,7 +10844,7 @@
  },
  {
   "id": "geschlossen",
-  "rank": 37,
+  "rank": 38,
   "german": "geschlossen",
   "article": null,
   "plural": null,
@@ -10671,7 +10866,7 @@
  },
  {
   "id": "gestorben",
-  "rank": 218,
+  "rank": 223,
   "german": "gestorben",
   "article": null,
   "plural": null,
@@ -10693,7 +10888,7 @@
  },
  {
   "id": "gewicht",
-  "rank": 301,
+  "rank": 307,
   "german": "Gewicht",
   "article": "das",
   "plural": "Gewichte",
@@ -10715,7 +10910,7 @@
  },
  {
   "id": "gewinnen",
-  "rank": 146,
+  "rank": 147,
   "german": "gewinnen",
   "article": null,
   "plural": null,
@@ -10740,7 +10935,7 @@
  },
  {
   "id": "gleis",
-  "rank": 147,
+  "rank": 148,
   "german": "Gleis",
   "article": "das",
   "plural": "Gleise",
@@ -10762,7 +10957,7 @@
  },
  {
   "id": "glueck",
-  "rank": 148,
+  "rank": 149,
   "german": "Glück",
   "article": "das",
   "plural": "no plural",
@@ -10783,7 +10978,7 @@
  },
  {
   "id": "gluecklich",
-  "rank": 149,
+  "rank": 150,
   "german": "glücklich",
   "article": null,
   "plural": null,
@@ -10804,7 +10999,7 @@
  },
  {
   "id": "grad",
-  "rank": 150,
+  "rank": 151,
   "german": "Grad",
   "article": "der",
   "plural": "Grad",
@@ -10825,7 +11020,7 @@
  },
  {
   "id": "gramm",
-  "rank": 290,
+  "rank": 296,
   "german": "Gramm",
   "article": "das",
   "plural": "Gramm",
@@ -10847,7 +11042,7 @@
  },
  {
   "id": "grau",
-  "rank": 292,
+  "rank": 298,
   "german": "grau",
   "article": null,
   "plural": null,
@@ -10869,7 +11064,7 @@
  },
  {
   "id": "grillen",
-  "rank": 219,
+  "rank": 224,
   "german": "grillen",
   "article": null,
   "plural": null,
@@ -10895,7 +11090,7 @@
  },
  {
   "id": "gueltig",
-  "rank": 302,
+  "rank": 308,
   "german": "gültig",
   "article": null,
   "plural": null,
@@ -10917,7 +11112,7 @@
  },
  {
   "id": "haar",
-  "rank": 151,
+  "rank": 152,
   "german": "Haar",
   "article": "das",
   "plural": "Haare",
@@ -10938,7 +11133,7 @@
  },
  {
   "id": "haehnchen",
-  "rank": 220,
+  "rank": 225,
   "german": "Hähnchen",
   "article": "das",
   "plural": "Hähnchen",
@@ -10959,7 +11154,7 @@
  },
  {
   "id": "halbpension",
-  "rank": 356,
+  "rank": 363,
   "german": "Halbpension",
   "article": "die",
   "plural": "no plural",
@@ -10980,7 +11175,7 @@
  },
  {
   "id": "halle",
-  "rank": 221,
+  "rank": 226,
   "german": "Halle",
   "article": "die",
   "plural": "Hallen",
@@ -11002,7 +11197,7 @@
  },
  {
   "id": "halten",
-  "rank": 152,
+  "rank": 153,
   "german": "halten",
   "article": null,
   "plural": null,
@@ -11027,7 +11222,7 @@
  },
  {
   "id": "haltestelle",
-  "rank": 153,
+  "rank": 154,
   "german": "Haltestelle",
   "article": "die",
   "plural": "Haltestellen",
@@ -11048,7 +11243,7 @@
  },
  {
   "id": "hausaufgabe",
-  "rank": 154,
+  "rank": 155,
   "german": "Hausaufgabe",
   "article": "die",
   "plural": "Hausaufgaben",
@@ -11069,7 +11264,7 @@
  },
  {
   "id": "hausfrau",
-  "rank": 337,
+  "rank": 344,
   "german": "Hausfrau",
   "article": "die",
   "plural": "Hausfrauen",
@@ -11091,7 +11286,7 @@
  },
  {
   "id": "hausmann",
-  "rank": 374,
+  "rank": 381,
   "german": "Hausmann",
   "article": "der",
   "plural": "Hausmänner",
@@ -11113,7 +11308,7 @@
  },
  {
   "id": "heimat",
-  "rank": 222,
+  "rank": 227,
   "german": "Heimat",
   "article": "die",
   "plural": "no plural",
@@ -11134,7 +11329,7 @@
  },
  {
   "id": "heiraten",
-  "rank": 223,
+  "rank": 228,
   "german": "heiraten",
   "article": null,
   "plural": null,
@@ -11159,7 +11354,7 @@
  },
  {
   "id": "hell",
-  "rank": 224,
+  "rank": 229,
   "german": "hell",
   "article": null,
   "plural": null,
@@ -11181,7 +11376,7 @@
  },
  {
   "id": "herbst",
-  "rank": 286,
+  "rank": 292,
   "german": "Herbst",
   "article": "der",
   "plural": "Herbste",
@@ -11203,7 +11398,7 @@
  },
  {
   "id": "herd",
-  "rank": 225,
+  "rank": 230,
   "german": "Herd",
   "article": "der",
   "plural": "Herde",
@@ -11224,7 +11419,7 @@
  },
  {
   "id": "hinten",
-  "rank": 226,
+  "rank": 231,
   "german": "hinten",
   "article": null,
   "plural": null,
@@ -11246,7 +11441,7 @@
  },
  {
   "id": "hobby",
-  "rank": 155,
+  "rank": 156,
   "german": "Hobby",
   "article": "das",
   "plural": "Hobbys",
@@ -11267,7 +11462,7 @@
  },
  {
   "id": "hoch",
-  "rank": 156,
+  "rank": 157,
   "german": "hoch",
   "article": null,
   "plural": null,
@@ -11288,7 +11483,7 @@
  },
  {
   "id": "hochzeit",
-  "rank": 227,
+  "rank": 232,
   "german": "Hochzeit",
   "article": "die",
   "plural": "Hochzeiten",
@@ -11309,7 +11504,7 @@
  },
  {
   "id": "hund",
-  "rank": 157,
+  "rank": 158,
   "german": "Hund",
   "article": "der",
   "plural": "Hunde",
@@ -11330,7 +11525,7 @@
  },
  {
   "id": "international",
-  "rank": 303,
+  "rank": 309,
   "german": "international",
   "article": null,
   "plural": null,
@@ -11352,7 +11547,7 @@
  },
  {
   "id": "internet",
-  "rank": 158,
+  "rank": 159,
   "german": "Internet",
   "article": "das",
   "plural": "no plural",
@@ -11373,7 +11568,7 @@
  },
  {
   "id": "jacke",
-  "rank": 159,
+  "rank": 160,
   "german": "Jacke",
   "article": "die",
   "plural": "Jacken",
@@ -11394,7 +11589,7 @@
  },
  {
   "id": "januar",
-  "rank": 74,
+  "rank": 75,
   "german": "Januar",
   "article": "der",
   "plural": "no plural",
@@ -11415,7 +11610,7 @@
  },
  {
   "id": "job",
-  "rank": 160,
+  "rank": 161,
   "german": "Job",
   "article": "der",
   "plural": "Jobs",
@@ -11436,7 +11631,7 @@
  },
  {
   "id": "jugendliche",
-  "rank": 228,
+  "rank": 233,
   "german": "Jugendliche",
   "article": "der",
   "plural": "Jugendlichen",
@@ -11457,7 +11652,7 @@
  },
  {
   "id": "juli",
-  "rank": 80,
+  "rank": 81,
   "german": "Juli",
   "article": "der",
   "plural": "no plural",
@@ -11478,7 +11673,7 @@
  },
  {
   "id": "juni",
-  "rank": 79,
+  "rank": 80,
   "german": "Juni",
   "article": "der",
   "plural": "no plural",
@@ -11499,7 +11694,7 @@
  },
  {
   "id": "kilo",
-  "rank": 88,
+  "rank": 89,
   "german": "Kilo",
   "article": "das",
   "plural": "Kilos",
@@ -11521,7 +11716,7 @@
  },
  {
   "id": "kilometer",
-  "rank": 288,
+  "rank": 294,
   "german": "Kilometer",
   "article": "der",
   "plural": "Kilometer",
@@ -11543,7 +11738,7 @@
  },
  {
   "id": "kindergarten",
-  "rank": 229,
+  "rank": 234,
   "german": "Kindergarten",
   "article": "der",
   "plural": "Kindergärten",
@@ -11565,7 +11760,7 @@
  },
  {
   "id": "kino",
-  "rank": 161,
+  "rank": 162,
   "german": "Kino",
   "article": "das",
   "plural": "Kinos",
@@ -11586,7 +11781,7 @@
  },
  {
   "id": "kiosk",
-  "rank": 230,
+  "rank": 235,
   "german": "Kiosk",
   "article": "der",
   "plural": "Kioske",
@@ -11607,7 +11802,7 @@
  },
  {
   "id": "klasse",
-  "rank": 162,
+  "rank": 163,
   "german": "Klasse",
   "article": "die",
   "plural": "Klassen",
@@ -11628,7 +11823,7 @@
  },
  {
   "id": "kleidung",
-  "rank": 231,
+  "rank": 236,
   "german": "Kleidung",
   "article": "die",
   "plural": "no plural",
@@ -11650,7 +11845,7 @@
  },
  {
   "id": "koffer",
-  "rank": 163,
+  "rank": 164,
   "german": "Koffer",
   "article": "der",
   "plural": "Koffer",
@@ -11671,7 +11866,7 @@
  },
  {
   "id": "kollege",
-  "rank": 164,
+  "rank": 165,
   "german": "Kollege",
   "article": "der",
   "plural": "Kollegen",
@@ -11692,7 +11887,7 @@
  },
  {
   "id": "konto",
-  "rank": 304,
+  "rank": 310,
   "german": "Konto",
   "article": "das",
   "plural": "Konten",
@@ -11713,7 +11908,7 @@
  },
  {
   "id": "kopf",
-  "rank": 165,
+  "rank": 166,
   "german": "Kopf",
   "article": "der",
   "plural": "Köpfe",
@@ -11734,7 +11929,7 @@
  },
  {
   "id": "kriegen",
-  "rank": 338,
+  "rank": 345,
   "german": "kriegen",
   "article": null,
   "plural": null,
@@ -11759,8 +11954,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "kuchen",
+  "rank": 237,
+  "german": "Kuchen",
+  "article": "der",
+  "plural": "Kuchen",
+  "pos": "noun",
+  "level": "A1.2",
+  "topics": [
+   "essen"
+  ],
+  "english": "cake",
+  "hindi": "केक",
+  "hindi_bridge": "",
+  "example_de": "Er isst sonntags ein Stück Kuchen.",
+  "example_en": "He eats a slice of cake on Sundays.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "claude"
+ },
+ {
   "id": "kugelschreiber",
-  "rank": 232,
+  "rank": 238,
   "german": "Kugelschreiber",
   "article": "der",
   "plural": "Kugelschreiber",
@@ -11782,7 +11998,7 @@
  },
  {
   "id": "kulturell",
-  "rank": 357,
+  "rank": 364,
   "german": "kulturell",
   "article": null,
   "plural": null,
@@ -11803,7 +12019,7 @@
  },
  {
   "id": "kunde",
-  "rank": 233,
+  "rank": 239,
   "german": "Kunde",
   "article": "der",
   "plural": "Kunden",
@@ -11825,7 +12041,7 @@
  },
  {
   "id": "kurs",
-  "rank": 166,
+  "rank": 167,
   "german": "Kurs",
   "article": "der",
   "plural": "Kurse",
@@ -11846,7 +12062,7 @@
  },
  {
   "id": "lachen",
-  "rank": 167,
+  "rank": 168,
   "german": "lachen",
   "article": null,
   "plural": null,
@@ -11871,7 +12087,7 @@
  },
  {
   "id": "land",
-  "rank": 168,
+  "rank": 169,
   "german": "Land",
   "article": "das",
   "plural": "Länder",
@@ -11893,7 +12109,7 @@
  },
  {
   "id": "laufen",
-  "rank": 169,
+  "rank": 170,
   "german": "laufen",
   "article": null,
   "plural": null,
@@ -11940,7 +12156,7 @@
  },
  {
   "id": "leben-2",
-  "rank": 234,
+  "rank": 240,
   "german": "Leben",
   "article": "das",
   "plural": "Leben",
@@ -11962,7 +12178,7 @@
  },
  {
   "id": "lebensmittel",
-  "rank": 235,
+  "rank": 241,
   "german": "Lebensmittel",
   "article": "die",
   "plural": "plural only",
@@ -11984,7 +12200,7 @@
  },
  {
   "id": "ledig",
-  "rank": 236,
+  "rank": 242,
   "german": "ledig",
   "article": null,
   "plural": null,
@@ -12054,7 +12270,7 @@
  },
  {
   "id": "leise",
-  "rank": 237,
+  "rank": 243,
   "german": "leise",
   "article": null,
   "plural": null,
@@ -12117,7 +12333,7 @@
  },
  {
   "id": "licht",
-  "rank": 238,
+  "rank": 244,
   "german": "Licht",
   "article": "das",
   "plural": "Lichter",
@@ -12180,7 +12396,7 @@
  },
  {
   "id": "lied",
-  "rank": 305,
+  "rank": 311,
   "german": "Lied",
   "article": "das",
   "plural": "Lieder",
@@ -12219,7 +12435,6 @@
   "source": "goethe-a1",
   "forms": [
    "liegt",
-   "lag",
    "hat/ist gelegen"
   ],
   "example_form": "",
@@ -12227,7 +12442,7 @@
  },
  {
   "id": "liter",
-  "rank": 289,
+  "rank": 295,
   "german": "Liter",
   "article": "der",
   "plural": "Liter",
@@ -12249,7 +12464,7 @@
  },
  {
   "id": "lkw",
-  "rank": 358,
+  "rank": 365,
   "german": "Lkw",
   "article": "der",
   "plural": "Lkws",
@@ -12270,7 +12485,7 @@
  },
  {
   "id": "loesung",
-  "rank": 306,
+  "rank": 312,
   "german": "Lösung",
   "article": "die",
   "plural": "Lösungen",
@@ -12291,7 +12506,7 @@
  },
  {
   "id": "lokal",
-  "rank": 340,
+  "rank": 347,
   "german": "Lokal",
   "article": "das",
   "plural": "Lokale",
@@ -12313,7 +12528,7 @@
  },
  {
   "id": "lustig",
-  "rank": 307,
+  "rank": 313,
   "german": "lustig",
   "article": null,
   "plural": null,
@@ -12334,7 +12549,7 @@
  },
  {
   "id": "maennlich",
-  "rank": 341,
+  "rank": 348,
   "german": "männlich",
   "article": null,
   "plural": null,
@@ -12356,7 +12571,7 @@
  },
  {
   "id": "maerz",
-  "rank": 76,
+  "rank": 77,
   "german": "März",
   "article": "der",
   "plural": "no plural",
@@ -12377,7 +12592,7 @@
  },
  {
   "id": "mai",
-  "rank": 78,
+  "rank": 79,
   "german": "Mai",
   "article": "der",
   "plural": "no plural",
@@ -12398,7 +12613,7 @@
  },
  {
   "id": "maschine",
-  "rank": 342,
+  "rank": 349,
   "german": "Maschine",
   "article": "die",
   "plural": "Maschinen",
@@ -12420,7 +12635,7 @@
  },
  {
   "id": "meer",
-  "rank": 308,
+  "rank": 314,
   "german": "Meer",
   "article": "das",
   "plural": "Meere",
@@ -12442,7 +12657,7 @@
  },
  {
   "id": "meiste",
-  "rank": 239,
+  "rank": 245,
   "german": "meiste",
   "article": null,
   "plural": null,
@@ -12484,7 +12699,7 @@
  },
  {
   "id": "meter",
-  "rank": 287,
+  "rank": 293,
   "german": "Meter",
   "article": "der",
   "plural": "Meter",
@@ -12552,7 +12767,7 @@
  },
  {
   "id": "milliarde",
-  "rank": 377,
+  "rank": 384,
   "german": "Milliarde",
   "article": "die",
   "plural": "Milliarden",
@@ -12573,7 +12788,7 @@
  },
  {
   "id": "million",
-  "rank": 369,
+  "rank": 376,
   "german": "Million",
   "article": "die",
   "plural": "Millionen",
@@ -12648,7 +12863,7 @@
  },
  {
   "id": "mitmachen",
-  "rank": 309,
+  "rank": 315,
   "german": "mitmachen",
   "article": null,
   "plural": null,
@@ -12701,7 +12916,7 @@
  },
  {
   "id": "mittag",
-  "rank": 72,
+  "rank": 73,
   "german": "Mittag",
   "article": "der",
   "plural": "Mittage",
@@ -12722,7 +12937,7 @@
  },
  {
   "id": "mitte",
-  "rank": 240,
+  "rank": 246,
   "german": "Mitte",
   "article": "die",
   "plural": "Mitten",
@@ -12743,7 +12958,7 @@
  },
  {
   "id": "moebel",
-  "rank": 241,
+  "rank": 247,
   "german": "Möbel",
   "article": "die",
   "plural": "plural only",
@@ -12764,7 +12979,7 @@
  },
  {
   "id": "moeglich",
-  "rank": 242,
+  "rank": 248,
   "german": "möglich",
   "article": null,
   "plural": null,
@@ -12806,7 +13021,7 @@
  },
  {
   "id": "muede",
-  "rank": 170,
+  "rank": 171,
   "german": "müde",
   "article": null,
   "plural": null,
@@ -12828,7 +13043,7 @@
  },
  {
   "id": "mund",
-  "rank": 310,
+  "rank": 316,
   "german": "Mund",
   "article": "der",
   "plural": "Münder",
@@ -12849,7 +13064,7 @@
  },
  {
   "id": "nachmittag",
-  "rank": 73,
+  "rank": 74,
   "german": "Nachmittag",
   "article": "der",
   "plural": "Nachmittage",
@@ -12890,8 +13105,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "nie",
+  "rank": 17,
+  "german": "nie",
+  "article": null,
+  "plural": null,
+  "pos": "adverb",
+  "level": "A1.2",
+  "topics": [
+   "zeit"
+  ],
+  "english": "never",
+  "hindi": "कभी नहीं",
+  "hindi_bridge": "",
+  "example_de": "Er kommt nie pünktlich.",
+  "example_en": "He never comes on time.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "norden",
-  "rank": 370,
+  "rank": 377,
   "german": "Norden",
   "article": "der",
   "plural": "no plural",
@@ -12912,7 +13148,7 @@
  },
  {
   "id": "normal",
-  "rank": 243,
+  "rank": 249,
   "german": "normal",
   "article": null,
   "plural": null,
@@ -12934,7 +13170,7 @@
  },
  {
   "id": "november",
-  "rank": 84,
+  "rank": 85,
   "german": "November",
   "article": "der",
   "plural": "no plural",
@@ -12955,7 +13191,7 @@
  },
  {
   "id": "nummer",
-  "rank": 17,
+  "rank": 18,
   "german": "Nummer",
   "article": "die",
   "plural": "Nummern",
@@ -12977,7 +13213,7 @@
  },
  {
   "id": "oben",
-  "rank": 244,
+  "rank": 250,
   "german": "oben",
   "article": null,
   "plural": null,
@@ -12998,7 +13234,7 @@
  },
  {
   "id": "obst",
-  "rank": 18,
+  "rank": 19,
   "german": "Obst",
   "article": "das",
   "plural": "no plural",
@@ -13020,7 +13256,7 @@
  },
  {
   "id": "oeffnen",
-  "rank": 19,
+  "rank": 20,
   "german": "öffnen",
   "article": null,
   "plural": null,
@@ -13045,7 +13281,7 @@
  },
  {
   "id": "oel",
-  "rank": 245,
+  "rank": 251,
   "german": "Öl",
   "article": "das",
   "plural": "Öle",
@@ -13066,7 +13302,7 @@
  },
  {
   "id": "oktober",
-  "rank": 83,
+  "rank": 84,
   "german": "Oktober",
   "article": "der",
   "plural": "no plural",
@@ -13087,7 +13323,7 @@
  },
  {
   "id": "oma",
-  "rank": 21,
+  "rank": 22,
   "german": "Oma",
   "article": "die",
   "plural": "Omas",
@@ -13108,7 +13344,7 @@
  },
  {
   "id": "opa",
-  "rank": 22,
+  "rank": 23,
   "german": "Opa",
   "article": "der",
   "plural": "Opas",
@@ -13129,7 +13365,7 @@
  },
  {
   "id": "ordnung",
-  "rank": 246,
+  "rank": 252,
   "german": "Ordnung",
   "article": "die",
   "plural": "Ordnungen",
@@ -13151,7 +13387,7 @@
  },
  {
   "id": "ort",
-  "rank": 311,
+  "rank": 317,
   "german": "Ort",
   "article": "der",
   "plural": "Orte",
@@ -13172,7 +13408,7 @@
  },
  {
   "id": "osten",
-  "rank": 372,
+  "rank": 379,
   "german": "Osten",
   "article": "der",
   "plural": "no plural",
@@ -13193,7 +13429,7 @@
  },
  {
   "id": "papier",
-  "rank": 247,
+  "rank": 253,
   "german": "Papier",
   "article": "das",
   "plural": "Papiere",
@@ -13215,7 +13451,7 @@
  },
  {
   "id": "papiere",
-  "rank": 312,
+  "rank": 318,
   "german": "Papiere",
   "article": "die",
   "plural": "plural only",
@@ -13237,7 +13473,7 @@
  },
  {
   "id": "partner",
-  "rank": 248,
+  "rank": 254,
   "german": "Partner",
   "article": "der",
   "plural": "Partner",
@@ -13259,7 +13495,7 @@
  },
  {
   "id": "partnerin",
-  "rank": 249,
+  "rank": 255,
   "german": "Partnerin",
   "article": "die",
   "plural": "Partnerinnen",
@@ -13281,7 +13517,7 @@
  },
  {
   "id": "party",
-  "rank": 171,
+  "rank": 172,
   "german": "Party",
   "article": "die",
   "plural": "Partys",
@@ -13302,7 +13538,7 @@
  },
  {
   "id": "pass",
-  "rank": 172,
+  "rank": 173,
   "german": "Pass",
   "article": "der",
   "plural": "Pässe",
@@ -13324,7 +13560,7 @@
  },
  {
   "id": "pause",
-  "rank": 173,
+  "rank": 174,
   "german": "Pause",
   "article": "die",
   "plural": "Pausen",
@@ -13346,7 +13582,7 @@
  },
  {
   "id": "pfund",
-  "rank": 354,
+  "rank": 361,
   "german": "Pfund",
   "article": "das",
   "plural": "Pfund",
@@ -13368,7 +13604,7 @@
  },
  {
   "id": "plan",
-  "rank": 250,
+  "rank": 256,
   "german": "Plan",
   "article": "der",
   "plural": "Pläne",
@@ -13390,7 +13626,7 @@
  },
  {
   "id": "platz",
-  "rank": 23,
+  "rank": 24,
   "german": "Platz",
   "article": "der",
   "plural": "Plätze",
@@ -13412,7 +13648,7 @@
  },
  {
   "id": "polizei",
-  "rank": 313,
+  "rank": 319,
   "german": "Polizei",
   "article": "die",
   "plural": "no plural",
@@ -13433,7 +13669,7 @@
  },
  {
   "id": "pommes-frites",
-  "rank": 251,
+  "rank": 257,
   "german": "Pommes frites",
   "article": "die",
   "plural": "plural only",
@@ -13454,7 +13690,7 @@
  },
  {
   "id": "post",
-  "rank": 24,
+  "rank": 25,
   "german": "Post",
   "article": "die",
   "plural": "no plural",
@@ -13476,7 +13712,7 @@
  },
  {
   "id": "postleitzahl",
-  "rank": 252,
+  "rank": 258,
   "german": "Postleitzahl",
   "article": "die",
   "plural": "Postleitzahlen",
@@ -13498,7 +13734,7 @@
  },
  {
   "id": "praktikum",
-  "rank": 314,
+  "rank": 320,
   "german": "Praktikum",
   "article": "das",
   "plural": "Praktika",
@@ -13520,7 +13756,7 @@
  },
  {
   "id": "praxis",
-  "rank": 359,
+  "rank": 366,
   "german": "Praxis",
   "article": "die",
   "plural": "Praxen",
@@ -13541,7 +13777,7 @@
  },
  {
   "id": "preis",
-  "rank": 25,
+  "rank": 26,
   "german": "Preis",
   "article": "der",
   "plural": "Preise",
@@ -13563,7 +13799,7 @@
  },
  {
   "id": "problem",
-  "rank": 26,
+  "rank": 27,
   "german": "Problem",
   "article": "das",
   "plural": "Probleme",
@@ -13584,7 +13820,7 @@
  },
  {
   "id": "prospekt",
-  "rank": 375,
+  "rank": 382,
   "german": "Prospekt",
   "article": "der",
   "plural": "Prospekte",
@@ -13605,7 +13841,7 @@
  },
  {
   "id": "prozent",
-  "rank": 353,
+  "rank": 360,
   "german": "Prozent",
   "article": "das",
   "plural": "Prozente",
@@ -13627,7 +13863,7 @@
  },
  {
   "id": "pruefung",
-  "rank": 174,
+  "rank": 175,
   "german": "Prüfung",
   "article": "die",
   "plural": "Prüfungen",
@@ -13649,7 +13885,7 @@
  },
  {
   "id": "puenktlich",
-  "rank": 27,
+  "rank": 28,
   "german": "pünktlich",
   "article": null,
   "plural": null,
@@ -13671,7 +13907,7 @@
  },
  {
   "id": "quadratmeter",
-  "rank": 352,
+  "rank": 359,
   "german": "Quadratmeter",
   "article": "der",
   "plural": "Quadratmeter",
@@ -13693,7 +13929,7 @@
  },
  {
   "id": "rad-fahren",
-  "rank": 315,
+  "rank": 321,
   "german": "Rad fahren",
   "article": null,
   "plural": null,
@@ -13720,7 +13956,7 @@
  },
  {
   "id": "rauchen",
-  "rank": 175,
+  "rank": 176,
   "german": "rauchen",
   "article": null,
   "plural": null,
@@ -13746,7 +13982,7 @@
  },
  {
   "id": "raum",
-  "rank": 253,
+  "rank": 259,
   "german": "Raum",
   "article": "der",
   "plural": "Räume",
@@ -13768,7 +14004,7 @@
  },
  {
   "id": "rechnung",
-  "rank": 28,
+  "rank": 29,
   "german": "Rechnung",
   "article": "die",
   "plural": "Rechnungen",
@@ -13790,7 +14026,7 @@
  },
  {
   "id": "regen",
-  "rank": 177,
+  "rank": 178,
   "german": "Regen",
   "article": "der",
   "plural": "no plural",
@@ -13811,7 +14047,7 @@
  },
  {
   "id": "regnen",
-  "rank": 176,
+  "rank": 177,
   "german": "regnen",
   "article": null,
   "plural": null,
@@ -13836,7 +14072,7 @@
  },
  {
   "id": "reis",
-  "rank": 254,
+  "rank": 260,
   "german": "Reis",
   "article": "der",
   "plural": "no plural",
@@ -13857,7 +14093,7 @@
  },
  {
   "id": "reise",
-  "rank": 179,
+  "rank": 180,
   "german": "Reise",
   "article": "die",
   "plural": "Reisen",
@@ -13878,7 +14114,7 @@
  },
  {
   "id": "reisebuero",
-  "rank": 360,
+  "rank": 367,
   "german": "Reisebüro",
   "article": "das",
   "plural": "Reisebüros",
@@ -13900,7 +14136,7 @@
  },
  {
   "id": "reisefuehrer",
-  "rank": 361,
+  "rank": 368,
   "german": "Reiseführer",
   "article": "der",
   "plural": "Reiseführer",
@@ -13921,7 +14157,7 @@
  },
  {
   "id": "reisen",
-  "rank": 178,
+  "rank": 179,
   "german": "reisen",
   "article": null,
   "plural": null,
@@ -13946,7 +14182,7 @@
  },
  {
   "id": "reparatur",
-  "rank": 343,
+  "rank": 350,
   "german": "Reparatur",
   "article": "die",
   "plural": "Reparaturen",
@@ -13968,7 +14204,7 @@
  },
  {
   "id": "reparieren",
-  "rank": 255,
+  "rank": 261,
   "german": "reparieren",
   "article": null,
   "plural": null,
@@ -13994,7 +14230,7 @@
  },
  {
   "id": "restaurant",
-  "rank": 29,
+  "rank": 30,
   "german": "Restaurant",
   "article": "das",
   "plural": "Restaurants",
@@ -14016,7 +14252,7 @@
  },
  {
   "id": "rezeption",
-  "rank": 316,
+  "rank": 322,
   "german": "Rezeption",
   "article": "die",
   "plural": "Rezeptionen",
@@ -14037,7 +14273,7 @@
  },
  {
   "id": "richtig",
-  "rank": 30,
+  "rank": 31,
   "german": "richtig",
   "article": null,
   "plural": null,
@@ -14059,7 +14295,7 @@
  },
  {
   "id": "riechen",
-  "rank": 256,
+  "rank": 262,
   "german": "riechen",
   "article": null,
   "plural": null,
@@ -14085,7 +14321,7 @@
  },
  {
   "id": "ruhig",
-  "rank": 257,
+  "rank": 263,
   "german": "ruhig",
   "article": null,
   "plural": null,
@@ -14107,7 +14343,7 @@
  },
  {
   "id": "s-bahn",
-  "rank": 317,
+  "rank": 323,
   "german": "S-Bahn",
   "article": "die",
   "plural": "S-Bahnen",
@@ -14128,7 +14364,7 @@
  },
  {
   "id": "saft",
-  "rank": 31,
+  "rank": 32,
   "german": "Saft",
   "article": "der",
   "plural": "Säfte",
@@ -14149,7 +14385,7 @@
  },
  {
   "id": "salat",
-  "rank": 32,
+  "rank": 33,
   "german": "Salat",
   "article": "der",
   "plural": "Salate",
@@ -14170,7 +14406,7 @@
  },
  {
   "id": "salz",
-  "rank": 258,
+  "rank": 264,
   "german": "Salz",
   "article": "das",
   "plural": "Salze",
@@ -14191,7 +14427,7 @@
  },
  {
   "id": "satz",
-  "rank": 33,
+  "rank": 34,
   "german": "Satz",
   "article": "der",
   "plural": "Sätze",
@@ -14213,7 +14449,7 @@
  },
  {
   "id": "schalter",
-  "rank": 362,
+  "rank": 369,
   "german": "Schalter",
   "article": "der",
   "plural": "Schalter",
@@ -14235,7 +14471,7 @@
  },
  {
   "id": "scheinen",
-  "rank": 318,
+  "rank": 324,
   "german": "scheinen",
   "article": null,
   "plural": null,
@@ -14260,7 +14496,7 @@
  },
  {
   "id": "schicken",
-  "rank": 34,
+  "rank": 35,
   "german": "schicken",
   "article": null,
   "plural": null,
@@ -14286,7 +14522,7 @@
  },
  {
   "id": "schild",
-  "rank": 344,
+  "rank": 351,
   "german": "Schild",
   "article": "das",
   "plural": "Schilder",
@@ -14308,7 +14544,7 @@
  },
  {
   "id": "schinken",
-  "rank": 345,
+  "rank": 352,
   "german": "Schinken",
   "article": "der",
   "plural": "Schinken",
@@ -14329,7 +14565,7 @@
  },
  {
   "id": "schlecht",
-  "rank": 35,
+  "rank": 36,
   "german": "schlecht",
   "article": null,
   "plural": null,
@@ -14351,7 +14587,7 @@
  },
  {
   "id": "schliessen",
-  "rank": 36,
+  "rank": 37,
   "german": "schließen",
   "article": null,
   "plural": null,
@@ -14376,7 +14612,7 @@
  },
  {
   "id": "schluessel",
-  "rank": 38,
+  "rank": 39,
   "german": "Schlüssel",
   "article": "der",
   "plural": "Schlüssel",
@@ -14397,7 +14633,7 @@
  },
  {
   "id": "schluss",
-  "rank": 259,
+  "rank": 265,
   "german": "Schluss",
   "article": "der",
   "plural": "Schlüsse",
@@ -14419,7 +14655,7 @@
  },
  {
   "id": "schmecken",
-  "rank": 39,
+  "rank": 40,
   "german": "schmecken",
   "article": null,
   "plural": null,
@@ -14444,7 +14680,7 @@
  },
  {
   "id": "schrank",
-  "rank": 260,
+  "rank": 266,
   "german": "Schrank",
   "article": "der",
   "plural": "Schränke",
@@ -14465,7 +14701,7 @@
  },
  {
   "id": "schueler",
-  "rank": 181,
+  "rank": 182,
   "german": "Schüler",
   "article": "der",
   "plural": "Schüler",
@@ -14486,7 +14722,7 @@
  },
  {
   "id": "schuh",
-  "rank": 180,
+  "rank": 181,
   "german": "Schuh",
   "article": "der",
   "plural": "Schuhe",
@@ -14507,7 +14743,7 @@
  },
  {
   "id": "schwer",
-  "rank": 40,
+  "rank": 41,
   "german": "schwer",
   "article": null,
   "plural": null,
@@ -14528,7 +14764,7 @@
  },
  {
   "id": "schwimmbad",
-  "rank": 319,
+  "rank": 325,
   "german": "Schwimmbad",
   "article": "das",
   "plural": "Schwimmbäder",
@@ -14549,7 +14785,7 @@
  },
  {
   "id": "schwimmen",
-  "rank": 182,
+  "rank": 183,
   "german": "schwimmen",
   "article": null,
   "plural": null,
@@ -14574,7 +14810,7 @@
  },
  {
   "id": "sechzehn",
-  "rank": 68,
+  "rank": 69,
   "german": "sechzehn",
   "article": null,
   "plural": null,
@@ -14595,7 +14831,7 @@
  },
  {
   "id": "see",
-  "rank": 320,
+  "rank": 326,
   "german": "See",
   "article": "der",
   "plural": "Seen",
@@ -14617,7 +14853,7 @@
  },
  {
   "id": "sehenswuerdigkeit",
-  "rank": 363,
+  "rank": 370,
   "german": "Sehenswürdigkeit",
   "article": "die",
   "plural": "Sehenswürdigkeiten",
@@ -14638,7 +14874,7 @@
  },
  {
   "id": "sekunde",
-  "rank": 282,
+  "rank": 288,
   "german": "Sekunde",
   "article": "die",
   "plural": "Sekunden",
@@ -14659,7 +14895,7 @@
  },
  {
   "id": "selbststaendig",
-  "rank": 364,
+  "rank": 371,
   "german": "selbstständig",
   "article": null,
   "plural": null,
@@ -14680,7 +14916,7 @@
  },
  {
   "id": "september",
-  "rank": 82,
+  "rank": 83,
   "german": "September",
   "article": "der",
   "plural": "no plural",
@@ -14701,7 +14937,7 @@
  },
  {
   "id": "sich-anmelden",
-  "rank": 95,
+  "rank": 96,
   "german": "sich anmelden",
   "article": null,
   "plural": null,
@@ -14727,7 +14963,7 @@
  },
  {
   "id": "sich-ausziehen",
-  "rank": 106,
+  "rank": 107,
   "german": "sich ausziehen",
   "article": null,
   "plural": null,
@@ -14753,7 +14989,7 @@
  },
  {
   "id": "sich-freuen",
-  "rank": 140,
+  "rank": 141,
   "german": "sich freuen",
   "article": null,
   "plural": null,
@@ -14778,7 +15014,7 @@
  },
  {
   "id": "sich-kuemmern",
-  "rank": 339,
+  "rank": 346,
   "german": "sich kümmern",
   "article": null,
   "plural": null,
@@ -14804,7 +15040,7 @@
  },
  {
   "id": "sich-treffen",
-  "rank": 54,
+  "rank": 55,
   "german": "sich treffen",
   "article": null,
   "plural": null,
@@ -14823,7 +15059,6 @@
   "source": "goethe-a1",
   "forms": [
    "trifft sich",
-   "traf sich",
    "hat sich getroffen"
   ],
   "example_form": "treffe",
@@ -14831,7 +15066,7 @@
  },
  {
   "id": "sich-vorstellen",
-  "rank": 59,
+  "rank": 60,
   "german": "sich vorstellen",
   "article": null,
   "plural": null,
@@ -14857,7 +15092,7 @@
  },
  {
   "id": "sich-waschen",
-  "rank": 277,
+  "rank": 283,
   "german": "sich waschen",
   "article": null,
   "plural": null,
@@ -14883,7 +15118,7 @@
  },
  {
   "id": "siebzehn",
-  "rank": 69,
+  "rank": 70,
   "german": "siebzehn",
   "article": null,
   "plural": null,
@@ -14904,7 +15139,7 @@
  },
  {
   "id": "sitzen",
-  "rank": 41,
+  "rank": 42,
   "german": "sitzen",
   "article": null,
   "plural": null,
@@ -14929,7 +15164,7 @@
  },
  {
   "id": "sofa",
-  "rank": 263,
+  "rank": 269,
   "german": "Sofa",
   "article": "das",
   "plural": "Sofas",
@@ -14950,7 +15185,7 @@
  },
  {
   "id": "sofort",
-  "rank": 42,
+  "rank": 43,
   "german": "sofort",
   "article": null,
   "plural": null,
@@ -14971,7 +15206,7 @@
  },
  {
   "id": "sollen",
-  "rank": 43,
+  "rank": 44,
   "german": "sollen",
   "article": null,
   "plural": null,
@@ -14997,7 +15232,7 @@
  },
  {
   "id": "sommer",
-  "rank": 86,
+  "rank": 87,
   "german": "Sommer",
   "article": "der",
   "plural": "Sommer",
@@ -15019,7 +15254,7 @@
  },
  {
   "id": "sonne",
-  "rank": 183,
+  "rank": 184,
   "german": "Sonne",
   "article": "die",
   "plural": "Sonnen",
@@ -15041,7 +15276,7 @@
  },
  {
   "id": "spaeter",
-  "rank": 44,
+  "rank": 45,
   "german": "später",
   "article": null,
   "plural": null,
@@ -15062,7 +15297,7 @@
  },
  {
   "id": "speisekarte",
-  "rank": 45,
+  "rank": 46,
   "german": "Speisekarte",
   "article": "die",
   "plural": "Speisekarten",
@@ -15083,7 +15318,7 @@
  },
  {
   "id": "sport",
-  "rank": 184,
+  "rank": 185,
   "german": "Sport",
   "article": "der",
   "plural": "no plural",
@@ -15105,7 +15340,7 @@
  },
  {
   "id": "stehen",
-  "rank": 46,
+  "rank": 47,
   "german": "stehen",
   "article": null,
   "plural": null,
@@ -15129,8 +15364,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "stelle",
+  "rank": 327,
+  "german": "Stelle",
+  "article": "die",
+  "plural": "Stellen",
+  "pos": "noun",
+  "level": "A1.2",
+  "topics": [
+   "arbeit"
+  ],
+  "english": "job; position; place",
+  "hindi": "नौकरी; पद; जगह",
+  "hindi_bridge": "",
+  "example_de": "Ich habe eine neue Stelle. Ich arbeite jetzt bei Mercedes.",
+  "example_en": "I have a new job. I work at Mercedes now.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "stellen",
-  "rank": 264,
+  "rank": 270,
   "german": "stellen",
   "article": null,
   "plural": null,
@@ -15156,7 +15412,7 @@
  },
  {
   "id": "stock",
-  "rank": 265,
+  "rank": 271,
   "german": "Stock",
   "article": "der",
   "plural": "Stockwerke",
@@ -15177,7 +15433,7 @@
  },
  {
   "id": "strassenbahn",
-  "rank": 185,
+  "rank": 186,
   "german": "Straßenbahn",
   "article": "die",
   "plural": "Straßenbahnen",
@@ -15198,7 +15454,7 @@
  },
  {
   "id": "student",
-  "rank": 187,
+  "rank": 188,
   "german": "Student",
   "article": "der",
   "plural": "Studenten",
@@ -15219,7 +15475,7 @@
  },
  {
   "id": "studieren",
-  "rank": 186,
+  "rank": 187,
   "german": "studieren",
   "article": null,
   "plural": null,
@@ -15244,7 +15500,7 @@
  },
  {
   "id": "studium",
-  "rank": 321,
+  "rank": 328,
   "german": "Studium",
   "article": "das",
   "plural": "no plural",
@@ -15265,7 +15521,7 @@
  },
  {
   "id": "suchen",
-  "rank": 47,
+  "rank": 48,
   "german": "suchen",
   "article": null,
   "plural": null,
@@ -15290,7 +15546,7 @@
  },
  {
   "id": "sueden",
-  "rank": 371,
+  "rank": 378,
   "german": "Süden",
   "article": "der",
   "plural": "no plural",
@@ -15311,7 +15567,7 @@
  },
  {
   "id": "tanzen",
-  "rank": 322,
+  "rank": 329,
   "german": "tanzen",
   "article": null,
   "plural": null,
@@ -15336,7 +15592,7 @@
  },
  {
   "id": "tasche",
-  "rank": 48,
+  "rank": 49,
   "german": "Tasche",
   "article": "die",
   "plural": "Taschen",
@@ -15358,7 +15614,7 @@
  },
  {
   "id": "taxi",
-  "rank": 188,
+  "rank": 189,
   "german": "Taxi",
   "article": "das",
   "plural": "Taxis",
@@ -15379,7 +15635,7 @@
  },
  {
   "id": "tee",
-  "rank": 49,
+  "rank": 50,
   "german": "Tee",
   "article": "der",
   "plural": "Tees",
@@ -15400,7 +15656,7 @@
  },
  {
   "id": "teil",
-  "rank": 266,
+  "rank": 272,
   "german": "Teil",
   "article": "der",
   "plural": "Teile",
@@ -15422,7 +15678,7 @@
  },
  {
   "id": "telefon",
-  "rank": 189,
+  "rank": 190,
   "german": "Telefon",
   "article": "das",
   "plural": "Telefone",
@@ -15443,7 +15699,7 @@
  },
  {
   "id": "telefonieren",
-  "rank": 50,
+  "rank": 51,
   "german": "telefonieren",
   "article": null,
   "plural": null,
@@ -15469,7 +15725,7 @@
  },
  {
   "id": "termin",
-  "rank": 51,
+  "rank": 52,
   "german": "Termin",
   "article": "der",
   "plural": "Termine",
@@ -15491,7 +15747,7 @@
  },
  {
   "id": "test",
-  "rank": 323,
+  "rank": 330,
   "german": "Test",
   "article": "der",
   "plural": "Tests",
@@ -15512,7 +15768,7 @@
  },
  {
   "id": "text",
-  "rank": 324,
+  "rank": 331,
   "german": "Text",
   "article": "der",
   "plural": "Texte",
@@ -15533,7 +15789,7 @@
  },
  {
   "id": "thema",
-  "rank": 267,
+  "rank": 273,
   "german": "Thema",
   "article": "das",
   "plural": "Themen",
@@ -15555,7 +15811,7 @@
  },
  {
   "id": "ticket",
-  "rank": 190,
+  "rank": 191,
   "german": "Ticket",
   "article": "das",
   "plural": "Tickets",
@@ -15577,7 +15833,7 @@
  },
  {
   "id": "tisch",
-  "rank": 52,
+  "rank": 53,
   "german": "Tisch",
   "article": "der",
   "plural": "Tische",
@@ -15598,7 +15854,7 @@
  },
  {
   "id": "toilette",
-  "rank": 53,
+  "rank": 54,
   "german": "Toilette",
   "article": "die",
   "plural": "Toiletten",
@@ -15620,7 +15876,7 @@
  },
  {
   "id": "tomate",
-  "rank": 268,
+  "rank": 274,
   "german": "Tomate",
   "article": "die",
   "plural": "Tomaten",
@@ -15641,7 +15897,7 @@
  },
  {
   "id": "tot",
-  "rank": 346,
+  "rank": 353,
   "german": "tot",
   "article": null,
   "plural": null,
@@ -15662,7 +15918,7 @@
  },
  {
   "id": "treppe",
-  "rank": 269,
+  "rank": 275,
   "german": "Treppe",
   "article": "die",
   "plural": "Treppen",
@@ -15683,7 +15939,7 @@
  },
  {
   "id": "tun",
-  "rank": 55,
+  "rank": 56,
   "german": "tun",
   "article": null,
   "plural": null,
@@ -15708,7 +15964,7 @@
  },
  {
   "id": "uebernachten",
-  "rank": 365,
+  "rank": 372,
   "german": "übernachten",
   "article": null,
   "plural": null,
@@ -15733,7 +15989,7 @@
  },
  {
   "id": "ueberweisen",
-  "rank": 366,
+  "rank": 373,
   "german": "überweisen",
   "article": null,
   "plural": null,
@@ -15758,7 +16014,7 @@
  },
  {
   "id": "umziehen",
-  "rank": 270,
+  "rank": 276,
   "german": "umziehen",
   "article": null,
   "plural": null,
@@ -15767,8 +16023,8 @@
   "topics": [
    "wohnen"
   ],
-  "english": "to move house",
-  "hindi": "घर बदलना",
+  "english": "to move house; (sich umziehen) to change clothes",
+  "hindi": "घर बदलना; (कपड़े बदलना)",
   "hindi_bridge": "",
   "example_de": "Nächsten Monat ziehen wir um.",
   "example_en": "We're moving next month.",
@@ -15776,7 +16032,6 @@
   "source": "goethe-a1",
   "forms": [
    "zieht um",
-   "zog um",
    "ist umgezogen"
   ],
   "example_form": "ziehen um",
@@ -15784,7 +16039,7 @@
  },
  {
   "id": "unten",
-  "rank": 271,
+  "rank": 277,
   "german": "unten",
   "article": null,
   "plural": null,
@@ -15805,7 +16060,7 @@
  },
  {
   "id": "unterricht",
-  "rank": 325,
+  "rank": 332,
   "german": "Unterricht",
   "article": "der",
   "plural": "no plural",
@@ -15826,7 +16081,7 @@
  },
  {
   "id": "unterschreiben",
-  "rank": 326,
+  "rank": 333,
   "german": "unterschreiben",
   "article": null,
   "plural": null,
@@ -15851,7 +16106,7 @@
  },
  {
   "id": "unterschrift",
-  "rank": 327,
+  "rank": 334,
   "german": "Unterschrift",
   "article": "die",
   "plural": "Unterschriften",
@@ -15872,7 +16127,7 @@
  },
  {
   "id": "urlaub",
-  "rank": 191,
+  "rank": 192,
   "german": "Urlaub",
   "article": "der",
   "plural": "Urlaube",
@@ -15894,7 +16149,7 @@
  },
  {
   "id": "verboten",
-  "rank": 272,
+  "rank": 278,
   "german": "verboten",
   "article": null,
   "plural": null,
@@ -15916,7 +16171,7 @@
  },
  {
   "id": "verdienen",
-  "rank": 328,
+  "rank": 335,
   "german": "verdienen",
   "article": null,
   "plural": null,
@@ -15942,7 +16197,7 @@
  },
  {
   "id": "verein",
-  "rank": 367,
+  "rank": 374,
   "german": "Verein",
   "article": "der",
   "plural": "Vereine",
@@ -15964,7 +16219,7 @@
  },
  {
   "id": "verheiratet",
-  "rank": 56,
+  "rank": 57,
   "german": "verheiratet",
   "article": null,
   "plural": null,
@@ -15986,7 +16241,7 @@
  },
  {
   "id": "verkaeufer",
-  "rank": 273,
+  "rank": 279,
   "german": "Verkäufer",
   "article": "der",
   "plural": "Verkäufer",
@@ -16008,7 +16263,7 @@
  },
  {
   "id": "verkaufen",
-  "rank": 57,
+  "rank": 58,
   "german": "verkaufen",
   "article": null,
   "plural": null,
@@ -16033,7 +16288,7 @@
  },
  {
   "id": "vermieten",
-  "rank": 347,
+  "rank": 354,
   "german": "vermieten",
   "article": null,
   "plural": null,
@@ -16058,7 +16313,7 @@
  },
  {
   "id": "vermieter",
-  "rank": 274,
+  "rank": 280,
   "german": "Vermieter",
   "article": "der",
   "plural": "Vermieter",
@@ -16079,7 +16334,7 @@
  },
  {
   "id": "verwandte",
-  "rank": 275,
+  "rank": 281,
   "german": "Verwandte",
   "article": "der",
   "plural": "Verwandten",
@@ -16100,7 +16355,7 @@
  },
  {
   "id": "vormittag",
-  "rank": 284,
+  "rank": 290,
   "german": "Vormittag",
   "article": "der",
   "plural": "Vormittage",
@@ -16121,7 +16376,7 @@
  },
  {
   "id": "vorname",
-  "rank": 58,
+  "rank": 59,
   "german": "Vorname",
   "article": "der",
   "plural": "Vornamen",
@@ -16143,7 +16398,7 @@
  },
  {
   "id": "vorsicht",
-  "rank": 348,
+  "rank": 355,
   "german": "Vorsicht",
   "article": "die",
   "plural": "no plural",
@@ -16165,7 +16420,7 @@
  },
  {
   "id": "vorwahl",
-  "rank": 376,
+  "rank": 383,
   "german": "Vorwahl",
   "article": "die",
   "plural": "Vorwahlen",
@@ -16186,7 +16441,7 @@
  },
  {
   "id": "wandern",
-  "rank": 329,
+  "rank": 336,
   "german": "wandern",
   "article": null,
   "plural": null,
@@ -16212,7 +16467,7 @@
  },
  {
   "id": "was-fuer-ein",
-  "rank": 276,
+  "rank": 282,
   "german": "was für ein",
   "article": null,
   "plural": null,
@@ -16234,7 +16489,7 @@
  },
  {
   "id": "weg-sein",
-  "rank": 261,
+  "rank": 267,
   "german": "weg sein",
   "article": null,
   "plural": null,
@@ -16260,7 +16515,7 @@
  },
  {
   "id": "weh-tun",
-  "rank": 192,
+  "rank": 193,
   "german": "weh tun",
   "article": null,
   "plural": null,
@@ -16287,7 +16542,7 @@
  },
  {
   "id": "weiblich",
-  "rank": 349,
+  "rank": 356,
   "german": "weiblich",
   "article": null,
   "plural": null,
@@ -16309,7 +16564,7 @@
  },
  {
   "id": "wein",
-  "rank": 278,
+  "rank": 284,
   "german": "Wein",
   "article": "der",
   "plural": "Weine",
@@ -16329,8 +16584,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "weit",
+  "rank": 194,
+  "german": "weit",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A1.2",
+  "topics": [
+   "verkehr"
+  ],
+  "english": "far",
+  "hindi": "दूर",
+  "hindi_bridge": "",
+  "example_de": "Zum Bahnhof ist es nicht weit.",
+  "example_en": "It isn't far to the station.",
+  "ch_note": "",
+  "source": "goethe-a1",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "weiter",
-  "rank": 60,
+  "rank": 61,
   "german": "weiter",
   "article": null,
   "plural": null,
@@ -16352,7 +16628,7 @@
  },
  {
   "id": "welt",
-  "rank": 330,
+  "rank": 337,
   "german": "Welt",
   "article": "die",
   "plural": "Welten",
@@ -16374,7 +16650,7 @@
  },
  {
   "id": "westen",
-  "rank": 373,
+  "rank": 380,
   "german": "Westen",
   "article": "der",
   "plural": "no plural",
@@ -16395,7 +16671,7 @@
  },
  {
   "id": "wetter",
-  "rank": 193,
+  "rank": 195,
   "german": "Wetter",
   "article": "das",
   "plural": "no plural",
@@ -16416,7 +16692,7 @@
  },
  {
   "id": "wichtig",
-  "rank": 61,
+  "rank": 62,
   "german": "wichtig",
   "article": null,
   "plural": null,
@@ -16437,7 +16713,7 @@
  },
  {
   "id": "wiederhoeren",
-  "rank": 279,
+  "rank": 285,
   "german": "Wiederhören",
   "article": "das",
   "plural": "no plural",
@@ -16459,7 +16735,7 @@
  },
  {
   "id": "wiederholen",
-  "rank": 62,
+  "rank": 63,
   "german": "wiederholen",
   "article": null,
   "plural": null,
@@ -16485,7 +16761,7 @@
  },
  {
   "id": "wiedersehen",
-  "rank": 63,
+  "rank": 64,
   "german": "Wiedersehen",
   "article": "das",
   "plural": "no plural",
@@ -16506,7 +16782,7 @@
  },
  {
   "id": "willkommen",
-  "rank": 64,
+  "rank": 65,
   "german": "willkommen",
   "article": null,
   "plural": null,
@@ -16527,7 +16803,7 @@
  },
  {
   "id": "wind",
-  "rank": 331,
+  "rank": 338,
   "german": "Wind",
   "article": "der",
   "plural": "Winde",
@@ -16548,7 +16824,7 @@
  },
  {
   "id": "winter",
-  "rank": 87,
+  "rank": 88,
   "german": "Winter",
   "article": "der",
   "plural": "Winter",
@@ -16570,7 +16846,7 @@
  },
  {
   "id": "wochentag",
-  "rank": 283,
+  "rank": 289,
   "german": "Wochentag",
   "article": "der",
   "plural": "Wochentage",
@@ -16591,7 +16867,7 @@
  },
  {
   "id": "wohin",
-  "rank": 65,
+  "rank": 66,
   "german": "wohin",
   "article": null,
   "plural": null,
@@ -16613,7 +16889,7 @@
  },
  {
   "id": "wort",
-  "rank": 66,
+  "rank": 67,
   "german": "Wort",
   "article": "das",
   "plural": "Wörter",
@@ -16635,7 +16911,7 @@
  },
  {
   "id": "wunderbar",
-  "rank": 280,
+  "rank": 286,
   "german": "wunderbar",
   "article": null,
   "plural": null,
@@ -16657,7 +16933,7 @@
  },
  {
   "id": "zeitung",
-  "rank": 194,
+  "rank": 196,
   "german": "Zeitung",
   "article": "die",
   "plural": "Zeitungen",
@@ -16678,7 +16954,7 @@
  },
  {
   "id": "zentimeter",
-  "rank": 351,
+  "rank": 358,
   "german": "Zentimeter",
   "article": "der",
   "plural": "Zentimeter",
@@ -16699,7 +16975,7 @@
  },
  {
   "id": "zigarette",
-  "rank": 350,
+  "rank": 357,
   "german": "Zigarette",
   "article": "die",
   "plural": "Zigaretten",
@@ -16720,7 +16996,7 @@
  },
  {
   "id": "zoll",
-  "rank": 368,
+  "rank": 375,
   "german": "Zoll",
   "article": "der",
   "plural": "Zölle",
@@ -16742,7 +17018,7 @@
  },
  {
   "id": "zu-sein",
-  "rank": 262,
+  "rank": 268,
   "german": "zu sein",
   "article": null,
   "plural": null,
@@ -16768,7 +17044,7 @@
  },
  {
   "id": "zufrieden",
-  "rank": 332,
+  "rank": 339,
   "german": "zufrieden",
   "article": null,
   "plural": null,
@@ -16789,7 +17065,7 @@
  },
  {
   "id": "zurueck",
-  "rank": 195,
+  "rank": 197,
   "german": "zurück",
   "article": null,
   "plural": null,
@@ -16810,7 +17086,7 @@
  },
  {
   "id": "zurzeit",
-  "rank": 281,
+  "rank": 287,
   "german": "zurzeit",
   "article": null,
   "plural": null,
@@ -16831,7 +17107,7 @@
  },
  {
   "id": "zusammen",
-  "rank": 67,
+  "rank": 68,
   "german": "zusammen",
   "article": null,
   "plural": null,
@@ -16853,7 +17129,7 @@
  },
  {
   "id": "zweite",
-  "rank": 70,
+  "rank": 71,
   "german": "zweite",
   "article": null,
   "plural": null,

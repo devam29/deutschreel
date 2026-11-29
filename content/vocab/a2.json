@@ -1,7 +1,7 @@
 [
  {
   "id": "abends",
-  "rank": 85,
+  "rank": 83,
   "german": "abends",
   "article": null,
   "plural": null,
@@ -22,7 +22,7 @@
  },
  {
   "id": "abschliessen",
-  "rank": 101,
+  "rank": 102,
   "german": "abschließen",
   "article": null,
   "plural": null,
@@ -47,7 +47,7 @@
  },
  {
   "id": "aendern",
-  "rank": 104,
+  "rank": 105,
   "german": "ändern",
   "article": null,
   "plural": null,
@@ -73,7 +73,7 @@
  },
  {
   "id": "ahnung",
-  "rank": 102,
+  "rank": 103,
   "german": "Ahnung",
   "article": "die",
   "plural": "Ahnungen",
@@ -94,7 +94,7 @@
  },
  {
   "id": "aktiv",
-  "rank": 17,
+  "rank": 15,
   "german": "aktiv",
   "article": null,
   "plural": null,
@@ -116,7 +116,7 @@
  },
  {
   "id": "aktuell",
-  "rank": 103,
+  "rank": 104,
   "german": "aktuell",
   "article": null,
   "plural": null,
@@ -159,7 +159,7 @@
  },
  {
   "id": "ampel",
-  "rank": 86,
+  "rank": 84,
   "german": "Ampel",
   "article": "die",
   "plural": "Ampeln",
@@ -180,7 +180,7 @@
  },
  {
   "id": "anders",
-  "rank": 18,
+  "rank": 16,
   "german": "anders",
   "article": null,
   "plural": null,
@@ -201,7 +201,7 @@
  },
  {
   "id": "angst",
-  "rank": 87,
+  "rank": 85,
   "german": "Angst",
   "article": "die",
   "plural": "Ängste",
@@ -222,7 +222,7 @@
  },
  {
   "id": "ansehen",
-  "rank": 105,
+  "rank": 106,
   "german": "ansehen",
   "article": null,
   "plural": null,
@@ -247,8 +247,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "apotheke",
+  "rank": 107,
+  "german": "Apotheke",
+  "article": "die",
+  "plural": "Apotheken",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "gesundheit",
+   "einkaufen"
+  ],
+  "english": "pharmacy",
+  "hindi": "दवा की दुकान",
+  "hindi_bridge": "",
+  "example_de": "Das Medikament bekommen Sie in der Apotheke.",
+  "example_en": "You can get the medicine at the pharmacy.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "arm-2",
-  "rank": 228,
+  "rank": 242,
   "german": "arm",
   "article": null,
   "plural": null,
@@ -270,7 +292,7 @@
  },
  {
   "id": "artikel",
-  "rank": 106,
+  "rank": 108,
   "german": "Artikel",
   "article": "der",
   "plural": "Artikel",
@@ -292,7 +314,7 @@
  },
  {
   "id": "auf-jeden-fall",
-  "rank": 107,
+  "rank": 109,
   "german": "auf jeden Fall",
   "article": null,
   "plural": null,
@@ -313,7 +335,7 @@
  },
  {
   "id": "aufmachen",
-  "rank": 19,
+  "rank": 17,
   "german": "aufmachen",
   "article": null,
   "plural": null,
@@ -338,7 +360,7 @@
  },
  {
   "id": "aufpassen",
-  "rank": 20,
+  "rank": 18,
   "german": "aufpassen",
   "article": null,
   "plural": null,
@@ -364,7 +386,7 @@
  },
  {
   "id": "aufraeumen",
-  "rank": 21,
+  "rank": 19,
   "german": "aufräumen",
   "article": null,
   "plural": null,
@@ -390,7 +412,7 @@
  },
  {
   "id": "aufregend",
-  "rank": 229,
+  "rank": 243,
   "german": "aufregend",
   "article": null,
   "plural": null,
@@ -411,7 +433,7 @@
  },
  {
   "id": "ausbildung",
-  "rank": 88,
+  "rank": 86,
   "german": "Ausbildung",
   "article": "die",
   "plural": "Ausbildungen",
@@ -433,7 +455,7 @@
  },
  {
   "id": "ausgeben",
-  "rank": 22,
+  "rank": 20,
   "german": "ausgeben",
   "article": null,
   "plural": null,
@@ -459,7 +481,7 @@
  },
  {
   "id": "ausgehen",
-  "rank": 230,
+  "rank": 244,
   "german": "ausgehen",
   "article": null,
   "plural": null,
@@ -484,7 +506,7 @@
  },
  {
   "id": "ausser",
-  "rank": 23,
+  "rank": 21,
   "german": "außer",
   "article": null,
   "plural": null,
@@ -505,7 +527,7 @@
  },
  {
   "id": "ausserdem",
-  "rank": 108,
+  "rank": 110,
   "german": "außerdem",
   "article": null,
   "plural": null,
@@ -526,7 +548,7 @@
  },
  {
   "id": "ausserhalb",
-  "rank": 109,
+  "rank": 111,
   "german": "außerhalb",
   "article": null,
   "plural": null,
@@ -548,7 +570,7 @@
  },
  {
   "id": "aussprechen",
-  "rank": 110,
+  "rank": 112,
   "german": "aussprechen",
   "article": null,
   "plural": null,
@@ -574,7 +596,7 @@
  },
  {
   "id": "ausstellung",
-  "rank": 232,
+  "rank": 246,
   "german": "Ausstellung",
   "article": "die",
   "plural": "Ausstellungen",
@@ -595,7 +617,7 @@
  },
  {
   "id": "backen",
-  "rank": 111,
+  "rank": 113,
   "german": "backen",
   "article": null,
   "plural": null,
@@ -620,7 +642,7 @@
  },
  {
   "id": "ball",
-  "rank": 233,
+  "rank": 247,
   "german": "Ball",
   "article": "der",
   "plural": "Bälle",
@@ -641,7 +663,7 @@
  },
  {
   "id": "bauen",
-  "rank": 112,
+  "rank": 114,
   "german": "bauen",
   "article": null,
   "plural": null,
@@ -666,7 +688,7 @@
  },
  {
   "id": "beantworten",
-  "rank": 24,
+  "rank": 22,
   "german": "beantworten",
   "article": null,
   "plural": null,
@@ -692,7 +714,7 @@
  },
  {
   "id": "beliebt",
-  "rank": 234,
+  "rank": 248,
   "german": "beliebt",
   "article": null,
   "plural": null,
@@ -714,7 +736,7 @@
  },
  {
   "id": "bequem",
-  "rank": 114,
+  "rank": 117,
   "german": "bequem",
   "article": null,
   "plural": null,
@@ -735,7 +757,7 @@
  },
  {
   "id": "berg",
-  "rank": 89,
+  "rank": 87,
   "german": "Berg",
   "article": "der",
   "plural": "Berge",
@@ -757,7 +779,7 @@
  },
  {
   "id": "beruehmt",
-  "rank": 235,
+  "rank": 249,
   "german": "berühmt",
   "article": null,
   "plural": null,
@@ -778,7 +800,7 @@
  },
  {
   "id": "beschreiben",
-  "rank": 115,
+  "rank": 118,
   "german": "beschreiben",
   "article": null,
   "plural": null,
@@ -803,7 +825,7 @@
  },
  {
   "id": "besonders",
-  "rank": 116,
+  "rank": 119,
   "german": "besonders",
   "article": null,
   "plural": null,
@@ -825,7 +847,7 @@
  },
  {
   "id": "bestehen",
-  "rank": 236,
+  "rank": 250,
   "german": "bestehen",
   "article": null,
   "plural": null,
@@ -851,7 +873,7 @@
  },
  {
   "id": "besuch",
-  "rank": 25,
+  "rank": 23,
   "german": "Besuch",
   "article": "der",
   "plural": "Besuche",
@@ -873,7 +895,7 @@
  },
  {
   "id": "bewerbung",
-  "rank": 238,
+  "rank": 252,
   "german": "Bewerbung",
   "article": "die",
   "plural": "Bewerbungen",
@@ -894,7 +916,7 @@
  },
  {
   "id": "bewoelkt",
-  "rank": 239,
+  "rank": 253,
   "german": "bewölkt",
   "article": null,
   "plural": null,
@@ -915,7 +937,7 @@
  },
  {
   "id": "bibliothek",
-  "rank": 241,
+  "rank": 255,
   "german": "Bibliothek",
   "article": "die",
   "plural": "Bibliotheken",
@@ -936,30 +958,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "billig",
-  "rank": 26,
-  "german": "billig",
-  "article": null,
-  "plural": null,
-  "pos": "adjective",
-  "level": "A2.1",
-  "topics": [
-   "einkaufen",
-   "geld"
-  ],
-  "english": "cheap",
-  "hindi": "सस्ता",
-  "hindi_bridge": "",
-  "example_de": "Das ist aber billig!",
-  "example_en": "That really is cheap!",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "bloed",
-  "rank": 242,
+  "rank": 256,
   "german": "blöd",
   "article": null,
   "plural": null,
@@ -980,7 +980,7 @@
  },
  {
   "id": "brille",
-  "rank": 117,
+  "rank": 120,
   "german": "Brille",
   "article": "die",
   "plural": "Brillen",
@@ -1002,7 +1002,7 @@
  },
  {
   "id": "bruecke",
-  "rank": 243,
+  "rank": 257,
   "german": "Brücke",
   "article": "die",
   "plural": "Brücken",
@@ -1023,7 +1023,7 @@
  },
  {
   "id": "buchen",
-  "rank": 244,
+  "rank": 258,
   "german": "buchen",
   "article": null,
   "plural": null,
@@ -1047,8 +1047,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "buero",
+  "rank": 88,
+  "german": "Büro",
+  "article": "das",
+  "plural": "Büros",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "arbeit"
+  ],
+  "english": "office",
+  "hindi": "दफ़्तर; कार्यालय",
+  "hindi_bridge": "",
+  "example_de": "Ich arbeite in einem Büro.",
+  "example_en": "I work in an office.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "cafeteria",
-  "rank": 118,
+  "rank": 121,
   "german": "Cafeteria",
   "article": "die",
   "plural": "Cafeterias",
@@ -1070,7 +1091,7 @@
  },
  {
   "id": "chefin",
-  "rank": 245,
+  "rank": 259,
   "german": "Chefin",
   "article": "die",
   "plural": "Chefinnen",
@@ -1091,7 +1112,7 @@
  },
  {
   "id": "cousin",
-  "rank": 216,
+  "rank": 230,
   "german": "Cousin",
   "article": "der",
   "plural": "Cousins",
@@ -1112,7 +1133,7 @@
  },
  {
   "id": "cousine",
-  "rank": 217,
+  "rank": 231,
   "german": "Cousine",
   "article": "die",
   "plural": "Cousinen",
@@ -1133,7 +1154,7 @@
  },
  {
   "id": "damals",
-  "rank": 119,
+  "rank": 122,
   "german": "damals",
   "article": null,
   "plural": null,
@@ -1153,8 +1174,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "dass",
+  "rank": 2,
+  "german": "dass",
+  "article": null,
+  "plural": null,
+  "pos": "conjunction",
+  "level": "A2.1",
+  "topics": [
+   "grammatik"
+  ],
+  "english": "that",
+  "hindi": "कि",
+  "hindi_bridge": "",
+  "example_de": "Rico hat gesagt, dass er auch zur Party kommt.",
+  "example_en": "Rico said that he's coming to the party too.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "denken",
-  "rank": 27,
+  "rank": 24,
   "german": "denken",
   "article": null,
   "plural": null,
@@ -1180,7 +1222,7 @@
  },
  {
   "id": "deshalb",
-  "rank": 28,
+  "rank": 25,
   "german": "deshalb",
   "article": null,
   "plural": null,
@@ -1201,7 +1243,7 @@
  },
  {
   "id": "deutlich",
-  "rank": 120,
+  "rank": 123,
   "german": "deutlich",
   "article": null,
   "plural": null,
@@ -1222,7 +1264,7 @@
  },
  {
   "id": "dick",
-  "rank": 246,
+  "rank": 260,
   "german": "dick",
   "article": null,
   "plural": null,
@@ -1244,7 +1286,7 @@
  },
  {
   "id": "ding",
-  "rank": 121,
+  "rank": 124,
   "german": "Ding",
   "article": "das",
   "plural": "Dinge",
@@ -1265,7 +1307,7 @@
  },
  {
   "id": "direkt",
-  "rank": 122,
+  "rank": 125,
   "german": "direkt",
   "article": null,
   "plural": null,
@@ -1287,7 +1329,7 @@
  },
  {
   "id": "diskutieren",
-  "rank": 123,
+  "rank": 126,
   "german": "diskutieren",
   "article": null,
   "plural": null,
@@ -1313,7 +1355,7 @@
  },
  {
   "id": "doch",
-  "rank": 5,
+  "rank": 4,
   "german": "doch",
   "article": null,
   "plural": null,
@@ -1335,7 +1377,7 @@
  },
  {
   "id": "dringend",
-  "rank": 124,
+  "rank": 127,
   "german": "dringend",
   "article": null,
   "plural": null,
@@ -1357,7 +1399,7 @@
  },
  {
   "id": "drinnen",
-  "rank": 125,
+  "rank": 128,
   "german": "drinnen",
   "article": null,
   "plural": null,
@@ -1378,8 +1420,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "drueben",
+  "rank": 129,
+  "german": "drüben",
+  "article": null,
+  "plural": null,
+  "pos": "adverb",
+  "level": "A2.1",
+  "topics": [
+   "alltag",
+   "verkehr"
+  ],
+  "english": "over there",
+  "hindi": "उधर; उस पार",
+  "hindi_bridge": "",
+  "example_de": "Da drüben ist die Haltestelle.",
+  "example_en": "The stop is over there.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "duenn",
-  "rank": 126,
+  "rank": 130,
   "german": "dünn",
   "article": null,
   "plural": null,
@@ -1401,7 +1465,7 @@
  },
  {
   "id": "dumm",
-  "rank": 247,
+  "rank": 261,
   "german": "dumm",
   "article": null,
   "plural": null,
@@ -1422,7 +1486,7 @@
  },
  {
   "id": "dunkel",
-  "rank": 29,
+  "rank": 26,
   "german": "dunkel",
   "article": null,
   "plural": null,
@@ -1444,7 +1508,7 @@
  },
  {
   "id": "echt",
-  "rank": 127,
+  "rank": 131,
   "german": "echt",
   "article": null,
   "plural": null,
@@ -1465,7 +1529,7 @@
  },
  {
   "id": "egal",
-  "rank": 30,
+  "rank": 27,
   "german": "egal",
   "article": null,
   "plural": null,
@@ -1487,7 +1551,7 @@
  },
  {
   "id": "eigene",
-  "rank": 128,
+  "rank": 132,
   "german": "eigene",
   "article": null,
   "plural": null,
@@ -1509,7 +1573,7 @@
  },
  {
   "id": "eigentlich",
-  "rank": 129,
+  "rank": 133,
   "german": "eigentlich",
   "article": null,
   "plural": null,
@@ -1530,7 +1594,7 @@
  },
  {
   "id": "ein-paar",
-  "rank": 59,
+  "rank": 55,
   "german": "ein paar",
   "article": null,
   "plural": null,
@@ -1552,7 +1616,7 @@
  },
  {
   "id": "einkaufszentrum",
-  "rank": 130,
+  "rank": 134,
   "german": "Einkaufszentrum",
   "article": "das",
   "plural": "Einkaufszentren",
@@ -1572,30 +1636,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "einladung",
-  "rank": 131,
-  "german": "Einladung",
-  "article": "die",
-  "plural": "Einladungen",
-  "pos": "noun",
-  "level": "A2.1",
-  "topics": [
-   "freizeit",
-   "kommunikation"
-  ],
-  "english": "invitation",
-  "hindi": "निमंत्रण; न्योता",
-  "hindi_bridge": "",
-  "example_de": "Danke für die Einladung zu deinem Geburtstag!",
-  "example_en": "Thank you for the invitation to your birthday!",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "eis",
-  "rank": 31,
+  "rank": 28,
   "german": "Eis",
   "article": "das",
   "plural": "no plural",
@@ -1616,7 +1658,7 @@
  },
  {
   "id": "endlich",
-  "rank": 132,
+  "rank": 135,
   "german": "endlich",
   "article": null,
   "plural": null,
@@ -1637,7 +1679,7 @@
  },
  {
   "id": "englisch",
-  "rank": 15,
+  "rank": 13,
   "german": "Englisch",
   "article": null,
   "plural": null,
@@ -1659,7 +1701,7 @@
  },
  {
   "id": "erdgeschoss",
-  "rank": 133,
+  "rank": 136,
   "german": "Erdgeschoss",
   "article": "das",
   "plural": "Erdgeschosse",
@@ -1680,7 +1722,7 @@
  },
  {
   "id": "erfahrung",
-  "rank": 248,
+  "rank": 262,
   "german": "Erfahrung",
   "article": "die",
   "plural": "Erfahrungen",
@@ -1701,7 +1743,7 @@
  },
  {
   "id": "erkaeltet-sein",
-  "rank": 249,
+  "rank": 263,
   "german": "erkältet sein",
   "article": null,
   "plural": null,
@@ -1727,7 +1769,7 @@
  },
  {
   "id": "erlaubnis",
-  "rank": 251,
+  "rank": 265,
   "german": "Erlaubnis",
   "article": "die",
   "plural": "no plural",
@@ -1749,7 +1791,7 @@
  },
  {
   "id": "erlaubt-sein",
-  "rank": 250,
+  "rank": 264,
   "german": "erlaubt sein",
   "article": null,
   "plural": null,
@@ -1776,7 +1818,7 @@
  },
  {
   "id": "erreichen",
-  "rank": 252,
+  "rank": 266,
   "german": "erreichen",
   "article": null,
   "plural": null,
@@ -1801,7 +1843,7 @@
  },
  {
   "id": "erst",
-  "rank": 32,
+  "rank": 29,
   "german": "erst",
   "article": null,
   "plural": null,
@@ -1823,7 +1865,7 @@
  },
  {
   "id": "etwas",
-  "rank": 2,
+  "rank": 3,
   "german": "etwas",
   "article": null,
   "plural": null,
@@ -1844,7 +1886,7 @@
  },
  {
   "id": "fach",
-  "rank": 253,
+  "rank": 267,
   "german": "Fach",
   "article": "das",
   "plural": "Fächer",
@@ -1864,8 +1906,55 @@
   "example_source": "goethe"
  },
  {
+  "id": "fahrplan",
+  "rank": 268,
+  "german": "Fahrplan",
+  "article": "der",
+  "plural": "Fahrpläne",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "verkehr",
+   "reisen"
+  ],
+  "english": "timetable (transport)",
+  "hindi": "समय-सारणी",
+  "hindi_bridge": "",
+  "example_de": "Ist das der neue Fahrplan?",
+  "example_en": "Is that the new timetable?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "fallen",
+  "rank": 138,
+  "german": "fallen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "alltag"
+  ],
+  "english": "to fall",
+  "hindi": "गिरना",
+  "hindi_bridge": "",
+  "example_de": "Pass auf, das Glas fällt gleich vom Tisch.",
+  "example_en": "Watch out, the glass is about to fall off the table.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "fällt",
+   "ist gefallen"
+  ],
+  "example_form": "fällt",
+  "example_source": "goethe"
+ },
+ {
   "id": "fantastisch",
-  "rank": 254,
+  "rank": 269,
   "german": "fantastisch",
   "article": null,
   "plural": null,
@@ -1886,7 +1975,7 @@
  },
  {
   "id": "fast",
-  "rank": 33,
+  "rank": 30,
   "german": "fast",
   "article": null,
   "plural": null,
@@ -1907,7 +1996,7 @@
  },
  {
   "id": "feier",
-  "rank": 255,
+  "rank": 270,
   "german": "Feier",
   "article": "die",
   "plural": "Feiern",
@@ -1928,7 +2017,7 @@
  },
  {
   "id": "feiertag",
-  "rank": 220,
+  "rank": 234,
   "german": "Feiertag",
   "article": "der",
   "plural": "Feiertage",
@@ -1949,7 +2038,7 @@
  },
  {
   "id": "fenster",
-  "rank": 34,
+  "rank": 31,
   "german": "Fenster",
   "article": "das",
   "plural": "Fenster",
@@ -1970,7 +2059,7 @@
  },
  {
   "id": "ferien",
-  "rank": 90,
+  "rank": 89,
   "german": "Ferien",
   "article": "die",
   "plural": "plural only",
@@ -1992,7 +2081,7 @@
  },
  {
   "id": "fernseher",
-  "rank": 135,
+  "rank": 139,
   "german": "Fernseher",
   "article": "der",
   "plural": "Fernseher",
@@ -2014,7 +2103,7 @@
  },
  {
   "id": "fertig-sein",
-  "rank": 35,
+  "rank": 32,
   "german": "fertig sein",
   "article": null,
   "plural": null,
@@ -2041,7 +2130,7 @@
  },
  {
   "id": "fest",
-  "rank": 256,
+  "rank": 271,
   "german": "Fest",
   "article": "das",
   "plural": "Feste",
@@ -2062,7 +2151,7 @@
  },
  {
   "id": "fleissig",
-  "rank": 136,
+  "rank": 140,
   "german": "fleißig",
   "article": null,
   "plural": null,
@@ -2084,7 +2173,7 @@
  },
  {
   "id": "flug",
-  "rank": 257,
+  "rank": 272,
   "german": "Flug",
   "article": "der",
   "plural": "Flüge",
@@ -2105,7 +2194,7 @@
  },
  {
   "id": "fluss",
-  "rank": 258,
+  "rank": 273,
   "german": "Fluss",
   "article": "der",
   "plural": "Flüsse",
@@ -2126,7 +2215,7 @@
  },
  {
   "id": "fotografieren",
-  "rank": 259,
+  "rank": 274,
   "german": "fotografieren",
   "article": null,
   "plural": null,
@@ -2151,7 +2240,7 @@
  },
  {
   "id": "franzoesisch",
-  "rank": 221,
+  "rank": 235,
   "german": "Französisch",
   "article": null,
   "plural": null,
@@ -2173,7 +2262,7 @@
  },
  {
   "id": "freundin",
-  "rank": 6,
+  "rank": 5,
   "german": "Freundin",
   "article": "die",
   "plural": "Freundinnen",
@@ -2195,7 +2284,7 @@
  },
  {
   "id": "freundlich",
-  "rank": 36,
+  "rank": 33,
   "german": "freundlich",
   "article": null,
   "plural": null,
@@ -2217,7 +2306,7 @@
  },
  {
   "id": "frisch",
-  "rank": 137,
+  "rank": 141,
   "german": "frisch",
   "article": null,
   "plural": null,
@@ -2238,7 +2327,7 @@
  },
  {
   "id": "friseur",
-  "rank": 214,
+  "rank": 228,
   "german": "Friseur",
   "article": "der",
   "plural": "Friseure",
@@ -2259,8 +2348,50 @@
   "example_source": "goethe"
  },
  {
+  "id": "froh",
+  "rank": 275,
+  "german": "froh",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "gefühle"
+  ],
+  "english": "glad",
+  "hindi": "ख़ुश",
+  "hindi_bridge": "",
+  "example_de": "Ich bin froh, dass du kommen kannst.",
+  "example_en": "I'm glad that you can come.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "frueh",
+  "rank": 34,
+  "german": "früh",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "zeit"
+  ],
+  "english": "early",
+  "hindi": "जल्दी; सवेरे",
+  "hindi_bridge": "",
+  "example_de": "Geht es auch später? Sechs Uhr ist mir zu früh.",
+  "example_en": "Could it be later too? Six o'clock is too early for me.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "fuehrerschein",
-  "rank": 261,
+  "rank": 277,
   "german": "Führerschein",
   "article": "der",
   "plural": "Führerscheine",
@@ -2282,7 +2413,7 @@
  },
  {
   "id": "gabel",
-  "rank": 138,
+  "rank": 142,
   "german": "Gabel",
   "article": "die",
   "plural": "Gabeln",
@@ -2303,7 +2434,7 @@
  },
  {
   "id": "ganz",
-  "rank": 139,
+  "rank": 143,
   "german": "ganz",
   "article": null,
   "plural": null,
@@ -2325,7 +2456,7 @@
  },
  {
   "id": "gegenueber",
-  "rank": 37,
+  "rank": 35,
   "german": "gegenüber",
   "article": null,
   "plural": null,
@@ -2347,7 +2478,7 @@
  },
  {
   "id": "gehalt",
-  "rank": 262,
+  "rank": 278,
   "german": "Gehalt",
   "article": "das",
   "plural": "Gehälter",
@@ -2368,30 +2499,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "gemuese",
-  "rank": 38,
-  "german": "Gemüse",
-  "article": "das",
-  "plural": "no plural",
-  "pos": "noun",
-  "level": "A2.1",
-  "topics": [
-   "essen",
-   "einkaufen"
-  ],
-  "english": "vegetables",
-  "hindi": "सब्ज़ी",
-  "hindi_bridge": "",
-  "example_de": "Wir kaufen das Gemüse immer auf dem Markt.",
-  "example_en": "We always buy our vegetables at the market.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "genau",
-  "rank": 39,
+  "rank": 36,
   "german": "genau",
   "article": null,
   "plural": null,
@@ -2412,7 +2521,7 @@
  },
  {
   "id": "genug",
-  "rank": 40,
+  "rank": 37,
   "german": "genug",
   "article": null,
   "plural": null,
@@ -2434,7 +2543,7 @@
  },
  {
   "id": "gericht",
-  "rank": 140,
+  "rank": 144,
   "german": "Gericht",
   "article": "das",
   "plural": "Gerichte",
@@ -2455,7 +2564,7 @@
  },
  {
   "id": "geschichte",
-  "rank": 263,
+  "rank": 279,
   "german": "Geschichte",
   "article": "die",
   "plural": "Geschichten",
@@ -2477,7 +2586,7 @@
  },
  {
   "id": "gesicht",
-  "rank": 264,
+  "rank": 280,
   "german": "Gesicht",
   "article": "das",
   "plural": "Gesichter",
@@ -2497,8 +2606,50 @@
   "example_source": "goethe"
  },
  {
+  "id": "gesund",
+  "rank": 90,
+  "german": "gesund",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "gesundheit"
+  ],
+  "english": "healthy",
+  "hindi": "स्वस्थ; तंदुरुस्त",
+  "hindi_bridge": "",
+  "example_de": "Ich hatte Grippe. Jetzt bin ich wieder gesund.",
+  "example_en": "I had the flu. Now I'm healthy again.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "gesundheit",
+  "rank": 281,
+  "german": "Gesundheit",
+  "article": "die",
+  "plural": "no plural",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "gesundheit"
+  ],
+  "english": "health; bless you",
+  "hindi": "सेहत; स्वास्थ्य",
+  "hindi_bridge": "",
+  "example_de": "Gesundheit! Sind Sie erkältet?",
+  "example_en": "Bless you! Have you got a cold?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "grippe",
-  "rank": 265,
+  "rank": 282,
   "german": "Grippe",
   "article": "die",
   "plural": "no plural",
@@ -2519,7 +2670,7 @@
  },
  {
   "id": "gueltig-sein",
-  "rank": 266,
+  "rank": 283,
   "german": "gültig sein",
   "article": null,
   "plural": null,
@@ -2546,7 +2697,7 @@
  },
  {
   "id": "haengen",
-  "rank": 142,
+  "rank": 146,
   "german": "hängen",
   "article": null,
   "plural": null,
@@ -2572,7 +2723,7 @@
  },
  {
   "id": "haesslich",
-  "rank": 268,
+  "rank": 285,
   "german": "hässlich",
   "article": null,
   "plural": null,
@@ -2593,29 +2744,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "hallo",
-  "rank": 3,
-  "german": "hallo",
-  "article": null,
-  "plural": null,
-  "pos": "interjection",
-  "level": "A2.1",
-  "topics": [
-   "kommunikation"
-  ],
-  "english": "hello",
-  "hindi": "नमस्ते; हैलो",
-  "hindi_bridge": "हैलो",
-  "example_de": "Hallo Inge! Wie geht’s?",
-  "example_en": "Hello Inge! How are you?",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "hals",
-  "rank": 267,
+  "rank": 284,
   "german": "Hals",
   "article": "der",
   "plural": "Hälse",
@@ -2637,7 +2767,7 @@
  },
  {
   "id": "handtuch",
-  "rank": 141,
+  "rank": 145,
   "german": "Handtuch",
   "article": "das",
   "plural": "Handtücher",
@@ -2658,7 +2788,7 @@
  },
  {
   "id": "hart",
-  "rank": 143,
+  "rank": 147,
   "german": "hart",
   "article": null,
   "plural": null,
@@ -2679,7 +2809,7 @@
  },
  {
   "id": "hauptstadt",
-  "rank": 269,
+  "rank": 286,
   "german": "Hauptstadt",
   "article": "die",
   "plural": "Hauptstädte",
@@ -2701,7 +2831,7 @@
  },
  {
   "id": "heft",
-  "rank": 270,
+  "rank": 287,
   "german": "Heft",
   "article": "das",
   "plural": "Hefte",
@@ -2722,7 +2852,7 @@
  },
  {
   "id": "heiss",
-  "rank": 41,
+  "rank": 38,
   "german": "heiß",
   "article": null,
   "plural": null,
@@ -2744,7 +2874,7 @@
  },
  {
   "id": "hemd",
-  "rank": 271,
+  "rank": 288,
   "german": "Hemd",
   "article": "das",
   "plural": "Hemden",
@@ -2765,7 +2895,7 @@
  },
  {
   "id": "himmel",
-  "rank": 272,
+  "rank": 289,
   "german": "Himmel",
   "article": "der",
   "plural": "no plural",
@@ -2787,7 +2917,7 @@
  },
  {
   "id": "hinter",
-  "rank": 7,
+  "rank": 6,
   "german": "hinter",
   "article": null,
   "plural": null,
@@ -2809,7 +2939,7 @@
  },
  {
   "id": "hoffen",
-  "rank": 42,
+  "rank": 39,
   "german": "hoffen",
   "article": null,
   "plural": null,
@@ -2835,7 +2965,7 @@
  },
  {
   "id": "hoffentlich",
-  "rank": 43,
+  "rank": 40,
   "german": "hoffentlich",
   "article": null,
   "plural": null,
@@ -2857,7 +2987,7 @@
  },
  {
   "id": "hose",
-  "rank": 273,
+  "rank": 290,
   "german": "Hose",
   "article": "die",
   "plural": "Hosen",
@@ -2878,7 +3008,7 @@
  },
  {
   "id": "idee",
-  "rank": 44,
+  "rank": 41,
   "german": "Idee",
   "article": "die",
   "plural": "Ideen",
@@ -2922,7 +3052,7 @@
  },
  {
   "id": "interesse",
-  "rank": 144,
+  "rank": 148,
   "german": "Interesse",
   "article": "das",
   "plural": "Interessen",
@@ -2944,7 +3074,7 @@
  },
  {
   "id": "jeans",
-  "rank": 274,
+  "rank": 291,
   "german": "Jeans",
   "article": "die",
   "plural": "plural only",
@@ -2965,7 +3095,7 @@
  },
  {
   "id": "jemand",
-  "rank": 8,
+  "rank": 7,
   "german": "jemand",
   "article": null,
   "plural": null,
@@ -2986,7 +3116,7 @@
  },
  {
   "id": "kaese",
-  "rank": 46,
+  "rank": 43,
   "german": "Käse",
   "article": "der",
   "plural": "no plural",
@@ -3007,7 +3137,7 @@
  },
  {
   "id": "kalender",
-  "rank": 145,
+  "rank": 149,
   "german": "Kalender",
   "article": "der",
   "plural": "Kalender",
@@ -3050,7 +3180,7 @@
  },
  {
   "id": "katze",
-  "rank": 146,
+  "rank": 150,
   "german": "Katze",
   "article": "die",
   "plural": "Katzen",
@@ -3072,7 +3202,7 @@
  },
  {
   "id": "kellner",
-  "rank": 215,
+  "rank": 229,
   "german": "Kellner",
   "article": "der",
   "plural": "Kellner",
@@ -3094,7 +3224,7 @@
  },
  {
   "id": "kirche",
-  "rank": 275,
+  "rank": 292,
   "german": "Kirche",
   "article": "die",
   "plural": "Kirchen",
@@ -3116,7 +3246,7 @@
  },
  {
   "id": "klappen",
-  "rank": 147,
+  "rank": 151,
   "german": "klappen",
   "article": null,
   "plural": null,
@@ -3142,7 +3272,7 @@
  },
  {
   "id": "kleid",
-  "rank": 276,
+  "rank": 293,
   "german": "Kleid",
   "article": "das",
   "plural": "Kleider",
@@ -3163,7 +3293,7 @@
  },
  {
   "id": "klug",
-  "rank": 148,
+  "rank": 152,
   "german": "klug",
   "article": null,
   "plural": null,
@@ -3184,8 +3314,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "koerper",
+  "rank": 297,
+  "german": "Körper",
+  "article": "der",
+  "plural": "Körper",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "körper",
+   "gesundheit"
+  ],
+  "english": "body",
+  "hindi": "शरीर",
+  "hindi_bridge": "",
+  "example_de": "Der Arzt sagt, ich muss etwas für meinen Körper tun, z. B. schwimmen oder Fahrrad fahren.",
+  "example_en": "The doctor says I have to do something for my body, e.g. swim or cycle.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "kollegin",
-  "rank": 277,
+  "rank": 294,
   "german": "Kollegin",
   "article": "die",
   "plural": "Kolleginnen",
@@ -3206,7 +3358,7 @@
  },
  {
   "id": "komisch",
-  "rank": 278,
+  "rank": 295,
   "german": "komisch",
   "article": null,
   "plural": null,
@@ -3228,7 +3380,7 @@
  },
  {
   "id": "kontakt",
-  "rank": 149,
+  "rank": 153,
   "german": "Kontakt",
   "article": "der",
   "plural": "Kontakte",
@@ -3250,7 +3402,7 @@
  },
  {
   "id": "konzert",
-  "rank": 279,
+  "rank": 296,
   "german": "Konzert",
   "article": "das",
   "plural": "Konzerte",
@@ -3271,7 +3423,7 @@
  },
  {
   "id": "kostenlos",
-  "rank": 150,
+  "rank": 154,
   "german": "kostenlos",
   "article": null,
   "plural": null,
@@ -3293,7 +3445,7 @@
  },
  {
   "id": "krankenhaus",
-  "rank": 280,
+  "rank": 298,
   "german": "Krankenhaus",
   "article": "das",
   "plural": "Krankenhäuser",
@@ -3314,7 +3466,7 @@
  },
  {
   "id": "krankenkasse",
-  "rank": 281,
+  "rank": 299,
   "german": "Krankenkasse",
   "article": "die",
   "plural": "Krankenkassen",
@@ -3336,7 +3488,7 @@
  },
  {
   "id": "krankheit",
-  "rank": 282,
+  "rank": 300,
   "german": "Krankheit",
   "article": "die",
   "plural": "Krankheiten",
@@ -3356,29 +3508,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "kuchen",
-  "rank": 151,
-  "german": "Kuchen",
-  "article": "der",
-  "plural": "Kuchen",
-  "pos": "noun",
-  "level": "A2.1",
-  "topics": [
-   "essen"
-  ],
-  "english": "cake",
-  "hindi": "केक",
-  "hindi_bridge": "",
-  "example_de": "Er isst sonntags ein Stück Kuchen.",
-  "example_en": "He eats a slice of cake on Sundays.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "claude"
- },
- {
   "id": "kuehl",
-  "rank": 283,
+  "rank": 301,
   "german": "kühl",
   "article": null,
   "plural": null,
@@ -3398,8 +3529,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "lampe",
+  "rank": 155,
+  "german": "Lampe",
+  "article": "die",
+  "plural": "Lampen",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "wohnen"
+  ],
+  "english": "lamp",
+  "hindi": "लैंप; बत्ती",
+  "hindi_bridge": "लैंप",
+  "example_de": "Mach bitte die Lampe an. Es ist so dunkel.",
+  "example_en": "Please switch the lamp on. It's so dark.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "langweilig",
-  "rank": 284,
+  "rank": 302,
   "german": "langweilig",
   "article": null,
   "plural": null,
@@ -3420,7 +3572,7 @@
  },
  {
   "id": "laptop",
-  "rank": 285,
+  "rank": 303,
   "german": "Laptop",
   "article": "der",
   "plural": "Laptops",
@@ -3442,7 +3594,7 @@
  },
  {
   "id": "lassen",
-  "rank": 47,
+  "rank": 44,
   "german": "lassen",
   "article": null,
   "plural": null,
@@ -3468,7 +3620,7 @@
  },
  {
   "id": "leer",
-  "rank": 152,
+  "rank": 156,
   "german": "leer",
   "article": null,
   "plural": null,
@@ -3490,7 +3642,7 @@
  },
  {
   "id": "leidtun",
-  "rank": 48,
+  "rank": 45,
   "german": "leidtun",
   "article": null,
   "plural": null,
@@ -3516,7 +3668,7 @@
  },
  {
   "id": "leihen",
-  "rank": 153,
+  "rank": 157,
   "german": "leihen",
   "article": null,
   "plural": null,
@@ -3542,7 +3694,7 @@
  },
  {
   "id": "loeffel",
-  "rank": 154,
+  "rank": 158,
   "german": "Löffel",
   "article": "der",
   "plural": "Löffel",
@@ -3563,7 +3715,7 @@
  },
  {
   "id": "lust",
-  "rank": 286,
+  "rank": 304,
   "german": "Lust",
   "article": "die",
   "plural": "no plural",
@@ -3585,7 +3737,7 @@
  },
  {
   "id": "magen",
-  "rank": 287,
+  "rank": 305,
   "german": "Magen",
   "article": "der",
   "plural": "Mägen",
@@ -3607,7 +3759,7 @@
  },
  {
   "id": "mal",
-  "rank": 9,
+  "rank": 8,
   "german": "mal",
   "article": null,
   "plural": null,
@@ -3629,7 +3781,7 @@
  },
  {
   "id": "mama",
-  "rank": 82,
+  "rank": 80,
   "german": "Mama",
   "article": "die",
   "plural": "Mamas",
@@ -3650,7 +3802,7 @@
  },
  {
   "id": "manche",
-  "rank": 49,
+  "rank": 46,
   "german": "manche",
   "article": null,
   "plural": null,
@@ -3671,7 +3823,7 @@
  },
  {
   "id": "manchmal",
-  "rank": 50,
+  "rank": 47,
   "german": "manchmal",
   "article": null,
   "plural": null,
@@ -3692,7 +3844,7 @@
  },
  {
   "id": "mantel",
-  "rank": 288,
+  "rank": 306,
   "german": "Mantel",
   "article": "der",
   "plural": "Mäntel",
@@ -3713,7 +3865,7 @@
  },
  {
   "id": "markt",
-  "rank": 51,
+  "rank": 48,
   "german": "Markt",
   "article": "der",
   "plural": "Märkte",
@@ -3734,7 +3886,7 @@
  },
  {
   "id": "medikament",
-  "rank": 289,
+  "rank": 307,
   "german": "Medikament",
   "article": "das",
   "plural": "Medikamente",
@@ -3755,7 +3907,7 @@
  },
  {
   "id": "meinen",
-  "rank": 52,
+  "rank": 49,
   "german": "meinen",
   "article": null,
   "plural": null,
@@ -3773,15 +3925,56 @@
   "source": "goethe-a2",
   "forms": [
    "meint",
-   "meinte",
    "hat gemeint"
   ],
   "example_form": "meinst",
   "example_source": "goethe"
  },
  {
+  "id": "meinung",
+  "rank": 159,
+  "german": "Meinung",
+  "article": "die",
+  "plural": "Meinungen",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "kommunikation"
+  ],
+  "english": "opinion",
+  "hindi": "राय",
+  "hindi_bridge": "",
+  "example_de": "Ich habe zu dem Thema eine andere Meinung.",
+  "example_en": "I have a different opinion on this topic.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "claude"
+ },
+ {
+  "id": "meistens",
+  "rank": 160,
+  "german": "meistens",
+  "article": null,
+  "plural": null,
+  "pos": "adverb",
+  "level": "A2.1",
+  "topics": [
+   "zeit"
+  ],
+  "english": "mostly; usually",
+  "hindi": "ज़्यादातर; अक्सर",
+  "hindi_bridge": "",
+  "example_de": "Meistens trinke ich zum Frühstück nur einen Kaffee.",
+  "example_en": "I usually just have a coffee for breakfast.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "messer",
-  "rank": 155,
+  "rank": 161,
   "german": "Messer",
   "article": "das",
   "plural": "Messer",
@@ -3803,7 +3996,7 @@
  },
  {
   "id": "mindestens",
-  "rank": 156,
+  "rank": 162,
   "german": "mindestens",
   "article": null,
   "plural": null,
@@ -3825,7 +4018,7 @@
  },
  {
   "id": "mineralwasser",
-  "rank": 157,
+  "rank": 163,
   "german": "Mineralwasser",
   "article": "das",
   "plural": "no plural",
@@ -3846,7 +4039,7 @@
  },
  {
   "id": "mitarbeiter",
-  "rank": 290,
+  "rank": 308,
   "german": "Mitarbeiter",
   "article": "der",
   "plural": "Mitarbeiter",
@@ -3867,7 +4060,7 @@
  },
  {
   "id": "mittagessen",
-  "rank": 53,
+  "rank": 50,
   "german": "Mittagessen",
   "article": "das",
   "plural": "Mittagessen",
@@ -3889,7 +4082,7 @@
  },
  {
   "id": "mittags",
-  "rank": 224,
+  "rank": 238,
   "german": "mittags",
   "article": null,
   "plural": null,
@@ -3909,8 +4102,30 @@
   "example_source": "claude"
  },
  {
+  "id": "modern",
+  "rank": 164,
+  "german": "modern",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "wohnen",
+   "gesellschaft"
+  ],
+  "english": "modern",
+  "hindi": "आधुनिक",
+  "hindi_bridge": "मॉडर्न",
+  "example_de": "Das Stadtzentrum von Frankfurt ist sehr modern.",
+  "example_en": "The centre of Frankfurt is very modern.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "morgens",
-  "rank": 84,
+  "rank": 82,
   "german": "morgens",
   "article": null,
   "plural": null,
@@ -3931,7 +4146,7 @@
  },
  {
   "id": "muell",
-  "rank": 158,
+  "rank": 165,
   "german": "Müll",
   "article": "der",
   "plural": "no plural",
@@ -3952,7 +4167,7 @@
  },
  {
   "id": "museum",
-  "rank": 291,
+  "rank": 309,
   "german": "Museum",
   "article": "das",
   "plural": "Museen",
@@ -3995,7 +4210,7 @@
  },
  {
   "id": "nachbar",
-  "rank": 54,
+  "rank": 51,
   "german": "Nachbar",
   "article": "der",
   "plural": "Nachbarn",
@@ -4017,7 +4232,7 @@
  },
  {
   "id": "nachbarin",
-  "rank": 159,
+  "rank": 166,
   "german": "Nachbarin",
   "article": "die",
   "plural": "Nachbarinnen",
@@ -4039,7 +4254,7 @@
  },
  {
   "id": "nachmittags",
-  "rank": 225,
+  "rank": 239,
   "german": "nachmittags",
   "article": null,
   "plural": null,
@@ -4060,7 +4275,7 @@
  },
  {
   "id": "nachricht",
-  "rank": 160,
+  "rank": 167,
   "german": "Nachricht",
   "article": "die",
   "plural": "Nachrichten",
@@ -4082,7 +4297,7 @@
  },
  {
   "id": "nachts",
-  "rank": 226,
+  "rank": 240,
   "german": "nachts",
   "article": null,
   "plural": null,
@@ -4103,7 +4318,7 @@
  },
  {
   "id": "naehe",
-  "rank": 161,
+  "rank": 168,
   "german": "Nähe",
   "article": "die",
   "plural": "no plural",
@@ -4125,7 +4340,7 @@
  },
  {
   "id": "nass",
-  "rank": 292,
+  "rank": 310,
   "german": "nass",
   "article": null,
   "plural": null,
@@ -4146,7 +4361,7 @@
  },
  {
   "id": "natuerlich",
-  "rank": 55,
+  "rank": 52,
   "german": "natürlich",
   "article": null,
   "plural": null,
@@ -4167,7 +4382,7 @@
  },
  {
   "id": "natur",
-  "rank": 293,
+  "rank": 311,
   "german": "Natur",
   "article": "die",
   "plural": "no plural",
@@ -4189,7 +4404,7 @@
  },
  {
   "id": "neben",
-  "rank": 10,
+  "rank": 9,
   "german": "neben",
   "article": null,
   "plural": null,
@@ -4211,7 +4426,7 @@
  },
  {
   "id": "nennen",
-  "rank": 162,
+  "rank": 169,
   "german": "nennen",
   "article": null,
   "plural": null,
@@ -4237,7 +4452,7 @@
  },
  {
   "id": "nett",
-  "rank": 56,
+  "rank": 53,
   "german": "nett",
   "article": null,
   "plural": null,
@@ -4258,29 +4473,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "nie",
-  "rank": 57,
-  "german": "nie",
-  "article": null,
-  "plural": null,
-  "pos": "adverb",
-  "level": "A2.1",
-  "topics": [
-   "zeit"
-  ],
-  "english": "never",
-  "hindi": "कभी नहीं",
-  "hindi_bridge": "",
-  "example_de": "Er kommt nie pünktlich.",
-  "example_en": "He never comes on time.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "niemand",
-  "rank": 11,
+  "rank": 10,
   "german": "niemand",
   "article": null,
   "plural": null,
@@ -4301,7 +4495,7 @@
  },
  {
   "id": "offen",
-  "rank": 58,
+  "rank": 54,
   "german": "offen",
   "article": null,
   "plural": null,
@@ -4323,7 +4517,7 @@
  },
  {
   "id": "ohr",
-  "rank": 294,
+  "rank": 312,
   "german": "Ohr",
   "article": "das",
   "plural": "Ohren",
@@ -4345,7 +4539,7 @@
  },
  {
   "id": "onkel",
-  "rank": 218,
+  "rank": 232,
   "german": "Onkel",
   "article": "der",
   "plural": "Onkel",
@@ -4366,7 +4560,7 @@
  },
  {
   "id": "online",
-  "rank": 295,
+  "rank": 313,
   "german": "online",
   "article": null,
   "plural": null,
@@ -4387,7 +4581,7 @@
  },
  {
   "id": "orange",
-  "rank": 163,
+  "rank": 170,
   "german": "Orange",
   "article": "die",
   "plural": "Orangen",
@@ -4408,7 +4602,7 @@
  },
  {
   "id": "paar",
-  "rank": 164,
+  "rank": 171,
   "german": "Paar",
   "article": "das",
   "plural": "Paare",
@@ -4429,7 +4623,7 @@
  },
  {
   "id": "packen",
-  "rank": 296,
+  "rank": 314,
   "german": "packen",
   "article": null,
   "plural": null,
@@ -4454,7 +4648,7 @@
  },
  {
   "id": "paket",
-  "rank": 165,
+  "rank": 172,
   "german": "Paket",
   "article": "das",
   "plural": "Pakete",
@@ -4475,7 +4669,7 @@
  },
  {
   "id": "papa",
-  "rank": 83,
+  "rank": 81,
   "german": "Papa",
   "article": "der",
   "plural": "Papas",
@@ -4518,7 +4712,7 @@
  },
  {
   "id": "parken",
-  "rank": 297,
+  "rank": 315,
   "german": "parken",
   "article": null,
   "plural": null,
@@ -4542,8 +4736,59 @@
   "example_source": "goethe"
  },
  {
+  "id": "passen",
+  "rank": 173,
+  "german": "passen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "kleidung",
+   "zeit"
+  ],
+  "english": "to fit; to suit",
+  "hindi": "ठीक बैठना; जँचना",
+  "hindi_bridge": "",
+  "example_de": "Die Bluse passt mir nicht.",
+  "example_en": "The blouse doesn't fit me.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "passt",
+   "hat gepasst"
+  ],
+  "example_form": "passt",
+  "example_source": "goethe"
+ },
+ {
+  "id": "passieren",
+  "rank": 174,
+  "german": "passieren",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "alltag"
+  ],
+  "english": "to happen",
+  "hindi": "होना; घटना",
+  "hindi_bridge": "",
+  "example_de": "Wie ist der Unfall passiert?",
+  "example_en": "How did the accident happen?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "passiert",
+   "ist passiert"
+  ],
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "passwort",
-  "rank": 298,
+  "rank": 316,
   "german": "Passwort",
   "article": "das",
   "plural": "Passwörter",
@@ -4564,7 +4809,7 @@
  },
  {
   "id": "person",
-  "rank": 166,
+  "rank": 175,
   "german": "Person",
   "article": "die",
   "plural": "Personen",
@@ -4585,7 +4830,7 @@
  },
  {
   "id": "pizza",
-  "rank": 167,
+  "rank": 176,
   "german": "Pizza",
   "article": "die",
   "plural": "Pizzas",
@@ -4606,7 +4851,7 @@
  },
  {
   "id": "planen",
-  "rank": 299,
+  "rank": 317,
   "german": "planen",
   "article": null,
   "plural": null,
@@ -4632,7 +4877,7 @@
  },
  {
   "id": "ploetzlich",
-  "rank": 168,
+  "rank": 177,
   "german": "plötzlich",
   "article": null,
   "plural": null,
@@ -4654,7 +4899,7 @@
  },
  {
   "id": "postkarte",
-  "rank": 169,
+  "rank": 178,
   "german": "Postkarte",
   "article": "die",
   "plural": "Postkarten",
@@ -4676,7 +4921,7 @@
  },
  {
   "id": "praktisch",
-  "rank": 170,
+  "rank": 179,
   "german": "praktisch",
   "article": null,
   "plural": null,
@@ -4698,7 +4943,7 @@
  },
  {
   "id": "pro",
-  "rank": 60,
+  "rank": 56,
   "german": "pro",
   "article": null,
   "plural": null,
@@ -4720,7 +4965,7 @@
  },
  {
   "id": "probieren",
-  "rank": 171,
+  "rank": 180,
   "german": "probieren",
   "article": null,
   "plural": null,
@@ -4738,7 +4983,6 @@
   "source": "goethe-a2",
   "forms": [
    "probiert",
-   "probierte",
    "hat probiert"
   ],
   "example_form": "",
@@ -4746,7 +4990,7 @@
  },
  {
   "id": "pullover",
-  "rank": 300,
+  "rank": 318,
   "german": "Pullover",
   "article": "der",
   "plural": "Pullover",
@@ -4767,7 +5011,7 @@
  },
  {
   "id": "putzen",
-  "rank": 172,
+  "rank": 181,
   "german": "putzen",
   "article": null,
   "plural": null,
@@ -4793,7 +5037,7 @@
  },
  {
   "id": "radio",
-  "rank": 301,
+  "rank": 319,
   "german": "Radio",
   "article": "das",
   "plural": "Radios",
@@ -4814,7 +5058,7 @@
  },
  {
   "id": "recht-haben",
-  "rank": 61,
+  "rank": 57,
   "german": "recht haben",
   "article": null,
   "plural": null,
@@ -4840,7 +5084,7 @@
  },
  {
   "id": "reden",
-  "rank": 173,
+  "rank": 182,
   "german": "reden",
   "article": null,
   "plural": null,
@@ -4865,7 +5109,7 @@
  },
  {
   "id": "reich",
-  "rank": 302,
+  "rank": 320,
   "german": "reich",
   "article": null,
   "plural": null,
@@ -4886,7 +5130,7 @@
  },
  {
   "id": "reservieren",
-  "rank": 303,
+  "rank": 321,
   "german": "reservieren",
   "article": null,
   "plural": null,
@@ -4912,7 +5156,7 @@
  },
  {
   "id": "rest",
-  "rank": 174,
+  "rank": 183,
   "german": "Rest",
   "article": "der",
   "plural": "Reste",
@@ -4934,7 +5178,7 @@
  },
  {
   "id": "rezept",
-  "rank": 175,
+  "rank": 184,
   "german": "Rezept",
   "article": "das",
   "plural": "Rezepte",
@@ -4956,7 +5200,7 @@
  },
  {
   "id": "ruecken",
-  "rank": 304,
+  "rank": 322,
   "german": "Rücken",
   "article": "der",
   "plural": "Rücken",
@@ -4978,7 +5222,7 @@
  },
  {
   "id": "rufen",
-  "rank": 176,
+  "rank": 185,
   "german": "rufen",
   "article": null,
   "plural": null,
@@ -4997,15 +5241,35 @@
   "source": "goethe-a2",
   "forms": [
    "ruft",
-   "rief",
    "hat gerufen"
   ],
   "example_form": "Rufst",
   "example_source": "claude"
  },
  {
+  "id": "ruhe",
+  "rank": 186,
+  "german": "Ruhe",
+  "article": "die",
+  "plural": "no plural",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "alltag"
+  ],
+  "english": "quiet; peace",
+  "hindi": "शांति; ख़ामोशी",
+  "hindi_bridge": "",
+  "example_de": "Ruhe, bitte! Hier in der Bibliothek darf man nicht laut sprechen.",
+  "example_en": "Quiet, please! You're not allowed to talk loudly here in the library.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "sache",
-  "rank": 62,
+  "rank": 58,
   "german": "Sache",
   "article": "die",
   "plural": "Sachen",
@@ -5026,7 +5290,7 @@
  },
  {
   "id": "sauber",
-  "rank": 177,
+  "rank": 187,
   "german": "sauber",
   "article": null,
   "plural": null,
@@ -5048,7 +5312,7 @@
  },
  {
   "id": "schade",
-  "rank": 63,
+  "rank": 59,
   "german": "schade",
   "article": null,
   "plural": null,
@@ -5070,7 +5334,7 @@
  },
  {
   "id": "schaffen",
-  "rank": 178,
+  "rank": 188,
   "german": "schaffen",
   "article": null,
   "plural": null,
@@ -5096,7 +5360,7 @@
  },
  {
   "id": "scharf",
-  "rank": 179,
+  "rank": 189,
   "german": "scharf",
   "article": null,
   "plural": null,
@@ -5117,7 +5381,7 @@
  },
  {
   "id": "schenken",
-  "rank": 180,
+  "rank": 190,
   "german": "schenken",
   "article": null,
   "plural": null,
@@ -5142,8 +5406,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "schlafzimmer",
+  "rank": 191,
+  "german": "Schlafzimmer",
+  "article": "das",
+  "plural": "Schlafzimmer",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "wohnen"
+  ],
+  "english": "bedroom",
+  "hindi": "सोने का कमरा",
+  "hindi_bridge": "",
+  "example_de": "Hier ist das Schlafzimmer.",
+  "example_en": "Here is the bedroom.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "schlimm",
-  "rank": 181,
+  "rank": 192,
   "german": "schlimm",
   "article": null,
   "plural": null,
@@ -5165,7 +5450,7 @@
  },
  {
   "id": "schmerz",
-  "rank": 305,
+  "rank": 323,
   "german": "Schmerz",
   "article": "der",
   "plural": "Schmerzen",
@@ -5187,7 +5472,7 @@
  },
  {
   "id": "schmutzig",
-  "rank": 182,
+  "rank": 193,
   "german": "schmutzig",
   "article": null,
   "plural": null,
@@ -5209,7 +5494,7 @@
  },
  {
   "id": "schnee",
-  "rank": 306,
+  "rank": 324,
   "german": "Schnee",
   "article": "der",
   "plural": "no plural",
@@ -5230,7 +5515,7 @@
  },
  {
   "id": "schokolade",
-  "rank": 183,
+  "rank": 194,
   "german": "Schokolade",
   "article": "die",
   "plural": "no plural",
@@ -5250,34 +5535,29 @@
   "example_source": "goethe"
  },
  {
-  "id": "schreiben",
-  "rank": 12,
-  "german": "schreiben",
-  "article": null,
-  "plural": null,
-  "pos": "verb",
+  "id": "schuelerin",
+  "rank": 325,
+  "german": "Schülerin",
+  "article": "die",
+  "plural": "Schülerinnen",
+  "pos": "noun",
   "level": "A2.1",
   "topics": [
-   "schule",
-   "kommunikation"
+   "schule"
   ],
-  "english": "to write",
-  "hindi": "लिखना",
+  "english": "pupil (female)",
+  "hindi": "छात्रा",
   "hindi_bridge": "",
-  "example_de": "Ich schreibe dir eine E-Mail.",
-  "example_en": "I'll write you an e-mail.",
+  "example_de": "Sie ist eine gute Schülerin.",
+  "example_en": "She is a good pupil.",
   "ch_note": "",
   "source": "goethe-a2",
-  "forms": [
-   "schreibt",
-   "hat geschrieben"
-  ],
-  "example_form": "schreibe",
-  "example_source": "goethe"
+  "example_form": "",
+  "example_source": "claude"
  },
  {
   "id": "schweiz",
-  "rank": 16,
+  "rank": 14,
   "german": "Schweiz",
   "article": "die",
   "plural": "no plural",
@@ -5299,7 +5579,7 @@
  },
  {
   "id": "schweizer",
-  "rank": 222,
+  "rank": 236,
   "german": "Schweizer",
   "article": "der",
   "plural": "Schweizer",
@@ -5320,7 +5600,7 @@
  },
  {
   "id": "schwierig",
-  "rank": 64,
+  "rank": 60,
   "german": "schwierig",
   "article": null,
   "plural": null,
@@ -5342,7 +5622,7 @@
  },
  {
   "id": "seite",
-  "rank": 65,
+  "rank": 61,
   "german": "Seite",
   "article": "die",
   "plural": "Seiten",
@@ -5364,7 +5644,7 @@
  },
  {
   "id": "selbst",
-  "rank": 66,
+  "rank": 62,
   "german": "selbst",
   "article": null,
   "plural": null,
@@ -5385,7 +5665,7 @@
  },
  {
   "id": "sich-aergern",
-  "rank": 227,
+  "rank": 241,
   "german": "sich ärgern",
   "article": null,
   "plural": null,
@@ -5410,7 +5690,7 @@
  },
  {
   "id": "sich-ausruhen",
-  "rank": 231,
+  "rank": 245,
   "german": "sich ausruhen",
   "article": null,
   "plural": null,
@@ -5436,7 +5716,7 @@
  },
  {
   "id": "sich-bedanken",
-  "rank": 113,
+  "rank": 115,
   "german": "sich bedanken",
   "article": null,
   "plural": null,
@@ -5460,8 +5740,34 @@
   "example_source": "goethe"
  },
  {
+  "id": "sich-beeilen",
+  "rank": 116,
+  "german": "sich beeilen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "alltag",
+   "zeit"
+  ],
+  "english": "to hurry",
+  "hindi": "जल्दी करना",
+  "hindi_bridge": "",
+  "example_de": "Kannst du dich bitte beeilen? Der Bus fährt gleich ab!",
+  "example_en": "Can you hurry up, please? The bus is about to leave!",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "beeilt sich",
+   "hat sich beeilt"
+  ],
+  "example_form": "beeilen",
+  "example_source": "goethe"
+ },
+ {
   "id": "sich-bewerben",
-  "rank": 237,
+  "rank": 251,
   "german": "sich bewerben",
   "article": null,
   "plural": null,
@@ -5486,7 +5792,7 @@
  },
  {
   "id": "sich-erinnern",
-  "rank": 134,
+  "rank": 137,
   "german": "sich erinnern",
   "article": null,
   "plural": null,
@@ -5512,7 +5818,7 @@
  },
  {
   "id": "sich-fuehlen",
-  "rank": 260,
+  "rank": 276,
   "german": "sich fühlen",
   "article": null,
   "plural": null,
@@ -5538,7 +5844,7 @@
  },
  {
   "id": "sich-interessieren",
-  "rank": 45,
+  "rank": 42,
   "german": "sich interessieren",
   "article": null,
   "plural": null,
@@ -5563,8 +5869,33 @@
   "example_source": "goethe"
  },
  {
+  "id": "sich-setzen",
+  "rank": 195,
+  "german": "sich setzen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "alltag"
+  ],
+  "english": "to sit down",
+  "hindi": "बैठ जाना",
+  "hindi_bridge": "",
+  "example_de": "Setz dich doch!",
+  "example_en": "Do sit down!",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "setzt sich",
+   "hat sich gesetzt"
+  ],
+  "example_form": "Setz",
+  "example_source": "goethe"
+ },
+ {
   "id": "sicher",
-  "rank": 67,
+  "rank": 63,
   "german": "sicher",
   "article": null,
   "plural": null,
@@ -5585,8 +5916,33 @@
   "example_source": "goethe"
  },
  {
+  "id": "singen",
+  "rank": 326,
+  "german": "singen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "freizeit"
+  ],
+  "english": "to sing",
+  "hindi": "गाना गाना",
+  "hindi_bridge": "",
+  "example_de": "Er singt gern.",
+  "example_en": "He likes singing.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "singt",
+   "hat gesungen"
+  ],
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "sogar",
-  "rank": 184,
+  "rank": 196,
   "german": "sogar",
   "article": null,
   "plural": null,
@@ -5606,8 +5962,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "sonnig",
+  "rank": 327,
+  "german": "sonnig",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "wetter"
+  ],
+  "english": "sunny",
+  "hindi": "धूप वाला",
+  "hindi_bridge": "",
+  "example_de": "Morgen ist das Wetter wieder warm und sonnig.",
+  "example_en": "Tomorrow the weather will be warm and sunny again.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "sonst",
-  "rank": 68,
+  "rank": 64,
   "german": "sonst",
   "article": null,
   "plural": null,
@@ -5625,6 +6002,53 @@
   "ch_note": "",
   "source": "goethe-a2",
   "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "spannend",
+  "rank": 328,
+  "german": "spannend",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "freizeit",
+   "gefühle"
+  ],
+  "english": "exciting; thrilling",
+  "hindi": "रोमांचक",
+  "hindi_bridge": "",
+  "example_de": "Ich finde den Film sehr spannend.",
+  "example_en": "I find the film very exciting.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "sparen",
+  "rank": 329,
+  "german": "sparen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "geld"
+  ],
+  "english": "to save (money)",
+  "hindi": "बचत करना",
+  "hindi_bridge": "",
+  "example_de": "Ein neues Auto ist sehr teuer. Ich muss sparen.",
+  "example_en": "A new car is very expensive. I have to save.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "spart",
+   "hat gespart"
+  ],
+  "example_form": "sparen",
   "example_source": "goethe"
  },
  {
@@ -5650,8 +6074,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "spiel",
+  "rank": 96,
+  "german": "Spiel",
+  "article": "das",
+  "plural": "Spiele",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "freizeit"
+  ],
+  "english": "game; match",
+  "hindi": "खेल; मैच",
+  "hindi_bridge": "",
+  "example_de": "Welche Kartenspiele kennen Sie?",
+  "example_en": "Which card games do you know?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "stoeren",
-  "rank": 185,
+  "rank": 197,
   "german": "stören",
   "article": null,
   "plural": null,
@@ -5677,7 +6122,7 @@
  },
  {
   "id": "stueck",
-  "rank": 69,
+  "rank": 65,
   "german": "Stück",
   "article": "das",
   "plural": "Stücke",
@@ -5698,7 +6143,7 @@
  },
  {
   "id": "stuhl",
-  "rank": 70,
+  "rank": 66,
   "german": "Stuhl",
   "article": "der",
   "plural": "Stühle",
@@ -5719,7 +6164,7 @@
  },
  {
   "id": "suess",
-  "rank": 187,
+  "rank": 199,
   "german": "süß",
   "article": null,
   "plural": null,
@@ -5740,7 +6185,7 @@
  },
  {
   "id": "super",
-  "rank": 96,
+  "rank": 97,
   "german": "super",
   "article": null,
   "plural": null,
@@ -5761,7 +6206,7 @@
  },
  {
   "id": "supermarkt",
-  "rank": 71,
+  "rank": 67,
   "german": "Supermarkt",
   "article": "der",
   "plural": "Supermärkte",
@@ -5782,7 +6227,7 @@
  },
  {
   "id": "suppe",
-  "rank": 186,
+  "rank": 198,
   "german": "Suppe",
   "article": "die",
   "plural": "Suppen",
@@ -5803,7 +6248,7 @@
  },
  {
   "id": "tante",
-  "rank": 219,
+  "rank": 233,
   "german": "Tante",
   "article": "die",
   "plural": "Tanten",
@@ -5824,7 +6269,7 @@
  },
  {
   "id": "tasse",
-  "rank": 188,
+  "rank": 200,
   "german": "Tasse",
   "article": "die",
   "plural": "Tassen",
@@ -5845,26 +6290,25 @@
  },
  {
   "id": "teilen",
-  "rank": 189,
+  "rank": 201,
   "german": "teilen",
   "article": null,
   "plural": null,
   "pos": "verb",
   "level": "A2.1",
   "topics": [
-   "alltag",
-   "familie"
+   "essen",
+   "alltag"
   ],
-  "english": "to share; to divide",
+  "english": "to share",
   "hindi": "बाँटना",
   "hindi_bridge": "",
-  "example_de": "Mein Mann und ich teilen uns die Arbeit.",
-  "example_en": "My husband and I share the work.",
+  "example_de": "Wollen wir die Pizza teilen?",
+  "example_en": "Shall we share the pizza?",
   "ch_note": "",
   "source": "goethe-a2",
   "forms": [
    "teilt",
-   "teilte",
    "hat geteilt"
   ],
   "example_form": "teilen",
@@ -5872,7 +6316,7 @@
  },
  {
   "id": "teller",
-  "rank": 190,
+  "rank": 202,
   "german": "Teller",
   "article": "der",
   "plural": "Teller",
@@ -5894,7 +6338,7 @@
  },
  {
   "id": "tipp",
-  "rank": 191,
+  "rank": 203,
   "german": "Tipp",
   "article": "der",
   "plural": "Tipps",
@@ -5915,7 +6359,7 @@
  },
  {
   "id": "toll",
-  "rank": 97,
+  "rank": 98,
   "german": "toll",
   "article": null,
   "plural": null,
@@ -5936,7 +6380,7 @@
  },
  {
   "id": "tragen",
-  "rank": 192,
+  "rank": 204,
   "german": "tragen",
   "article": null,
   "plural": null,
@@ -5961,8 +6405,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "traurig",
+  "rank": 99,
+  "german": "traurig",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "gefühle"
+  ],
+  "english": "sad",
+  "hindi": "उदास; दुखी",
+  "hindi_bridge": "",
+  "example_de": "Ich bin sehr traurig. Meine Katze ist weggelaufen.",
+  "example_en": "I'm very sad. My cat has run away.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "tuer",
-  "rank": 72,
+  "rank": 68,
   "german": "Tür",
   "article": "die",
   "plural": "Türen",
@@ -5983,7 +6448,7 @@
  },
  {
   "id": "ueberall",
-  "rank": 193,
+  "rank": 205,
   "german": "überall",
   "article": null,
   "plural": null,
@@ -6004,7 +6469,7 @@
  },
  {
   "id": "uebermorgen",
-  "rank": 194,
+  "rank": 206,
   "german": "übermorgen",
   "article": null,
   "plural": null,
@@ -6024,21 +6489,21 @@
   "example_source": "goethe"
  },
  {
-  "id": "und",
-  "rank": 4,
-  "german": "und",
+  "id": "unbedingt",
+  "rank": 207,
+  "german": "unbedingt",
   "article": null,
   "plural": null,
-  "pos": "conjunction",
+  "pos": "adverb",
   "level": "A2.1",
   "topics": [
-   "grammatik"
+   "kommunikation"
   ],
-  "english": "and",
-  "hindi": "और",
+  "english": "absolutely; really (must)",
+  "hindi": "ज़रूर; हर हाल में",
   "hindi_bridge": "",
-  "example_de": "Ich habe heute und morgen frei.",
-  "example_en": "I'm off today and tomorrow.",
+  "example_de": "Ich muss unbedingt mit dir sprechen.",
+  "example_en": "I really must talk to you.",
   "ch_note": "",
   "source": "goethe-a2",
   "example_form": "",
@@ -6046,7 +6511,7 @@
  },
  {
   "id": "unterschied",
-  "rank": 195,
+  "rank": 208,
   "german": "Unterschied",
   "article": "der",
   "plural": "Unterschiede",
@@ -6068,7 +6533,7 @@
  },
  {
   "id": "unterwegs-sein",
-  "rank": 196,
+  "rank": 209,
   "german": "unterwegs sein",
   "article": null,
   "plural": null,
@@ -6094,8 +6559,34 @@
   "example_source": "goethe"
  },
  {
+  "id": "vergessen",
+  "rank": 69,
+  "german": "vergessen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.1",
+  "topics": [
+   "alltag",
+   "schule"
+  ],
+  "english": "to forget",
+  "hindi": "भूलना",
+  "hindi_bridge": "",
+  "example_de": "Ich habe meine Hausaufgaben vergessen.",
+  "example_en": "I've forgotten my homework.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "vergisst",
+   "hat vergessen"
+  ],
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "verlieren",
-  "rank": 73,
+  "rank": 70,
   "german": "verlieren",
   "article": null,
   "plural": null,
@@ -6120,7 +6611,7 @@
  },
  {
   "id": "verschieden",
-  "rank": 197,
+  "rank": 210,
   "german": "verschieden",
   "article": null,
   "plural": null,
@@ -6142,7 +6633,7 @@
  },
  {
   "id": "versuchen",
-  "rank": 74,
+  "rank": 71,
   "german": "versuchen",
   "article": null,
   "plural": null,
@@ -6167,7 +6658,7 @@
  },
  {
   "id": "vertrag",
-  "rank": 198,
+  "rank": 211,
   "german": "Vertrag",
   "article": "der",
   "plural": "Verträge",
@@ -6188,8 +6679,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "voll",
+  "rank": 212,
+  "german": "voll",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.1",
+  "topics": [
+   "verkehr",
+   "essen"
+  ],
+  "english": "full; crowded",
+  "hindi": "भरा हुआ",
+  "hindi_bridge": "",
+  "example_de": "Morgens und abends sind die Züge immer sehr voll.",
+  "example_en": "The trains are always very full in the mornings and evenings.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "vorgestern",
-  "rank": 199,
+  "rank": 213,
   "german": "vorgestern",
   "article": null,
   "plural": null,
@@ -6210,7 +6723,7 @@
  },
  {
   "id": "vorher",
-  "rank": 200,
+  "rank": 214,
   "german": "vorher",
   "article": null,
   "plural": null,
@@ -6231,7 +6744,7 @@
  },
  {
   "id": "vorschlag",
-  "rank": 201,
+  "rank": 215,
   "german": "Vorschlag",
   "article": "der",
   "plural": "Vorschläge",
@@ -6252,7 +6765,7 @@
  },
  {
   "id": "vorsichtig",
-  "rank": 202,
+  "rank": 216,
   "german": "vorsichtig",
   "article": null,
   "plural": null,
@@ -6274,7 +6787,7 @@
  },
  {
   "id": "waesche",
-  "rank": 204,
+  "rank": 218,
   "german": "Wäsche",
   "article": "die",
   "plural": "no plural",
@@ -6295,7 +6808,7 @@
  },
  {
   "id": "wahr",
-  "rank": 203,
+  "rank": 217,
   "german": "wahr",
   "article": null,
   "plural": null,
@@ -6316,7 +6829,7 @@
  },
  {
   "id": "wahrscheinlich",
-  "rank": 75,
+  "rank": 72,
   "german": "wahrscheinlich",
   "article": null,
   "plural": null,
@@ -6337,7 +6850,7 @@
  },
  {
   "id": "warm",
-  "rank": 98,
+  "rank": 100,
   "german": "warm",
   "article": null,
   "plural": null,
@@ -6358,7 +6871,7 @@
  },
  {
   "id": "wc",
-  "rank": 213,
+  "rank": 227,
   "german": "WC",
   "article": "das",
   "plural": "WCs",
@@ -6380,7 +6893,7 @@
  },
  {
   "id": "wechseln",
-  "rank": 205,
+  "rank": 219,
   "german": "wechseln",
   "article": null,
   "plural": null,
@@ -6406,7 +6919,7 @@
  },
  {
   "id": "weg",
-  "rank": 206,
+  "rank": 220,
   "german": "weg",
   "article": null,
   "plural": null,
@@ -6427,7 +6940,7 @@
  },
  {
   "id": "weg-2",
-  "rank": 99,
+  "rank": 101,
   "german": "Weg",
   "article": "der",
   "plural": "Wege",
@@ -6448,7 +6961,7 @@
  },
  {
   "id": "wegen",
-  "rank": 76,
+  "rank": 73,
   "german": "wegen",
   "article": null,
   "plural": null,
@@ -6469,7 +6982,7 @@
  },
  {
   "id": "weihnachten",
-  "rank": 223,
+  "rank": 237,
   "german": "Weihnachten",
   "article": null,
   "plural": null,
@@ -6490,7 +7003,7 @@
  },
  {
   "id": "weil",
-  "rank": 13,
+  "rank": 11,
   "german": "weil",
   "article": null,
   "plural": null,
@@ -6510,29 +7023,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "weit",
-  "rank": 100,
-  "german": "weit",
-  "article": null,
-  "plural": null,
-  "pos": "adjective",
-  "level": "A2.1",
-  "topics": [
-   "verkehr"
-  ],
-  "english": "far",
-  "hindi": "दूर",
-  "hindi_bridge": "",
-  "example_de": "Zum Bahnhof ist es nicht weit.",
-  "example_en": "It isn't far to the station.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "wenn",
-  "rank": 14,
+  "rank": 12,
   "german": "wenn",
   "article": null,
   "plural": null,
@@ -6553,7 +7045,7 @@
  },
  {
   "id": "wieder",
-  "rank": 77,
+  "rank": 74,
   "german": "wieder",
   "article": null,
   "plural": null,
@@ -6574,7 +7066,7 @@
  },
  {
   "id": "wirklich",
-  "rank": 78,
+  "rank": 75,
   "german": "wirklich",
   "article": null,
   "plural": null,
@@ -6594,8 +7086,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "wohnzimmer",
+  "rank": 76,
+  "german": "Wohnzimmer",
+  "article": "das",
+  "plural": "Wohnzimmer",
+  "pos": "noun",
+  "level": "A2.1",
+  "topics": [
+   "wohnen"
+  ],
+  "english": "living room",
+  "hindi": "बैठक",
+  "hindi_bridge": "",
+  "example_de": "Die Kinder sitzen im Wohnzimmer und sehen fern.",
+  "example_en": "The children are sitting in the living room watching television.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "wolke",
-  "rank": 240,
+  "rank": 254,
   "german": "Wolke",
   "article": "die",
   "plural": "Wolken",
@@ -6616,7 +7129,7 @@
  },
  {
   "id": "wuenschen",
-  "rank": 208,
+  "rank": 222,
   "german": "wünschen",
   "article": null,
   "plural": null,
@@ -6643,7 +7156,7 @@
  },
  {
   "id": "wunsch",
-  "rank": 207,
+  "rank": 221,
   "german": "Wunsch",
   "article": "der",
   "plural": "Wünsche",
@@ -6665,7 +7178,7 @@
  },
  {
   "id": "wurst",
-  "rank": 209,
+  "rank": 223,
   "german": "Wurst",
   "article": "die",
   "plural": "Würste",
@@ -6686,7 +7199,7 @@
  },
  {
   "id": "zahl",
-  "rank": 210,
+  "rank": 224,
   "german": "Zahl",
   "article": "die",
   "plural": "Zahlen",
@@ -6708,7 +7221,7 @@
  },
  {
   "id": "zeigen",
-  "rank": 79,
+  "rank": 77,
   "german": "zeigen",
   "article": null,
   "plural": null,
@@ -6734,7 +7247,7 @@
  },
  {
   "id": "zucker",
-  "rank": 211,
+  "rank": 225,
   "german": "Zucker",
   "article": "der",
   "plural": "no plural",
@@ -6755,7 +7268,7 @@
  },
  {
   "id": "zuerst",
-  "rank": 80,
+  "rank": 78,
   "german": "zuerst",
   "article": null,
   "plural": null,
@@ -6776,7 +7289,7 @@
  },
  {
   "id": "zuhoeren",
-  "rank": 212,
+  "rank": 226,
   "german": "zuhören",
   "article": null,
   "plural": null,
@@ -6801,7 +7314,7 @@
  },
  {
   "id": "zumachen",
-  "rank": 81,
+  "rank": 79,
   "german": "zumachen",
   "article": null,
   "plural": null,
@@ -6827,7 +7340,7 @@
  },
  {
   "id": "abitur",
-  "rank": 240,
+  "rank": 261,
   "german": "Abitur",
   "article": "das",
   "plural": "no plural",
@@ -6849,7 +7362,7 @@
  },
  {
   "id": "angestellte",
-  "rank": 231,
+  "rank": 252,
   "german": "Angestellte",
   "article": "der",
   "plural": "Angestellten",
@@ -6869,8 +7382,29 @@
   "example_source": "claude"
  },
  {
+  "id": "anzug",
+  "rank": 134,
+  "german": "Anzug",
+  "article": "der",
+  "plural": "Anzüge",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "kleidung"
+  ],
+  "english": "suit",
+  "hindi": "सूट",
+  "hindi_bridge": "सूट",
+  "example_de": "Mein Mann muss sich einen neuen Anzug kaufen.",
+  "example_en": "My husband has to buy himself a new suit.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "apparat",
-  "rank": 247,
+  "rank": 268,
   "german": "Apparat",
   "article": "der",
   "plural": "Apparate",
@@ -6892,7 +7426,7 @@
  },
  {
   "id": "auspacken",
-  "rank": 32,
+  "rank": 26,
   "german": "auspacken",
   "article": null,
   "plural": null,
@@ -6918,7 +7452,7 @@
  },
  {
   "id": "austragen",
-  "rank": 266,
+  "rank": 289,
   "german": "austragen",
   "article": null,
   "plural": null,
@@ -6944,7 +7478,7 @@
  },
  {
   "id": "auszubildende",
-  "rank": 299,
+  "rank": 323,
   "german": "Auszubildende",
   "article": "der",
   "plural": "Auszubildenden",
@@ -6966,7 +7500,7 @@
  },
  {
   "id": "autor",
-  "rank": 294,
+  "rank": 318,
   "german": "Autor",
   "article": "der",
   "plural": "Autoren",
@@ -6988,7 +7522,7 @@
  },
  {
   "id": "babysitter",
-  "rank": 33,
+  "rank": 27,
   "german": "Babysitter",
   "article": "der",
   "plural": "Babysitter",
@@ -7010,7 +7544,7 @@
  },
  {
   "id": "baecker",
-  "rank": 114,
+  "rank": 121,
   "german": "Bäcker",
   "article": "der",
   "plural": "Bäcker",
@@ -7032,7 +7566,7 @@
  },
  {
   "id": "band",
-  "rank": 127,
+  "rank": 135,
   "german": "Band",
   "article": "die",
   "plural": "Bands",
@@ -7053,7 +7587,7 @@
  },
  {
   "id": "basketball",
-  "rank": 128,
+  "rank": 136,
   "german": "Basketball",
   "article": "der",
   "plural": "Basketbälle",
@@ -7074,7 +7608,7 @@
  },
  {
   "id": "basteln",
-  "rank": 248,
+  "rank": 269,
   "german": "basteln",
   "article": null,
   "plural": null,
@@ -7100,7 +7634,7 @@
  },
  {
   "id": "baustelle",
-  "rank": 34,
+  "rank": 28,
   "german": "Baustelle",
   "article": "die",
   "plural": "Baustellen",
@@ -7122,7 +7656,7 @@
  },
  {
   "id": "beenden",
-  "rank": 129,
+  "rank": 137,
   "german": "beenden",
   "article": null,
   "plural": null,
@@ -7148,7 +7682,7 @@
  },
  {
   "id": "begruenden",
-  "rank": 249,
+  "rank": 270,
   "german": "begründen",
   "article": null,
   "plural": null,
@@ -7174,7 +7708,7 @@
  },
  {
   "id": "beraten",
-  "rank": 35,
+  "rank": 29,
   "german": "beraten",
   "article": null,
   "plural": null,
@@ -7200,7 +7734,7 @@
  },
  {
   "id": "berichten",
-  "rank": 130,
+  "rank": 138,
   "german": "berichten",
   "article": null,
   "plural": null,
@@ -7225,7 +7759,7 @@
  },
  {
   "id": "bescheid",
-  "rank": 36,
+  "rank": 30,
   "german": "Bescheid",
   "article": "der",
   "plural": "Bescheide",
@@ -7247,7 +7781,7 @@
  },
  {
   "id": "bestaetigen",
-  "rank": 37,
+  "rank": 32,
   "german": "bestätigen",
   "article": null,
   "plural": null,
@@ -7273,7 +7807,7 @@
  },
  {
   "id": "biologie",
-  "rank": 243,
+  "rank": 264,
   "german": "Biologie",
   "article": "die",
   "plural": "no plural",
@@ -7294,8 +7828,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "blatt",
+  "rank": 139,
+  "german": "Blatt",
+  "article": "das",
+  "plural": "Blätter",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "schule",
+   "natur"
+  ],
+  "english": "sheet (of paper); leaf",
+  "hindi": "पन्ना; पत्ता",
+  "hindi_bridge": "",
+  "example_de": "Haben Sie ein Blatt Papier für mich?",
+  "example_en": "Do you have a sheet of paper for me?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "blog",
-  "rank": 131,
+  "rank": 140,
   "german": "Blog",
   "article": "der",
   "plural": "Blogs",
@@ -7316,7 +7872,7 @@
  },
  {
   "id": "blond",
-  "rank": 38,
+  "rank": 33,
   "german": "blond",
   "article": null,
   "plural": null,
@@ -7338,7 +7894,7 @@
  },
  {
   "id": "bluse",
-  "rank": 132,
+  "rank": 141,
   "german": "Bluse",
   "article": "die",
   "plural": "Blusen",
@@ -7359,7 +7915,7 @@
  },
  {
   "id": "bohne",
-  "rank": 39,
+  "rank": 34,
   "german": "Bohne",
   "article": "die",
   "plural": "Bohnen",
@@ -7380,7 +7936,7 @@
  },
  {
   "id": "braten",
-  "rank": 40,
+  "rank": 35,
   "german": "braten",
   "article": null,
   "plural": null,
@@ -7405,7 +7961,7 @@
  },
  {
   "id": "bunt",
-  "rank": 133,
+  "rank": 142,
   "german": "bunt",
   "article": null,
   "plural": null,
@@ -7426,7 +7982,7 @@
  },
  {
   "id": "chatten",
-  "rank": 134,
+  "rank": 143,
   "german": "chatten",
   "article": null,
   "plural": null,
@@ -7452,7 +8008,7 @@
  },
  {
   "id": "chemie",
-  "rank": 244,
+  "rank": 265,
   "german": "Chemie",
   "article": "die",
   "plural": "no plural",
@@ -7474,7 +8030,7 @@
  },
  {
   "id": "club",
-  "rank": 135,
+  "rank": 144,
   "german": "Club",
   "article": "der",
   "plural": "Clubs",
@@ -7495,7 +8051,7 @@
  },
  {
   "id": "comic",
-  "rank": 267,
+  "rank": 290,
   "german": "Comic",
   "article": "der",
   "plural": "Comics",
@@ -7517,7 +8073,7 @@
  },
  {
   "id": "creme",
-  "rank": 41,
+  "rank": 36,
   "german": "Creme",
   "article": "die",
   "plural": "Cremes",
@@ -7539,7 +8095,7 @@
  },
  {
   "id": "dabei-sein",
-  "rank": 42,
+  "rank": 37,
   "german": "dabei sein",
   "article": null,
   "plural": null,
@@ -7565,7 +8121,7 @@
  },
  {
   "id": "dafuer-sein",
-  "rank": 43,
+  "rank": 38,
   "german": "dafür sein",
   "article": null,
   "plural": null,
@@ -7591,8 +8147,30 @@
   "example_source": "claude"
  },
  {
+  "id": "datei",
+  "rank": 145,
+  "german": "Datei",
+  "article": "die",
+  "plural": "Dateien",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "medien",
+   "arbeit"
+  ],
+  "english": "file",
+  "hindi": "फ़ाइल",
+  "hindi_bridge": "",
+  "example_de": "Wo hast du die Datei gespeichert?",
+  "example_en": "Where did you save the file?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "direktor",
-  "rank": 300,
+  "rank": 324,
   "german": "Direktor",
   "article": "der",
   "plural": "Direktoren",
@@ -7614,7 +8192,7 @@
  },
  {
   "id": "e-book",
-  "rank": 268,
+  "rank": 291,
   "german": "E-Book",
   "article": "das",
   "plural": "E-Books",
@@ -7635,7 +8213,7 @@
  },
  {
   "id": "ehepartner",
-  "rank": 44,
+  "rank": 39,
   "german": "Ehepartner",
   "article": "der",
   "plural": "Ehepartner",
@@ -7657,7 +8235,7 @@
  },
  {
   "id": "einpacken",
-  "rank": 136,
+  "rank": 146,
   "german": "einpacken",
   "article": null,
   "plural": null,
@@ -7682,7 +8260,7 @@
  },
  {
   "id": "einverstanden",
-  "rank": 45,
+  "rank": 40,
   "german": "einverstanden",
   "article": null,
   "plural": null,
@@ -7703,7 +8281,7 @@
  },
  {
   "id": "einzeln",
-  "rank": 46,
+  "rank": 41,
   "german": "einzeln",
   "article": null,
   "plural": null,
@@ -7725,7 +8303,7 @@
  },
  {
   "id": "einziehen",
-  "rank": 47,
+  "rank": 42,
   "german": "einziehen",
   "article": null,
   "plural": null,
@@ -7750,7 +8328,7 @@
  },
  {
   "id": "eng",
-  "rank": 138,
+  "rank": 148,
   "german": "eng",
   "article": null,
   "plural": null,
@@ -7771,7 +8349,7 @@
  },
  {
   "id": "enkel",
-  "rank": 117,
+  "rank": 124,
   "german": "Enkel",
   "article": "der",
   "plural": "Enkel",
@@ -7792,7 +8370,7 @@
  },
  {
   "id": "enkelin",
-  "rank": 118,
+  "rank": 125,
   "german": "Enkelin",
   "article": "die",
   "plural": "Enkelinnen",
@@ -7813,7 +8391,7 @@
  },
  {
   "id": "ermaessigung",
-  "rank": 48,
+  "rank": 43,
   "german": "Ermäßigung",
   "article": "die",
   "plural": "Ermäßigungen",
@@ -7835,7 +8413,7 @@
  },
  {
   "id": "fan",
-  "rank": 139,
+  "rank": 149,
   "german": "Fan",
   "article": "der",
   "plural": "Fans",
@@ -7856,7 +8434,7 @@
  },
  {
   "id": "faul",
-  "rank": 49,
+  "rank": 44,
   "german": "faul",
   "article": null,
   "plural": null,
@@ -7877,7 +8455,7 @@
  },
  {
   "id": "festival",
-  "rank": 140,
+  "rank": 150,
   "german": "Festival",
   "article": "das",
   "plural": "Festivals",
@@ -7898,7 +8476,7 @@
  },
  {
   "id": "fett",
-  "rank": 50,
+  "rank": 45,
   "german": "fett",
   "article": null,
   "plural": null,
@@ -7919,8 +8497,35 @@
   "example_source": "goethe"
  },
  {
+  "id": "fit-sein",
+  "rank": 151,
+  "german": "fit sein",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.2",
+  "topics": [
+   "gesundheit",
+   "freizeit"
+  ],
+  "english": "to be fit",
+  "hindi": "तंदुरुस्त रहना",
+  "hindi_bridge": "",
+  "example_de": "Tom will fit sein. Er geht jeden Tag ins Fitnessstudio.",
+  "example_en": "Tom wants to be fit. He goes to the gym every day.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "ist fit",
+   "war fit",
+   "ist fit gewesen"
+  ],
+  "example_form": "fit sein",
+  "example_source": "claude"
+ },
+ {
   "id": "flohmarkt",
-  "rank": 51,
+  "rank": 46,
   "german": "Flohmarkt",
   "article": "der",
   "plural": "Flohmärkte",
@@ -7942,7 +8547,7 @@
  },
  {
   "id": "fotoapparat",
-  "rank": 141,
+  "rank": 152,
   "german": "Fotoapparat",
   "article": "der",
   "plural": "Fotoapparate",
@@ -7964,7 +8569,7 @@
  },
  {
   "id": "freiwillig",
-  "rank": 142,
+  "rank": 153,
   "german": "freiwillig",
   "article": null,
   "plural": null,
@@ -7985,7 +8590,7 @@
  },
  {
   "id": "fundsachen",
-  "rank": 250,
+  "rank": 271,
   "german": "Fundsachen",
   "article": "die",
   "plural": "plural only",
@@ -8007,7 +8612,7 @@
  },
  {
   "id": "furchtbar",
-  "rank": 143,
+  "rank": 154,
   "german": "furchtbar",
   "article": null,
   "plural": null,
@@ -8029,7 +8634,7 @@
  },
  {
   "id": "garage",
-  "rank": 52,
+  "rank": 47,
   "german": "Garage",
   "article": "die",
   "plural": "Garagen",
@@ -8051,7 +8656,7 @@
  },
  {
   "id": "gegenteil",
-  "rank": 53,
+  "rank": 48,
   "german": "Gegenteil",
   "article": "das",
   "plural": "Gegenteile",
@@ -8073,7 +8678,7 @@
  },
  {
   "id": "geldboerse",
-  "rank": 54,
+  "rank": 49,
   "german": "Geldbörse",
   "article": "die",
   "plural": "Geldbörsen",
@@ -8095,7 +8700,7 @@
  },
  {
   "id": "geografie",
-  "rank": 302,
+  "rank": 326,
   "german": "Geografie",
   "article": "die",
   "plural": "no plural",
@@ -8116,7 +8721,7 @@
  },
  {
   "id": "geraet",
-  "rank": 55,
+  "rank": 50,
   "german": "Gerät",
   "article": "das",
   "plural": "Geräte",
@@ -8138,7 +8743,7 @@
  },
  {
   "id": "geschieden",
-  "rank": 260,
+  "rank": 283,
   "german": "geschieden",
   "article": null,
   "plural": null,
@@ -8160,7 +8765,7 @@
  },
  {
   "id": "geschirr",
-  "rank": 56,
+  "rank": 51,
   "german": "Geschirr",
   "article": "das",
   "plural": "no plural",
@@ -8182,7 +8787,7 @@
  },
  {
   "id": "getrennt",
-  "rank": 121,
+  "rank": 128,
   "german": "getrennt",
   "article": null,
   "plural": null,
@@ -8204,7 +8809,7 @@
  },
  {
   "id": "gewitter",
-  "rank": 144,
+  "rank": 155,
   "german": "Gewitter",
   "article": "das",
   "plural": "Gewitter",
@@ -8225,7 +8830,7 @@
  },
  {
   "id": "gitarre",
-  "rank": 145,
+  "rank": 156,
   "german": "Gitarre",
   "article": "die",
   "plural": "Gitarren",
@@ -8246,7 +8851,7 @@
  },
  {
   "id": "hamburger",
-  "rank": 57,
+  "rank": 52,
   "german": "Hamburger",
   "article": "der",
   "plural": "Hamburger",
@@ -8267,7 +8872,7 @@
  },
  {
   "id": "handwerker",
-  "rank": 115,
+  "rank": 122,
   "german": "Handwerker",
   "article": "der",
   "plural": "Handwerker",
@@ -8289,7 +8894,7 @@
  },
  {
   "id": "haushalt",
-  "rank": 58,
+  "rank": 53,
   "german": "Haushalt",
   "article": "der",
   "plural": "Haushalte",
@@ -8311,7 +8916,7 @@
  },
  {
   "id": "heizung",
-  "rank": 59,
+  "rank": 54,
   "german": "Heizung",
   "article": "die",
   "plural": "Heizungen",
@@ -8332,7 +8937,7 @@
  },
  {
   "id": "her",
-  "rank": 60,
+  "rank": 55,
   "german": "her",
   "article": null,
   "plural": null,
@@ -8353,8 +8958,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "heraus",
+  "rank": 56,
+  "german": "heraus",
+  "article": null,
+  "plural": null,
+  "pos": "adverb",
+  "level": "A2.2",
+  "topics": [
+   "alltag",
+   "grammatik"
+  ],
+  "english": "out; come out",
+  "hindi": "बाहर",
+  "hindi_bridge": "",
+  "example_de": "Kommen Sie bitte heraus!",
+  "example_en": "Please come out!",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "heraus",
+  "example_source": "claude"
+ },
+ {
   "id": "herein",
-  "rank": 61,
+  "rank": 57,
   "german": "herein",
   "article": null,
   "plural": null,
@@ -8376,7 +9003,7 @@
  },
  {
   "id": "herstellen",
-  "rank": 146,
+  "rank": 157,
   "german": "herstellen",
   "article": null,
   "plural": null,
@@ -8401,7 +9028,7 @@
  },
  {
   "id": "herunterladen",
-  "rank": 147,
+  "rank": 158,
   "german": "herunterladen",
   "article": null,
   "plural": null,
@@ -8426,7 +9053,7 @@
  },
  {
   "id": "hin",
-  "rank": 62,
+  "rank": 58,
   "german": "hin",
   "article": null,
   "plural": null,
@@ -8448,7 +9075,7 @@
  },
  {
   "id": "homepage",
-  "rank": 269,
+  "rank": 292,
   "german": "Homepage",
   "article": "die",
   "plural": "Homepages",
@@ -8468,8 +9095,33 @@
   "example_source": "goethe"
  },
  {
+  "id": "husten",
+  "rank": 159,
+  "german": "husten",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.2",
+  "topics": [
+   "gesundheit"
+  ],
+  "english": "to cough",
+  "hindi": "खाँसना",
+  "hindi_bridge": "",
+  "example_de": "Sie hustet seit zwei Tagen. Sie ist krank.",
+  "example_en": "She has been coughing for two days. She is ill.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "hustet",
+   "hat gehustet"
+  ],
+  "example_form": "hustet",
+  "example_source": "goethe"
+ },
+ {
   "id": "informieren",
-  "rank": 63,
+  "rank": 59,
   "german": "informieren",
   "article": null,
   "plural": null,
@@ -8496,7 +9148,7 @@
  },
  {
   "id": "insel",
-  "rank": 148,
+  "rank": 160,
   "german": "Insel",
   "article": "die",
   "plural": "Inseln",
@@ -8518,7 +9170,7 @@
  },
  {
   "id": "instrument",
-  "rank": 149,
+  "rank": 161,
   "german": "Instrument",
   "article": "das",
   "plural": "Instrumente",
@@ -8539,7 +9191,7 @@
  },
  {
   "id": "intelligent",
-  "rank": 64,
+  "rank": 60,
   "german": "intelligent",
   "article": null,
   "plural": null,
@@ -8560,7 +9212,7 @@
  },
  {
   "id": "interview",
-  "rank": 150,
+  "rank": 162,
   "german": "Interview",
   "article": "das",
   "plural": "Interviews",
@@ -8582,7 +9234,7 @@
  },
  {
   "id": "joggen",
-  "rank": 151,
+  "rank": 163,
   "german": "joggen",
   "article": null,
   "plural": null,
@@ -8601,15 +9253,14 @@
   "source": "goethe-a2",
   "forms": [
    "joggt",
-   "joggte",
-   "ist gejoggt"
+   "ist/hat gejoggt"
   ],
   "example_form": "jogge",
   "example_source": "goethe"
  },
  {
   "id": "journalist",
-  "rank": 232,
+  "rank": 253,
   "german": "Journalist",
   "article": "der",
   "plural": "Journalisten",
@@ -8630,8 +9281,29 @@
   "example_source": "claude"
  },
  {
+  "id": "jugendherberge",
+  "rank": 164,
+  "german": "Jugendherberge",
+  "article": "die",
+  "plural": "Jugendherbergen",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "reisen"
+  ],
+  "english": "youth hostel",
+  "hindi": "युवा छात्रावास",
+  "hindi_bridge": "",
+  "example_de": "Wir übernachten in einer Jugendherberge.",
+  "example_en": "We're staying at a youth hostel.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "kamera",
-  "rank": 152,
+  "rank": 165,
   "german": "Kamera",
   "article": "die",
   "plural": "Kameras",
@@ -8653,7 +9325,7 @@
  },
  {
   "id": "karneval",
-  "rank": 264,
+  "rank": 287,
   "german": "Karneval",
   "article": "der",
   "plural": "no plural",
@@ -8675,7 +9347,7 @@
  },
  {
   "id": "kaufhaus",
-  "rank": 65,
+  "rank": 61,
   "german": "Kaufhaus",
   "article": "das",
   "plural": "Kaufhäuser",
@@ -8696,7 +9368,7 @@
  },
  {
   "id": "kaufmann",
-  "rank": 295,
+  "rank": 319,
   "german": "Kaufmann",
   "article": "der",
   "plural": "Kaufleute",
@@ -8717,7 +9389,7 @@
  },
  {
   "id": "keller",
-  "rank": 66,
+  "rank": 62,
   "german": "Keller",
   "article": "der",
   "plural": "Keller",
@@ -8738,7 +9410,7 @@
  },
  {
   "id": "kenntnisse",
-  "rank": 153,
+  "rank": 166,
   "german": "Kenntnisse",
   "article": "die",
   "plural": "plural only",
@@ -8760,7 +9432,7 @@
  },
  {
   "id": "kette",
-  "rank": 251,
+  "rank": 272,
   "german": "Kette",
   "article": "die",
   "plural": "Ketten",
@@ -8778,11 +9450,11 @@
   "ch_note": "",
   "source": "goethe-a2",
   "example_form": "",
-  "example_source": "claude"
+  "example_source": "goethe"
  },
  {
   "id": "klassenfahrt",
-  "rank": 301,
+  "rank": 325,
   "german": "Klassenfahrt",
   "article": "die",
   "plural": "Klassenfahrten",
@@ -8804,7 +9476,7 @@
  },
  {
   "id": "klavier",
-  "rank": 154,
+  "rank": 167,
   "german": "Klavier",
   "article": "das",
   "plural": "Klaviere",
@@ -8825,7 +9497,7 @@
  },
  {
   "id": "koch",
-  "rank": 116,
+  "rank": 123,
   "german": "Koch",
   "article": "der",
   "plural": "Köche",
@@ -8847,7 +9519,7 @@
  },
  {
   "id": "kontrollieren",
-  "rank": 155,
+  "rank": 168,
   "german": "kontrollieren",
   "article": null,
   "plural": null,
@@ -8872,8 +9544,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "kosmetik",
+  "rank": 273,
+  "german": "Kosmetik",
+  "article": "die",
+  "plural": "no plural",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "einkaufen",
+   "körper"
+  ],
+  "english": "cosmetics",
+  "hindi": "सौंदर्य प्रसाधन",
+  "hindi_bridge": "कॉस्मेटिक",
+  "example_de": "Kosmetik können Sie im Erdgeschoss kaufen.",
+  "example_en": "You can buy cosmetics on the ground floor.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "krankenpfleger",
-  "rank": 233,
+  "rank": 254,
   "german": "Krankenpfleger",
   "article": "der",
   "plural": "Krankenpfleger",
@@ -8895,7 +9589,7 @@
  },
  {
   "id": "krankenschwester",
-  "rank": 234,
+  "rank": 255,
   "german": "Krankenschwester",
   "article": "die",
   "plural": "Krankenschwestern",
@@ -8917,7 +9611,7 @@
  },
  {
   "id": "kredit",
-  "rank": 270,
+  "rank": 293,
   "german": "Kredit",
   "article": "der",
   "plural": "Kredite",
@@ -8938,7 +9632,7 @@
  },
  {
   "id": "kreuzung",
-  "rank": 156,
+  "rank": 169,
   "german": "Kreuzung",
   "article": "die",
   "plural": "Kreuzungen",
@@ -8959,7 +9653,7 @@
  },
  {
   "id": "krimi",
-  "rank": 271,
+  "rank": 294,
   "german": "Krimi",
   "article": "der",
   "plural": "Krimis",
@@ -8981,7 +9675,7 @@
  },
  {
   "id": "kuendigen",
-  "rank": 68,
+  "rank": 64,
   "german": "kündigen",
   "article": null,
   "plural": null,
@@ -9007,7 +9701,7 @@
  },
  {
   "id": "kuenstler",
-  "rank": 235,
+  "rank": 256,
   "german": "Künstler",
   "article": "der",
   "plural": "Künstler",
@@ -9029,7 +9723,7 @@
  },
  {
   "id": "kultur",
-  "rank": 157,
+  "rank": 170,
   "german": "Kultur",
   "article": "die",
   "plural": "Kulturen",
@@ -9051,7 +9745,7 @@
  },
  {
   "id": "kundin",
-  "rank": 67,
+  "rank": 63,
   "german": "Kundin",
   "article": "die",
   "plural": "Kundinnen",
@@ -9073,7 +9767,7 @@
  },
  {
   "id": "kunst",
-  "rank": 158,
+  "rank": 171,
   "german": "Kunst",
   "article": "die",
   "plural": "Künste",
@@ -9094,8 +9788,56 @@
   "example_source": "goethe"
  },
  {
+  "id": "landschaft",
+  "rank": 172,
+  "german": "Landschaft",
+  "article": "die",
+  "plural": "Landschaften",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "natur",
+   "reisen"
+  ],
+  "english": "landscape; scenery",
+  "hindi": "प्राकृतिक दृश्य",
+  "hindi_bridge": "",
+  "example_de": "Die Landschaft ist sehr schön.",
+  "example_en": "The scenery is very beautiful.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "liefern",
+  "rank": 65,
+  "german": "liefern",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.2",
+  "topics": [
+   "einkaufen",
+   "wohnen"
+  ],
+  "english": "to deliver",
+  "hindi": "पहुँचाना",
+  "hindi_bridge": "",
+  "example_de": "Wir liefern Ihnen den Schrank nach Hause.",
+  "example_en": "We'll deliver the wardrobe to your home.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "liefert",
+   "hat geliefert"
+  ],
+  "example_form": "liefern",
+  "example_source": "goethe"
+ },
+ {
   "id": "lila",
-  "rank": 261,
+  "rank": 284,
   "german": "lila",
   "article": null,
   "plural": null,
@@ -9117,7 +9859,7 @@
  },
  {
   "id": "link",
-  "rank": 159,
+  "rank": 173,
   "german": "Link",
   "article": "der",
   "plural": "Links",
@@ -9138,7 +9880,7 @@
  },
  {
   "id": "luege",
-  "rank": 252,
+  "rank": 274,
   "german": "Lüge",
   "article": "die",
   "plural": "Lügen",
@@ -9159,7 +9901,7 @@
  },
  {
   "id": "luegen",
-  "rank": 69,
+  "rank": 66,
   "german": "lügen",
   "article": null,
   "plural": null,
@@ -9184,7 +9926,7 @@
  },
  {
   "id": "mailbox",
-  "rank": 160,
+  "rank": 174,
   "german": "Mailbox",
   "article": "die",
   "plural": "Mailboxen",
@@ -9205,7 +9947,7 @@
  },
  {
   "id": "malen",
-  "rank": 161,
+  "rank": 175,
   "german": "malen",
   "article": null,
   "plural": null,
@@ -9230,7 +9972,7 @@
  },
  {
   "id": "mannschaft",
-  "rank": 162,
+  "rank": 176,
   "german": "Mannschaft",
   "article": "die",
   "plural": "Mannschaften",
@@ -9251,7 +9993,7 @@
  },
  {
   "id": "markieren",
-  "rank": 304,
+  "rank": 328,
   "german": "markieren",
   "article": null,
   "plural": null,
@@ -9278,7 +10020,7 @@
  },
  {
   "id": "mathematik",
-  "rank": 31,
+  "rank": 25,
   "german": "Mathematik",
   "article": "die",
   "plural": "no plural",
@@ -9300,7 +10042,7 @@
  },
  {
   "id": "mechaniker",
-  "rank": 296,
+  "rank": 320,
   "german": "Mechaniker",
   "article": "der",
   "plural": "Mechaniker",
@@ -9322,7 +10064,7 @@
  },
  {
   "id": "menge",
-  "rank": 70,
+  "rank": 67,
   "german": "Menge",
   "article": "die",
   "plural": "Mengen",
@@ -9344,7 +10086,7 @@
  },
  {
   "id": "merken",
-  "rank": 71,
+  "rank": 68,
   "german": "merken",
   "article": null,
   "plural": null,
@@ -9370,7 +10112,7 @@
  },
  {
   "id": "messe",
-  "rank": 272,
+  "rank": 295,
   "german": "Messe",
   "article": "die",
   "plural": "Messen",
@@ -9392,7 +10134,7 @@
  },
  {
   "id": "mittel",
-  "rank": 163,
+  "rank": 177,
   "german": "Mittel",
   "article": "das",
   "plural": "Mittel",
@@ -9413,7 +10155,7 @@
  },
  {
   "id": "mitternacht",
-  "rank": 119,
+  "rank": 126,
   "german": "Mitternacht",
   "article": "die",
   "plural": "no plural",
@@ -9434,7 +10176,7 @@
  },
  {
   "id": "mobiltelefon",
-  "rank": 164,
+  "rank": 178,
   "german": "Mobiltelefon",
   "article": "das",
   "plural": "Mobiltelefone",
@@ -9455,7 +10197,7 @@
  },
  {
   "id": "mode",
-  "rank": 165,
+  "rank": 179,
   "german": "Mode",
   "article": "die",
   "plural": "Moden",
@@ -9476,7 +10218,7 @@
  },
  {
   "id": "model",
-  "rank": 297,
+  "rank": 321,
   "german": "Model",
   "article": "das",
   "plural": "Models",
@@ -9497,7 +10239,7 @@
  },
  {
   "id": "motor",
-  "rank": 166,
+  "rank": 180,
   "german": "Motor",
   "article": "der",
   "plural": "Motoren",
@@ -9518,7 +10260,7 @@
  },
  {
   "id": "motorroller",
-  "rank": 167,
+  "rank": 181,
   "german": "Motorroller",
   "article": "der",
   "plural": "Motorroller",
@@ -9539,7 +10281,7 @@
  },
  {
   "id": "muetze",
-  "rank": 168,
+  "rank": 182,
   "german": "Mütze",
   "article": "die",
   "plural": "Mützen",
@@ -9560,7 +10302,7 @@
  },
  {
   "id": "musiker",
-  "rank": 236,
+  "rank": 257,
   "german": "Musiker",
   "article": "der",
   "plural": "Musiker",
@@ -9581,8 +10323,50 @@
   "example_source": "goethe"
  },
  {
+  "id": "nebenan",
+  "rank": 69,
+  "german": "nebenan",
+  "article": null,
+  "plural": null,
+  "pos": "adverb",
+  "level": "A2.2",
+  "topics": [
+   "wohnen"
+  ],
+  "english": "next door",
+  "hindi": "बग़ल में",
+  "hindi_bridge": "",
+  "example_de": "Das ist José. Er wohnt nebenan.",
+  "example_en": "This is José. He lives next door.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "neblig",
+  "rank": 183,
+  "german": "neblig",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.2",
+  "topics": [
+   "wetter"
+  ],
+  "english": "foggy",
+  "hindi": "कोहरे वाला",
+  "hindi_bridge": "",
+  "example_de": "Fahr vorsichtig! Es ist neblig.",
+  "example_en": "Drive carefully! It's foggy.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "nervoes",
-  "rank": 169,
+  "rank": 184,
   "german": "nervös",
   "article": null,
   "plural": null,
@@ -9603,7 +10387,7 @@
  },
  {
   "id": "neujahr",
-  "rank": 120,
+  "rank": 127,
   "german": "Neujahr",
   "article": "das",
   "plural": "no plural",
@@ -9624,7 +10408,7 @@
  },
  {
   "id": "nirgends",
-  "rank": 72,
+  "rank": 70,
   "german": "nirgends",
   "article": null,
   "plural": null,
@@ -9646,7 +10430,7 @@
  },
  {
   "id": "note",
-  "rank": 170,
+  "rank": 185,
   "german": "Note",
   "article": "die",
   "plural": "Noten",
@@ -9667,7 +10451,7 @@
  },
  {
   "id": "notieren",
-  "rank": 171,
+  "rank": 186,
   "german": "notieren",
   "article": null,
   "plural": null,
@@ -9693,7 +10477,7 @@
  },
  {
   "id": "notiz",
-  "rank": 73,
+  "rank": 71,
   "german": "Notiz",
   "article": "die",
   "plural": "Notizen",
@@ -9715,7 +10499,7 @@
  },
  {
   "id": "notwendig",
-  "rank": 74,
+  "rank": 72,
   "german": "notwendig",
   "article": null,
   "plural": null,
@@ -9736,7 +10520,7 @@
  },
  {
   "id": "nudel",
-  "rank": 75,
+  "rank": 73,
   "german": "Nudel",
   "article": "die",
   "plural": "Nudeln",
@@ -9757,7 +10541,7 @@
  },
  {
   "id": "nuetzlich",
-  "rank": 76,
+  "rank": 74,
   "german": "nützlich",
   "article": null,
   "plural": null,
@@ -9778,7 +10562,7 @@
  },
  {
   "id": "oesterreich",
-  "rank": 246,
+  "rank": 267,
   "german": "Österreich",
   "article": null,
   "plural": null,
@@ -9799,7 +10583,7 @@
  },
  {
   "id": "oesterreichisch",
-  "rank": 305,
+  "rank": 329,
   "german": "österreichisch",
   "article": null,
   "plural": null,
@@ -9820,7 +10604,7 @@
  },
  {
   "id": "orange-2",
-  "rank": 262,
+  "rank": 285,
   "german": "orange",
   "article": null,
   "plural": null,
@@ -9842,7 +10626,7 @@
  },
  {
   "id": "organisieren",
-  "rank": 172,
+  "rank": 187,
   "german": "organisieren",
   "article": null,
   "plural": null,
@@ -9868,7 +10652,7 @@
  },
  {
   "id": "ostern",
-  "rank": 123,
+  "rank": 130,
   "german": "Ostern",
   "article": null,
   "plural": null,
@@ -9889,7 +10673,7 @@
  },
  {
   "id": "parfuem",
-  "rank": 253,
+  "rank": 275,
   "german": "Parfüm",
   "article": "das",
   "plural": "Parfüms",
@@ -9911,7 +10695,7 @@
  },
  {
   "id": "pc",
-  "rank": 293,
+  "rank": 317,
   "german": "PC",
   "article": "der",
   "plural": "PCs",
@@ -9932,7 +10716,7 @@
  },
  {
   "id": "pferd",
-  "rank": 173,
+  "rank": 188,
   "german": "Pferd",
   "article": "das",
   "plural": "Pferde",
@@ -9954,7 +10738,7 @@
  },
  {
   "id": "pflanze",
-  "rank": 77,
+  "rank": 75,
   "german": "Pflanze",
   "article": "die",
   "plural": "Pflanzen",
@@ -9976,7 +10760,7 @@
  },
  {
   "id": "physik",
-  "rank": 245,
+  "rank": 266,
   "german": "Physik",
   "article": "die",
   "plural": "no plural",
@@ -9998,7 +10782,7 @@
  },
  {
   "id": "plakat",
-  "rank": 174,
+  "rank": 189,
   "german": "Plakat",
   "article": "das",
   "plural": "Plakate",
@@ -10019,7 +10803,7 @@
  },
  {
   "id": "polizist",
-  "rank": 237,
+  "rank": 258,
   "german": "Polizist",
   "article": "der",
   "plural": "Polizisten",
@@ -10041,7 +10825,7 @@
  },
  {
   "id": "portion",
-  "rank": 78,
+  "rank": 76,
   "german": "Portion",
   "article": "die",
   "plural": "Portionen",
@@ -10062,7 +10846,7 @@
  },
  {
   "id": "poster",
-  "rank": 254,
+  "rank": 276,
   "german": "Poster",
   "article": "das",
   "plural": "Poster",
@@ -10083,7 +10867,7 @@
  },
  {
   "id": "preiswert",
-  "rank": 79,
+  "rank": 77,
   "german": "preiswert",
   "article": null,
   "plural": null,
@@ -10105,7 +10889,7 @@
  },
  {
   "id": "privat",
-  "rank": 80,
+  "rank": 78,
   "german": "privat",
   "article": null,
   "plural": null,
@@ -10126,8 +10910,74 @@
   "example_source": "goethe"
  },
  {
+  "id": "produkt",
+  "rank": 79,
+  "german": "Produkt",
+  "article": "das",
+  "plural": "Produkte",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "einkaufen",
+   "arbeit"
+  ],
+  "english": "product",
+  "hindi": "उत्पाद",
+  "hindi_bridge": "प्रॉडक्ट",
+  "example_de": "Unsere Produkte haben eine sehr hohe Qualität.",
+  "example_en": "Our products are of very high quality.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "programm",
+  "rank": 190,
+  "german": "Programm",
+  "article": "das",
+  "plural": "Programme",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "medien",
+   "freizeit"
+  ],
+  "english": "programme",
+  "hindi": "कार्यक्रम; प्रोग्राम",
+  "hindi_bridge": "प्रोग्राम",
+  "example_de": "Dieses Programm im Radio interessiert mich nicht.",
+  "example_en": "This radio programme doesn't interest me.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "projekt",
+  "rank": 191,
+  "german": "Projekt",
+  "article": "das",
+  "plural": "Projekte",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "arbeit",
+   "uni"
+  ],
+  "english": "project",
+  "hindi": "परियोजना",
+  "hindi_bridge": "प्रोजेक्ट",
+  "example_de": "Wir machen ein Projekt über Sehenswürdigkeiten in unserer Stadt.",
+  "example_en": "We're doing a project on sights in our city.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "pruefen",
-  "rank": 175,
+  "rank": 192,
   "german": "prüfen",
   "article": null,
   "plural": null,
@@ -10153,7 +11003,7 @@
  },
  {
   "id": "pruefer",
-  "rank": 292,
+  "rank": 316,
   "german": "Prüfer",
   "article": "der",
   "plural": "Prüfer",
@@ -10175,7 +11025,7 @@
  },
  {
   "id": "punkt",
-  "rank": 229,
+  "rank": 250,
   "german": "Punkt",
   "article": "der",
   "plural": "Punkte",
@@ -10196,7 +11046,7 @@
  },
  {
   "id": "qualitaet",
-  "rank": 81,
+  "rank": 80,
   "german": "Qualität",
   "article": "die",
   "plural": "Qualitäten",
@@ -10217,7 +11067,7 @@
  },
  {
   "id": "quiz",
-  "rank": 273,
+  "rank": 296,
   "german": "Quiz",
   "article": "das",
   "plural": "no plural",
@@ -10239,7 +11089,7 @@
  },
  {
   "id": "raetsel",
-  "rank": 274,
+  "rank": 297,
   "german": "Rätsel",
   "article": "das",
   "plural": "Rätsel",
@@ -10260,7 +11110,7 @@
  },
  {
   "id": "raten",
-  "rank": 82,
+  "rank": 81,
   "german": "raten",
   "article": null,
   "plural": null,
@@ -10285,7 +11135,7 @@
  },
  {
   "id": "rathaus",
-  "rank": 176,
+  "rank": 193,
   "german": "Rathaus",
   "article": "das",
   "plural": "Rathäuser",
@@ -10306,7 +11156,7 @@
  },
  {
   "id": "rechnen",
-  "rank": 177,
+  "rank": 194,
   "german": "rechnen",
   "article": null,
   "plural": null,
@@ -10331,8 +11181,73 @@
   "example_source": "goethe"
  },
  {
+  "id": "reifen",
+  "rank": 298,
+  "german": "Reifen",
+  "article": "der",
+  "plural": "Reifen",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "verkehr"
+  ],
+  "english": "tyre",
+  "hindi": "टायर",
+  "hindi_bridge": "",
+  "example_de": "Ich brauche neue Reifen für mein Auto.",
+  "example_en": "I need new tyres for my car.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "reihe",
+  "rank": 82,
+  "german": "Reihe",
+  "article": "die",
+  "plural": "Reihen",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "freizeit",
+   "alltag"
+  ],
+  "english": "row",
+  "hindi": "क़तार; पंक्ति",
+  "hindi_bridge": "",
+  "example_de": "Ich habe Karten für das Konzert. Wir sitzen in der dritten Reihe.",
+  "example_en": "I have tickets for the concert. We're sitting in the third row.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "reinigung",
+  "rank": 277,
+  "german": "Reinigung",
+  "article": "die",
+  "plural": "Reinigungen",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "alltag",
+   "kleidung"
+  ],
+  "english": "dry cleaner's",
+  "hindi": "ड्राई क्लीनर",
+  "hindi_bridge": "",
+  "example_de": "Bringst du bitte die Bluse in die Reinigung? Man darf sie nicht in der Waschmaschine waschen.",
+  "example_en": "Would you take the blouse to the dry cleaner's? You can't wash it in the washing machine.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "reiten",
-  "rank": 275,
+  "rank": 299,
   "german": "reiten",
   "article": null,
   "plural": null,
@@ -10357,7 +11272,7 @@
  },
  {
   "id": "religion",
-  "rank": 303,
+  "rank": 327,
   "german": "Religion",
   "article": "die",
   "plural": "Religionen",
@@ -10379,7 +11294,7 @@
  },
  {
   "id": "renovieren",
-  "rank": 255,
+  "rank": 278,
   "german": "renovieren",
   "article": null,
   "plural": null,
@@ -10426,7 +11341,7 @@
  },
  {
   "id": "rentnerin",
-  "rank": 256,
+  "rank": 279,
   "german": "Rentnerin",
   "article": "die",
   "plural": "Rentnerinnen",
@@ -10448,7 +11363,7 @@
  },
  {
   "id": "rind",
-  "rank": 257,
+  "rank": 280,
   "german": "Rind",
   "article": "das",
   "plural": "Rinder",
@@ -10470,7 +11385,7 @@
  },
  {
   "id": "ring",
-  "rank": 178,
+  "rank": 195,
   "german": "Ring",
   "article": "der",
   "plural": "Ringe",
@@ -10491,7 +11406,7 @@
  },
  {
   "id": "rock",
-  "rank": 179,
+  "rank": 196,
   "german": "Rock",
   "article": "der",
   "plural": "Röcke",
@@ -10512,7 +11427,7 @@
  },
  {
   "id": "romantisch",
-  "rank": 180,
+  "rank": 197,
   "german": "romantisch",
   "article": null,
   "plural": null,
@@ -10534,7 +11449,7 @@
  },
  {
   "id": "rosa",
-  "rank": 263,
+  "rank": 286,
   "german": "rosa",
   "article": null,
   "plural": null,
@@ -10556,7 +11471,7 @@
  },
  {
   "id": "rose",
-  "rank": 276,
+  "rank": 300,
   "german": "Rose",
   "article": "die",
   "plural": "Rosen",
@@ -10577,7 +11492,7 @@
  },
  {
   "id": "rucksack",
-  "rank": 181,
+  "rank": 198,
   "german": "Rucksack",
   "article": "der",
   "plural": "Rucksäcke",
@@ -10597,8 +11512,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "rund",
+  "rank": 84,
+  "german": "rund",
+  "article": null,
+  "plural": null,
+  "pos": "adjective",
+  "level": "A2.2",
+  "topics": [
+   "wohnen"
+  ],
+  "english": "round",
+  "hindi": "गोल",
+  "hindi_bridge": "राउंड",
+  "example_de": "Unser Wohnzimmertisch ist rund.",
+  "example_en": "Our coffee table is round.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "rundgang",
-  "rank": 277,
+  "rank": 301,
   "german": "Rundgang",
   "article": "der",
   "plural": "Rundgänge",
@@ -10619,7 +11555,7 @@
  },
  {
   "id": "saenger",
-  "rank": 238,
+  "rank": 259,
   "german": "Sänger",
   "article": "der",
   "plural": "Sänger",
@@ -10641,7 +11577,7 @@
  },
  {
   "id": "sammeln",
-  "rank": 182,
+  "rank": 199,
   "german": "sammeln",
   "article": null,
   "plural": null,
@@ -10666,7 +11602,7 @@
  },
  {
   "id": "sauer",
-  "rank": 84,
+  "rank": 85,
   "german": "sauer",
   "article": null,
   "plural": null,
@@ -10687,7 +11623,7 @@
  },
  {
   "id": "schaedlich",
-  "rank": 183,
+  "rank": 200,
   "german": "schädlich",
   "article": null,
   "plural": null,
@@ -10708,7 +11644,7 @@
  },
  {
   "id": "schauspieler",
-  "rank": 239,
+  "rank": 260,
   "german": "Schauspieler",
   "article": "der",
   "plural": "Schauspieler",
@@ -10730,7 +11666,7 @@
  },
  {
   "id": "schere",
-  "rank": 258,
+  "rank": 281,
   "german": "Schere",
   "article": "die",
   "plural": "Scheren",
@@ -10752,7 +11688,7 @@
  },
  {
   "id": "schiff",
-  "rank": 184,
+  "rank": 201,
   "german": "Schiff",
   "article": "das",
   "plural": "Schiffe",
@@ -10774,7 +11710,7 @@
  },
  {
   "id": "schimpfen",
-  "rank": 259,
+  "rank": 282,
   "german": "schimpfen",
   "article": null,
   "plural": null,
@@ -10793,15 +11729,36 @@
   "source": "goethe-a2",
   "forms": [
    "schimpft",
-   "schimpfte",
    "hat geschimpft"
   ],
   "example_form": "schimpfst",
   "example_source": "goethe"
  },
  {
+  "id": "schirm",
+  "rank": 86,
+  "german": "Schirm",
+  "article": "der",
+  "plural": "Schirme",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "wetter",
+   "alltag"
+  ],
+  "english": "umbrella",
+  "hindi": "छाता",
+  "hindi_bridge": "",
+  "example_de": "Nimm den Schirm mit, es regnet.",
+  "example_en": "Take the umbrella with you, it's raining.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "schloss",
-  "rank": 85,
+  "rank": 87,
   "german": "Schloss",
   "article": "das",
   "plural": "Schlösser",
@@ -10823,7 +11780,7 @@
  },
  {
   "id": "schneien",
-  "rank": 186,
+  "rank": 203,
   "german": "schneien",
   "article": null,
   "plural": null,
@@ -10848,7 +11805,7 @@
  },
  {
   "id": "schrecklich",
-  "rank": 187,
+  "rank": 204,
   "german": "schrecklich",
   "article": null,
   "plural": null,
@@ -10869,7 +11826,7 @@
  },
  {
   "id": "schriftlich",
-  "rank": 188,
+  "rank": 205,
   "german": "schriftlich",
   "article": null,
   "plural": null,
@@ -10890,29 +11847,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "schuelerin",
-  "rank": 1,
-  "german": "Schülerin",
-  "article": "die",
-  "plural": "Schülerinnen",
-  "pos": "noun",
-  "level": "A2.2",
-  "topics": [
-   "schule"
-  ],
-  "english": "pupil (female)",
-  "hindi": "छात्रा",
-  "hindi_bridge": "",
-  "example_de": "Sie ist eine gute Schülerin.",
-  "example_en": "She is a good pupil.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "claude"
- },
- {
   "id": "schwach",
-  "rank": 189,
+  "rank": 206,
   "german": "schwach",
   "article": null,
   "plural": null,
@@ -10933,7 +11869,7 @@
  },
  {
   "id": "schwanger",
-  "rank": 86,
+  "rank": 88,
   "german": "schwanger",
   "article": null,
   "plural": null,
@@ -10955,7 +11891,7 @@
  },
  {
   "id": "schwein",
-  "rank": 87,
+  "rank": 89,
   "german": "Schwein",
   "article": "das",
   "plural": "Schweine",
@@ -10977,7 +11913,7 @@
  },
  {
   "id": "schweizerisch",
-  "rank": 122,
+  "rank": 129,
   "german": "schweizerisch",
   "article": null,
   "plural": null,
@@ -10999,7 +11935,7 @@
  },
  {
   "id": "see-2",
-  "rank": 278,
+  "rank": 302,
   "german": "See",
   "article": "die",
   "plural": "no plural",
@@ -11021,7 +11957,7 @@
  },
  {
   "id": "seife",
-  "rank": 88,
+  "rank": 90,
   "german": "Seife",
   "article": "die",
   "plural": "Seifen",
@@ -11043,7 +11979,7 @@
  },
  {
   "id": "sekretariat",
-  "rank": 241,
+  "rank": 262,
   "german": "Sekretariat",
   "article": "das",
   "plural": "Sekretariate",
@@ -11065,7 +12001,7 @@
  },
  {
   "id": "sendung",
-  "rank": 190,
+  "rank": 207,
   "german": "Sendung",
   "article": "die",
   "plural": "Sendungen",
@@ -11085,8 +12021,55 @@
   "example_source": "goethe"
  },
  {
+  "id": "service",
+  "rank": 91,
+  "german": "Service",
+  "article": "der",
+  "plural": "no plural",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "einkaufen",
+   "arbeit"
+  ],
+  "english": "service",
+  "hindi": "सेवा; सर्विस",
+  "hindi_bridge": "सर्विस",
+  "example_de": "Ich bin mit dem Service in der Werkstatt sehr zufrieden.",
+  "example_en": "I'm very satisfied with the service at the garage.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
+  "id": "sich-beschweren",
+  "rank": 31,
+  "german": "sich beschweren",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.2",
+  "topics": [
+   "kommunikation"
+  ],
+  "english": "to complain",
+  "hindi": "शिकायत करना",
+  "hindi_bridge": "",
+  "example_de": "Hier ist es zu laut. Wo können wir uns beschweren?",
+  "example_en": "It's too loud here. Where can we complain?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "beschwert sich",
+   "hat sich beschwert"
+  ],
+  "example_form": "beschweren",
+  "example_source": "goethe"
+ },
+ {
   "id": "sich-eintragen",
-  "rank": 137,
+  "rank": 147,
   "german": "sich eintragen",
   "article": null,
   "plural": null,
@@ -11112,7 +12095,7 @@
  },
  {
   "id": "sich-schneiden",
-  "rank": 185,
+  "rank": 202,
   "german": "sich schneiden",
   "article": null,
   "plural": null,
@@ -11137,8 +12120,34 @@
   "example_source": "claude"
  },
  {
+  "id": "sich-streiten",
+  "rank": 96,
+  "german": "sich streiten",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.2",
+  "topics": [
+   "familie",
+   "gefühle"
+  ],
+  "english": "to argue; to quarrel",
+  "hindi": "झगड़ना",
+  "hindi_bridge": "",
+  "example_de": "Die Kinder streiten sich oft.",
+  "example_en": "The children often quarrel.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "streitet sich",
+   "hat sich gestritten"
+  ],
+  "example_form": "streiten",
+  "example_source": "goethe"
+ },
+ {
   "id": "sich-unterhalten",
-  "rank": 101,
+  "rank": 106,
   "german": "sich unterhalten",
   "article": null,
   "plural": null,
@@ -11163,7 +12172,7 @@
  },
  {
   "id": "sich-verletzen",
-  "rank": 215,
+  "rank": 234,
   "german": "sich verletzen",
   "article": null,
   "plural": null,
@@ -11189,7 +12198,7 @@
  },
  {
   "id": "sich-verlieben",
-  "rank": 216,
+  "rank": 235,
   "german": "sich verlieben",
   "article": null,
   "plural": null,
@@ -11214,7 +12223,7 @@
  },
  {
   "id": "silvester",
-  "rank": 124,
+  "rank": 131,
   "german": "Silvester",
   "article": null,
   "plural": null,
@@ -11234,33 +12243,8 @@
   "example_source": "claude"
  },
  {
-  "id": "singen",
-  "rank": 2,
-  "german": "singen",
-  "article": null,
-  "plural": null,
-  "pos": "verb",
-  "level": "A2.2",
-  "topics": [
-   "freizeit"
-  ],
-  "english": "to sing",
-  "hindi": "गाना गाना",
-  "hindi_bridge": "",
-  "example_de": "Er singt gern.",
-  "example_en": "He likes singing.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "forms": [
-   "singt",
-   "hat gesungen"
-  ],
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "situation",
-  "rank": 89,
+  "rank": 92,
   "german": "Situation",
   "article": "die",
   "plural": "Situationen",
@@ -11282,7 +12266,7 @@
  },
  {
   "id": "ski",
-  "rank": 191,
+  "rank": 208,
   "german": "Ski",
   "article": "der",
   "plural": "Skier",
@@ -11304,7 +12288,7 @@
  },
  {
   "id": "sms",
-  "rank": 230,
+  "rank": 251,
   "german": "SMS",
   "article": "die",
   "plural": "SMS",
@@ -11324,76 +12308,8 @@
   "example_source": "claude"
  },
  {
-  "id": "sonnig",
-  "rank": 3,
-  "german": "sonnig",
-  "article": null,
-  "plural": null,
-  "pos": "adjective",
-  "level": "A2.2",
-  "topics": [
-   "wetter"
-  ],
-  "english": "sunny",
-  "hindi": "धूप वाला",
-  "hindi_bridge": "",
-  "example_de": "Morgen ist das Wetter wieder warm und sonnig.",
-  "example_en": "Tomorrow the weather will be warm and sunny again.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
-  "id": "spannend",
-  "rank": 4,
-  "german": "spannend",
-  "article": null,
-  "plural": null,
-  "pos": "adjective",
-  "level": "A2.2",
-  "topics": [
-   "freizeit",
-   "gefühle"
-  ],
-  "english": "exciting; thrilling",
-  "hindi": "रोमांचक",
-  "hindi_bridge": "",
-  "example_de": "Ich finde den Film sehr spannend.",
-  "example_en": "I find the film very exciting.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
-  "id": "sparen",
-  "rank": 5,
-  "german": "sparen",
-  "article": null,
-  "plural": null,
-  "pos": "verb",
-  "level": "A2.2",
-  "topics": [
-   "geld"
-  ],
-  "english": "to save (money)",
-  "hindi": "बचत करना",
-  "hindi_bridge": "",
-  "example_de": "Ein neues Auto ist sehr teuer. Ich muss sparen.",
-  "example_en": "A new car is very expensive. I have to save.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "forms": [
-   "spart",
-   "hat gespart"
-  ],
-  "example_form": "sparen",
-  "example_source": "goethe"
- },
- {
   "id": "spazieren-gehen",
-  "rank": 6,
+  "rank": 1,
   "german": "spazieren gehen",
   "article": null,
   "plural": null,
@@ -11418,7 +12334,7 @@
  },
  {
   "id": "spaziergang",
-  "rank": 192,
+  "rank": 209,
   "german": "Spaziergang",
   "article": "der",
   "plural": "Spaziergänge",
@@ -11439,7 +12355,7 @@
  },
  {
   "id": "speichern",
-  "rank": 193,
+  "rank": 210,
   "german": "speichern",
   "article": null,
   "plural": null,
@@ -11458,7 +12374,6 @@
   "source": "goethe-a2",
   "forms": [
    "speichert",
-   "speicherte",
    "hat gespeichert"
   ],
   "example_form": "speichern",
@@ -11466,7 +12381,7 @@
  },
  {
   "id": "sportlich",
-  "rank": 90,
+  "rank": 93,
   "german": "sportlich",
   "article": null,
   "plural": null,
@@ -11488,7 +12403,7 @@
  },
  {
   "id": "sportplatz",
-  "rank": 279,
+  "rank": 303,
   "german": "Sportplatz",
   "article": "der",
   "plural": "Sportplätze",
@@ -11509,7 +12424,7 @@
  },
  {
   "id": "sprechstunde",
-  "rank": 194,
+  "rank": 211,
   "german": "Sprechstunde",
   "article": "die",
   "plural": "Sprechstunden",
@@ -11530,7 +12445,7 @@
  },
  {
   "id": "stadtplan",
-  "rank": 195,
+  "rank": 212,
   "german": "Stadtplan",
   "article": "der",
   "plural": "Stadtpläne",
@@ -11551,7 +12466,7 @@
  },
  {
   "id": "star",
-  "rank": 280,
+  "rank": 304,
   "german": "Star",
   "article": "der",
   "plural": "Stars",
@@ -11573,7 +12488,7 @@
  },
  {
   "id": "stark",
-  "rank": 7,
+  "rank": 2,
   "german": "stark",
   "article": null,
   "plural": null,
@@ -11595,7 +12510,7 @@
  },
  {
   "id": "stattfinden",
-  "rank": 91,
+  "rank": 94,
   "german": "stattfinden",
   "article": null,
   "plural": null,
@@ -11620,29 +12535,8 @@
   "example_source": "goethe"
  },
  {
-  "id": "stelle",
-  "rank": 8,
-  "german": "Stelle",
-  "article": "die",
-  "plural": "Stellen",
-  "pos": "noun",
-  "level": "A2.2",
-  "topics": [
-   "arbeit"
-  ],
-  "english": "job; position; place",
-  "hindi": "नौकरी; पद; जगह",
-  "hindi_bridge": "",
-  "example_de": "Ich habe eine neue Stelle. Ich arbeite jetzt bei Mercedes.",
-  "example_en": "I have a new job. I work at Mercedes now.",
-  "ch_note": "",
-  "source": "goethe-a2",
-  "example_form": "",
-  "example_source": "goethe"
- },
- {
   "id": "sterben",
-  "rank": 92,
+  "rank": 95,
   "german": "sterben",
   "article": null,
   "plural": null,
@@ -11667,7 +12561,7 @@
  },
  {
   "id": "stiefel",
-  "rank": 281,
+  "rank": 305,
   "german": "Stiefel",
   "article": "der",
   "plural": "Stiefel",
@@ -11688,7 +12582,7 @@
  },
  {
   "id": "stift",
-  "rank": 9,
+  "rank": 3,
   "german": "Stift",
   "article": "der",
   "plural": "Stifte",
@@ -11709,7 +12603,7 @@
  },
  {
   "id": "stipendium",
-  "rank": 196,
+  "rank": 213,
   "german": "Stipendium",
   "article": "das",
   "plural": "Stipendien",
@@ -11730,7 +12624,7 @@
  },
  {
   "id": "strand",
-  "rank": 197,
+  "rank": 214,
   "german": "Strand",
   "article": "der",
   "plural": "Strände",
@@ -11752,7 +12646,7 @@
  },
  {
   "id": "streng",
-  "rank": 93,
+  "rank": 97,
   "german": "streng",
   "article": null,
   "plural": null,
@@ -11774,7 +12668,7 @@
  },
  {
   "id": "stress",
-  "rank": 10,
+  "rank": 4,
   "german": "Stress",
   "article": "der",
   "plural": "no plural",
@@ -11796,7 +12690,7 @@
  },
  {
   "id": "stressig",
-  "rank": 198,
+  "rank": 215,
   "german": "stressig",
   "article": null,
   "plural": null,
@@ -11817,7 +12711,7 @@
  },
  {
   "id": "studentin",
-  "rank": 11,
+  "rank": 5,
   "german": "Studentin",
   "article": "die",
   "plural": "Studentinnen",
@@ -11838,7 +12732,7 @@
  },
  {
   "id": "stundenplan",
-  "rank": 242,
+  "rank": 263,
   "german": "Stundenplan",
   "article": "der",
   "plural": "Stundenpläne",
@@ -11859,7 +12753,7 @@
  },
  {
   "id": "suessigkeiten",
-  "rank": 94,
+  "rank": 98,
   "german": "Süßigkeiten",
   "article": "die",
   "plural": "plural only",
@@ -11880,7 +12774,7 @@
  },
  {
   "id": "surfen",
-  "rank": 282,
+  "rank": 306,
   "german": "surfen",
   "article": null,
   "plural": null,
@@ -11905,7 +12799,7 @@
  },
  {
   "id": "sympathisch",
-  "rank": 95,
+  "rank": 99,
   "german": "sympathisch",
   "article": null,
   "plural": null,
@@ -11926,7 +12820,7 @@
  },
  {
   "id": "t-shirt",
-  "rank": 16,
+  "rank": 10,
   "german": "T-Shirt",
   "article": "das",
   "plural": "T-Shirts",
@@ -11947,7 +12841,7 @@
  },
  {
   "id": "tablet",
-  "rank": 283,
+  "rank": 307,
   "german": "Tablet",
   "article": "das",
   "plural": "Tablets",
@@ -11968,7 +12862,7 @@
  },
  {
   "id": "tablette",
-  "rank": 199,
+  "rank": 216,
   "german": "Tablette",
   "article": "die",
   "plural": "Tabletten",
@@ -11989,7 +12883,7 @@
  },
  {
   "id": "taeglich",
-  "rank": 126,
+  "rank": 133,
   "german": "täglich",
   "article": null,
   "plural": null,
@@ -12010,7 +12904,7 @@
  },
  {
   "id": "tafel",
-  "rank": 200,
+  "rank": 217,
   "german": "Tafel",
   "article": "die",
   "plural": "Tafeln",
@@ -12031,7 +12925,7 @@
  },
  {
   "id": "tagsueber",
-  "rank": 265,
+  "rank": 288,
   "german": "tagsüber",
   "article": null,
   "plural": null,
@@ -12052,7 +12946,7 @@
  },
  {
   "id": "taschengeld",
-  "rank": 96,
+  "rank": 100,
   "german": "Taschengeld",
   "article": "das",
   "plural": "no plural",
@@ -12073,8 +12967,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "team",
+  "rank": 218,
+  "german": "Team",
+  "article": "das",
+  "plural": "Teams",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "arbeit",
+   "freizeit"
+  ],
+  "english": "team",
+  "hindi": "टीम",
+  "hindi_bridge": "टीम",
+  "example_de": "Ich arbeite gern in einem Team.",
+  "example_en": "I like working in a team.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "techniker",
-  "rank": 298,
+  "rank": 322,
   "german": "Techniker",
   "article": "der",
   "plural": "Techniker",
@@ -12095,7 +13011,7 @@
  },
  {
   "id": "teilnehmen",
-  "rank": 12,
+  "rank": 6,
   "german": "teilnehmen",
   "article": null,
   "plural": null,
@@ -12121,7 +13037,7 @@
  },
  {
   "id": "tennis",
-  "rank": 284,
+  "rank": 308,
   "german": "Tennis",
   "article": "das",
   "plural": "no plural",
@@ -12142,7 +13058,7 @@
  },
  {
   "id": "theater",
-  "rank": 201,
+  "rank": 219,
   "german": "Theater",
   "article": "das",
   "plural": "Theater",
@@ -12163,7 +13079,7 @@
  },
  {
   "id": "tief",
-  "rank": 202,
+  "rank": 220,
   "german": "tief",
   "article": null,
   "plural": null,
@@ -12184,7 +13100,7 @@
  },
  {
   "id": "tier",
-  "rank": 13,
+  "rank": 7,
   "german": "Tier",
   "article": "das",
   "plural": "Tiere",
@@ -12205,7 +13121,7 @@
  },
  {
   "id": "titel",
-  "rank": 203,
+  "rank": 221,
   "german": "Titel",
   "article": "der",
   "plural": "Titel",
@@ -12226,7 +13142,7 @@
  },
  {
   "id": "topf",
-  "rank": 97,
+  "rank": 101,
   "german": "Topf",
   "article": "der",
   "plural": "Töpfe",
@@ -12248,7 +13164,7 @@
  },
  {
   "id": "torte",
-  "rank": 98,
+  "rank": 102,
   "german": "Torte",
   "article": "die",
   "plural": "Torten",
@@ -12269,7 +13185,7 @@
  },
  {
   "id": "total",
-  "rank": 14,
+  "rank": 8,
   "german": "total",
   "article": null,
   "plural": null,
@@ -12290,7 +13206,7 @@
  },
  {
   "id": "tour",
-  "rank": 204,
+  "rank": 222,
   "german": "Tour",
   "article": "die",
   "plural": "Touren",
@@ -12312,7 +13228,7 @@
  },
  {
   "id": "tourist",
-  "rank": 15,
+  "rank": 9,
   "german": "Tourist",
   "article": "der",
   "plural": "Touristen",
@@ -12333,7 +13249,7 @@
  },
  {
   "id": "touristin",
-  "rank": 285,
+  "rank": 309,
   "german": "Touristin",
   "article": "die",
   "plural": "Touristinnen",
@@ -12353,8 +13269,33 @@
   "example_source": "claude"
  },
  {
+  "id": "traeumen",
+  "rank": 226,
+  "german": "träumen",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.2",
+  "topics": [
+   "gefühle"
+  ],
+  "english": "to dream",
+  "hindi": "सपना देखना",
+  "hindi_bridge": "",
+  "example_de": "Ich habe schlecht geträumt.",
+  "example_en": "I had a bad dream.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "träumt",
+   "hat geträumt"
+  ],
+  "example_form": "geträumt",
+  "example_source": "goethe"
+ },
+ {
   "id": "trainieren",
-  "rank": 205,
+  "rank": 223,
   "german": "trainieren",
   "article": null,
   "plural": null,
@@ -12380,7 +13321,7 @@
  },
  {
   "id": "training",
-  "rank": 206,
+  "rank": 224,
   "german": "Training",
   "article": "das",
   "plural": "Trainings",
@@ -12401,7 +13342,7 @@
  },
  {
   "id": "traum",
-  "rank": 207,
+  "rank": 225,
   "german": "Traum",
   "article": "der",
   "plural": "Träume",
@@ -12423,7 +13364,7 @@
  },
  {
   "id": "trocken",
-  "rank": 99,
+  "rank": 103,
   "german": "trocken",
   "article": null,
   "plural": null,
@@ -12445,7 +13386,7 @@
  },
  {
   "id": "typisch",
-  "rank": 208,
+  "rank": 227,
   "german": "typisch",
   "article": null,
   "plural": null,
@@ -12466,7 +13407,7 @@
  },
  {
   "id": "ueben",
-  "rank": 17,
+  "rank": 11,
   "german": "üben",
   "article": null,
   "plural": null,
@@ -12492,7 +13433,7 @@
  },
  {
   "id": "uebersetzen",
-  "rank": 100,
+  "rank": 104,
   "german": "übersetzen",
   "article": null,
   "plural": null,
@@ -12518,7 +13459,7 @@
  },
  {
   "id": "uebersetzung",
-  "rank": 209,
+  "rank": 228,
   "german": "Übersetzung",
   "article": "die",
   "plural": "Übersetzungen",
@@ -12540,7 +13481,7 @@
  },
  {
   "id": "umsteigen",
-  "rank": 18,
+  "rank": 12,
   "german": "umsteigen",
   "article": null,
   "plural": null,
@@ -12564,8 +13505,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "umzug",
+  "rank": 105,
+  "german": "Umzug",
+  "article": "der",
+  "plural": "Umzüge",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "wohnen"
+  ],
+  "english": "move (house)",
+  "hindi": "घर बदलना; स्थानांतरण",
+  "hindi_bridge": "",
+  "example_de": "Der Umzug ist nächste Woche.",
+  "example_en": "The move is next week.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "unfall",
-  "rank": 19,
+  "rank": 13,
   "german": "Unfall",
   "article": "der",
   "plural": "Unfälle",
@@ -12587,7 +13549,7 @@
  },
  {
   "id": "universitaet",
-  "rank": 20,
+  "rank": 14,
   "german": "Universität",
   "article": "die",
   "plural": "Universitäten",
@@ -12608,7 +13570,7 @@
  },
  {
   "id": "unterkunft",
-  "rank": 102,
+  "rank": 107,
   "german": "Unterkunft",
   "article": "die",
   "plural": "Unterkünfte",
@@ -12630,7 +13592,7 @@
  },
  {
   "id": "unternehmen",
-  "rank": 210,
+  "rank": 229,
   "german": "unternehmen",
   "article": null,
   "plural": null,
@@ -12655,7 +13617,7 @@
  },
  {
   "id": "untersuchen",
-  "rank": 211,
+  "rank": 230,
   "german": "untersuchen",
   "article": null,
   "plural": null,
@@ -12680,7 +13642,7 @@
  },
  {
   "id": "verabredet-sein",
-  "rank": 212,
+  "rank": 231,
   "german": "verabredet sein",
   "article": null,
   "plural": null,
@@ -12706,7 +13668,7 @@
  },
  {
   "id": "veranstaltung",
-  "rank": 213,
+  "rank": 232,
   "german": "Veranstaltung",
   "article": "die",
   "plural": "Veranstaltungen",
@@ -12727,7 +13689,7 @@
  },
  {
   "id": "verbieten",
-  "rank": 103,
+  "rank": 108,
   "german": "verbieten",
   "article": null,
   "plural": null,
@@ -12753,8 +13715,34 @@
   "example_source": "goethe"
  },
  {
+  "id": "vereinbaren",
+  "rank": 109,
+  "german": "vereinbaren",
+  "article": null,
+  "plural": null,
+  "pos": "verb",
+  "level": "A2.2",
+  "topics": [
+   "arbeit",
+   "zeit"
+  ],
+  "english": "to arrange; to agree on",
+  "hindi": "तय करना",
+  "hindi_bridge": "",
+  "example_de": "Können wir einen Termin vereinbaren?",
+  "example_en": "Can we arrange an appointment?",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "forms": [
+   "vereinbart",
+   "hat vereinbart"
+  ],
+  "example_form": "vereinbaren",
+  "example_source": "goethe"
+ },
+ {
   "id": "vergleichen",
-  "rank": 104,
+  "rank": 110,
   "german": "vergleichen",
   "article": null,
   "plural": null,
@@ -12780,7 +13768,7 @@
  },
  {
   "id": "verkehr",
-  "rank": 21,
+  "rank": 15,
   "german": "Verkehr",
   "article": "der",
   "plural": "no plural",
@@ -12801,7 +13789,7 @@
  },
  {
   "id": "verkehrsmittel",
-  "rank": 214,
+  "rank": 233,
   "german": "Verkehrsmittel",
   "article": "das",
   "plural": "Verkehrsmittel",
@@ -12822,7 +13810,7 @@
  },
  {
   "id": "vermieterin",
-  "rank": 105,
+  "rank": 111,
   "german": "Vermieterin",
   "article": "die",
   "plural": "Vermieterinnen",
@@ -12843,7 +13831,7 @@
  },
  {
   "id": "verpassen",
-  "rank": 22,
+  "rank": 16,
   "german": "verpassen",
   "article": null,
   "plural": null,
@@ -12868,7 +13856,7 @@
  },
  {
   "id": "verreisen",
-  "rank": 217,
+  "rank": 236,
   "german": "verreisen",
   "article": null,
   "plural": null,
@@ -12893,7 +13881,7 @@
  },
  {
   "id": "verschieben",
-  "rank": 106,
+  "rank": 112,
   "german": "verschieben",
   "article": null,
   "plural": null,
@@ -12919,7 +13907,7 @@
  },
  {
   "id": "verspaetung",
-  "rank": 23,
+  "rank": 17,
   "german": "Verspätung",
   "article": "die",
   "plural": "Verspätungen",
@@ -12939,8 +13927,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "vogel",
+  "rank": 237,
+  "german": "Vogel",
+  "article": "der",
+  "plural": "Vögel",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "natur"
+  ],
+  "english": "bird",
+  "hindi": "पक्षी; चिड़िया",
+  "hindi_bridge": "",
+  "example_de": "Nadine mag Vögel.",
+  "example_en": "Nadine likes birds.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "volleyball",
-  "rank": 286,
+  "rank": 310,
   "german": "Volleyball",
   "article": "der",
   "plural": "Volleybälle",
@@ -12961,7 +13970,7 @@
  },
  {
   "id": "vorbei",
-  "rank": 218,
+  "rank": 238,
   "german": "vorbei",
   "article": null,
   "plural": null,
@@ -12982,7 +13991,7 @@
  },
  {
   "id": "vorbereiten",
-  "rank": 24,
+  "rank": 18,
   "german": "vorbereiten",
   "article": null,
   "plural": null,
@@ -13008,7 +14017,7 @@
  },
  {
   "id": "vormittags",
-  "rank": 125,
+  "rank": 132,
   "german": "vormittags",
   "article": null,
   "plural": null,
@@ -13029,7 +14038,7 @@
  },
  {
   "id": "vorne",
-  "rank": 219,
+  "rank": 239,
   "german": "vorne",
   "article": null,
   "plural": null,
@@ -13050,7 +14059,7 @@
  },
  {
   "id": "vorwaerts",
-  "rank": 287,
+  "rank": 311,
   "german": "vorwärts",
   "article": null,
   "plural": null,
@@ -13071,7 +14080,7 @@
  },
  {
   "id": "wach",
-  "rank": 107,
+  "rank": 113,
   "german": "wach",
   "article": null,
   "plural": null,
@@ -13092,7 +14101,7 @@
  },
  {
   "id": "waehlen",
-  "rank": 26,
+  "rank": 20,
   "german": "wählen",
   "article": null,
   "plural": null,
@@ -13118,7 +14127,7 @@
  },
  {
   "id": "wagen",
-  "rank": 25,
+  "rank": 19,
   "german": "Wagen",
   "article": "der",
   "plural": "Wagen",
@@ -13139,7 +14148,7 @@
  },
  {
   "id": "wald",
-  "rank": 27,
+  "rank": 21,
   "german": "Wald",
   "article": "der",
   "plural": "Wälder",
@@ -13160,7 +14169,7 @@
  },
  {
   "id": "webseite",
-  "rank": 220,
+  "rank": 240,
   "german": "Webseite",
   "article": "die",
   "plural": "Webseiten",
@@ -13181,7 +14190,7 @@
  },
  {
   "id": "wecken",
-  "rank": 108,
+  "rank": 114,
   "german": "wecken",
   "article": null,
   "plural": null,
@@ -13207,7 +14216,7 @@
  },
  {
   "id": "weich",
-  "rank": 109,
+  "rank": 115,
   "german": "weich",
   "article": null,
   "plural": null,
@@ -13228,7 +14237,7 @@
  },
  {
   "id": "weinen",
-  "rank": 110,
+  "rank": 116,
   "german": "weinen",
   "article": null,
   "plural": null,
@@ -13253,8 +14262,29 @@
   "example_source": "goethe"
  },
  {
+  "id": "wenigstens",
+  "rank": 117,
+  "german": "wenigstens",
+  "article": null,
+  "plural": null,
+  "pos": "adverb",
+  "level": "A2.2",
+  "topics": [
+   "grammatik"
+  ],
+  "english": "at least",
+  "hindi": "कम से कम",
+  "hindi_bridge": "",
+  "example_de": "Ich habe keinen Hunger. - Ach, essen Sie wenigstens ein Stück Kuchen.",
+  "example_en": "I'm not hungry. – Oh, at least have a piece of cake.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "goethe"
+ },
+ {
   "id": "werkstatt",
-  "rank": 288,
+  "rank": 312,
   "german": "Werkstatt",
   "article": "die",
   "plural": "Werkstätten",
@@ -13276,7 +14306,7 @@
  },
  {
   "id": "wettbewerb",
-  "rank": 221,
+  "rank": 241,
   "german": "Wettbewerb",
   "article": "der",
   "plural": "Wettbewerbe",
@@ -13298,7 +14328,7 @@
  },
  {
   "id": "windig",
-  "rank": 222,
+  "rank": 242,
   "german": "windig",
   "article": null,
   "plural": null,
@@ -13319,7 +14349,7 @@
  },
  {
   "id": "witz",
-  "rank": 223,
+  "rank": 243,
   "german": "Witz",
   "article": "der",
   "plural": "Witze",
@@ -13340,7 +14370,7 @@
  },
  {
   "id": "witzig",
-  "rank": 224,
+  "rank": 244,
   "german": "witzig",
   "article": null,
   "plural": null,
@@ -13361,7 +14391,7 @@
  },
  {
   "id": "woerterbuch",
-  "rank": 30,
+  "rank": 24,
   "german": "Wörterbuch",
   "article": "das",
   "plural": "Wörterbücher",
@@ -13382,7 +14412,7 @@
  },
  {
   "id": "workshop",
-  "rank": 289,
+  "rank": 313,
   "german": "Workshop",
   "article": "der",
   "plural": "Workshops",
@@ -13404,7 +14434,7 @@
  },
  {
   "id": "zahn",
-  "rank": 28,
+  "rank": 22,
   "german": "Zahn",
   "article": "der",
   "plural": "Zähne",
@@ -13426,7 +14456,7 @@
  },
  {
   "id": "zeichnen",
-  "rank": 225,
+  "rank": 245,
   "german": "zeichnen",
   "article": null,
   "plural": null,
@@ -13451,7 +14481,7 @@
  },
  {
   "id": "zeitschrift",
-  "rank": 226,
+  "rank": 246,
   "german": "Zeitschrift",
   "article": "die",
   "plural": "Zeitschriften",
@@ -13472,7 +14502,7 @@
  },
  {
   "id": "zelt",
-  "rank": 290,
+  "rank": 314,
   "german": "Zelt",
   "article": "das",
   "plural": "Zelte",
@@ -13494,7 +14524,7 @@
  },
  {
   "id": "zentrum",
-  "rank": 29,
+  "rank": 23,
   "german": "Zentrum",
   "article": "das",
   "plural": "Zentren",
@@ -13516,7 +14546,7 @@
  },
  {
   "id": "zettel",
-  "rank": 111,
+  "rank": 118,
   "german": "Zettel",
   "article": "der",
   "plural": "Zettel",
@@ -13538,7 +14568,7 @@
  },
  {
   "id": "zeugnis",
-  "rank": 227,
+  "rank": 247,
   "german": "Zeugnis",
   "article": "das",
   "plural": "Zeugnisse",
@@ -13559,8 +14589,30 @@
   "example_source": "goethe"
  },
  {
+  "id": "ziel",
+  "rank": 248,
+  "german": "Ziel",
+  "article": "das",
+  "plural": "Ziele",
+  "pos": "noun",
+  "level": "A2.2",
+  "topics": [
+   "freizeit",
+   "reisen"
+  ],
+  "english": "goal; finish; destination",
+  "hindi": "लक्ष्य; मंज़िल",
+  "hindi_bridge": "",
+  "example_de": "John läuft sehr schnell. Er war als Erster am Ziel.",
+  "example_en": "John runs very fast. He was first at the finish.",
+  "ch_note": "",
+  "source": "goethe-a2",
+  "example_form": "",
+  "example_source": "claude"
+ },
+ {
   "id": "zirkus",
-  "rank": 291,
+  "rank": 315,
   "german": "Zirkus",
   "article": "der",
   "plural": "Zirkusse",
@@ -13581,7 +14633,7 @@
  },
  {
   "id": "zitrone",
-  "rank": 112,
+  "rank": 119,
   "german": "Zitrone",
   "article": "die",
   "plural": "Zitronen",
@@ -13602,7 +14654,7 @@
  },
  {
   "id": "zoo",
-  "rank": 228,
+  "rank": 249,
   "german": "Zoo",
   "article": "der",
   "plural": "Zoos",
@@ -13623,7 +14675,7 @@
  },
  {
   "id": "zuletzt",
-  "rank": 113,
+  "rank": 120,
   "german": "zuletzt",
   "article": null,
   "plural": null,

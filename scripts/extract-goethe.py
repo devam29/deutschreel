@@ -180,9 +180,9 @@ def extract(path, first_page, last_page, columns, y_min, y_max, split_verbs):
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     a1 = extract(os.path.join(PDF_DIR, 'A1.1_Goethe_A1_Wortliste.pdf'), 9, 27,
-                 columns=[(143, 237, 560)], y_min=100, y_max=765, split_verbs=False)
+                 columns=[(143, 237, 560)], y_min=100, y_max=790, split_verbs=False)
     a2 = extract(os.path.join(PDF_DIR, 'A2.1_Goethe_A2_Wortliste.pdf'), 8, 31,
-                 columns=[(36, 107, 300), (305, 376, 580)], y_min=100, y_max=700, split_verbs=True)
+                 columns=[(36, 107, 300), (305, 376, 580)], y_min=100, y_max=790, split_verbs=True)
     # B1: the official list from goethe.de (saved as syllabus_pdfs/B1_Goethe_B1_Wortliste.pdf).
     # Same layout idea as A2; verbs have 4 forms (… fiel aus, ist ausgefallen).
     b1 = extract(os.path.join(PDF_DIR, 'B1_Goethe_B1_Wortliste.pdf'), 16, 102,

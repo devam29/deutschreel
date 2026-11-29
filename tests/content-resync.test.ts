@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { syncContent } from '../src/db/content-sync';
+import { matchKey } from '../src/lib/content/normalize';
 import { assignIds } from '../src/lib/content/ids';
 import type { VocabEntry } from '../src/lib/content/types';
 import { addItem, addUnit, createTestDb } from './helpers/test-db';
@@ -64,4 +65,15 @@ test('published ids never move to another word', () => {
   const fixed = [named('Bank', 'die', 'Banks', 5)];
   assignIds(fixed, published);
   assert.equal(fixed[0].id, 'bank');
+  // The word is now found in an earlier list: same id.
+  const movedList = [{ ...named('Bank', 'die', 'Banken', 5), source: 'goethe-a1' }];
+  assignIds(movedList, published);
+  assert.equal(movedList[0].id, 'bank');
+});
+
+test('words that differ only by an umlaut are different words', () => {
+  assert.notEqual(matchKey('drucken', null), matchKey('drücken', null));
+  assert.notEqual(matchKey('schon', null), matchKey('schön', null));
+  assert.equal(matchKey('sich freuen', null), matchKey('freuen', null));
+  assert.equal(matchKey('Fußball', 'der'), matchKey('Fussball', 'der'));
 });

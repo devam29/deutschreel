@@ -1,21 +1,16 @@
 {
- "builtAt": "2026-11-29T06:10:50.466Z",
+ "builtAt": "2026-11-29T06:15:00.445Z",
  "b1": {
   "status": "not enriched yet",
-  "wordsWaiting": 1851,
+  "wordsWaiting": 1802,
   "raw": "content/vocab/raw/goethe-b1.json"
  },
- "candidates": 1492,
+ "candidates": 1549,
  "droppedInReview": [
   {
    "list": "a1",
    "word": "ihr/ihm/ihn",
    "why": "three pronoun forms glued together in the list, not one word"
-  },
-  {
-   "list": "a2",
-   "word": "hat angeboten",
-   "why": "same verb as \"anbieten\" in the A1 list"
   },
   {
    "list": "a2",
@@ -34,18 +29,8 @@
   },
   {
    "list": "a2",
-   "word": "hat genommen",
-   "why": "a verb form of \"nehmen\", which is already an A1 word"
-  },
-  {
-   "list": "a2",
    "word": "Satz",
    "why": "same word as \"der Satz\" in the A1 list"
-  },
-  {
-   "list": "a2",
-   "word": "trifft",
-   "why": "a verb form of \"treffen\", which is already in the A1 list"
   },
   {
    "list": "a2",
@@ -106,12 +91,27 @@
   },
   {
    "list": "a2",
+   "head": "einig-",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
    "head": "die (E-)Mail, -s",
    "why": "not a word (notes, prefixes, layout leftovers)"
   },
   {
    "list": "a2",
+   "head": "(sich)",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
    "head": "(ab)fahren",
+   "why": "not a word (notes, prefixes, layout leftovers)"
+  },
+  {
+   "list": "a2",
+   "head": "das (Fahr)Rad, ¨-er",
    "why": "not a word (notes, prefixes, layout leftovers)"
   },
   {
@@ -131,7 +131,7 @@
   },
   {
    "list": "a2",
-   "head": "(jahr geehrtgefährlich gefallen, gefällt",
+   "head": "(jahr geehrtgefährlich gefallen, gefällt, hat gefallen gegen",
    "why": "not a word (notes, prefixes, layout leftovers)"
   },
   {
@@ -740,20 +740,20 @@
    "why": "not a word (notes, prefixes, layout leftovers)"
   }
  ],
- "mergedDuplicates": 1603,
+ "mergedDuplicates": 1716,
  "notEnrichedYet": 0,
  "rejectedByValidation": 0,
  "written": {
-  "a1.json": 757,
-  "a2.json": 611,
+  "a1.json": 770,
+  "a2.json": 658,
   "b1.json": 0,
   "ch.json": 110
  },
  "perLevel": {
-  "A1.1": 379,
-  "A1.2": 378,
-  "A2.1": 306,
-  "A2.2": 305,
+  "A1.1": 385,
+  "A1.2": 385,
+  "A2.1": 329,
+  "A2.2": 329,
   "B1": 0
  },
  "chPerLevel": {
@@ -764,11 +764,11 @@
   "B1": 0
  },
  "examples": {
-  "goethe": 1177,
+  "goethe": 1234,
   "gemini": 1,
-  "claude": 300
+  "claude": 303
  },
- "hindiBridges": 294,
+ "hindiBridges": 304,
  "chNotes": 55,
  "thisRun": {
   "calls": 0,

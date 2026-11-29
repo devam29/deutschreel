@@ -78,10 +78,25 @@ export function fold(s: string): string {
     .trim();
 }
 
-/** Matching key used to carry Dev's progress over: article + folded lemma (no "sich"). */
+const withoutSich = (german: string) => german.replace(/^\(?sich\)?\s+/i, '').replace(/\s*\(sich\)$/i, '');
+
+/**
+ * "Is this the same word?": article + lemma (no "sich"). Umlauts COUNT:
+ * drucken/drücken and schon/schön are different words. Only ß = ss (Swiss spelling).
+ */
 export function matchKey(german: string, article: string | null): string {
-  const g = fold(german.replace(/^\(?sich\)?\s+/i, '').replace(/\s*\(sich\)$/i, ''));
+  const g = withoutSich(german)
+    .toLowerCase()
+    .replace(/ß/g, 'ss')
+    .replace(/[^a-z0-9äöü ]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
   return `${article ?? ''}|${g}`;
+}
+
+/** Umlaut-blind key, for old imported cards that lost their umlauts. Use only when unambiguous. */
+export function looseKey(german: string, article: string | null): string {
+  return `${article ?? ''}|${fold(withoutSich(german))}`;
 }
 
 /** URL-safe id: "Arzt" → "arzt", "zum Beispiel" → "zum-beispiel", "Fußgängerzone" → "fussgaengerzone". */

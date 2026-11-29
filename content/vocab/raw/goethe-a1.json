@@ -920,6 +920,14 @@
   "page": 11
  },
  {
+  "head": "billig",
+  "forms": [],
+  "examples": [
+   "Die Jacke kostet nur 10 Euro! Die ist aber billig!"
+  ],
+  "page": 11
+ },
+ {
   "head": "die Birne, -n",
   "forms": [],
   "examples": [
@@ -1188,7 +1196,7 @@
   "head": "die Dame, -n",
   "forms": [],
   "examples": [
-   "Damen (an der Toilette)"
+   "Damen (an der Toilette) Sehr geehrte Damen und Herren!"
   ],
   "page": 12
  },
@@ -1501,6 +1509,14 @@
   "forms": [],
   "examples": [
    "Darf ich Sie zu einem Kaffee einladen?"
+  ],
+  "page": 13
+ },
+ {
+  "head": "die Einladung",
+  "forms": [],
+  "examples": [
+   "Danke für die Einladung!"
   ],
   "page": 13
  },
@@ -1852,6 +1868,14 @@
   "page": 14
  },
  {
+  "head": "der Fisch, -e",
+  "forms": [],
+  "examples": [
+   "Ich esse gern Fisch. Fleisch mag ich nicht."
+  ],
+  "page": 14
+ },
+ {
   "head": "die Flasche, -n",
   "forms": [],
   "examples": [
@@ -2148,6 +2172,14 @@
   "forms": [],
   "examples": [
    "Hast du noch Geld?"
+  ],
+  "page": 15
+ },
+ {
+  "head": "das Gemüse",
+  "forms": [],
+  "examples": [
+   "Gemüse brauchen wir auch noch."
   ],
   "page": 15
  },
@@ -2462,6 +2494,14 @@
   "forms": [],
   "examples": [
    "Wir treffen uns in Halle B"
+  ],
+  "page": 16
+ },
+ {
+  "head": "hallo",
+  "forms": [],
+  "examples": [
+   "Hallo Inge! Wie geht’s?"
   ],
   "page": 16
  },
@@ -3056,6 +3096,14 @@
   "page": 18
  },
  {
+  "head": "der Kuchen",
+  "forms": [],
+  "examples": [
+   "Ich nehme ein Stück Kuchen."
+  ],
+  "page": 18
+ },
+ {
   "head": "der Kugelschreiber",
   "forms": [],
   "examples": [
@@ -3383,6 +3431,7 @@
   "forms": [],
   "examples": [
    "Was machst du heute Abend?",
+   "Ich muss jetzt das Essen machen.",
    "Das macht 5 Euro 95.",
    "Das macht nichts."
   ],
@@ -3689,6 +3738,14 @@
   "examples": [
    "Das macht nichts.",
    "Hier kaufe ich nichts. Der Laden gefällt mir nicht."
+  ],
+  "page": 20
+ },
+ {
+  "head": "nie",
+  "forms": [],
+  "examples": [
+   "Er kommt nie pünktlich."
   ],
   "page": 20
  },
@@ -4321,6 +4378,14 @@
   "page": 22
  },
  {
+  "head": "schreiben",
+  "forms": [],
+  "examples": [
+   "Er schreibt jeden Tag fünfzig E-Mails."
+  ],
+  "page": 22
+ },
+ {
   "head": "der Schuh, -e",
   "forms": [],
   "examples": [
@@ -4625,6 +4690,14 @@
   "examples": [
    "Ich glaube es nicht, aber es steht in der Zeitung.",
    "Der Bus steht schon an der Haltestelle."
+  ],
+  "page": 23
+ },
+ {
+  "head": "die Stelle, -n",
+  "forms": [],
+  "examples": [
+   "Ich habe eine neue Stelle."
   ],
   "page": 23
  },
@@ -4938,6 +5011,14 @@
   "page": 24
  },
  {
+  "head": "und",
+  "forms": [],
+  "examples": [
+   "Peter und Helmut sind meine Söhne."
+  ],
+  "page": 24
+ },
+ {
   "head": "unser-",
   "forms": [],
   "examples": [
@@ -5241,6 +5322,14 @@
   "page": 25
  },
  {
+  "head": "weit",
+  "forms": [],
+  "examples": [
+   "Zum Bahnhof ist es nicht weit."
+  ],
+  "page": 25
+ },
+ {
   "head": "weiter",
   "forms": [],
   "examples": [
@@ -5515,7 +5604,8 @@
   "forms": [],
   "examples": [
    "Der Bus fährt zum Bahnhof.",
-   "Ich gehe zu Fuß."
+   "Ich gehe zu Fuß.",
+   "Ich bin zu Hause."
   ],
   "page": 26
  },

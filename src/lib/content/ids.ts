@@ -30,6 +30,14 @@ export function assignIds<T extends Named & { _order: number }>(entries: T[], pu
     const ids = byLoose.get(loose(e)); // the plural was corrected
     if (ids?.length === 1) keep(e, ids[0]);
   }
+  // The word moved to another list (now found in A1, was only in A2): same word, same id.
+  const anywhere = (e: Named) => `${e.source === 'ch-layer'}|${e.article ?? ''}|${e.german}`;
+  const byWord = new Map<string, string[]>();
+  for (const p of published) byWord.set(anywhere(p), [...(byWord.get(anywhere(p)) ?? []), p.id]);
+  for (const e of ordered) {
+    const ids = byWord.get(anywhere(e));
+    if (ids?.length === 1) keep(e, ids[0]);
+  }
   // Ids of words that disappeared stay reserved too: never reuse one for another word.
   const reserved = new Set(published.map((p) => p.id));
   for (const e of ordered) {

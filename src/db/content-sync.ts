@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import type { DbClient } from './client';
-import { matchKey } from '@/lib/content/normalize';
+import { looseKey, matchKey } from '@/lib/content/normalize';
 import type { VocabEntry } from '@/lib/content/types';
 
 /*
@@ -186,12 +186,15 @@ async function runSync(db: DbClient, entries: VocabEntry[], version: string): Pr
   );
   const byKey = new Map<string, number>();
   const byLemma = new Map<string, number[]>();
+  const byLoose = new Map<string, number[]>();
   const SOURCE_PREF = ['goethe-a1', 'goethe-a2', 'goethe-b1', 'ch-layer'];
   const sorted = [...newItems.rows].sort((a, b) => SOURCE_PREF.indexOf(a.source_pdf) - SOURCE_PREF.indexOf(b.source_pdf));
   for (const n of sorted) {
     const { article, german } = splitGermanText(n.german_text);
     const k = matchKey(german, article);
     if (!byKey.has(k)) byKey.set(k, n.id);
+    const u = looseKey(german, article);
+    byLoose.set(u, [...(byLoose.get(u) ?? []), n.id]);
     const lk = matchKey(german, null);
     byLemma.set(lk, [...(byLemma.get(lk) ?? []), n.id]);
   }
@@ -218,6 +221,9 @@ async function runSync(db: DbClient, entries: VocabEntry[], version: string): Pr
   for (const o of studied) {
     const { article, german } = splitGermanText(o.german_text);
     let target = byKey.get(matchKey(german, article));
+    const loose = byLoose.get(looseKey(german, article)) ?? [];
+    // An old card without umlauts ("die Kuche"): only if exactly one new word can be meant.
+    if (!target && loose.length === 1 && !/[äöü]/i.test(german)) target = loose[0];
     if (!target && !article) {
       const cands = byLemma.get(matchKey(german, null)) ?? [];
       if (cands.length === 1) target = cands[0]; // old item stored without its article
