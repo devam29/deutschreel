@@ -96,6 +96,7 @@ Step 6 testing cost under US$0.01 of Gemini. Two of those calls were on the live
 | Friday only gives short fixed lines | Check **Me → Friday's budget** (cap reached?), then Google AI Studio billing |
 | A new version is broken | Vercel → **Deployments** → the last good one → **⋯** → **Instant Rollback** (the free plan usually allows only the one before). Then tell me |
 | Deployment failed, error mentions `next/font` | Click **Redeploy** (a font download that sometimes fails) |
+| "Deployment was blocked" | The free plan only deploys commits made under your own GitHub account. This project is now set up for that (see section 12) |
 | Deployment failed otherwise | Copy the last 15 lines of the build log to me |
 | Data looks wrong or was lost | **Act within 6 hours:** Neon → **Restore** can go back that far on the free plan ([details](https://neon.com/docs/postgres/backup-restore/history-window)). Tell me first if you are unsure |
 | The app is offline everywhere | Check [vercel-status.com](https://www.vercel-status.com) and [neonstatus.com](https://neonstatus.com) |
@@ -193,4 +194,15 @@ Step 6 testing cost under US$0.01 of Gemini. Two of those calls were on the live
 | `2a7c1b4` | Part 3: ready for Vercel |
 | `d2aebdf` | Part 4: phone app |
 | `e5b4035` | Preview protection, settings copy helper |
-| (this report) | Step 6 report |
+| `4935bdb` | Step 6 report |
+| (latest) | Fix: blocked deployment |
+
+---
+
+## 12. One problem after the first upload, and its fix
+
+The report's first upload was **blocked** by Vercel. The live app kept running on the previous version.
+
+- **Cause:** commits were signed with an email address that GitHub could not link to your account. The free Vercel plan only deploys the account owner's commits. The very first deployment worked because you started it yourself on Vercel.
+- **Fix:** this project (only this one) now signs commits with your GitHub "no-reply" address. Your global git settings are unchanged.
+- **If you ever commit from another computer,** set the same address there, or add your email under GitHub → Settings → Emails.
