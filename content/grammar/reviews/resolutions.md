@@ -43,7 +43,7 @@ All applied, except:
 
 ## Round 2: re-check of 11 topics with rewritten sentences
 
-6 "error" and 12 "minor" flags.
+6 "error" and 13 "minor" flags.
 
 - 4 errors were real, all small, and fixed: the extra-e rule (it does not apply to *lernen*), a
   choice drill where *meine Mitbewohner* was also correct, and two missing accepted answers.
