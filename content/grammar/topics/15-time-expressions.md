@@ -64,8 +64,8 @@ order | 1 | Wir / Montag / treffen / uns / am | We meet on Monday. | Wir treffen
 order | 2 | in / Der / kommt / Zug / fünf / Minuten | The train comes in five minutes. | Der Zug kommt in fünf Minuten.; In fünf Minuten kommt der Zug. | Future: in.
 transform | 2 | Jetzt ist Juli. Der Kurs begann im Mai. → "Der Kurs begann vor …" (months) | The course began two months ago. | Der Kurs begann vor zwei Monaten.; Der Kurs begann vor 2 Monaten. | vor + Dativ plural: Monaten.
 transform | 3 | Die Vorlesung ist Dienstag, 14 Uhr. → Full sentence with am and um. | The lecture is on Tuesday at 2 pm. | Die Vorlesung ist am Dienstag um 14 Uhr.; Am Dienstag um 14 Uhr ist die Vorlesung. | am for the day, um for the time.
-fix | 1 | Wir sehen uns in Samstag. | See you on Saturday. | Wir sehen uns am Samstag. | Day: am.
+fix | 1 | Wir sehen uns in Samstag. | See you on Saturday. | Wir sehen uns am Samstag.; Am Samstag sehen wir uns.; Wir sehen uns Samstag. | Day: am.
 fix | 2 | In 2027 mache ich den Abschluss. | In 2027 I'll graduate. | 2027 mache ich den Abschluss.; Im Jahr 2027 mache ich den Abschluss.; Ich mache 2027 den Abschluss.; Ich mache im Jahr 2027 den Abschluss. | No "in" before a year: 2027 or im Jahr 2027.
-fix | 3 | Ich wohne vor einem Jahr hier. | I've lived here for a year. | Ich wohne seit einem Jahr hier. | Still true: seit.
+fix | 3 | Ich wohne vor einem Jahr hier. | I've lived here for a year. | Ich wohne seit einem Jahr hier.; Seit einem Jahr wohne ich hier.; Ich wohne hier seit einem Jahr. | Still true: seit.
 translate | 2 | The shop opens at half past eight. | - | Der Laden öffnet um halb neun.; Das Geschäft öffnet um halb neun.; Der Laden macht um halb neun auf.; Das Geschäft macht um halb neun auf. | 8:30 = halb neun.
 translate | 3 | In March I have an exam. | - | Im März habe ich eine Prüfung.; Ich habe im März eine Prüfung. | im + month; verb second.

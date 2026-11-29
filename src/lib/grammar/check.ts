@@ -38,6 +38,9 @@ export function plainLetters(s: string): string {
 }
 
 const lowerFirst = (w: string[]) => w.map((x, i) => (i === 0 ? x.charAt(0).toLowerCase() + x.slice(1) : x));
+/** The words, with the first letter of EVERY sentence in small: "… müde. Deshalb …" = "… müde, deshalb …". */
+const sentenceStartsLowered = (text: string) =>
+  text.split(/(?<=[.!?])\s+/).flatMap((sentence) => lowerFirst(words(sentence)));
 const same = (a: string[], b: string[]) => a.length === b.length && a.every((x, i) => x === b[i]);
 
 interface Match {
@@ -167,6 +170,13 @@ export function checkAnswer(drill: Drill, response: DrillResponse): CheckResult 
     .filter((x) => x.m)
     .sort((a, b) => a.m!.note.length - b.m!.note.length)[0];
   if (found) return { correct: true, note: found.m!.note, expected: expectedText(drill, found.c.answer) };
+
+  // Two sentences or one with a comma: both are fine, with the capital that goes with each.
+  if (sentenceStart) {
+    const typedWords = sentenceStartsLowered(response.text ?? '').map(plainLetters);
+    const hit = drill.answers.find((a) => same(typedWords, sentenceStartsLowered(a).map(plainLetters)));
+    if (hit) return { correct: true, note: '', expected: expectedText(drill, hit) };
+  }
 
   // Compare like with like: single words with single words, sentences with sentences.
   const comparable = candidates.filter((c) => drill.type !== 'gap' || (given.length > words(c.answer).length) === (c.w.length > words(c.answer).length));

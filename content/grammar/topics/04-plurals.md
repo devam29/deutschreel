@@ -54,7 +54,7 @@ gap | 3 | die ___ (die Studentin) | the female students | Studentinnen | -in dou
 mc | 1 | Die ___ sind frisch. | The apples are fresh. | *Äpfel; Apfels; Apfeln | der Apfel → die Äpfel.
 mc | 2 | Wir haben zwei ___. | We have two flats. | *Wohnungen; Wohnungs; Wohnunge | -ung adds -en.
 mc | 2 | ___ Häuser sind alt. | The houses are old. | *Die; Das; Der | Every plural takes die.
-mc | 3 | In Zürich gibt es viele ___. | There are many tram stops in Zurich. | *Haltestellen; Haltestelle; Haltestells | -e feminine adds -n.
+mc | 3 | In Zürich gibt es viele ___. | There are many stops in Zurich. | *Haltestellen; Haltestelle; Haltestells | -e feminine adds -n.
 order | 1 | sind / Die / Züge / voll | The trains are full. | Die Züge sind voll.; Voll sind die Züge. | Plural subject: sind.
 order | 2 | drei / Ich / Brötchen / kaufe | I'm buying three rolls. | Ich kaufe drei Brötchen.; Drei Brötchen kaufe ich. | Brötchen keeps its form in the plural.
 transform | 1 | Das Handy ist neu. → Make it plural. | The phones are new. | Die Handys sind neu. | Handy adds -s; the verb becomes sind.

@@ -78,6 +78,14 @@ test('a sentence to complete accepts the whole sentence or just the missing part
   assert.equal(typed(noFrame, 'kam').correct, false);
 });
 
+test('writing two sentences instead of one with a comma is fine', () => {
+  const d = 'transform | 2 | x → deshalb | So I sleep. | Ich bin müde, deshalb schlafe ich. | deshalb.';
+  assert.equal(typed(d, 'Ich bin müde. Deshalb schlafe ich.').correct, true);
+  assert.equal(typed(d, 'ich bin müde. deshalb schlafe ich').correct, true);
+  assert.equal(typed(d, 'Ich bin Müde. Deshalb schlafe ich.').correct, false);
+  assert.equal(typed(d, 'Ich bin müde. Deshalb ich schlafe.').correct, false);
+});
+
 test('only an unmatched translation goes to the judge', () => {
   assert.equal(typed(TRANSLATE, 'Ich nehme die Bahn').needsJudge, true);
   assert.equal(typed(SENTENCE, 'Er ist gekommen').needsJudge, undefined);

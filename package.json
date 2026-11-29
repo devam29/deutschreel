@@ -23,7 +23,8 @@
     "backup": "tsx scripts/backup.ts",
     "restore": "tsx scripts/restore.ts",
     "grammar:check": "tsx scripts/grammar-check.ts",
-    "grammar:review": "tsx scripts/grammar-review.ts"
+    "grammar:review": "tsx scripts/grammar-review.ts",
+    "grammar:sample": "tsx scripts/grammar-sample.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.2.17",

@@ -54,7 +54,7 @@ order | 2 | aber / ich / keine / Zeit / habe | …, but I have no time. | aber i
 order | 3 | trotzdem / sie / gut / schläft | Still she sleeps well. | Trotzdem schläft sie gut.; Sie schläft trotzdem gut. | Position 1: verb next.
 transform | 2 | Ich bin müde. Ich gehe ins Bett. → Join with "deshalb". | I'm tired, so I go to bed. | Ich bin müde, deshalb gehe ich ins Bett. | deshalb + gehe ich.
 transform | 2 | Er lernt viel. Er hat eine Prüfung. → Join with "denn". | He studies a lot because he has an exam. | Er lernt viel, denn er hat eine Prüfung. | denn + normal order.
-fix | 1 | Es regnet, trotzdem ich gehe raus. | It's raining, still I go out. | Es regnet, trotzdem gehe ich raus. | Verb right after trotzdem.
+fix | 1 | Es regnet, trotzdem ich gehe raus. | It's raining, still I go out. | Es regnet, trotzdem gehe ich raus.; Es regnet, ich gehe trotzdem raus. | Verb right after trotzdem.
 fix | 2 | Ich trinke Tee, denn mag ich keinen Kaffee. | I drink tea because I don't like coffee. | Ich trinke Tee, denn ich mag keinen Kaffee. | denn does not move the verb.
 fix | 3 | Wir fahren nicht nach Basel, aber nach Bern. | We're not going to Basel but to Bern. | Wir fahren nicht nach Basel, sondern nach Bern. | Correction after nicht: sondern.
 translate | 2 | I have no time, but I'm coming. | - | Ich habe keine Zeit, aber ich komme. | aber keeps the order.

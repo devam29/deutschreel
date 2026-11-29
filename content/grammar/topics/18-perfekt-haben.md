@@ -61,7 +61,7 @@ order | 2 | du / Hast / Miete / die / bezahlt / ? | Did you pay the rent? | Hast
 order | 3 | haben / Am / Wochenende / wir / aufgeräumt / die / Wohnung | At the weekend we tidied the flat. | Am Wochenende haben wir die Wohnung aufgeräumt.; Wir haben am Wochenende die Wohnung aufgeräumt.; Wir haben die Wohnung am Wochenende aufgeräumt.; Die Wohnung haben wir am Wochenende aufgeräumt. | haben second, Partizip last.
 transform | 2 | Ich schreibe eine E-Mail. → Perfekt. | I wrote an email. | Ich habe eine E-Mail geschrieben. | schreiben → geschrieben.
 transform | 2 | Er kauft ein Velo. → Perfekt. | He bought a bike. | Er hat ein Velo gekauft. | hat + gekauft at the end.
-fix | 1 | Ich habe gemachen die Aufgabe. | I did the task. | Ich habe die Aufgabe gemacht. | gemacht, at the end.
-fix | 2 | Wir haben telefoniert gestern. | We phoned yesterday. | Wir haben gestern telefoniert. | The Partizip goes last.
+fix | 1 | Ich habe gemachen die Aufgabe. | I did the task. | Ich habe die Aufgabe gemacht.; Die Aufgabe habe ich gemacht. | gemacht, at the end.
+fix | 2 | Wir haben telefoniert gestern. | We phoned yesterday. | Wir haben gestern telefoniert.; Gestern haben wir telefoniert. | The Partizip goes last.
 translate | 2 | What did you (du) do yesterday? | - | Was hast du gestern gemacht? | hast … gemacht.
 translate | 3 | I paid the bill. | - | Ich habe die Rechnung bezahlt.; Ich habe die Rechnung gezahlt. | bezahlen: no ge.

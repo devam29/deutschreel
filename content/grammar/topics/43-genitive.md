@@ -59,8 +59,8 @@ order | 2 | ist / Das / das / Zimmer / meines / Bruders | That is my brother's r
 order | 2 | Die / Farbe / des / Hauses / ist / schön | The colour of the house is nice. | Die Farbe des Hauses ist schön.; Schön ist die Farbe des Hauses. | des + Hauses.
 transform | 2 | das Velo von Tom → Use the name with -s. | Tom's bike | Toms Velo | Name + s.
 transform | 3 | das Büro von der Chefin → Use the Genitiv. | the boss's office | das Büro der Chefin | von der → der.
-fix | 1 | Das ist Peter's Tasche. | That is Peter's bag. | Das ist Peters Tasche. | No apostrophe.
+fix | 1 | Das ist Peter's Tasche. | That is Peter's bag. | Das ist Peters Tasche.; Das ist die Tasche von Peter. | No apostrophe.
 fix | 2 | Der Anfang des Kurs ist am Montag. | The start of the course is on Monday. | Der Anfang des Kurses ist am Montag. | Add -es: des Kurses.
-fix | 3 | Während dem Unterrichts schreibe ich mit. | During the lesson I take notes. | Während des Unterrichts schreibe ich mit.; Während des Unterrichtes schreibe ich mit. | während + des.
+fix | 3 | Während dem Unterrichts schreibe ich mit. | During the lesson I take notes. | Während des Unterrichts schreibe ich mit.; Während des Unterrichtes schreibe ich mit.; Ich schreibe während des Unterrichts mit.; Ich schreibe während des Unterrichtes mit. | während + des.
 translate | 2 | That is my flatmate's key. | - | Das ist der Schlüssel meines Mitbewohners.; Das ist der Schlüssel meiner Mitbewohnerin.; Das ist der Schlüssel von meinem Mitbewohner.; Das ist der Schlüssel von meiner Mitbewohnerin. | Genitiv or von + Dativ.
 translate | 3 | During the holidays I'm in India. | - | Während der Ferien bin ich in Indien.; In den Ferien bin ich in Indien.; Während des Urlaubs bin ich in Indien.; Im Urlaub bin ich in Indien. | während + Genitiv.

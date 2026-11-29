@@ -63,6 +63,6 @@ transform | 2 | Der Bus ist langsam. Der Zug ist nicht so langsam. → "Der Bus 
 transform | 3 | Die Mensa ist billig. Nichts ist billiger. → "Die Mensa ist am …" | The canteen is the cheapest. | Die Mensa ist am billigsten. | am + -sten.
 fix | 1 | Das ist mehr billig. | That is cheaper. | Das ist billiger. | No mehr: billiger.
 fix | 2 | Er läuft schneller wie ich. | He runs faster than me. | Er läuft schneller als ich. | than = als.
-fix | 3 | Heute ist es warmer als gestern. | Today it is warmer than yesterday. | Heute ist es wärmer als gestern. | warm → wärmer.
+fix | 3 | Heute ist es warmer als gestern. | Today it is warmer than yesterday. | Heute ist es wärmer als gestern.; Es ist heute wärmer als gestern. | warm → wärmer.
 translate | 2 | The tram is cheaper than a taxi. | - | Das Tram ist billiger als ein Taxi.; Die Tram ist billiger als ein Taxi.; Das Tram ist günstiger als ein Taxi.; Die Tram ist günstiger als ein Taxi.; Die Straßenbahn ist billiger als ein Taxi. | -er + als.
 translate | 3 | I like cooking most. | - | Ich koche am liebsten.; Am liebsten koche ich. | gern → am liebsten.

@@ -60,7 +60,7 @@ transform | 2 | Es regnet. Ich nehme das Velo. → Start with "Obwohl …" | Alt
 transform | 2 | Ich gehe, obwohl ich müde bin. → "Ich bin müde. …" with trotzdem | I'm tired. Still I'm going. | Ich bin müde. Trotzdem gehe ich.; Ich bin müde, trotzdem gehe ich. | trotzdem + verb.
 transform | 3 | Obwohl es schneit, fahren die Züge. → Use "trotz" + "der Schnee". | Despite the snow the trains run. | Trotz des Schnees fahren die Züge.; Die Züge fahren trotz des Schnees. | trotz + Genitiv.
 fix | 1 | Ich komme, obwohl ich habe wenig Zeit. | I'm coming although I have little time. | Ich komme, obwohl ich wenig Zeit habe. | Verb to the end.
-fix | 2 | Er ist reich, trotzdem er lebt einfach. | He is rich, yet he lives simply. | Er ist reich, trotzdem lebt er einfach. | Verb right after trotzdem.
-fix | 3 | Trotzdem es kalt ist, schwimmt sie im See. | Although it's cold, she swims in the lake. | Obwohl es kalt ist, schwimmt sie im See. | Subordinate clause: obwohl.
+fix | 2 | Er ist reich, trotzdem er lebt einfach. | He is rich, yet he lives simply. | Er ist reich, trotzdem lebt er einfach.; Er ist reich, er lebt trotzdem einfach. | Verb right after trotzdem.
+fix | 3 | Trotzdem es kalt ist, schwimmt sie im See. | Although it's cold, she swims in the lake. | Obwohl es kalt ist, schwimmt sie im See.; Sie schwimmt im See, obwohl es kalt ist. | Subordinate clause: obwohl.
 translate | 2 | Although it is expensive, I'm buying it. | - | Obwohl es teuer ist, kaufe ich es. | obwohl … ist, kaufe ich.
 translate | 3 | The flat is small. Still I like it. | - | Die Wohnung ist klein. Trotzdem gefällt sie mir.; Die Wohnung ist klein. Trotzdem mag ich sie.; Die Wohnung ist klein, trotzdem gefällt sie mir.; Die Wohnung ist klein, trotzdem mag ich sie. | trotzdem + verb.

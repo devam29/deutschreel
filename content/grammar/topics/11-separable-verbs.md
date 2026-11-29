@@ -60,6 +60,6 @@ transform | 2 | Ich muss die Wohnung aufräumen. → Without "muss". | I tidy th
 transform | 2 | Er holt das Paket ab. → With "Er muss …" | He has to pick up the parcel. | Er muss das Paket abholen. | After muss the verb is whole.
 fix | 1 | Ich anrufe die Verwaltung. | I'm calling the management. | Ich rufe die Verwaltung an. | Split: rufe … an.
 fix | 2 | Wann du stehst auf? | When do you get up? | Wann stehst du auf? | Verb after wann; auf at the end.
-fix | 3 | Der Bus fährt ab um acht Uhr. | The bus leaves at eight. | Der Bus fährt um acht Uhr ab. | The prefix belongs at the very end.
+fix | 3 | Der Bus fährt ab um acht Uhr. | The bus leaves at eight. | Der Bus fährt um acht Uhr ab.; Um acht Uhr fährt der Bus ab. | The prefix belongs at the very end.
 translate | 2 | The train arrives at six. | - | Der Zug kommt um sechs Uhr an.; Der Zug kommt um sechs an.; Der Zug kommt um 6 Uhr an. | ankommen: an at the end.
 translate | 3 | I shop at Migros. | - | Ich kaufe bei Migros ein.; Ich kaufe in der Migros ein.; Ich gehe bei Migros einkaufen.; Ich gehe in die Migros einkaufen. | einkaufen splits: kaufe … ein.

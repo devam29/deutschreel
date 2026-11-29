@@ -59,8 +59,8 @@ order | 2 | Wenn / ich / du / wäre | If I were you | Wenn ich du wäre | Verb l
 order | 3 | Wenn / ich / Zeit / hätte / , / würde / ich / kommen | If I had time, I would come. | Wenn ich Zeit hätte, würde ich kommen.; Ich würde kommen, wenn ich Zeit hätte. | Verb last, then verb first.
 transform | 2 | Ich habe kein Velo. → "Wenn ich ein Velo …, würde ich damit fahren." Write the whole sentence. | If I had a bike, I'd ride it. | Wenn ich ein Velo hätte, würde ich damit fahren. | haben → hätte.
 transform | 3 | Er ist nicht hier. Er hilft uns nicht. → Start with "Wenn er hier wäre, …" | If he were here, he would help us. | Wenn er hier wäre, würde er uns helfen. | würde + helfen.
-fix | 1 | Wenn ich Zeit habe, würde ich mehr lesen. | If I had time, I'd read more. | Wenn ich Zeit hätte, würde ich mehr lesen. | Unreal: hätte.
+fix | 1 | Wenn ich Zeit habe, würde ich mehr lesen. | If I had time, I'd read more. | Wenn ich Zeit hätte, würde ich mehr lesen.; Wenn ich Zeit habe, lese ich mehr. | Unreal: hätte.
 fix | 2 | Wenn ich reich wäre, ich würde nicht arbeiten. | If I were rich, I wouldn't work. | Wenn ich reich wäre, würde ich nicht arbeiten. | Verb after the comma.
-fix | 3 | Wenn er würde hier sein, wäre ich froh. | If he were here, I'd be glad. | Wenn er hier wäre, wäre ich froh. | sein → wäre.
+fix | 3 | Wenn er würde hier sein, wäre ich froh. | If he were here, I'd be glad. | Wenn er hier wäre, wäre ich froh.; Ich wäre froh, wenn er hier wäre. | sein → wäre.
 translate | 2 | If I had more time, I would cook. | - | Wenn ich mehr Zeit hätte, würde ich kochen. | hätte … würde.
 translate | 3 | If I were you (du), I would stay. | - | Wenn ich du wäre, würde ich bleiben.; An deiner Stelle würde ich bleiben. | wäre … würde.

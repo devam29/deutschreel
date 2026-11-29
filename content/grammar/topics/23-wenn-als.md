@@ -58,8 +58,8 @@ order | 2 | als / ich / in / Delhi / wohnte | …when I lived in Delhi. | als ic
 order | 3 | Wenn / es / regnet / , / nehme / ich / den / Bus | When it rains, I take the bus. | Wenn es regnet, nehme ich den Bus.; Ich nehme den Bus, wenn es regnet. | Verb, comma, verb.
 transform | 2 | Ich habe frei. Ich gehe an den See. → Start with "Wenn …" | When I'm free, I go to the lake. | Wenn ich frei habe, gehe ich an den See. | Verb at the end, then verb.
 transform | 3 | Ich kam an. Es war spät. → Start with "Als …" | When I arrived, it was late. | Als ich ankam, war es spät. | ankam together, then war.
-fix | 1 | Wann ich Hunger habe, esse ich einen Apfel. | When I'm hungry, I eat an apple. | Wenn ich Hunger habe, esse ich einen Apfel. | Not a question: wenn.
+fix | 1 | Wann ich Hunger habe, esse ich einen Apfel. | When I'm hungry, I eat an apple. | Wenn ich Hunger habe, esse ich einen Apfel.; Ich esse einen Apfel, wenn ich Hunger habe. | Not a question: wenn.
 fix | 2 | Wenn ich gestern aufstand, schneite es. | When I got up yesterday, it was snowing. | Als ich gestern aufstand, schneite es. | One past moment: als.
-fix | 3 | Wenn ich Zeit habe, ich rufe dich an. | If I have time, I'll call you. | Wenn ich Zeit habe, rufe ich dich an. | Verb right after the comma.
+fix | 3 | Wenn ich Zeit habe, ich rufe dich an. | If I have time, I'll call you. | Wenn ich Zeit habe, rufe ich dich an.; Ich rufe dich an, wenn ich Zeit habe. | Verb right after the comma.
 translate | 2 | When are you (du) coming? | - | Wann kommst du? | A direct question: wann.
 translate | 3 | If the weather is good, we'll hike. | - | Wenn das Wetter gut ist, wandern wir.; Wenn das Wetter schön ist, wandern wir.; Wenn das Wetter gut ist, gehen wir wandern.; Wenn das Wetter schön ist, gehen wir wandern. | wenn clause first: verb, verb.

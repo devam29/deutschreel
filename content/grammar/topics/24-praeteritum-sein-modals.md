@@ -63,6 +63,6 @@ order | 3 | konnte / Gestern / ich / nicht / kommen | Yesterday I couldn't come.
 transform | 2 | Ich bin heute in Basel. → Past with "gestern". | Yesterday I was in Basel. | Ich war gestern in Basel.; Gestern war ich in Basel. | bin → war.
 transform | 2 | Er will nach Hause gehen. → Past. | He wanted to go home. | Er wollte nach Hause gehen. | will → wollte.
 fix | 1 | Wir waren keine Zeit. | We had no time. | Wir hatten keine Zeit. | Time uses haben: hatten.
-fix | 2 | Ich könnte gestern nicht lernen. | I couldn't study yesterday. | Ich konnte gestern nicht lernen. | The past is konnte (könnte means "could/would be able").
+fix | 2 | Ich könnte gestern nicht lernen. | I couldn't study yesterday. | Ich konnte gestern nicht lernen.; Gestern konnte ich nicht lernen. | The past is konnte (könnte means "could/would be able").
 translate | 2 | I had a lot of time. | - | Ich hatte viel Zeit. | ich hatte.
 translate | 3 | We had to change in Olten. | - | Wir mussten in Olten umsteigen. | mussten + infinitive at the end.

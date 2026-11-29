@@ -61,6 +61,6 @@ transform | 2 | Ich nehme das Tram. → "Ich fahre mit …" | I go by tram. | Ic
 transform | 3 | Der Arzt wartet. Ich gehe hin. → "Ich gehe …" with zu. | I go to the doctor. | Ich gehe zum Arzt. | zu dem = zum.
 fix | 1 | Ich fahre mit die Bahn. | I go by train. | Ich fahre mit der Bahn. | die Bahn → der.
 fix | 2 | Er arbeitet bei die Migros. | He works at Migros. | Er arbeitet bei der Migros. | bei + der.
-fix | 3 | Ich gehe nach die Bank. | I'm going to the bank. | Ich gehe zur Bank.; Ich gehe zu der Bank. | A building: zu (zur).
+fix | 3 | Ich gehe nach die Bank. | I'm going to the bank. | Ich gehe zur Bank.; Ich gehe zu der Bank.; Ich gehe in die Bank. | A building: zu (zur).
 translate | 2 | I live with a friend. | - | Ich wohne bei einem Freund.; Ich wohne bei einer Freundin.; Ich wohne mit einem Freund zusammen.; Ich wohne mit einer Freundin zusammen.; Ich wohne mit einem Freund.; Ich wohne mit einer Freundin. | bei or mit + Dativ.
 translate | 3 | After work I go home. | - | Nach der Arbeit gehe ich nach Hause.; Ich gehe nach der Arbeit nach Hause. | nach + der Arbeit, nach Hause.

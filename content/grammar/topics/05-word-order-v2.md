@@ -58,8 +58,8 @@ order | 3 | ich / Am / Wochenende / in / wandere / den / Bergen | At the weekend
 transform | 1 | Ich arbeite heute. → Start with "Heute …" | Today I work. | Heute arbeite ich. | The subject moves behind the verb.
 transform | 2 | Wir kaufen am Samstag ein. → Start with "Am Samstag …" | On Saturday we shop. | Am Samstag kaufen wir ein. | Verb second, subject third.
 transform | 3 | Der Zug ist in Bern voll. → Start with "In Bern …" | In Bern the train is full. | In Bern ist der Zug voll. | Place first, then the verb.
-fix | 1 | Morgen ich habe Zeit. | Tomorrow I have time. | Morgen habe ich Zeit. | Verb second.
-fix | 2 | Am Abend wir kochen zusammen. | In the evening we cook together. | Am Abend kochen wir zusammen. | Verb second.
-fix | 3 | In der Schweiz man spricht vier Sprachen. | In Switzerland four languages are spoken. | In der Schweiz spricht man vier Sprachen. | The verb follows the place.
+fix | 1 | Morgen ich habe Zeit. | Tomorrow I have time. | Morgen habe ich Zeit.; Ich habe morgen Zeit. | Verb second.
+fix | 2 | Am Abend wir kochen zusammen. | In the evening we cook together. | Am Abend kochen wir zusammen.; Wir kochen am Abend zusammen. | Verb second.
+fix | 3 | In der Schweiz man spricht vier Sprachen. | In Switzerland four languages are spoken. | In der Schweiz spricht man vier Sprachen.; Man spricht in der Schweiz vier Sprachen. | The verb follows the place.
 translate | 2 | Tomorrow I'm going to Bern. | - | Morgen fahre ich nach Bern.; Ich fahre morgen nach Bern. | Verb second.
 translate | 3 | On Friday we are cooking in the flat. | - | Am Freitag kochen wir in der Wohnung.; Wir kochen am Freitag in der Wohnung.; Am Freitag kochen wir in der WG.; Wir kochen am Freitag in der WG. | Verb second; time before place.
