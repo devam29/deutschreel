@@ -3397,5 +3397,797 @@
   "klein",
   "mieten",
   "wohnung"
+ ],
+ "relative-clauses-dative.e8a334d3": [
+  "freund",
+  "helfen",
+  "sich-anziehen",
+  "umziehen"
+ ],
+ "relative-clauses-dative.78e3a43d": [
+  "aufstehen",
+  "danken",
+  "frau",
+  "nett"
+ ],
+ "relative-clauses-dative.ee2ee98a": [
+  "aufstehen",
+  "ruhig",
+  "schlafen",
+  "zimmer"
+ ],
+ "relative-clauses-dative.588cffe7": [
+  "arbeiten",
+  "jung",
+  "kollege",
+  "mitbringen"
+ ],
+ "relative-clauses-dative.fee88383": [
+  "arbeiten",
+  "aufstehen",
+  "firma",
+  "gross"
+ ],
+ "relative-clauses-dative.834c40f9": [
+  "aufstehen",
+  "beginnen",
+  "verspaetung",
+  "warten",
+  "zug"
+ ],
+ "relative-clauses-dative.897ccf42": [
+  "aufstehen",
+  "sich-interessieren",
+  "thema"
+ ],
+ "relative-clauses-dative.dc337131": [
+  "aufstehen",
+  "auto",
+  "chef",
+  "hoeren",
+  "mann",
+  "meinen"
+ ],
+ "relative-clauses-dative.9f2a917b": [
+  "aufstehen",
+  "stadt",
+  "teuer",
+  "wohnen"
+ ],
+ "relative-clauses-dative.b566f289": [
+  "antworten",
+  "leute",
+  "schreiben"
+ ],
+ "relative-clauses-dative.2028816d": [
+  "aufstehen",
+  "wohnen",
+  "wohnung"
+ ],
+ "relative-clauses-dative.aa76a7c8": [
+  "mitbringen",
+  "reisen"
+ ],
+ "relative-clauses-dative.58736ecb": [
+  "lernen"
+ ],
+ "relative-clauses-dative.edead944": [
+  "aufstehen",
+  "helfen",
+  "kollege"
+ ],
+ "relative-clauses-dative.4713abe2": [
+  "aufstehen",
+  "klein",
+  "wohnen",
+  "wohnung"
+ ],
+ "relative-clauses-dative.3563b625": [
+  "alt",
+  "aufstehen",
+  "helfen",
+  "nachbar"
+ ],
+ "relative-clauses-dative.0f564c22": [
+  "ausmachen",
+  "freund",
+  "kochen",
+  "kommen",
+  "mitbringen"
+ ],
+ "relative-clauses-dative.48808602": [
+  "aufstehen",
+  "haus",
+  "neu",
+  "wohnen"
+ ],
+ "relative-clauses-dative.c7d0f77b": [
+  "aufstehen",
+  "frau",
+  "helfen",
+  "meinen",
+  "nachbarin"
+ ],
+ "relative-clauses-dative.d80d75f4": [
+  "arbeiten",
+  "freundlich",
+  "leute",
+  "mensch",
+  "mitbringen",
+  "nett"
+ ],
+ "um-zu-damit.9ae861ab": [
+  "bestehen",
+  "lernen",
+  "pruefung",
+  "umziehen",
+  "viel",
+  "zumachen"
+ ],
+ "um-zu-damit.234a5f97": [
+  "hoeren",
+  "laut",
+  "sprechen"
+ ],
+ "um-zu-damit.9d7cde22": [
+  "besuchen",
+  "fahren",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.0c892d10": [
+  "gehen",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.9de24e40": [
+  "erklaeren",
+  "verstehen"
+ ],
+ "um-zu-damit.d1ef0192": [
+  "brauchen",
+  "geld",
+  "reise"
+ ],
+ "um-zu-damit.d0870630": [
+  "aufstehen",
+  "frueh",
+  "puenktlich",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.e2b706fb": [
+  "adresse",
+  "finden",
+  "schicken",
+  "umziehen",
+  "weg-2"
+ ],
+ "um-zu-damit.10c52d2b": [
+  "ch-velo",
+  "einkaufen",
+  "kaufen",
+  "sparen",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.e4a2d591": [
+  "arbeiten",
+  "aufstehen",
+  "bezahlen",
+  "miete",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.7bbdc508": [
+  "lernen",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.d4690b09": [
+  "verstehen"
+ ],
+ "um-zu-damit.6098bb81": [
+  "bleiben",
+  "joggen",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.9dcbe448": [
+  "reisen",
+  "sparen",
+  "umziehen",
+  "wollen",
+  "zumachen"
+ ],
+ "um-zu-damit.f1c66211": [
+  "anbieten",
+  "anrufen",
+  "bescheid",
+  "sollen",
+  "weiss",
+  "wissen"
+ ],
+ "um-zu-damit.36859485": [
+  "bibliothek",
+  "gehen",
+  "lernen",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.fcec1011": [
+  "fenster",
+  "frisch",
+  "herein",
+  "kommen",
+  "oeffnen",
+  "umziehen"
+ ],
+ "um-zu-damit.c2432652": [
+  "aufraeumen",
+  "frueher",
+  "kommen",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.74e31eee": [
+  "arbeiten",
+  "koennen",
+  "lernen",
+  "umziehen",
+  "zumachen"
+ ],
+ "um-zu-damit.4a9767bc": [
+  "langsam",
+  "sprechen",
+  "verstehen"
+ ],
+ "obwohl-trotzdem.89d17eb6": [
+  "lernen",
+  "muede"
+ ],
+ "obwohl-trotzdem.f7b1072a": [
+  "aufstehen",
+  "gehen",
+  "kalt"
+ ],
+ "obwohl-trotzdem.6338bbce": [
+  "fahren",
+  "regen"
+ ],
+ "obwohl-trotzdem.d56d26fc": [
+  "arbeiten",
+  "beginnen",
+  "geld",
+  "viel"
+ ],
+ "obwohl-trotzdem.4b2d5f24": [
+  "beginnen",
+  "kommen",
+  "zeit"
+ ],
+ "obwohl-trotzdem.24f16d82": [
+  "gut",
+  "schlafen"
+ ],
+ "obwohl-trotzdem.0de4c642": [
+  "aufstehen",
+  "beginnen",
+  "hunger"
+ ],
+ "obwohl-trotzdem.6701ce94": [
+  "bus",
+  "puenktlich",
+  "spaet"
+ ],
+ "obwohl-trotzdem.b16777d8": [
+  "feiern",
+  "pruefung"
+ ],
+ "obwohl-trotzdem.32bc025e": [
+  "aufstehen",
+  "lernen",
+  "spaet"
+ ],
+ "obwohl-trotzdem.c60053c3": [
+  "aufstehen",
+  "krank"
+ ],
+ "obwohl-trotzdem.0a0519f7": [
+  "bleiben"
+ ],
+ "obwohl-trotzdem.0ebcda66": [
+  "ch-velo",
+  "nehmen",
+  "regnen"
+ ],
+ "obwohl-trotzdem.a391935b": [
+  "gehen",
+  "muede"
+ ],
+ "obwohl-trotzdem.58e0539d": [
+  "fahren",
+  "schnee",
+  "schneien",
+  "zug"
+ ],
+ "obwohl-trotzdem.6e95e764": [
+  "kommen",
+  "zeit"
+ ],
+ "obwohl-trotzdem.d461f374": [
+  "aufstehen",
+  "einfach",
+  "leben",
+  "reich"
+ ],
+ "obwohl-trotzdem.4c6dfd5e": [
+  "aufstehen",
+  "kalt",
+  "schwimmen",
+  "see"
+ ],
+ "obwohl-trotzdem.6b0d8cc9": [
+  "aufstehen",
+  "einkaufen",
+  "teuer"
+ ],
+ "obwohl-trotzdem.c6ebf23b": [
+  "aufstehen",
+  "gefallen",
+  "klein",
+  "moegen",
+  "wohnung"
+ ],
+ "two-part-connectors.8e7b4445": [
+  "durst",
+  "hunger"
+ ],
+ "two-part-connectors.69f047d3": [
+  "bus",
+  "ch-tram",
+  "nehmen"
+ ],
+ "two-part-connectors.945600a8": [
+  "aufstehen",
+  "lustig",
+  "nett",
+  "nur"
+ ],
+ "two-part-connectors.64fe0023": [
+  "sprechen"
+ ],
+ "two-part-connectors.9aa8b1d2": [
+  "nervoes",
+  "warten"
+ ],
+ "two-part-connectors.6ec2eb19": [
+  "aufstehen",
+  "klein",
+  "schoen",
+  "wohnung"
+ ],
+ "two-part-connectors.27e70b57": [
+  "kaffee",
+  "tee",
+  "trinken"
+ ],
+ "two-part-connectors.50b384e0": [
+  "besser",
+  "sprechen",
+  "ueben"
+ ],
+ "two-part-connectors.db36bbcc": [
+  "aufstehen",
+  "bus",
+  "puenktlich",
+  "zug"
+ ],
+ "two-part-connectors.42ad7791": [
+  "aufstehen",
+  "hoch",
+  "miete",
+  "sparen"
+ ],
+ "two-part-connectors.8b26b035": [
+  "heute",
+  "morgen"
+ ],
+ "two-part-connectors.61744a84": [
+  "lesen",
+  "verstehen"
+ ],
+ "two-part-connectors.a40ef711": [
+  "lust",
+  "zeit"
+ ],
+ "two-part-connectors.35355952": [
+  "auto",
+  "ch-velo",
+  "einkaufen"
+ ],
+ "two-part-connectors.3f903499": [
+  "aufstehen",
+  "schlafen"
+ ],
+ "two-part-connectors.2ca1119b": [
+  "dienstag",
+  "kommen",
+  "montag"
+ ],
+ "two-part-connectors.11ceac5b": [
+  "backen",
+  "kochen",
+  "koennen"
+ ],
+ "two-part-connectors.4764b6fc": [
+  "bleiben",
+  "frueher",
+  "koennen",
+  "kommen"
+ ],
+ "two-part-connectors.157d0a95": [
+  "sprechen"
+ ],
+ "two-part-connectors.4e3386c1": [
+  "besser",
+  "frueher"
+ ],
+ "konjunktiv-wishes.60c011fd": [
+  "kommen",
+  "zeit"
+ ],
+ "konjunktiv-wishes.ed903f02": [
+  "reich",
+  "reisen"
+ ],
+ "konjunktiv-wishes.0995a786": [
+  "anbieten",
+  "arzt",
+  "gehen",
+  "stelle"
+ ],
+ "konjunktiv-wishes.40efc8af": [
+  "kochen",
+  "koennen",
+  "zusammen"
+ ],
+ "konjunktiv-wishes.423805d0": [
+  "gern",
+  "wohnen"
+ ],
+ "konjunktiv-wishes.f5910ff9": [
+  "kochen",
+  "muessen"
+ ],
+ "konjunktiv-wishes.2b8135a5": [
+  "auto",
+  "einkaufen",
+  "fahren"
+ ],
+ "konjunktiv-wishes.21384f7c": [
+  "gehen",
+  "schoen",
+  "wetter"
+ ],
+ "konjunktiv-wishes.4c7ff15a": [
+  "geld",
+  "nur"
+ ],
+ "konjunktiv-wishes.57017028": [
+  "besser",
+  "lernen"
+ ],
+ "konjunktiv-wishes.1440dcfc": [
+  "gern",
+  "mitkommen"
+ ],
+ "konjunktiv-wishes.bf5a147d": [],
+ "konjunktiv-wishes.5e2b44b8": [
+  "kommen",
+  "zeit"
+ ],
+ "konjunktiv-wishes.d791d11b": [
+  "ch-velo",
+  "einkaufen",
+  "fahren"
+ ],
+ "konjunktiv-wishes.8630d805": [
+  "aufstehen",
+  "helfen"
+ ],
+ "konjunktiv-wishes.e4237f06": [
+  "lesen",
+  "zeit"
+ ],
+ "konjunktiv-wishes.02c421de": [
+  "arbeiten",
+  "reich"
+ ],
+ "konjunktiv-wishes.ce9ba2f4": [
+  "froh"
+ ],
+ "konjunktiv-wishes.f4710509": [
+  "kochen",
+  "zeit"
+ ],
+ "konjunktiv-wishes.5a99d9fa": [
+  "anbieten",
+  "bleiben",
+  "stelle"
+ ],
+ "praeteritum-regular.fc5e1d04": [
+  "wohnen"
+ ],
+ "praeteritum-regular.48a0aa8a": [
+  "fahren"
+ ],
+ "praeteritum-regular.fd2a6efb": [
+  "lange"
+ ],
+ "praeteritum-regular.84fb4018": [
+  "mitkommen",
+  "puenktlich",
+  "zug"
+ ],
+ "praeteritum-regular.efa23c79": [
+  "antwort"
+ ],
+ "praeteritum-regular.33852194": [
+  "einkaufen",
+  "kaffee",
+  "mitbringen"
+ ],
+ "praeteritum-regular.5912bc15": [
+  "weg-2"
+ ],
+ "praeteritum-regular.987a564a": [
+  "gehen",
+  "umziehen"
+ ],
+ "praeteritum-regular.ff95d71a": [
+  "film",
+  "sehen"
+ ],
+ "praeteritum-regular.d4eec9bc": [
+  "frage",
+  "sich-vorstellen",
+  "stellen",
+  "student"
+ ],
+ "praeteritum-regular.edf3aeb0": [
+  "bus",
+  "fahren",
+  "mitnehmen",
+  "nehmen"
+ ],
+ "praeteritum-regular.aa9c393c": [
+  "zumachen"
+ ],
+ "praeteritum-regular.c9398b79": [
+  "anbieten",
+  "mitkommen",
+  "spaet",
+  "zug"
+ ],
+ "praeteritum-regular.bf4c0329": [
+  "beginnen",
+  "einkaufen",
+  "mieten",
+  "zimmer"
+ ],
+ "praeteritum-regular.f3fc5002": [
+  "aufstehen",
+  "fahren"
+ ],
+ "praeteritum-regular.d0ba3e98": [
+  "denken",
+  "lange"
+ ],
+ "praeteritum-regular.663203a4": [
+  "kommen",
+  "mitkommen",
+  "umziehen"
+ ],
+ "praeteritum-regular.d2e932cf": [
+  "aufgabe",
+  "machen"
+ ],
+ "praeteritum-regular.7ecf1e44": [],
+ "praeteritum-regular.d64d3002": [
+  "einkaufen",
+  "wohnung"
+ ],
+ "passive.30855e9c": [
+  "buero",
+  "geoeffnet",
+  "umziehen"
+ ],
+ "passive.a9965228": [
+  "sprechen"
+ ],
+ "passive.749841db": [
+  "liefern",
+  "morgen",
+  "paket"
+ ],
+ "passive.a21744a5": [
+  "ch-lift",
+  "gestern",
+  "reparieren"
+ ],
+ "passive.c96c6574": [
+  "keller",
+  "sich-waschen",
+  "waesche"
+ ],
+ "passive.5d52681a": [
+  "formular",
+  "muessen",
+  "unterschreiben"
+ ],
+ "passive.0f954cc7": [
+  "anrufen",
+  "chef"
+ ],
+ "passive.ea3e334c": [
+  "aufstehen",
+  "beginnen",
+  "putzen",
+  "zimmer"
+ ],
+ "passive.e129682a": [
+  "bezahlen",
+  "rechnung",
+  "wann"
+ ],
+ "passive.24df3ed6": [
+  "brief",
+  "schicken"
+ ],
+ "passive.68ee6f79": [
+  "getrennt",
+  "muell",
+  "muessen"
+ ],
+ "passive.eedf5d9d": [
+  "auto",
+  "reparieren"
+ ],
+ "passive.8d12e4f2": [],
+ "passive.e74d9b4a": [
+  "bezahlen",
+  "miete",
+  "muessen"
+ ],
+ "passive.57b24285": [
+  "kueche",
+  "putzen"
+ ],
+ "passive.d2bb9f58": [
+  "beginnen",
+  "finden",
+  "schluessel"
+ ],
+ "passive.b8f9e53e": [
+  "backen",
+  "kuchen"
+ ],
+ "passive.423c03a9": [
+  "fenster",
+  "putzen"
+ ],
+ "passive.a8726249": [
+  "aufmachen",
+  "geoeffnet",
+  "geschaeft",
+  "laden",
+  "uhr",
+  "umziehen"
+ ],
+ "passive.a432ab49": [
+  "gestern",
+  "liefern",
+  "paket"
+ ],
+ "genitive.85d434f0": [
+  "aufstehen",
+  "ende",
+  "film",
+  "traurig"
+ ],
+ "genitive.9f676dce": [
+  "aufstehen",
+  "offen",
+  "tuer",
+  "wohnung"
+ ],
+ "genitive.0f49e6c2": [
+  "aufstehen",
+  "name"
+ ],
+ "genitive.81cf911d": [
+  "aufstehen",
+  "ch-velo",
+  "rot"
+ ],
+ "genitive.eda68953": [
+  "aufstehen",
+  "ausmachen",
+  "handy",
+  "pruefung"
+ ],
+ "genitive.6e8b3ea8": [
+  "adresse",
+  "aufstehen",
+  "neu",
+  "vermieter"
+ ],
+ "genitive.49c91b44": [
+  "bleiben",
+  "weg-2",
+  "wetter"
+ ],
+ "genitive.5224753b": [
+  "aufstehen",
+  "auto",
+  "chef"
+ ],
+ "genitive.ff4d7ea3": [
+  "aufstehen",
+  "meinung",
+  "student",
+  "wichtig"
+ ],
+ "genitive.8c1b85ef": [
+  "aufstehen",
+  "ch-billett",
+  "hoch",
+  "preis"
+ ],
+ "genitive.5792d7a2": [
+  "fahren",
+  "weg-2",
+  "zug"
+ ],
+ "genitive.8aee945d": [
+  "aufstehen",
+  "bruder",
+  "zimmer"
+ ],
+ "genitive.c8c6e025": [
+  "aufstehen",
+  "farbe",
+  "schoen"
+ ],
+ "genitive.f4ac1579": [
+  "ch-velo"
+ ],
+ "genitive.ccad732f": [
+  "buero",
+  "chefin"
+ ],
+ "genitive.69d6f4a2": [
+  "aufstehen",
+  "tasche"
+ ],
+ "genitive.19bb59a3": [
+  "anfang",
+  "aufstehen",
+  "kurs",
+  "montag"
+ ],
+ "genitive.750d7946": [
+  "mitbringen",
+  "schreiben",
+  "unterricht"
+ ],
+ "genitive.d3a63a8f": [
+  "aufstehen",
+  "schluessel"
+ ],
+ "genitive.4ebd243f": [
+  "ferien",
+  "urlaub"
  ]
 }
