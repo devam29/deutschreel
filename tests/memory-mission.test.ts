@@ -229,3 +229,17 @@ test('one-time pull: recently learned words due later than tomorrow come back to
   assert.equal(await pullRecentWords(db, NOW), null, 'only once');
   await db.close();
 });
+
+test('one-time pull: today’s mission is rebuilt only if nothing in it is answered', async () => {
+  for (const [started, left] of [[false, 0], [true, 1]] as const) {
+    const db = await createTestDb();
+    const unit = await addUnit(db, 'A1.1', 1);
+    const id = await noun(db, unit, 'Heute', 'today');
+    await savedMission(db, TODAY, [{ kind: 'new', word: card(id), canFastTrack: true }], [started ? got : null]);
+    await db.query(`UPDATE missions SET current_index = $1, completed_at = NULL WHERE mission_date = $2`, [started ? 1 : 0, TODAY]);
+    await pullRecentWords(db, NOW);
+    const rows = await db.query(`SELECT id FROM missions WHERE mission_date = $1`, [TODAY]);
+    assert.equal(rows.rows.length, left, started ? 'a started mission stays' : 'an untouched one goes');
+    await db.close();
+  }
+});

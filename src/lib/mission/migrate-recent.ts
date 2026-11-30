@@ -7,6 +7,8 @@ import { newWordsOf, type PastMission } from './sleep';
  * last 3 days were scheduled with the old, long gaps. Any of them due later than
  * the start of tomorrow is pulled to tomorrow, and climbs the new steps from there.
  * Words the level check marked as known are not in any mission, so they stay.
+ * Today's mission, if the old version built it and nothing is answered yet, is
+ * thrown away so the next visit builds one with the new rules.
  */
 
 export const PULL_KEY = 'recent_words_pulled_v1';
@@ -24,6 +26,7 @@ export async function pullRecentWords(db: DbClient, now: Date = new Date()): Pro
       `SELECT mission_date, steps_json, results_json FROM missions WHERE mission_date >= $1 ORDER BY mission_date`,
       [addDays(today, -PULL_DAYS)]
     );
+    await tx.query(`DELETE FROM missions WHERE mission_date = $1 AND current_index = 0 AND completed_at IS NULL`, [today]);
     const ids = new Set<number>();
     for (const m of missions.rows) {
       for (const id of newWordsOf(m)) ids.add(id);
