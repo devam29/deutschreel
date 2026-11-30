@@ -6,9 +6,9 @@ export function PracticeGrid() {
   return (
     <>
       <PageHeader title="Practice" subtitle="Free play. Pick anything you like." />
-      <ul className="grid grid-cols-2 gap-3 px-5">
+      <ul className="grid grid-cols-2 gap-3 px-5 desk:grid-cols-3 desk:gap-4 desk:px-8">
         {PRACTICE_SECTIONS.map(({ slug, title, description, Icon, tint, shadow }) => (
-          <li key={slug} className={slug === 'reels' ? 'col-span-2' : undefined}>
+          <li key={slug} className={slug === 'reels' ? 'col-span-2 desk:col-span-3' : undefined}>
             <Link
               href={`/practice/${slug}`}
               className="flex h-full min-h-[132px] flex-col justify-between gap-3 rounded-[22px] p-4 text-ink transition-transform active:translate-y-[4px]"

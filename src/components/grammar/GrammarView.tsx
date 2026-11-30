@@ -81,9 +81,9 @@ function Overview() {
       {!data ? (
         <Waiting error={error} retry={() => void load()} />
       ) : (
-        <div className="flex flex-col gap-4 px-5 pb-8">
+        <div className="flex flex-col gap-4 px-5 pb-8 desk:grid desk:grid-cols-2 desk:items-start desk:gap-x-8 desk:px-8">
           {here && (
-            <PressButton href={topicHref(here.id)} size="lg" fullWidth>
+            <PressButton href={topicHref(here.id)} size="lg" fullWidth className="desk:col-span-2 desk:max-w-[520px]">
               Continue: {here.title.split(/[(:,]/)[0].trim()}
               <ChevronRight className="h-5 w-5" aria-hidden="true" />
             </PressButton>
@@ -152,11 +152,11 @@ function Topic({ id, practising }: { id: string; practising: boolean }) {
       {!topic ? (
         <Waiting error={error} retry={() => void load()} />
       ) : practising ? (
-        <div className="px-5 pb-8">
+        <div className="px-5 pb-8 desk:mx-auto desk:max-w-[720px] desk:px-8">
           <Practice topic={topic} onProgress={onProgress} />
         </div>
       ) : (
-        <div className="flex flex-col gap-4 px-5 pb-8">
+        <div className="flex flex-col gap-4 px-5 pb-8 desk:px-8">
           <div className="flex items-center gap-3">
             <MasteryRing topic={topic} size={64} />
             <p className="text-[14px] font-bold text-ink-2">
@@ -164,7 +164,7 @@ function Topic({ id, practising }: { id: string; practising: boolean }) {
             </p>
           </div>
           {open.length > 0 && !topic.introduced && (
-            <p className="rounded-[16px] bg-inner p-3.5 text-[14px] font-semibold text-ink-2">
+            <p className="rounded-[16px] bg-inner p-3.5 text-[14px] font-semibold text-ink-2 desk:max-w-[640px]">
               Easier after:{' '}
               {open.map((r, i) => (
                 <span key={r.id}>
@@ -177,13 +177,13 @@ function Topic({ id, practising }: { id: string; practising: boolean }) {
               . You can still practise it now.
             </p>
           )}
-          <PressButton href={`${topicHref(id)}&practice=1`} size="lg" fullWidth>
+          <PressButton href={`${topicHref(id)}&practice=1`} size="lg" fullWidth className="desk:max-w-[420px]">
             Practise
           </PressButton>
           <div className="rounded-[28px] border border-[color:var(--line)] bg-surface px-[18px] py-5 shadow-[0_6px_0_var(--shadow-deep)]">
             <LessonView lesson={topic.lesson} />
           </div>
-          <PressButton href={`${topicHref(id)}&practice=1`} size="lg" fullWidth>
+          <PressButton href={`${topicHref(id)}&practice=1`} size="lg" fullWidth className="desk:max-w-[420px]">
             Practise
           </PressButton>
         </div>

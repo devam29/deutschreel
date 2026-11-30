@@ -8,6 +8,7 @@ import { PressButton } from '@/components/ui/PressButton';
 import { FridayCards } from '@/components/friday/FridayCards';
 import { useAppState } from './AppStateProvider';
 import { DailyTimeCard } from './DailyTimeCard';
+import { MemoryCard } from './MemoryCard';
 import { PageHeader } from './AppShell';
 import { goalProgress, wordsReviewed } from './progress';
 
@@ -54,7 +55,8 @@ export function MeScreen() {
   return (
     <>
       <PageHeader title="Me" subtitle="Your progress so far" />
-      <div className="flex flex-col gap-4 px-5">
+      {/* Laptop: the cards flow into 2 or 3 columns. */}
+      <div className="flex flex-col gap-4 px-5 desk:block desk:columns-2 desk:gap-5 desk:px-8 wide:columns-3 desk:[&>*]:mb-5 desk:[&>*]:break-inside-avoid">
         <div className="grid grid-cols-2 gap-3">
           <Stat value={fmt(statsData?.stats.xp)} label="XP" color="var(--primary)" />
           <Stat value={fmt(statsData?.stats.streakDays)} label="day streak" color="var(--streak)" />
@@ -74,6 +76,8 @@ export function MeScreen() {
               : 'Loading…'}
           </p>
         </Card>
+
+        <MemoryCard />
 
         <DailyTimeCard />
 

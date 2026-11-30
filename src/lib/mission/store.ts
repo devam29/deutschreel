@@ -331,6 +331,10 @@ async function completeMission(
     return r && r.correct !== null && (k === 'exercise' || k === 'grammar-drill' || k === 'listen');
   });
 
+  const morning = results.filter((r, i) => {
+    const st = row.steps_json[i];
+    return r && st.kind === 'review' && st.sleep && !st.learn;
+  });
   const partial = { streakAfter: next.streakDays, wordsLearned, streakChange: next.change, relearned };
   return {
     xpEarned: xpSoFar + COMPLETION_BONUS_XP,
@@ -345,6 +349,7 @@ async function completeMission(
     repeatsDone,
     correctChoices: choices.filter((r) => r?.correct).length,
     totalChoices: choices.length,
+    ...(morning.length ? { sleep: { knew: morning.filter((r) => r?.correct).length, total: morning.length } } : {}),
     fridayLine: fridayLineForFinish(partial),
   };
 }
@@ -451,6 +456,7 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
     xpEarned: row.xp_earned,
     completed: Boolean(row.completed_at),
     summary: row.summary_json,
+    sleepYesterday: row.build_stats_json?.memory?.yesterday ?? false,
     fridayInfo: {
       quiet: QUIET_MODES.includes(quiet) ? quiet : 'normal',
       daysSinceLast: await daysSinceLastSession(db, now),

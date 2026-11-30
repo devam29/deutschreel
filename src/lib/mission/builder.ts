@@ -11,7 +11,7 @@ import { grammarSteps, weaveGrammar } from './grammar-steps';
 import { LATER_GAP, planNewWordRepeats } from './learning';
 import { chooseProduction } from './production';
 import { planSentences } from './sentences';
-import { sleepCandidates, type PastMission } from './sleep';
+import { fromYesterday, sleepCandidates, type PastMission } from './sleep';
 import { emptySkipCounts, fold, reviewSkipReason, skipReason, toWordCard, type LexiconRow, type SkipReason } from './quality';
 import { missionSize, SECONDS } from './size';
 import type { ListenOption, MissionBuildStats, MissionStep, SkipCounts } from './types';
@@ -414,6 +414,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
       listenSource,
       memory: {
         sleep: sleepSteps.length,
+        yesterday: fromYesterday(prev.rows, today),
         produced: typed.size,
         leeches: [...sleepSteps, ...otherSteps].filter((s) => s.word.leech).length,
         sentences: steps.filter((s) => s.kind === 'sentence').length,

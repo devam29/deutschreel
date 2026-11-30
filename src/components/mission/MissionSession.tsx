@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { X } from 'lucide-react';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { PressButton } from '@/components/ui/PressButton';
@@ -11,6 +12,11 @@ import { playSoftNudge, playSuccessChime, playTapClick } from '@/utils/sounds';
 import type { ClientMission, StepAnswer } from '@/lib/mission/types';
 import type { Rating } from '@/lib/sm2-preview';
 import { ChoiceStep, GrammarIntroStep, LessonStep, WordStep } from './steps';
+import { ProduceStep } from './ProduceStep';
+import { SentenceStep } from './SentenceStep';
+import { FridayPanel } from './FridayPanel';
+import { ShortcutHelp } from '@/components/ui/Shortcuts';
+import { sleepLine } from '@/lib/mission/sleep';
 import { MissionComplete } from './MissionComplete';
 import { TypeIt } from '@/components/friday/TypeIt';
 import { useFridayComments } from '@/components/friday/useFridayComments';
@@ -22,6 +28,7 @@ const KICKER: Record<string, string> = {
   new: 'NEW WORD',
   lesson: 'NEW GRAMMAR',
   exercise: 'GRAMMAR',
+  sentence: 'YOUR SENTENCE',
   'grammar-intro': 'GRAMMAR BITE',
   'grammar-drill': 'GRAMMAR DRILL',
   listen: 'LISTENING',
@@ -34,6 +41,7 @@ const KICKER: Record<string, string> = {
  */
 export function MissionSession() {
   const { refreshStats } = useAppState();
+  const router = useRouter();
   const [mission, setMission] = useState<ClientMission | null>(null);
   const [viewIndex, setViewIndex] = useState(0); // step on screen (may lag behind while showing feedback)
   const [busy, setBusy] = useState(false);
@@ -85,10 +93,13 @@ export function MissionSession() {
     }
   };
 
-  const onRate = async (r: Rating) => {
+  const onRate = async (r: Rating, typed?: { typed: string; override?: boolean; expected: string }) => {
     if (busy) return;
-    friday.onAnswered(r !== 'again');
-    const ok = await submit({ kind: 'word', rating: r }, true);
+    friday.onAnswered(r !== 'again', typed?.expected);
+    const ok = await submit(
+      { kind: 'word', rating: r, ...(typed ? { typed: typed.typed, ...(typed.override ? { override: true } : {}) } : {}) },
+      true
+    );
     if (!ok) return;
     if (r === 'again') {
       setCombo(0);
@@ -116,6 +127,13 @@ export function MissionSession() {
     // Only the server knows whether it was right, so Friday hears about it now.
     friday.onAnswered(result.correct, result.feedback?.expected);
     react(result.correct);
+  };
+
+  const onSentence = async (answer: { text?: string; skip?: boolean }) => {
+    const next = await submit({ kind: 'sentence', ...answer }, Boolean(answer.skip));
+    if (answer.skip) return;
+    const result = next?.results[viewIndex];
+    if (result) react(result.correct);
   };
 
   const onChoose = async (i: number) => {
@@ -162,9 +180,33 @@ export function MissionSession() {
   const result = mission.results[viewIndex] ?? null;
   const done = Math.min(mission.currentIndex, mission.total);
   const word = step.kind === 'review' || step.kind === 'new' ? step.word : null;
+  const keys = !friday.comment?.typeThis;
+  // The morning check: yesterday's words come first, then Friday's verdict.
+  const morning = mission.steps.flatMap((s, i) => (s.kind === 'review' && s.sleep && !s.learn ? [i] : []));
+  const morningAt = morning.indexOf(viewIndex);
+  const verdict =
+    morning.length && viewIndex === morning[morning.length - 1] + 1
+      ? sleepLine(morning.filter((i) => mission.results[i]?.correct).length, morning.length)
+      : '';
+  const typedCard = step.kind === 'review' && step.mode === 'produce';
+  const kicker =
+    morningAt >= 0
+      ? `${mission.sleepYesterday ? 'YESTERDAY’S WORD' : 'FROM LAST TIME'} · ${morningAt + 1} OF ${morning.length}`
+      : step.kind === 'review' && step.learn
+        ? step.learn.origin === 'extra'
+          ? 'HARD WORD · ONE MORE CHECK'
+          : `${step.learn.origin === 'lapse' ? 'RELEARN' : 'AGAIN'} · CHECK ${step.learn.stage} OF 2`
+        : KICKER[step.kind];
+  const says = friday.notice ?? friday.comment?.text ?? (verdict || null);
 
   return (
-    <div className="relative flex dr-screen flex-col gap-4 px-5 pt-6 pb-[calc(2rem+var(--safe-bottom))]">
+    <div className="desk:flex desk:items-start">
+    <div className="desk:flex desk:min-w-0 desk:flex-1 desk:justify-center">
+    <div
+      className={`relative flex dr-screen flex-col gap-4 px-5 pt-6 pb-[calc(2rem+var(--safe-bottom))] desk:w-full desk:pb-10 ${
+        step.kind === 'lesson' ? 'desk:max-w-[960px]' : 'desk:max-w-[640px]'
+      }`}
+    >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute top-[120px] left-[50px] h-[300px] w-[300px] rounded-full"
@@ -184,13 +226,13 @@ export function MissionSession() {
         <span className="w-[72px] shrink-0 text-right text-[14px] font-extrabold text-streak" aria-live="polite">
           {combo >= 2 ? `x${combo} combo` : `${done}/${mission.total}`}
         </span>
+        <ShortcutHelp onEscape={() => router.push('/')} />
       </div>
 
       <p className="relative text-[12px] font-extrabold tracking-[0.08em] text-ink-3">
-        {step.kind === 'review' && step.learn
-          ? `${step.learn.origin === 'lapse' ? 'RELEARN' : 'AGAIN'} · CHECK ${step.learn.stage} OF 2`
-          : KICKER[step.kind]}
-        {word ? ` · ${word.level}` : ''}
+        {kicker}
+        {typedCard ? ' · TYPE IT' : ''}
+        {word && morningAt < 0 ? ` · ${word.level}` : ''}
         {step.kind === 'grammar-drill' || step.kind === 'exercise' ? ` · ${step.topicTitle.split(/[(:]/)[0].trim().toUpperCase()}` : ''}
         {step.kind === 'lesson' ? ` · ${step.level}` : ''}
       </p>
@@ -213,11 +255,33 @@ export function MissionSession() {
       )}
 
       <div className={`relative ${friday.comment?.typeThis ? 'hidden' : ''}`} key={viewIndex}>
-        {(step.kind === 'review' || step.kind === 'new') && (
-          <WordStep step={step} busy={busy} onReveal={friday.onReveal} onRate={(r) => void onRate(r)} />
+        {step.kind === 'review' && step.mode === 'produce' ? (
+          <ProduceStep
+            step={step}
+            missionId={mission.id}
+            stepIndex={viewIndex}
+            busy={busy}
+            keys={keys}
+            onReveal={friday.onReveal}
+            onRate={(r, typed) => void onRate(r, typed)}
+          />
+        ) : (
+          (step.kind === 'review' || step.kind === 'new') && (
+            <WordStep step={step} busy={busy} keys={keys} onReveal={friday.onReveal} onRate={(r) => void onRate(r)} />
+          )
+        )}
+        {step.kind === 'sentence' && (
+          <SentenceStep
+            step={step}
+            result={result}
+            busy={busy}
+            keys={keys}
+            onSend={(a) => void onSentence(a)}
+            onContinue={() => setViewIndex(mission.currentIndex)}
+          />
         )}
         {step.kind === 'lesson' && (
-          <LessonStep step={step} busy={busy} onDone={() => void submit({ kind: 'lesson' }, true)} />
+          <LessonStep step={step} busy={busy} keys={keys} onDone={() => void submit({ kind: 'lesson' }, true)} />
         )}
         {step.kind === 'exercise' && (
           <DrillCard
@@ -225,6 +289,7 @@ export function MissionSession() {
             feedback={result?.feedback ?? null}
             given={result?.answer.kind === 'exercise' ? result.answer : null}
             busy={busy}
+            keys={keys}
             rightLabel={result?.xp ? `Richtig! +${result.xp} XP` : 'Richtig!'}
             whyHref={result?.feedback?.answerId ? `/friday?mode=explain&answer=${result.feedback.answerId}&back=/mission` : null}
             onSubmit={(r) => void onAnswerDrill(r)}
@@ -245,9 +310,10 @@ export function MissionSession() {
         )}
       </div>
 
-      {/* Friday: her own comment, otherwise the short note for this card. The orb opens the chat. */}
+      {/* Friday: her own comment, otherwise the short note for this card. The orb opens the chat.
+          On a laptop all of this is in the panel on the right. */}
       {!friday.comment?.typeThis && (
-        <div className="relative flex items-center gap-2.5">
+        <div className="relative flex items-center gap-2.5 desk:hidden">
           <Link
             href={`/friday?mode=explain&mission=${mission.id}&step=${Math.min(viewIndex, mission.total - 1)}`}
             aria-label="Ask Friday about this card"
@@ -256,10 +322,10 @@ export function MissionSession() {
             <FridayOrb size="sm" animated={Boolean(friday.comment)} />
           </Link>
           <div aria-live="polite" className="min-w-0">
-            {friday.comment || friday.notice ? (
+            {says ? (
               <p className="rounded-[6px_18px_18px_18px] border border-[color:var(--hindi-border)] bg-surface px-3.5 py-2.5 text-[15px] font-bold leading-snug text-ink">
                 <span className="sr-only">Friday says: </span>
-                {friday.notice ?? friday.comment?.text}
+                {says}
               </p>
             ) : friday.quiet !== 'off' ? (
               <p className="text-[13px] leading-snug text-[#E6E3F8]">
@@ -278,6 +344,14 @@ export function MissionSession() {
           {error}
         </p>
       )}
+    </div>
+    </div>
+    <FridayPanel
+      missionId={mission.id}
+      stepIndex={Math.min(viewIndex, mission.total - 1)}
+      says={friday.comment?.typeThis ? null : says}
+      cardNote={friday.quiet !== 'off' ? step.friday : ''}
+    />
     </div>
   );
 }

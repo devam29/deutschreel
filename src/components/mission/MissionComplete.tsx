@@ -5,6 +5,7 @@ import { Flame, ShieldCheck, Sparkles, Trophy } from 'lucide-react';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { PressButton } from '@/components/ui/PressButton';
 import type { MissionSummary } from '@/lib/mission/types';
+import { sleepLine } from '@/lib/mission/sleep';
 
 export function MissionComplete({
   summary,
@@ -22,7 +23,7 @@ export function MissionComplete({
 
   const streakUp = summary.streakAfter > summary.streakBefore;
   return (
-    <div className="flex dr-screen flex-col items-center gap-6 px-5 pt-14 pb-[calc(2.5rem+var(--safe-bottom))] text-center">
+    <div className="flex dr-screen flex-col items-center gap-6 px-5 pt-14 pb-[calc(2.5rem+var(--safe-bottom))] text-center desk:mx-auto desk:max-w-[640px]">
       <div className="relative">
         <div
           aria-hidden="true"
@@ -63,6 +64,11 @@ export function MissionComplete({
         </li>
       </ul>
 
+      {summary.sleep && (
+        <p className="rounded-[16px] bg-inner px-4 py-3 text-[15px] font-bold leading-snug text-ink">
+          {sleepLine(summary.sleep.knew, summary.sleep.total)}
+        </p>
+      )}
       {summary.shieldEarned && (
         <p className="flex items-center gap-2 rounded-full bg-[color:var(--success-bg)] px-4 py-2 text-[14px] font-bold text-das">
           <ShieldCheck className="h-4 w-4" aria-hidden="true" /> New streak shield earned ({summary.shieldsAfter}/2)

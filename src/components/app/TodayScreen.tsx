@@ -100,6 +100,10 @@ export function TodayScreen() {
   const due = mission ? mission.counts.reviews : statsData ? statsData.memorySummary.dueReviewsCount : null;
   const started = Boolean(mission && mission.currentIndex > 0 && !mission.completed);
   const topic = grammarLine(mission);
+  const morning = mission && !mission.completed && mission.currentIndex < mission.counts.sleep ? mission.counts.sleep : 0;
+  const morningLine = morning
+    ? `${mission?.sleepYesterday ? 'Yesterday’s' : 'Last time’s'} ${morning === 1 ? 'word: check it first' : `${morning} words: check them first`}`
+    : null;
 
   const chips = mission
     ? [
@@ -117,9 +121,9 @@ export function TodayScreen() {
   else if (mission) headline = `${mission.estimatedMinutes} min · ${mission.total} steps`;
 
   return (
-    <div className="flex flex-col gap-5 px-5 pt-7">
+    <div className="flex flex-col gap-5 px-5 pt-7 desk:grid desk:grid-cols-2 desk:items-start desk:gap-x-8 desk:px-8 desk:pt-10">
       {/* Greeting + pills */}
-      <div className="flex items-center justify-between gap-3">
+      <div className="flex items-center justify-between gap-3 desk:col-span-2">
         <h1 className="text-[28px] font-bold leading-none text-ink">Hallo Dev!</h1>
         <div className="flex gap-1.5">
           <Pill
@@ -140,7 +144,7 @@ export function TodayScreen() {
       </div>
 
       {/* Friday + speech bubble */}
-      <div className="flex items-end gap-3.5">
+      <div className="flex items-end gap-3.5 desk:col-start-2 desk:row-start-2">
         <FridayOrb size="lg" />
         <p
           aria-live="polite"
@@ -155,7 +159,7 @@ export function TodayScreen() {
       {offerPlacement && (
         <section
           aria-labelledby="placement-title"
-          className="flex flex-col gap-3 rounded-[28px] border border-[rgba(143,230,255,0.35)] bg-surface p-5 shadow-[0_6px_0_var(--shadow-deep)]"
+          className="flex flex-col gap-3 rounded-[28px] border border-[rgba(143,230,255,0.35)] bg-surface p-5 shadow-[0_6px_0_var(--shadow-deep)] desk:col-start-2"
         >
           <div className="flex items-start gap-3">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[14px] bg-inner text-cyan" aria-hidden="true">
@@ -184,7 +188,7 @@ export function TodayScreen() {
       {/* Today's Mission */}
       <Link
         href="/mission"
-        className="group flex flex-col gap-3.5 rounded-[28px] bg-primary p-5 text-on-primary shadow-[0_5px_0_var(--primary-shadow),0_18px_40px_-12px_rgba(237,200,94,0.25)] transition-[transform,box-shadow] duration-100 active:translate-y-[5px] active:shadow-none"
+        className="group flex flex-col gap-3.5 rounded-[28px] bg-primary p-5 text-on-primary shadow-[0_5px_0_var(--primary-shadow),0_18px_40px_-12px_rgba(237,200,94,0.25)] transition-[transform,box-shadow] duration-100 active:translate-y-[5px] active:shadow-none desk:col-start-1 desk:row-span-2 desk:row-start-2 desk:p-7"
       >
         <span className="flex items-center justify-between gap-3">
           <span className="flex min-w-0 flex-col gap-0.5">
@@ -192,6 +196,7 @@ export function TodayScreen() {
               TODAY&apos;S MISSION
             </span>
             <span className="font-display text-[26px] font-bold leading-tight">{headline}</span>
+            {morningLine && <span className="text-[14px] font-extrabold">{morningLine}</span>}
             {topic && !mission?.completed && (
               <span className="text-[13px] font-bold text-on-primary-muted">{topic}</span>
             )}
@@ -238,7 +243,7 @@ export function TodayScreen() {
       </Link>
 
       {/* Bonus reels */}
-      <section aria-labelledby="bonus-title" className="flex flex-col gap-2.5">
+      <section aria-labelledby="bonus-title" className="flex min-w-0 flex-col gap-2.5 desk:col-start-2">
         <div className="flex items-baseline justify-between">
           <h2 id="bonus-title" className="text-[18px] font-semibold text-ink">
             Bonus reels

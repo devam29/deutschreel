@@ -6,6 +6,8 @@ import { Check, X } from 'lucide-react';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { PressButton } from '@/components/ui/PressButton';
 import { AudioButton } from '@/components/ui/AudioButton';
+import { Key } from '@/components/ui/Shortcuts';
+import { useShortcuts } from '@/lib/ui/useShortcuts';
 import { DRILL_TYPE_LABEL, type ClientDrill, type DrillFeedback, type DrillResponse } from '@/lib/grammar/types';
 
 /*
@@ -17,14 +19,14 @@ import { DRILL_TYPE_LABEL, type ClientDrill, type DrillFeedback, type DrillRespo
 const SPECIAL = ['ä', 'ö', 'ü', 'ß'];
 
 const card =
-  'flex flex-col gap-3 rounded-[28px] border border-[color:var(--line)] bg-surface px-[22px] py-6 shadow-[0_6px_0_var(--shadow-deep)]';
+  'flex flex-col gap-3 rounded-[28px] border border-[color:var(--line)] bg-surface px-[22px] py-6 shadow-[0_6px_0_var(--shadow-deep)] desk:px-8 desk:py-8';
 const optionBase =
-  'flex min-h-[56px] cursor-pointer items-center justify-between gap-3 rounded-[18px] border px-4 py-3 text-left text-[16px] font-bold transition-transform active:translate-y-[3px] disabled:cursor-default';
+  'flex min-h-[56px] cursor-pointer items-center justify-between gap-3 rounded-[18px] border px-4 py-3 text-left text-[16px] font-bold transition-transform active:translate-y-[3px] disabled:cursor-default desk:min-h-[64px] desk:text-[19px]';
 const plain = 'border-[color:var(--line)] bg-surface text-ink shadow-[0_4px_0_var(--shadow-deep)]';
 const rightStyle = 'border-[color:var(--success-border)] bg-[color:var(--success-bg)] text-das';
 const wrongStyle = 'border-[rgba(255,155,155,0.4)] bg-[rgba(255,155,155,0.12)] text-danger';
 const tile =
-  'min-h-[44px] cursor-pointer rounded-[14px] border border-[color:var(--line-strong)] px-3.5 py-2 text-[16px] font-bold text-ink disabled:cursor-default';
+  'min-h-[44px] cursor-pointer rounded-[14px] border border-[color:var(--line-strong)] px-3.5 py-2 text-[16px] font-bold text-ink disabled:cursor-default desk:min-h-[52px] desk:text-[19px]';
 
 export interface DrillCardProps {
   drill: ClientDrill;
@@ -39,6 +41,8 @@ export interface DrillCardProps {
   whyHref: string | null;
   continueLabel?: string;
   rightLabel?: string;
+  /** false while something else is in front (keyboard shortcuts off). */
+  keys?: boolean;
 }
 
 export function DrillCard({
@@ -51,6 +55,7 @@ export function DrillCard({
   whyHref,
   continueLabel = 'Continue',
   rightLabel = 'Richtig!',
+  keys = true,
 }: DrillCardProps) {
   const answered = feedback !== null;
   // "find the mistake": start from the faulty sentence, so only the mistake needs fixing
@@ -73,21 +78,31 @@ export function DrillCard({
   };
 
   const sentence = picked.map((i) => tiles[i]).join(' ').replace(/ ([,.!?;:])/g, '$1');
+  const ordered = drill.type === 'order' && tiles.length > 0 && picked.length === tiles.length;
+  // Enter: check a built sentence, then continue. (In a text field the form handles Enter.)
+  useShortcuts(
+    answered
+      ? { enter: () => !busy && onContinue() }
+      : ordered
+        ? { enter: () => !busy && onSubmit({ text: sentence }) }
+        : {},
+    keys
+  );
 
   return (
     <div className="flex flex-col gap-4">
       <div className={card}>
         <p className="text-[12px] font-extrabold uppercase tracking-[0.08em] text-streak">{DRILL_TYPE_LABEL[drill.type]}</p>
         {drill.type === 'translate' ? (
-          <p className="font-display text-[24px] font-semibold leading-snug text-ink">{drill.prompt}</p>
+          <p className="font-display text-[24px] font-semibold leading-snug text-ink desk:text-[32px]">{drill.prompt}</p>
         ) : drill.type === 'order' ? (
-          <p className="text-[17px] font-bold leading-snug text-ink">{drill.english}</p>
+          <p className="text-[17px] font-bold leading-snug text-ink desk:text-[24px]">{drill.english}</p>
         ) : (
           <>
-            <p lang={drill.prompt.startsWith('Which') ? 'en' : 'de'} className="font-display text-[23px] font-semibold leading-snug text-ink">
+            <p lang={drill.prompt.startsWith('Which') ? 'en' : 'de'} className="font-display text-[23px] font-semibold leading-snug text-ink desk:text-[32px]">
               {drill.prompt}
             </p>
-            {drill.english && <p className="text-[14px] text-ink-3">{drill.english}</p>}
+            {drill.english && <p className="text-[14px] text-ink-3 desk:text-[17px]">{drill.english}</p>}
           </>
         )}
       </div>
@@ -188,7 +203,7 @@ export function DrillCard({
             autoCapitalize={midSentence ? 'none' : 'sentences'}
             spellCheck={false}
             enterKeyHint="done"
-            className={`h-14 w-full rounded-[16px] border bg-inner px-4 text-[18px] font-bold text-ink ${
+            className={`h-14 w-full rounded-[16px] border bg-inner px-4 text-[18px] font-bold text-ink desk:h-16 desk:text-[22px] ${
               !answered ? 'border-[color:var(--line-strong)]' : feedback.correct ? 'border-[color:var(--success-border)]' : 'border-[rgba(255,155,155,0.5)]'
             }`}
           />
@@ -250,6 +265,7 @@ export function DrillCard({
           )}
           <PressButton size="lg" fullWidth disabled={busy} onClick={onContinue}>
             {continueLabel}
+            <Key>Enter</Key>
           </PressButton>
         </div>
       )}

@@ -21,10 +21,20 @@ export function newWordsOf(m: PastMission): number[] {
   return (m.steps_json ?? []).flatMap((s, i) => (s.kind === 'new' && m.results_json?.[i] ? [s.word.itemId] : []));
 }
 
+const before = (missions: PastMission[], today: string) =>
+  missions.filter((m) => m.mission_date < today).sort((a, b) => b.mission_date.localeCompare(a.mission_date));
+
+const lastNewMission = (earlier: PastMission[], today: string) =>
+  earlier.find((m) => m.mission_date >= addDays(today, -NEW_LOOKBACK_DAYS) && newWordsOf(m).length > 0);
+
+/** Are the morning words really from yesterday (and not from before a day off)? */
+export const fromYesterday = (missions: PastMission[], today: string) =>
+  lastNewMission(before(missions, today), today)?.mission_date === addDays(today, -1);
+
 export function sleepCandidates(missions: PastMission[], today: string): number[] {
-  const earlier = missions.filter((m) => m.mission_date < today).sort((a, b) => b.mission_date.localeCompare(a.mission_date));
+  const earlier = before(missions, today);
   const ids = new Set<number>();
-  const lastWithNew = earlier.find((m) => m.mission_date >= addDays(today, -NEW_LOOKBACK_DAYS) && newWordsOf(m).length > 0);
+  const lastWithNew = lastNewMission(earlier, today);
   if (lastWithNew) for (const id of newWordsOf(lastWithNew)) ids.add(id);
   for (const m of earlier) {
     if (m.mission_date < addDays(today, -LAPSE_LOOKBACK_DAYS)) continue;

@@ -6,6 +6,9 @@ import { ArticleTag } from '@/components/ui/ArticleTag';
 import { LessonView } from '@/components/grammar/LessonView';
 import { PressButton } from '@/components/ui/PressButton';
 import { AudioButton } from '@/components/ui/AudioButton';
+import { Key } from '@/components/ui/Shortcuts';
+import { WordExtras } from '@/components/words/WordExtras';
+import { useShortcuts } from '@/lib/ui/useShortcuts';
 import type { ClientMission, StepResult } from '@/lib/mission/types';
 import type { Rating } from '@/lib/sm2-preview';
 
@@ -60,11 +63,14 @@ export function WordStep({
   busy,
   onRate,
   onReveal,
+  keys = true,
 }: {
   step: Extract<ClientStep, { kind: 'review' | 'new' }>;
   busy: boolean;
   onRate: (r: Rating) => void;
   onReveal?: () => void;
+  /** false while something else is in front (keyboard shortcuts off). */
+  keys?: boolean;
 }) {
   const [revealed, setRevealed] = useState(false);
   const w = step.word;
@@ -74,6 +80,13 @@ export function WordStep({
     setRevealed(true);
     onReveal?.();
   };
+  const rate = (r: Rating) => !busy && onRate(r);
+  useShortcuts(
+    revealed
+      ? { '1': () => rate('again'), '2': () => rate('hard'), '3': () => rate('good'), '4': () => rate('easy') }
+      : { space: reveal, ...(step.kind === 'new' && step.canFastTrack ? { k: () => rate('know') } : {}) },
+    keys
+  );
 
   return (
     <div className="flex flex-col gap-4">
@@ -94,6 +107,7 @@ export function WordStep({
                 </p>
               )}
               {w.fix.note && <p className="text-[14px] text-ink-2">{w.fix.note}</p>}
+              <WordExtras itemId={w.itemId} leech={w.leech} hook={step.hook} mySentence={step.mySentence} />
             </>
           ) : (
             <p className="text-[14px] font-semibold text-ink-3">Friday corrected this one. Say it first, then show.</p>
@@ -140,6 +154,7 @@ export function WordStep({
                 <span>{w.chNote}</span>
               </div>
             )}
+            <WordExtras itemId={w.itemId} leech={w.leech} hook={step.hook} mySentence={step.mySentence} />
           </>
         ) : (
           <p className="text-[14px] font-semibold text-ink-3">
@@ -157,16 +172,19 @@ export function WordStep({
         <div className="flex flex-col gap-2.5">
           <PressButton size="lg" fullWidth onClick={reveal}>
             Show
+            <Key>Space</Key>
           </PressButton>
           {step.kind === 'new' && step.canFastTrack && (
             <PressButton variant="secondary" fullWidth disabled={busy} onClick={() => onRate('know')}>
               <Check className="h-5 w-5 text-das" aria-hidden="true" />I know this
+              <span className="text-[12px] font-semibold text-ink-3">· check in 7 days</span>
+              <Key>K</Key>
             </PressButton>
           )}
         </div>
       ) : (
         <div role="group" aria-label="How well did you know it?" className="grid grid-cols-4 gap-2">
-          {(Object.keys(RATING_STYLE) as (keyof typeof RATING_STYLE)[]).map((r) => (
+          {(Object.keys(RATING_STYLE) as (keyof typeof RATING_STYLE)[]).map((r, i) => (
             <button
               key={r}
               type="button"
@@ -179,7 +197,10 @@ export function WordStep({
               }`}
               className={`flex h-[62px] cursor-pointer flex-col items-center justify-center rounded-[18px] text-[14px] font-extrabold transition-transform active:translate-y-[4px] active:shadow-none disabled:opacity-60 ${RATING_STYLE[r].cls}`}
             >
-              {RATING_STYLE[r].label}
+              <span className="flex items-center gap-1.5">
+                {RATING_STYLE[r].label}
+                <Key>{i + 1}</Key>
+              </span>
               <span className={`text-[11px] font-semibold ${RATING_STYLE[r].sub}`}>{step.intervals?.[r]}</span>
             </button>
           ))}
@@ -195,19 +216,23 @@ export function LessonStep({
   step,
   busy,
   onDone,
+  keys = true,
 }: {
   step: Extract<ClientStep, { kind: 'lesson' }>;
   busy: boolean;
   onDone: () => void;
+  keys?: boolean;
 }) {
+  useShortcuts({ enter: () => !busy && onDone() }, keys);
   return (
     <div className="flex flex-col gap-4">
       <StepCard>
-        <h2 className="font-display text-[26px] font-bold leading-tight text-ink">{step.title}</h2>
+        <h2 className="font-display text-[26px] font-bold leading-tight text-ink desk:text-[30px]">{step.title}</h2>
         <LessonView lesson={step.lesson} />
       </StepCard>
-      <PressButton size="lg" fullWidth disabled={busy} onClick={onDone}>
+      <PressButton size="lg" fullWidth disabled={busy} onClick={onDone} className="desk:mx-auto desk:max-w-[640px]">
         Got it, test me
+        <Key>Enter</Key>
       </PressButton>
     </div>
   );
@@ -273,6 +298,7 @@ export function ChoiceStep({
     step.kind === 'grammar-drill' ? step.drill.correctIndex : step.options.findIndex((o) => o.isCorrect);
   const chosen = result?.answer.kind === 'choice' ? result.answer.choiceIndex : null;
   const answered = chosen !== null;
+  useShortcuts(answered ? { enter: onContinue } : {});
 
   return (
     <div className="flex flex-col gap-4">

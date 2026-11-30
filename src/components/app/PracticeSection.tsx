@@ -17,7 +17,7 @@ import type { PracticeSlug } from './practice-sections';
 
 function BackHeader({ title }: { title: string }) {
   return (
-    <header className="sticky top-[var(--safe-top)] z-30 flex items-center gap-3 bg-[rgba(13,15,30,0.9)] px-4 py-3 backdrop-blur-md">
+    <header className="sticky top-[var(--safe-top)] z-30 flex items-center gap-3 bg-[rgba(13,15,30,0.9)] px-4 py-3 backdrop-blur-md desk:pt-6">
       <Link
         href="/practice"
         aria-label="Back to Practice"

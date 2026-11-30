@@ -138,7 +138,7 @@ export interface MissionBuildStats {
   reviewsDueTotal: number;
   grammar: { minutes: number; lessonTopic: string | null; reviewTopics: string[] };
   /** Yesterday's words checked first, and how many reviews are typed. */
-  memory?: { sleep: number; produced: number; leeches: number; sentences: number };
+  memory?: { sleep: number; yesterday: boolean; produced: number; leeches: number; sentences: number };
   listenSource: 'starter' | 'lexicon' | 'none';
 }
 
@@ -157,6 +157,8 @@ export interface MissionSummary {
   repeatsDone?: number;
   correctChoices: number;
   totalChoices: number;
+  /** The morning check: how many of last time's words Dev still knew. */
+  sleep?: { knew: number; total: number };
   fridayLine: string;
 }
 
@@ -185,6 +187,8 @@ export interface ClientMission {
   })[];
   /** What Friday's trigger engine needs. */
   fridayInfo?: { quiet: QuietMode; daysSinceLast: number | null };
+  /** The words checked first are yesterday's (false: from before a day off). */
+  sleepYesterday?: boolean;
   results: (StepResult | null)[];
   currentIndex: number;
   total: number;

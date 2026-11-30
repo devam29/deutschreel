@@ -47,11 +47,53 @@ const Label = ({ children }: { children: React.ReactNode }) => (
 
 export function LessonView({ lesson }: { lesson: Lesson }) {
   return (
-    <div className="flex flex-col gap-5">
-      <Prose text={lesson.explanation} />
+    // Laptop: explanation and rule on the left, tables and examples on the right.
+    // Phone: one column, in the order given by order-*.
+    <div className="flex flex-col gap-5 desk:grid desk:grid-cols-2 desk:items-start desk:gap-8">
+      <div className="contents desk:flex desk:min-w-0 desk:flex-col desk:gap-5">
+      <div className="order-1">
+        <Prose text={lesson.explanation} />
+      </div>
+      <p className="order-3 rounded-[16px] border border-[color:var(--success-border)] bg-[color:var(--success-bg)] p-3.5 text-[15px] font-bold leading-snug text-ink">
+        <span className="block text-[12px] font-extrabold uppercase tracking-[0.08em] text-das">Rule</span>
+        <Bold text={lesson.rule} />
+      </p>
 
+      <div className="order-5 flex flex-col gap-2">
+        <Label>Typical mistakes</Label>
+        {lesson.mistakes.map((m) => (
+          <div key={m.wrong} className="rounded-[16px] bg-inner p-3.5 text-[14px]">
+            <p lang="de" className="text-danger">
+              <span className="sr-only">Wrong: </span>
+              <s>{m.wrong}</s>
+            </p>
+            <p lang="de" className="font-extrabold text-das">
+              <span className="sr-only">Right: </span>
+              {m.right}
+            </p>
+            <p className="text-ink-3">{m.why}</p>
+          </div>
+        ))}
+      </div>
+
+      {lesson.hindi && (
+        <p lang="hi" className="order-6 rounded-[16px] border border-[color:var(--hindi-border)] bg-[color:var(--hindi-bg)] p-3.5 text-[14px] leading-relaxed text-[color:var(--hindi-body)]">
+          <Bold text={lesson.hindi} />
+        </p>
+      )}
+      {lesson.ch && (
+        <div className="order-7 flex items-start gap-2 text-[14px] text-ink-2">
+          <span className="shrink-0 rounded-[6px] bg-ch px-[7px] py-[2px] text-[11px] font-extrabold text-white">CH</span>
+          <span>
+            <Bold text={lesson.ch} />
+          </span>
+        </div>
+      )}
+      </div>
+
+      <div className="contents desk:flex desk:min-w-0 desk:flex-col desk:gap-5">
       {lesson.tables.map((t) => (
-        <div key={t.title} className="flex flex-col gap-2">
+        <div key={t.title} className="order-2 flex flex-col gap-2">
           <Label>{t.title}</Label>
           <div className="overflow-x-auto rounded-[16px] bg-inner">
             <table className="w-full border-collapse text-left text-[13px]">
@@ -86,12 +128,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
         </div>
       ))}
 
-      <p className="rounded-[16px] border border-[color:var(--success-border)] bg-[color:var(--success-bg)] p-3.5 text-[15px] font-bold leading-snug text-ink">
-        <span className="block text-[12px] font-extrabold uppercase tracking-[0.08em] text-das">Rule</span>
-        <Bold text={lesson.rule} />
-      </p>
-
-      <div className="flex flex-col gap-2">
+      <div className="order-4 flex flex-col gap-2">
         <Label>Examples</Label>
         {lesson.examples.map((e) => (
           <div key={e.de} className="flex items-start justify-between gap-2 rounded-[16px] bg-inner p-3.5">
@@ -103,37 +140,7 @@ export function LessonView({ lesson }: { lesson: Lesson }) {
           </div>
         ))}
       </div>
-
-      <div className="flex flex-col gap-2">
-        <Label>Typical mistakes</Label>
-        {lesson.mistakes.map((m) => (
-          <div key={m.wrong} className="rounded-[16px] bg-inner p-3.5 text-[14px]">
-            <p lang="de" className="text-danger">
-              <span className="sr-only">Wrong: </span>
-              <s>{m.wrong}</s>
-            </p>
-            <p lang="de" className="font-extrabold text-das">
-              <span className="sr-only">Right: </span>
-              {m.right}
-            </p>
-            <p className="text-ink-3">{m.why}</p>
-          </div>
-        ))}
       </div>
-
-      {lesson.hindi && (
-        <p lang="hi" className="rounded-[16px] border border-[color:var(--hindi-border)] bg-[color:var(--hindi-bg)] p-3.5 text-[14px] leading-relaxed text-[color:var(--hindi-body)]">
-          <Bold text={lesson.hindi} />
-        </p>
-      )}
-      {lesson.ch && (
-        <div className="flex items-start gap-2 text-[14px] text-ink-2">
-          <span className="shrink-0 rounded-[6px] bg-ch px-[7px] py-[2px] text-[11px] font-extrabold text-white">CH</span>
-          <span>
-            <Bold text={lesson.ch} />
-          </span>
-        </div>
-      )}
     </div>
   );
 }

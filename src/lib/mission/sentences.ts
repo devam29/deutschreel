@@ -1,3 +1,4 @@
+import { sleepEnd } from './learning';
 import type { MissionStep, StepResult, WordCardData } from './types';
 
 /*
@@ -65,7 +66,10 @@ export function addHardSentence(
     return unchanged;
   }
   // After the word's own repeats, and not right away.
-  const at = Math.min(Math.max(lastAppearance(outSteps, word.itemId), index) + 1 + SENTENCE_GAP, endOf(outSteps));
+  const at = Math.min(
+    Math.max(Math.max(lastAppearance(outSteps, word.itemId), index) + 1 + SENTENCE_GAP, sleepEnd(outSteps, outResults)),
+    endOf(outSteps)
+  );
   outSteps.splice(at, 0, { kind: 'sentence', word, why: 'hard' });
   outResults.splice(at, 0, null);
   return { steps: outSteps, results: outResults };

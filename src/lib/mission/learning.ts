@@ -158,16 +158,23 @@ export function reschedule(
   });
 
   let pos = fromIndex; // index of the previous appearance
+  // Nothing is pushed into the morning check: it runs to its end first.
+  const afterSleep = sleepEnd(outSteps, outResults);
   needs.forEach((stage, k) => {
     const soon = k === 0 && (rating === 'again' || rating === 'hard' || current.kind === 'new' || stage === 1);
     const gap = soon ? soonGap(itemId) : LATER_GAP;
-    const at = Math.min(pos + 1 + gap, outSteps.length);
+    const at = Math.min(Math.max(pos + 1 + gap, afterSleep + k), outSteps.length);
     outSteps.splice(at, 0, { kind: 'review', word: current.word, learn: { stage, origin } });
     outResults.splice(at, 0, null);
     pos = at;
   });
 
   return { steps: outSteps, results: outResults };
+}
+
+/** The position right after the last unanswered card of the morning check (0 = none left). */
+export function sleepEnd(steps: MissionStep[], results: (StepResult | null)[]): number {
+  return steps.reduce((end, s, i) => (s.kind === 'review' && s.sleep && !results[i] ? i + 1 : end), 0);
 }
 
 /** Planned repeats for every new word, added when the mission is built (assumes Good). */

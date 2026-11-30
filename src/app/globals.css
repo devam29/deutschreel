@@ -6,13 +6,15 @@
  * variables at runtime instead of copying fixed values.
  */
 /*
- * The whole app is a phone-width column (max 480px), even on a laptop.
- * Viewport breakpoints (sm:/md:/lg:/xl:) would switch older screens to
- * wide desktop layouts inside that narrow column, so they are turned off:
- * every screen always uses its mobile layout.
+ * Phone first. The usual breakpoints (sm:/md:/lg:/xl:) are turned off, because older
+ * screens use them and would rearrange themselves. The laptop layout has its own two:
+ *   desk:  from 1024px  (sidebar, side panel, columns)
+ *   wide:  from 1440px  (a third column where it helps)
  */
 @theme {
   --breakpoint-*: initial;
+  --breakpoint-desk: 64rem;
+  --breakpoint-wide: 90rem;
 }
 
 @theme inline {

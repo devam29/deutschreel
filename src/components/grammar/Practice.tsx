@@ -1,11 +1,13 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
 import { PressButton } from '@/components/ui/PressButton';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { playSoftNudge, playSuccessChime } from '@/utils/sounds';
 import { MasteryRing } from './MasteryRing';
 import { DrillCard } from './DrillCard';
+import { ShortcutHelp } from '@/components/ui/Shortcuts';
 import type { ClientDrill, DrillFeedback, DrillResponse } from '@/lib/grammar/types';
 import type { PracticeResult, TopicRow } from '@/lib/grammar/view-types';
 
@@ -35,6 +37,7 @@ function saved(topicId: string): Run {
 }
 
 export function Practice({ topic, onProgress }: { topic: TopicRow; onProgress: (mastery: number) => void }) {
+  const router = useRouter();
   const [run, setRun] = useState<Run | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -109,7 +112,10 @@ export function Practice({ topic, onProgress }: { topic: TopicRow; onProgress: (
         <p className="text-[15px] font-extrabold text-ink" aria-live="polite">
           {run.total === 0 ? 'Go as long as you like.' : `${run.right} of ${run.total} right`}
         </p>
-        <MasteryRing topic={topic} size={48} />
+        <div className="flex items-center gap-3">
+          <ShortcutHelp onEscape={() => router.push(`/practice/grammar?topic=${topic.id}`)} />
+          <MasteryRing topic={topic} size={48} />
+        </div>
       </div>
 
       {run.drill ? (
