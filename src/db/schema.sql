@@ -317,3 +317,24 @@ CREATE TABLE IF NOT EXISTS grammar_answers (
   at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 CREATE INDEX IF NOT EXISTS idx_grammar_answers_topic ON grammar_answers (topic_id, at);
+
+-- ==================== Step 8: memory ====================
+-- Dev's own sentences. ok = NULL: Friday could not check it.
+CREATE TABLE IF NOT EXISTS word_sentences (
+  id SERIAL PRIMARY KEY,
+  item_id INTEGER NOT NULL REFERENCES lexicon_items(id) ON DELETE CASCADE,
+  sentence TEXT NOT NULL,
+  corrected TEXT NOT NULL DEFAULT '',
+  ok BOOLEAN,
+  note TEXT NOT NULL DEFAULT '',
+  at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_word_sentences_item ON word_sentences (item_id);
+
+-- Friday's memory hook for a hard word (forgotten 3 times or more).
+CREATE TABLE IF NOT EXISTS word_hooks (
+  item_id INTEGER PRIMARY KEY REFERENCES lexicon_items(id) ON DELETE CASCADE,
+  hook TEXT NOT NULL,
+  hindi TEXT NOT NULL DEFAULT '',
+  at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

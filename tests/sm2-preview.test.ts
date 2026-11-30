@@ -1,40 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { formatInterval, previewIntervals } from '../src/lib/sm2-preview';
+import { previewIntervals } from '../src/lib/sm2-preview';
 import { computeSm2Update } from '../src/db/sm2';
 
-test('new word: real intervals from sm2.ts', () => {
-  const p = previewIntervals(null);
-  assert.deepEqual(p, { again: '12 h', hard: '1 day', good: '3 days', easy: '21 days' });
+test('new word: tomorrow for Good, 4 days for Easy', () => {
+  assert.deepEqual(previewIntervals(null), { again: 'tomorrow', hard: 'tomorrow', good: 'tomorrow', easy: '4 days' });
 });
 
-test('second review: Hard 6 days, Good 7 days', () => {
+test('first review (a day after learning): the next step is 3 days', () => {
   const p = previewIntervals({ status: 'learning', ease_factor: 2.5, interval_days: 1, repetitions: 1, mistake_count: 0 });
-  assert.equal(p.again, '12 h');
-  assert.equal(p.hard, '6 days');
-  assert.equal(p.good, '7 days');
+  assert.deepEqual(p, { again: 'tomorrow', hard: '2 days', good: '3 days', easy: '7 days' });
 });
 
 test('mature word: Good grows with the ease factor', () => {
-  const state = { status: 'mastered' as const, ease_factor: 2.5, interval_days: 10, repetitions: 3, mistake_count: 0 };
+  const state = { status: 'mastered' as const, ease_factor: 2.5, interval_days: 20, repetitions: 5, mistake_count: 0 };
   const p = previewIntervals(state);
   const expected = computeSm2Update(state, 4).interval_days;
   assert.equal(p.good, `${expected} days`);
-  assert.ok(expected > 10);
+  assert.equal(expected, 50);
 });
 
 test('preview matches what actually gets scheduled', () => {
   const now = new Date();
-  const p = previewIntervals(null, now);
-  const real = computeSm2Update(null, 3);
-  const days = Math.round((real.next_review_at.getTime() - now.getTime()) / 86_400_000);
-  assert.equal(p.hard, `${days} day${days === 1 ? '' : 's'}`);
-});
-
-test('formatInterval units', () => {
-  assert.equal(formatInterval(10 * 60_000), '10 min');
-  assert.equal(formatInterval(30_000), '1 min');
-  assert.equal(formatInterval(12 * 3_600_000), '12 h');
-  assert.equal(formatInterval(86_400_000), '1 day');
-  assert.equal(formatInterval(4 * 86_400_000), '4 days');
+  const p = previewIntervals({ status: 'learning', ease_factor: 2.5, interval_days: 3, repetitions: 2, mistake_count: 0 }, now);
+  const real = computeSm2Update({ ease_factor: 2.5, interval_days: 3, repetitions: 2 }, 4, undefined, now);
+  assert.equal(p.good, `${real.interval_days} days`);
+  assert.equal(real.interval_days, 7);
 });

@@ -15,6 +15,12 @@ export interface WordCardData {
   exampleEn: string;
   chNote: string | null;
   level: string;
+  /** Kind of word from the lists ("noun", "verb" …). */
+  pos?: string;
+  /** Typed cards: every German answer that counts (the card's word first). */
+  accept?: string[];
+  /** A word forgotten 3 times or more. */
+  leech?: boolean;
   /** A correction card from Friday: show the English first, ask for the German. */
   fix?: { wrong: string; note: string; /** Kind of mistake, e.g. "case". */ type?: string };
 }
@@ -41,11 +47,30 @@ export interface ListenOption {
  */
 export interface LearnInfo {
   stage: 1 | 2;
-  origin: 'new' | 'lapse';
+  /** 'extra' = one more short check of a hard word, not a learning step. */
+  origin: 'new' | 'lapse' | 'extra';
+}
+
+/** Friday's memory hook for a hard word. */
+export interface WordHook {
+  text: string;
+  /** Only when Hindi really helps. */
+  hindi: string;
+}
+
+/** What Friday said about Dev's own sentence. */
+export interface SentenceFeedback {
+  /** null = she could not check it (offline or limit reached). */
+  good: boolean | null;
+  note: string;
+  corrected: string;
 }
 
 export type MissionStep =
-  | { kind: 'review'; word: WordCardData; learn?: LearnInfo }
+  /** sleep = the morning check of yesterday's words; mode 'produce' = type the German. */
+  | { kind: 'review'; word: WordCardData; learn?: LearnInfo; sleep?: boolean; mode?: 'produce' }
+  /** "Write your own sentence with …" (why: a hard word, or one of today's). */
+  | { kind: 'sentence'; word: WordCardData; why: 'hard' | 'today' }
   /** Today's new grammar topic. */
   | { kind: 'lesson'; topicId: string; title: string; level: GrammarLevel; lesson: Lesson }
   /** One grammar drill. The stored copy has the answers; the browser gets them only after answering. */
@@ -73,7 +98,9 @@ export type MissionStep =
 export type StepKind = MissionStep['kind'];
 
 export type StepAnswer =
-  | { kind: 'word'; rating: Rating }
+  /** typed = what Dev wrote on a typed card; override = "my answer was right too". */
+  | { kind: 'word'; rating: Rating; typed?: string; override?: boolean }
+  | { kind: 'sentence'; text?: string; skip?: boolean }
   | { kind: 'grammar-intro' }
   | { kind: 'lesson' }
   | { kind: 'exercise'; text?: string; choice?: number }
@@ -89,6 +116,10 @@ export interface StepResult {
   lapse?: boolean;
   /** Grammar drills: the right answer and why. */
   feedback?: DrillFeedback;
+  /** Typed word cards: was the typed answer right? */
+  typedCorrect?: boolean;
+  /** Own-sentence cards. */
+  sentence?: SentenceFeedback;
 }
 
 export interface SkipCounts {
@@ -106,6 +137,8 @@ export interface MissionBuildStats {
   reviewSkipped: SkipCounts;
   reviewsDueTotal: number;
   grammar: { minutes: number; lessonTopic: string | null; reviewTopics: string[] };
+  /** Yesterday's words checked first, and how many reviews are typed. */
+  memory?: { sleep: number; produced: number; leeches: number; sentences: number };
   listenSource: 'starter' | 'lexicon' | 'none';
 }
 
@@ -145,6 +178,10 @@ export interface ClientMission {
     mistakeCount?: number;
     /** The word touches Dev's life (from Friday's memory). */
     lifeWord?: boolean;
+    /** Memory hook for a hard word (shown on the back). */
+    hook?: WordHook;
+    /** Dev's own sentence with this word (shown on the back). */
+    mySentence?: string;
   })[];
   /** What Friday's trigger engine needs. */
   fridayInfo?: { quiet: QuietMode; daysSinceLast: number | null };
@@ -152,7 +189,17 @@ export interface ClientMission {
   currentIndex: number;
   total: number;
   estimatedMinutes: number;
-  counts: { reviews: number; newWords: number; lessons: number; grammarDrills: number; listening: number; repeats: number };
+  counts: {
+    reviews: number;
+    newWords: number;
+    lessons: number;
+    grammarDrills: number;
+    listening: number;
+    repeats: number;
+    /** Yesterday's words at the start. */
+    sleep: number;
+    sentences: number;
+  };
   xpEarned: number;
   completed: boolean;
   summary: MissionSummary | null;

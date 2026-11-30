@@ -1,12 +1,12 @@
 import type { DbClient } from '@/db/client';
-import { computeSm2Update, type Sm2Update } from '@/db/sm2';
+import { computeSm2Update, dueIn, type Sm2Action, type Sm2Update } from '@/db/sm2';
 
 /*
  * Applies one SM-2 review to a word and awards XP. Moved here unchanged from
  * /api/memory/review so the Reels feed and Today's Mission share one code path.
  */
 
-export type ReviewAction = 'mastered' | 'fast_tracked' | 'again' | 'learning';
+export type ReviewAction = Sm2Action;
 
 export interface ReviewResult {
   sm2: Sm2Update;
@@ -24,8 +24,9 @@ export function defaultQuality(action?: ReviewAction): number {
 export async function applyReview(
   db: DbClient,
   itemId: number,
-  opts: { quality?: number; action?: ReviewAction; durationSec?: number }
+  opts: { quality?: number; action?: ReviewAction; durationSec?: number; now?: Date }
 ): Promise<ReviewResult> {
+  const now = opts.now ?? new Date();
   await db.query(
     `INSERT INTO user_memory_state (item_id, status) VALUES ($1, 'unseen') ON CONFLICT (item_id) DO NOTHING`,
     [itemId]
@@ -44,12 +45,12 @@ export async function applyReview(
   );
 
   const quality = typeof opts.quality === 'number' ? opts.quality : defaultQuality(opts.action);
-  const sm2 = computeSm2Update(existingRes.rows[0], quality, opts.action);
+  const sm2 = computeSm2Update(existingRes.rows[0], quality, opts.action, now);
 
   await db.query(
     `UPDATE user_memory_state
      SET status = $1, ease_factor = $2, interval_days = $3, repetitions = $4,
-         next_review_at = $5, mistake_count = $6, last_reviewed_at = NOW(), updated_at = NOW()
+         next_review_at = $5, mistake_count = $6, last_reviewed_at = $8, updated_at = NOW()
      WHERE item_id = $7`,
     [
       sm2.status,
@@ -59,6 +60,7 @@ export async function applyReview(
       sm2.next_review_at.toISOString(),
       sm2.mistake_count,
       itemId,
+      now.toISOString(),
     ]
   );
 
@@ -108,18 +110,18 @@ export async function applyReview(
 /**
  * A new word enters today's learning steps. No SM-2 progress yet (that happens
  * when it graduates), but it is no longer "unseen": if Dev stops mid-mission,
- * it comes back as a review in tomorrow's mission (same 12 h gap sm2.ts uses for "again").
+ * it comes back as a review in tomorrow's mission.
  * Only touches words that are still unseen.
  */
-export async function startLearning(db: DbClient, itemId: number): Promise<void> {
+export async function startLearning(db: DbClient, itemId: number, now: Date = new Date()): Promise<void> {
   await db.query(
     `INSERT INTO user_memory_state (item_id, status, repetitions, interval_days, next_review_at, last_reviewed_at)
-     VALUES ($1, 'learning', 0, 0, NOW() + INTERVAL '12 hours', NOW())
+     VALUES ($1, 'learning', 0, 0, $2, $3)
      ON CONFLICT (item_id) DO UPDATE
        SET status = 'learning', repetitions = 0, interval_days = 0,
-           next_review_at = NOW() + INTERVAL '12 hours', last_reviewed_at = NOW(), updated_at = NOW()
+           next_review_at = $2, last_reviewed_at = $3, updated_at = NOW()
        WHERE user_memory_state.status = 'unseen'`,
-    [itemId]
+    [itemId, dueIn(1, now).toISOString(), now.toISOString()]
   );
 }
 

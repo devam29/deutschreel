@@ -51,10 +51,14 @@ const NEW_LINES = [
   'Picture where you\'d use this in Zürich. It sticks better.',
 ];
 
-const REPEAT_LINES: Record<'new' | 'lapse', [string, string]> = {
+const REPEAT_LINES: Record<'new' | 'lapse' | 'extra', [string, string]> = {
   new: [
     'Same word, a few cards later. This is how it moves into long-term memory.',
     'Last check for this one today. Nail it and it graduates.',
+  ],
+  extra: [
+    'This one likes to escape. One more quick look.',
+    'This one likes to escape. One more quick look.',
   ],
   lapse: [
     'This one slipped. Second chance, right now.',
@@ -71,6 +75,9 @@ export function fridayLineForStep(step: MissionStep, index: number, mistakeCount
     case 'new': {
       const w = step.word;
       if (step.kind === 'review' && step.learn) return REPEAT_LINES[step.learn.origin][step.learn.stage - 1];
+      // Typed and morning cards: never a line that names the word.
+      if (step.kind === 'review' && step.mode === 'produce') return 'Your turn to produce it. Nouns come with their article.';
+      if (step.kind === 'review' && step.sleep) return 'From last time. Did it survive the night?';
       if (mistakeCount >= 2) {
         return `${ordinal(mistakeCount + 1)} round with ${w.article ? `${w.article} ` : ''}${w.german}. I'm keeping score, Dev.`;
       }
@@ -80,6 +87,8 @@ export function fridayLineForStep(step: MissionStep, index: number, mistakeCount
       const pool = step.kind === 'review' ? REVIEW_LINES : NEW_LINES;
       return pool[index % pool.length];
     }
+    case 'sentence':
+      return 'Your own sentence sticks better than any of mine. Keep it short.';
     case 'lesson':
       return mistakeCount >= 2
         ? 'This one has been tripping you up. Today we sort it out.'

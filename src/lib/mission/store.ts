@@ -5,21 +5,30 @@ import { currentTopicId, gradeDrill, markTaught, recordAnswer } from '@/lib/gram
 import { clientDrill } from '@/lib/grammar/types';
 import { addXp, applyReview, startLearning } from '@/lib/review';
 import { activeMistakes, mistakeTypeForCategory, recordMistake, recordRight, type MistakeType } from '@/lib/mistakes';
-import { RATING_QUALITY, ratingAction, type Rating } from '@/lib/sm2-preview';
+import { RATING_QUALITY, type Rating } from '@/lib/sm2-preview';
 import { applyMissionCompletion, effectiveStreak } from '@/lib/streak';
 import { learningDate } from '@/lib/zurich-date';
+import { checkSentence, hooksFor, latestSentences, MAX_SENTENCE } from '@/lib/friday/words';
+import { checkTypedWord, typeable } from '@/lib/words/typing';
 import { buildMission } from './builder';
+import { addHardSentence } from './sentences';
 import { appearancesUpTo, decideLearning, isWordStep, previewForStep, reschedule } from './learning';
 import { fridayLineForFinish, fridayLineForStep } from './friday-lines';
 import { daysSinceLastSession } from '@/lib/friday/context';
 import { isLifeWord, lifeWordSet } from '@/lib/friday/life-words';
 import { listFacts } from '@/lib/friday/memory';
 import { QUIET_MODES, type QuietMode } from '@/lib/friday/types';
-import type { ClientMission, MissionBuildStats, MissionStep, MissionSummary, StepAnswer, StepResult } from './types';
+import type { ClientMission, MissionBuildStats, MissionStep, MissionSummary, StepAnswer, StepResult, WordCardData } from './types';
 
 export const COMPLETION_BONUS_XP = 50;
 const CHOICE_XP = 10;
 const MAX_TYPED = 400;
+const SENTENCE_XP = 10;
+const SENTENCE_TRY_XP = 5;
+
+/** The German a typed card asks for, with every other answer that counts. */
+export const acceptedFor = (word: WordCardData): string[] =>
+  word.accept?.length ? word.accept : [word.article ? `${word.article} ${word.german}` : word.german];
 const LEARN_XP = 5; // a passed repeat card, or meeting a new word
 const RATINGS: Rating[] = ['again', 'hard', 'good', 'easy', 'know'];
 
@@ -117,11 +126,12 @@ export async function answerStep(
     if (d.graduate || d.lapse) {
       const review = await applyReview(db, step.word.itemId, {
         quality: RATING_QUALITY[a.rating],
-        action: ratingAction(a.rating),
+        action: d.action,
+        now,
       });
       xp = review.xpDelta;
     } else {
-      if (d.startsLearning) await startLearning(db, step.word.itemId);
+      if (d.startsLearning) await startLearning(db, step.word.itemId, now);
       xp = a.rating === 'again' && !d.startsLearning ? 0 : LEARN_XP;
       await addXp(db, xp);
     }
@@ -135,13 +145,29 @@ export async function answerStep(
       await recordRight(db, { type, itemId: step.word.itemId }, now);
     }
     ({ steps, results } = reschedule(steps, results, input.stepIndex, d.needs, a.rating));
+    // A word that proved hard today gets a "write your own sentence" card.
+    const struggled = a.rating === 'hard' || (a.rating === 'again' && step.kind === 'review');
+    if (struggled && !step.word.fix && typeable(step.word.german, step.word.pos)) {
+      ({ steps, results } = addHardSentence(steps, results, input.stepIndex, step.word));
+    }
+    const typedCard = step.kind === 'review' && step.mode === 'produce';
     result = {
       answer: a,
       correct: a.rating !== 'again',
       xp,
+      ...(typedCard ? { typedCorrect: checkTypedWord(acceptedFor(step.word), a.typed ?? '').correct } : {}),
       ...(d.graduate ? { graduated: true } : {}),
       ...(d.lapse ? { lapse: true } : {}),
     };
+  } else if (step.kind === 'sentence' && a.kind === 'sentence') {
+    if (a.skip) {
+      result = { answer: { kind: 'sentence', skip: true }, correct: null, xp: 0 };
+    } else {
+      const feedback = await checkSentence(db, step.word.itemId, a.text ?? '', { now, transport });
+      const xp = feedback.good ? SENTENCE_XP : SENTENCE_TRY_XP;
+      await addXp(db, xp);
+      result = { answer: a, correct: feedback.good, xp, sentence: feedback };
+    }
   } else if (step.kind === 'lesson') {
     await markTaught(db, step.topicId, now);
     result = { answer: { kind: 'lesson' }, correct: null, xp: 0 };
@@ -220,6 +246,20 @@ export function validateAnswer(step: MissionStep, a: StepAnswer): void {
     if (a.rating === 'know' && !(step.kind === 'new' && step.canFastTrack)) {
       throw new MissionError('"I know this" is only for new A1 words', 400);
     }
+    // A typed card is passed only with an answer that counts (or Dev saying his was right too).
+    if (step.kind === 'review' && step.mode === 'produce' && a.rating !== 'again') {
+      const typed = typeof a.typed === 'string' ? a.typed.trim() : '';
+      if (!typed || typed.length > MAX_TYPED) throw new MissionError('Type the German word first', 400);
+      if (!a.override && !checkTypedWord(acceptedFor(step.word), typed).correct) {
+        throw new MissionError('That answer is not right yet', 400);
+      }
+    }
+    return;
+  }
+  if (step.kind === 'sentence') {
+    if (a.kind !== 'sentence') throw new MissionError('Answer does not fit this step', 400);
+    const text = typeof a.text === 'string' ? a.text.trim() : '';
+    if (!a.skip && (!text || text.length > MAX_SENTENCE)) throw new MissionError('Write one sentence first', 400);
     return;
   }
   if (step.kind === 'grammar-intro') {
@@ -309,6 +349,31 @@ async function completeMission(
   };
 }
 
+/** Checks what Dev typed on the current card, and shows the word. Changes nothing. */
+export async function checkTypedStep(
+  db: DbClient,
+  input: { missionId: number; stepIndex: number; typed: string }
+): Promise<{ correct: boolean; note: string; word: WordCardData }> {
+  const r = await db.query<MissionRow>(`SELECT * FROM missions WHERE id = $1`, [input.missionId]);
+  const row = r.rows[0];
+  const step = row?.steps_json[input.stepIndex];
+  if (!row || step?.kind !== 'review' || step.mode !== 'produce' || input.stepIndex > row.current_index) {
+    throw new MissionError('There is nothing to check here', 400);
+  }
+  return { ...checkTypedWord(acceptedFor(step.word), input.typed.slice(0, MAX_TYPED)), word: step.word };
+}
+
+/** A typed card before it is answered: the meaning, but nothing that gives the German away. */
+const hidden = (word: WordCardData): WordCardData => ({
+  ...word,
+  german: '',
+  article: null,
+  plural: '',
+  exampleDe: '',
+  chNote: null,
+  accept: undefined,
+});
+
 /** Adds live interval labels + Friday lines, and counts, for the browser. */
 export async function toClientMission(db: DbClient, row: MissionRow, now: Date = new Date()): Promise<ClientMission> {
   const steps = row.steps_json;
@@ -330,20 +395,29 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
   const lifeWords = lifeWordSet((await listFacts(db)).map((f) => f.fact));
   const quietRow = await db.query<{ friday_quiet: string }>(`SELECT friday_quiet FROM user_stats WHERE id = 1`);
   const quiet = quietRow.rows[0]?.friday_quiet as QuietMode;
+  const wordIds = steps.flatMap((s) => (s.kind === 'review' || s.kind === 'new' || s.kind === 'sentence' ? [s.word.itemId] : []));
+  const hooks = await hooksFor(db, wordIds);
+  const mine = await latestSentences(db, wordIds);
 
   const clientSteps = steps.map((s, i) => {
     if (s.kind === 'review' || s.kind === 'new') {
       const mistakeCount = s.word.fix?.type
         ? (mistakes.byType.get(s.word.fix.type as MistakeType) ?? 0)
         : (mistakes.byItem.get(s.word.itemId) ?? 0);
+      const unseen = s.kind === 'review' && s.mode === 'produce' && !row.results_json[i];
       return {
         ...s,
+        word: unseen ? hidden(s.word) : s.word,
         intervals: previewForStep(s, states.get(s.word.itemId), appearancesUpTo(steps, i), now),
         friday: fridayLineForStep(s, i, mistakeCount),
         mistakeCount,
         lifeWord: !s.word.fix && isLifeWord(s.word.german, lifeWords),
+        // Neither is shown before the card is turned over.
+        hook: hooks.get(s.word.itemId),
+        mySentence: unseen ? undefined : mine.get(s.word.itemId),
       };
     }
+    if (s.kind === 'sentence') return { ...s, friday: fridayLineForStep(s, i, 0), mistakeCount: 0 };
     const type =
       s.kind === 'lesson' || s.kind === 'exercise'
         ? grammar().byId.get(s.topicId)?.type
@@ -371,6 +445,8 @@ export async function toClientMission(db: DbClient, row: MissionRow, now: Date =
       lessons: steps.filter((s) => s.kind === 'lesson' || s.kind === 'grammar-intro').length,
       grammarDrills: steps.filter((s) => s.kind === 'exercise' || s.kind === 'grammar-drill').length,
       listening: steps.filter((s) => s.kind === 'listen').length,
+      sleep: steps.filter((s) => s.kind === 'review' && s.sleep).length,
+      sentences: steps.filter((s) => s.kind === 'sentence').length,
     },
     xpEarned: row.xp_earned,
     completed: Boolean(row.completed_at),

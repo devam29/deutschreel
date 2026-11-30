@@ -140,7 +140,7 @@ test('daily time scales the mission', () => {
     assert.ok(sizes[i].newWords(10) >= sizes[i - 1].newWords(10));
   }
   assert.equal(missionSize(7, true).minutes, 20, 'anything odd falls back to 20');
-  for (const s of sizes) assert.ok(s.reviewDrills >= 4 && s.newWords(999) >= 3);
+  for (const s of sizes) assert.ok(s.reviewDrills >= 4 && s.newWords(999) === 0, 'a pile of reviews leaves no time for new words');
 });
 
 const word = (itemId: number): WordCardData => ({
@@ -154,12 +154,13 @@ function mission(minutes: number, due: number, hasLesson: boolean) {
   const size = missionSize(minutes, hasLesson);
   const reviews = Math.min(due, size.maxReviews);
   const cards: MissionStep[] = [
-    ...Array.from({ length: reviews }, (_, i): MissionStep => ({ kind: 'review', word: word(i + 1) })),
+    ...Array.from({ length: reviews }, (_, i): MissionStep => ({ kind: 'review', word: word(i + 1), ...(i % 2 ? { mode: 'produce' as const } : {}) })),
     ...Array.from({ length: size.newWords(reviews) }, (_, i): MissionStep => ({ kind: 'new', word: word(1000 + i), canFastTrack: false })),
   ];
   const bite = grammarSteps({ topics, states: s, lesson, size, today: TODAY, history: noHistory(), words: new Set() });
   const listen: MissionStep = { kind: 'listen', sourceId: 'x', itemId: null, audioText: 'x', options: [] };
-  return { steps: [...weaveGrammar(planNewWordRepeats(cards), bite.lesson, bite.review), listen], size, bite };
+  const own: MissionStep[] = [1, 2].map((i) => ({ kind: 'sentence', word: word(i), why: 'hard' }));
+  return { steps: [...weaveGrammar(planNewWordRepeats(cards), bite.lesson, bite.review), ...own, listen], size, bite };
 }
 
 test('grammar is 30-40 % of a mission, at every daily time', () => {

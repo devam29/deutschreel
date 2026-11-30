@@ -52,3 +52,21 @@ export function learningDate(now: Date = new Date()): string {
   const prev = new Date(Date.UTC(y, m - 1, d - 1)); // plain calendar maths, no timezone involved
   return prev.toISOString().slice(0, 10);
 }
+
+/** 'YYYY-MM-DD' plus n days. */
+export function addDays(day: string, n: number): string {
+  const d = new Date(`${day}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + n);
+  return d.toISOString().slice(0, 10);
+}
+
+const ZURICH_HOUR = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Zurich', hour: '2-digit', hourCycle: 'h23' });
+
+/** The moment a learning day begins: 03:00 in Zurich on that date. */
+export function learningDayStart(day: string): Date {
+  const [y, m, d] = day.split('-').map(Number);
+  const guess = new Date(Date.UTC(y, m - 1, d, DAY_ROLLOVER_HOUR));
+  // Zurich is 1 hour (winter) or 2 hours (summer) ahead of UTC.
+  const ahead = Number(ZURICH_HOUR.format(guess)) - DAY_ROLLOVER_HOUR;
+  return new Date(guess.getTime() - ahead * 3_600_000);
+}

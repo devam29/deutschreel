@@ -1,19 +1,22 @@
-import type { Sm2State } from '@/db/sm2';
+import type { Sm2Action, Sm2State } from '@/db/sm2';
 import { computeSm2Update } from '@/db/sm2';
-import { formatInterval, RATING_QUALITY, ratingAction, type Rating } from '@/lib/sm2-preview';
+import { dueLabel, RATING_QUALITY, type Rating } from '@/lib/sm2-preview';
 import type { LearnInfo, MissionStep, StepResult } from './types';
 
 /*
- * Anki-style learning steps ON TOP of src/db/sm2.ts (sm2.ts itself is unchanged).
+ * Anki-style learning steps ON TOP of src/db/sm2.ts.
  *
- *   new word ──Good/Hard/Again──▶ step 1 (after 3-5 other cards) ──Good──▶ step 2 (later) ──Good──▶ graduate
- *       │                              │ Hard: repeat step 1 once more        │ Hard: repeat step 2
- *       └─"I know this"/Easy─▶ graduate└ Again: back to step 1               └ Again: back to step 1
+ *   new word ──Good/Hard/Again──▶ step 1 (after 3-5 other cards) ──Good──▶ step 2 (later) ──Good──▶ graduate: TOMORROW
+ *       │                              │ Hard: repeat step 1 once more        │ Hard: repeat step 2   (Easy: 4 days)
+ *       ├─Easy──────────▶ 4 days       └ Again: back to step 1               └ Again: back to step 1
+ *       └─"I know this"─▶ 7 days
  *
- *   old review ──Hard/Good/Easy──▶ normal SM-2 (as before)
- *       └─Again (a "lapse")──▶ SM-2 'again' NOW (ease drops, as sm2.ts does) ──▶ step 1 ──▶ step 2 ──▶ graduate
+ *   review ──Hard/Good/Easy──▶ the next step (1 → 3 → 7 → 16 days → SM-2 growth)
+ *       └─Again (a "lapse")──▶ forgotten NOW (ease drops) ──▶ step 1 ──▶ step 2 ──▶ graduate: TOMORROW
  *
- * "Graduate" = run the normal SM-2 update, which gives the real next date (1 day, 3 days, …).
+ *   extra check (a hard word seen again later in the mission): passing changes nothing,
+ *       forgetting it is a lapse.
+ *
  * Repeats live only inside today's mission (they are extra steps in missions.steps_json),
  * so the review data in user_memory_state keeps its old meaning.
  */
@@ -54,6 +57,8 @@ export interface LearningDecision {
   mistake: boolean;
   /** Repeated too often today: stop for now, it comes back tomorrow. */
   gaveUp: boolean;
+  /** How the graduation is scheduled (undefined = a normal review with the button's quality). */
+  action?: Sm2Action;
 }
 
 function after(stage: 0 | 1 | 2): (1 | 2)[] {
@@ -71,16 +76,20 @@ export function decideLearning(step: WordStep, rating: Rating, appearances: numb
 
   // First time a new word is shown today
   if (step.kind === 'new') {
-    if (rating === 'know' || rating === 'easy' || !NEW_WORDS_USE_LEARNING_STEPS) {
-      if (rating === 'again' && !NEW_WORDS_USE_LEARNING_STEPS) return { ...base, needs: [1, 2], startsLearning: true };
-      return { ...base, graduate: true };
-    }
+    if (rating === 'know') return { ...base, graduate: true, action: 'fast_tracked' };
+    if (rating === 'easy') return { ...base, graduate: true, action: 'new_easy' };
+    if (!NEW_WORDS_USE_LEARNING_STEPS && rating !== 'again') return { ...base, graduate: true, action: 'graduate' };
     return { ...base, needs: [1, 2], startsLearning: true };
   }
 
-  // An old review card (not a repeat)
+  // An extra check of a hard word: it was already scheduled today
+  if (step.learn?.origin === 'extra') {
+    return rating === 'again' ? { ...base, needs: [1, 2], lapse: true, mistake: true, action: 'again' } : base;
+  }
+
+  // A review card (not a repeat)
   if (stage === 0) {
-    if (rating === 'again') return { ...base, needs: [1, 2], lapse: true, mistake: true };
+    if (rating === 'again') return { ...base, needs: [1, 2], lapse: true, mistake: true, action: 'again' };
     return { ...base, graduate: true };
   }
 
@@ -88,11 +97,17 @@ export function decideLearning(step: WordStep, rating: Rating, appearances: numb
   if (rating === 'again') {
     return capped ? { ...base, mistake: true, gaveUp: true } : { ...base, needs: [1, 2], mistake: true };
   }
-  if (rating === 'easy') return { ...base, graduate: true };
+  // A new word marked Easy gets 4 days; a relearned (forgotten) one always comes back tomorrow.
+  const done: LearningDecision = {
+    ...base,
+    graduate: true,
+    action: rating === 'easy' && step.learn?.origin === 'new' ? 'new_easy' : 'graduate',
+  };
+  if (rating === 'easy') return done;
   if (rating === 'hard' && !capped) return { ...base, needs: [stage, ...after(stage)] };
   // Good (or Hard when capped): move on to the next stage, or graduate after stage 2
   const rest = after(stage);
-  return rest.length ? { ...base, needs: rest } : { ...base, graduate: true };
+  return rest.length ? { ...base, needs: rest } : done;
 }
 
 /** Times the word of step `index` has appeared in the mission up to and including `index`. */
@@ -123,10 +138,12 @@ export function reschedule(
   if (!current || !isWordStep(current)) return { steps, results };
   const itemId = current.word.itemId;
   const origin: LearnInfo['origin'] =
-    current.kind === 'new' ? 'new' : current.learn ? current.learn.origin : 'lapse';
+    current.kind === 'new' ? 'new' : current.learn && current.learn.origin !== 'extra' ? current.learn.origin : 'lapse';
 
+  // A planned extra check stays, unless the word has to be relearned anyway.
   const isPending = (s: MissionStep, i: number) =>
-    i > fromIndex && s.kind === 'review' && Boolean(s.learn) && s.word.itemId === itemId && !results[i];
+    i > fromIndex && s.kind === 'review' && Boolean(s.learn) && s.word.itemId === itemId && !results[i] &&
+    (s.learn?.origin !== 'extra' || needs.length > 0);
 
   // Already planned exactly like this (e.g. a new word answered Good): keep the plan, nothing moves.
   const planned = steps.flatMap((s, i) => (isPending(s, i) && s.kind === 'review' && s.learn ? [s.learn.stage] : []));
@@ -172,15 +189,12 @@ export function previewForStep(
   appearances: number,
   now: Date = new Date()
 ): Record<Exclude<Rating, 'know'>, string> {
-  const sm2 = (r: Exclude<Rating, 'know'>) => {
-    const next = computeSm2Update(state, RATING_QUALITY[r], ratingAction(r));
-    return formatInterval(next.next_review_at.getTime() - now.getTime());
-  };
   const label = (r: Exclude<Rating, 'know'>) => {
     const d = decideLearning(step, r, appearances);
     if (d.needs.length > 0) return SESSION_LABEL;
     if (d.gaveUp) return 'tomorrow';
-    return sm2(r);
+    if (!d.graduate) return 'done';
+    return dueLabel(computeSm2Update(state, RATING_QUALITY[r], d.action, now).next_review_at, now);
   };
   return { again: label('again'), hard: label('hard'), good: label('good'), easy: label('easy') };
 }

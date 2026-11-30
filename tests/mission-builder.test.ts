@@ -4,7 +4,7 @@ import { exampleContainsWord, formatPlural, reviewSkipReason, skipReason, toWord
 import { buildMission, estimateMinutes, rotateBySeed, selectItems, starterListenSteps } from '../src/lib/mission/builder';
 import { missionSize } from '../src/lib/mission/size';
 import { fakeGemini, reply } from './helpers/fake-gemini';
-import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
+import { acceptedFor, answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
 import { learningDate } from '../src/lib/zurich-date';
 import { addItem, addUnit, createTestDb, makeDue } from './helpers/test-db';
 
@@ -143,11 +143,11 @@ test('buildMission: right counts, order and filters on a real schema', async () 
   const repeats = m.steps.filter((s) => s.kind === 'review' && s.learn);
   const news = m.steps.filter((s) => s.kind === 'new');
 
-  assert.equal(reviews.length, 20, 'max 20 reviews');
+  assert.equal(reviews.length, missionSize(20, true).maxReviews, 'no more reviews than the time allows');
   assert.equal(m.stats.reviewsDueTotal, 25);
   assert.equal(reviews[0].kind === 'review' && reviews[0].word.itemId, dueIds[24], 'most overdue first');
 
-  const newWords = missionSize(20, true).newWords(20);
+  const newWords = missionSize(20, true).newWords(reviews.length);
   assert.equal(news.length, newWords);
   assert.equal(repeats.length, newWords * 2, 'every new word has 2 learning steps planned');
   assert.deepEqual(
@@ -208,8 +208,14 @@ test('mission flow: saved per day, resumable, idempotent, streak + mistakes', as
     const step = row.steps_json[i];
     const answer =
       step.kind === 'review' || step.kind === 'new'
-        ? ({ kind: 'word', rating: step.kind === 'new' && step.canFastTrack && i % 2 ? 'know' : 'good' } as const)
-        : step.kind === 'lesson'
+        ? ({
+            kind: 'word',
+            rating: step.kind === 'new' && step.canFastTrack && i % 2 ? 'know' : 'good',
+            ...(step.kind === 'review' && step.mode === 'produce' ? { typed: acceptedFor(step.word)[0] } : {}),
+          } as const)
+        : step.kind === 'sentence'
+          ? ({ kind: 'sentence', skip: true } as const)
+          : step.kind === 'lesson'
           ? ({ kind: 'lesson' } as const)
           : step.kind === 'exercise'
             ? step.drill.type === 'mc'
@@ -266,9 +272,9 @@ test('new words mix topics: at most 3 per topic, relaxed only when nothing else 
 
   const mixed = await topicsOf();
   const n = missionSize(20, true).newWords(0);
-  assert.equal(n, 10);
+  assert.equal(n, 9);
   assert.equal(mixed.total, n);
-  assert.deepEqual(mixed.per, { essen: 3, verkehr: 3, wohnen: 3, arbeit: 1 });
+  assert.deepEqual(mixed.per, { essen: 3, verkehr: 3, wohnen: 3 });
 
   // Only one topic left: the mission stays full.
   await db.query(`UPDATE lexicon_items SET is_active = FALSE WHERE topics->>0 <> 'essen'`);

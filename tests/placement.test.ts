@@ -174,10 +174,10 @@ test('gaps are capped at 4 per mission', async () => {
   const a2 = await addUnit(db, 'A2.1', 1);
   for (let i = 0; i < 10; i++) await addItem(db, a1);
   for (let i = 0; i < 20; i++) await addItem(db, a2);
-  await db.query(`UPDATE user_stats SET current_active_level = 'A2.1' WHERE id = 1`);
+  await db.query(`UPDATE user_stats SET current_active_level = 'A2.1', daily_minutes = 30 WHERE id = 1`);
   const m = await buildMission(db);
   const news = m.steps.filter((s) => s.kind === 'new');
   assert.equal(news.filter((s) => s.kind === 'new' && s.word.level === 'A1.1').length, MAX_GAPS_PER_MISSION);
-  assert.equal(news.length, missionSize(20, true).newWords(0));
+  assert.equal(news.length, missionSize(30, true).newWords(0));
   await db.close();
 });

@@ -3,10 +3,15 @@ import { STARTER_CARDS } from '@/data/curriculum';
 import { grammar } from '@/lib/grammar/content';
 import { pickLesson } from '@/lib/grammar/srs';
 import { drillHistory, loadStates, studiedWords, userLevel } from '@/lib/grammar/store';
-import { learningDate } from '@/lib/zurich-date';
+import { addDays, learningDate, learningDayStart } from '@/lib/zurich-date';
+import { forgotten, LEECH_AT } from '@/lib/friday/words';
+import { typeable } from '@/lib/words/typing';
 import type { EarCheckCard } from '@/types';
 import { grammarSteps, weaveGrammar } from './grammar-steps';
-import { planNewWordRepeats } from './learning';
+import { LATER_GAP, planNewWordRepeats } from './learning';
+import { chooseProduction } from './production';
+import { planSentences } from './sentences';
+import { sleepCandidates, type PastMission } from './sleep';
 import { emptySkipCounts, fold, reviewSkipReason, skipReason, toWordCard, type LexiconRow, type SkipReason } from './quality';
 import { missionSize, SECONDS } from './size';
 import type { ListenOption, MissionBuildStats, MissionStep, SkipCounts } from './types';
@@ -26,6 +31,7 @@ export const STEP_SECONDS: Record<MissionStep['kind'], number> = {
   lesson: SECONDS.lesson,
   exercise: SECONDS.exercise,
   listen: SECONDS.listen,
+  sentence: SECONDS.sentence,
   // missions from before step 7
   'grammar-intro': 60,
   'grammar-drill': 30,
@@ -124,16 +130,36 @@ export function mixNewWords<T>(main: T[], gaps: T[]): T[] {
 }
 
 export function estimateMinutes(steps: MissionStep[]): number {
-  const sec = steps.reduce((s, st) => s + (st.kind === 'review' && st.learn ? SECONDS.repeat : STEP_SECONDS[st.kind]), 0);
+  const sec = steps.reduce((s, st) => {
+    if (st.kind !== 'review') return s + STEP_SECONDS[st.kind];
+    return s + (st.learn ? SECONDS.repeat : st.mode === 'produce' ? SECONDS.produce : SECONDS.review);
+  }, 0);
   return Math.max(1, Math.round(sec / 60));
 }
 
-/** The word cards, in order: reviews first, then the new words with their planned repeats. */
-export function wordSteps(reviews: LexiconRow[], newItems: LexiconRow[]): MissionStep[] {
-  const steps: MissionStep[] = reviews.map((r) => ({ kind: 'review', word: toWordCard(r) }));
+type ReviewStep = Extract<MissionStep, { kind: 'review' }>;
+
+/** The word cards after the sleep test, in order: reviews, then the new words with their planned repeats. */
+export function wordSteps(reviews: ReviewStep[], newItems: LexiconRow[]): MissionStep[] {
+  const steps: MissionStep[] = [...reviews];
   for (const r of newItems) steps.push({ kind: 'new', word: toWordCard(r), canFastTrack: r.cefr_level.startsWith('A1') });
   // Every new word gets its two learning-step repeats planned in (see learning.ts).
   return planNewWordRepeats(steps);
+}
+
+/** One more short check, some cards later, for each hard word among `reviews`. */
+export function addExtraChecks(cards: MissionStep[], reviews: ReviewStep[]): MissionStep[] {
+  const out = [...cards];
+  for (const r of reviews) {
+    if (!r.word.leech) continue;
+    const at = out.findIndex((s) => s.kind === 'review' && !s.learn && s.word.itemId === r.word.itemId);
+    out.splice(Math.min(at + 1 + LATER_GAP, out.length), 0, {
+      kind: 'review',
+      word: r.word,
+      learn: { stage: 2, origin: 'extra' },
+    });
+  }
+  return out;
 }
 
 /** The hand-written ear-check cards, in level order. */
@@ -149,10 +175,31 @@ export function starterListenSteps(): Extract<MissionStep, { kind: 'listen' }>[]
 
 /* ==================== Database part ==================== */
 
+/** For typed cards: the card's word, plus other words on the lists with the very same meaning. */
+async function acceptedForms(db: DbClient, rows: LexiconRow[]): Promise<Map<number, string[]>> {
+  if (rows.length === 0) return new Map();
+  const r = await db.query<{ meaning: string; german_text: string }>(
+    `SELECT lower(english_meaning) AS meaning, german_text FROM lexicon_items
+     WHERE content_id IS NOT NULL AND is_active AND lower(english_meaning) = ANY($1::text[])
+     ORDER BY id`,
+    [rows.map((x) => x.english_meaning.trim().toLowerCase())]
+  );
+  return new Map(
+    rows.map((row) => {
+      const own = row.german_text.trim();
+      const others = r.rows
+        .filter((x) => x.meaning === row.english_meaning.trim().toLowerCase())
+        .map((x) => x.german_text.trim())
+        .filter((g) => typeable(g) && fold(g) !== fold(own));
+      return [row.id, [own, ...new Set(others)]];
+    })
+  );
+}
+
 const ROW_COLUMNS = `
   l.id, u.cefr_level, l.item_type, l.german_text, l.article_or_pos, l.plural_form,
   l.english_meaning, l.hindi_devanagari, l.example_sentence_de, l.example_sentence_en, l.source_pdf, l.ch_note,
-  l.topics->>0 AS topic, l.fix_wrong, l.fix_note, l.fix_type, l.content_id`;
+  l.topics->>0 AS topic, l.fix_wrong, l.fix_note, l.fix_type, l.content_id, l.pos`;
 
 export interface BuiltMission {
   steps: MissionStep[];
@@ -161,11 +208,9 @@ export interface BuiltMission {
 }
 
 export async function buildMission(db: DbClient, now: Date = new Date()): Promise<BuiltMission> {
-  const nowIso = now.toISOString();
-
-  // ---- Previous missions (for rotation of listening) ----
-  const prev = await db.query<{ steps_json: MissionStep[] }>(
-    `SELECT steps_json FROM missions ORDER BY mission_date DESC LIMIT 30`
+  // ---- Previous missions (sleep test, and rotation of listening) ----
+  const prev = await db.query<PastMission>(
+    `SELECT mission_date, steps_json, results_json FROM missions ORDER BY mission_date DESC LIMIT 30`
   );
   const usedListen = new Set<string>();
   for (const m of prev.rows) {
@@ -183,24 +228,41 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   const lessonTopic = pickLesson(topicList, states, level, today);
   const size = missionSize(Number(settings.rows[0]?.daily_minutes), Boolean(lessonTopic));
 
-  // ---- a) Reviews: due now, most overdue first ----
-  const dueCount = await db.query<{ cnt: string }>(
-    `SELECT COUNT(*)::text AS cnt FROM user_memory_state m JOIN lexicon_items l ON l.id = m.item_id
-     WHERE m.status IN ('learning','mastered','fast_tracked') AND m.next_review_at <= $1 AND l.is_active`,
-    [nowIso]
-  );
-  const dueRows = await db.query<LexiconRow>(
-    `SELECT ${ROW_COLUMNS}
+  // "Due today" = before the next learning day begins.
+  const dueBefore = learningDayStart(addDays(today, 1)).toISOString();
+  const memoryRows = `SELECT ${ROW_COLUMNS}, m.repetitions
      FROM user_memory_state m
      JOIN lexicon_items l ON l.id = m.item_id
      JOIN curriculum_units u ON u.id = l.unit_id
-     WHERE m.status IN ('learning','mastered','fast_tracked') AND m.next_review_at <= $1 AND l.is_active
+     WHERE m.status IN ('learning','mastered','fast_tracked') AND l.is_active`;
+
+  // ---- a) Sleep test: yesterday's new words and recent lapses, before anything else ----
+  const wanted = sleepCandidates(prev.rows, today);
+  const sleepFound = wanted.length
+    ? await db.query<LexiconRow>(
+        // Due today or tomorrow: words marked Easy or "I know this" keep their later date.
+        `${memoryRows} AND l.id = ANY($1::int[]) AND m.next_review_at < $2`,
+        [wanted, learningDayStart(addDays(today, 2)).toISOString()]
+      )
+    : { rows: [] as LexiconRow[] };
+  sleepFound.rows.sort((a, b) => wanted.indexOf(a.id) - wanted.indexOf(b.id));
+  const seen = new Set<string>();
+  const sleepSel = selectItems(sleepFound.rows, sleepFound.rows.length, seen, reviewSkipReason);
+  const sleepIds = sleepSel.picked.map((r) => r.id);
+
+  // ---- Other reviews: due today, most overdue first ----
+  const dueCount = await db.query<{ cnt: string }>(
+    `SELECT COUNT(*)::text AS cnt FROM user_memory_state m JOIN lexicon_items l ON l.id = m.item_id
+     WHERE m.status IN ('learning','mastered','fast_tracked') AND m.next_review_at < $1 AND l.is_active`,
+    [dueBefore]
+  );
+  const dueRows = await db.query<LexiconRow>(
+    `${memoryRows} AND m.next_review_at < $1 AND NOT (l.id = ANY($2::int[]))
      ORDER BY m.next_review_at ASC, l.id ASC
      LIMIT 300`,
-    [nowIso]
+    [dueBefore, sleepIds]
   );
-  const seen = new Set<string>();
-  const reviewSel = selectItems(dueRows.rows, size.maxReviews, seen, reviewSkipReason);
+  const reviewSel = selectItems(dueRows.rows, Math.max(0, size.maxReviews - sleepSel.picked.length), seen, reviewSkipReason);
 
   // Headwords Dev already studied must not come back as "new".
   const known = await db.query<{ german_text: string }>(
@@ -209,8 +271,8 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   );
   for (const k of known.rows) seen.add(fold(k.german_text.trim()));
 
-  // ---- b) New words: Dev's level first, plus up to 4 "gaps" from below it ----
-  const newCount = size.newWords(reviewSel.picked.length);
+  // ---- b) New words (only in the time reviews leave): Dev's level first, plus up to 4 "gaps" ----
+  const newCount = size.newWords(sleepSel.picked.length + reviewSel.picked.length);
   const maxGaps = Math.min(MAX_GAPS_PER_MISSION, Math.ceil(newCount / 3));
   const { primaryLevels, gapLevels } = splitLevels(level);
   let newSkipped = emptySkipCounts();
@@ -304,8 +366,37 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
     }
   }
 
-  const steps = weaveGrammar(wordSteps(reviewSel.picked, newPicked), bite.lesson, bite.review);
-  if (listen) steps.push(listen);
+  // ---- e) The word cards: some typed, hard ones marked ----
+  const allReviews = [...sleepSel.picked, ...reviewSel.picked];
+  const missed = await forgotten(db, allReviews.map((r) => r.id));
+  const typed = chooseProduction(
+    allReviews
+      .filter((r) => r.source_pdf !== 'friday') // correction cards already ask for German
+      .map((r) => ({ itemId: r.id, repetitions: Number(r.repetitions ?? 0), typeable: typeable(r.german_text, r.pos) })),
+    today
+  );
+  const accepted = await acceptedForms(db, allReviews.filter((r) => typed.has(r.id)));
+  const reviewStep = (r: LexiconRow, sleep: boolean): ReviewStep => {
+    const word = toWordCard(r);
+    if ((missed.get(r.id) ?? 0) >= LEECH_AT) word.leech = true;
+    const produce = typed.has(r.id);
+    if (produce) word.accept = accepted.get(r.id);
+    return { kind: 'review', word, ...(sleep ? { sleep: true } : {}), ...(produce ? { mode: 'produce' as const } : {}) };
+  };
+  const sleepSteps = sleepSel.picked.map((r) => reviewStep(r, true));
+  const otherSteps = reviewSel.picked.map((r) => reviewStep(r, false));
+
+  const words2 = addExtraChecks(wordSteps(otherSteps, newPicked), [...sleepSteps, ...otherSteps]);
+  const body: MissionStep[] = [...sleepSteps, ...weaveGrammar(words2, bite.lesson, bite.review)];
+  if (listen) body.push(listen);
+
+  // ---- f) "Write your own sentence": hard words first ----
+  const writable = (r: LexiconRow) => r.source_pdf !== 'friday' && typeable(r.german_text, r.pos);
+  const steps = planSentences(
+    body,
+    allReviews.filter(writable).map((r) => ({ word: toWordCard(r), hardness: missed.get(r.id) ?? 0 })),
+    newPicked.filter(writable).map(toWordCard)
+  );
 
   return {
     steps,
@@ -313,7 +404,7 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
     stats: {
       newSkipped,
       newScanned,
-      reviewSkipped: reviewSel.skipped,
+      reviewSkipped: addSkips(sleepSel.skipped, reviewSel.skipped),
       reviewsDueTotal: Number(dueCount.rows[0]?.cnt ?? 0),
       grammar: {
         minutes: size.minutes,
@@ -321,6 +412,12 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
         reviewTopics: [...new Set(bite.review.flatMap((x) => (x.kind === 'exercise' ? [x.topicId] : [])))],
       },
       listenSource,
+      memory: {
+        sleep: sleepSteps.length,
+        produced: typed.size,
+        leeches: [...sleepSteps, ...otherSteps].filter((s) => s.word.leech).length,
+        sentences: steps.filter((s) => s.kind === 'sentence').length,
+      },
     },
   };
 }

@@ -105,7 +105,9 @@ test('first mission after the move: rusty lesson and drills, answers hidden, gra
   const friday = fakeGemini(() => reply({ correct: false, note: 'No.' }));
   const answer = (step: MissionStep) =>
     step.kind === 'review' || step.kind === 'new'
-      ? ({ kind: 'word', rating: 'good' } as const)
+      ? ({ kind: 'word', rating: step.kind === 'review' && step.mode === 'produce' ? 'again' : 'good' } as const)
+      : step.kind === 'sentence'
+        ? ({ kind: 'sentence', skip: true } as const)
       : step.kind === 'lesson'
         ? ({ kind: 'lesson' } as const)
         : step.kind === 'exercise'

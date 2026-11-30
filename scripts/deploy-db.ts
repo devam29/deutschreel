@@ -30,6 +30,9 @@ async function main() {
   if (moved) {
     console.log(`[db] grammar progress moved: ${moved.mistakesMoved} mistakes, ${moved.rusty.length} rusty topics, ${moved.assumed} known, ${moved.answersReplayed} old answers`);
   }
+  const { pullRecentWords } = await import('../src/lib/mission/migrate-recent');
+  const pulled = await pullRecentWords(db);
+  if (pulled) console.log(`[db] ${pulled.length} recently learned words pulled to tomorrow`);
   console.log(
     report
       ? `[db] tables up to date; words updated (${report.contentItems} items, ${report.matched} cards moved)`

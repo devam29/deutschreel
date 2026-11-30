@@ -32,7 +32,7 @@ interface ModeSettings {
   timeoutMs: number;
 }
 
-export const MODES: Record<'comment' | ChatMode | 'memory', ModeSettings> = {
+export const MODES: Record<'comment' | ChatMode | 'memory' | 'sentence' | 'hook', ModeSettings> = {
   // The cap leaves room because the model sometimes thinks a little even when told not to.
   comment: { maxOutputTokens: 400, thinking: 'off', timeoutMs: 12_000 },
   chat: { maxOutputTokens: 600, thinking: 'off', timeoutMs: 20_000 },
@@ -40,6 +40,8 @@ export const MODES: Record<'comment' | ChatMode | 'memory', ModeSettings> = {
   roleplay: { maxOutputTokens: 1400, thinking: 'small', timeoutMs: 30_000 },
   'write-check': { maxOutputTokens: 2400, thinking: 'small', timeoutMs: 40_000 },
   memory: { maxOutputTokens: 300, thinking: 'off', timeoutMs: 15_000 },
+  sentence: { maxOutputTokens: 900, thinking: 'small', timeoutMs: 20_000 },
+  hook: { maxOutputTokens: 400, thinking: 'off', timeoutMs: 15_000 },
 };
 
 export const MAX_INPUT = { message: 600, writing: 1500, history: 8, historyTurn: 400 };
@@ -94,10 +96,21 @@ function describeStep(step: MissionStep, answered = true): { title: string; deta
             : ' He has not answered yet: help him think it through, but do not say the answer.'
         }`,
       };
+    case 'sentence': {
+      const w = step.word;
+      const full = `${w.article ? `${w.article} ` : ''}${w.german}`;
+      return { title: full, detail: `Dev is writing his own sentence with "${full}" (${w.english}).` };
+    }
     case 'review':
     case 'new': {
       const w = step.word;
       const full = `${w.article ? `${w.article} ` : ''}${w.german}`;
+      if (!answered && step.kind === 'review' && step.mode === 'produce') {
+        return {
+          title: w.english,
+          detail: `Typed card: Dev has to type the German for "${w.english}". He has not answered. Help him remember, but never say the German word, any part of it, or its article.`,
+        };
+      }
       if (w.fix) {
         return {
           title: full,
@@ -200,14 +213,14 @@ function cleanLines(raw: unknown): Line[] {
     .slice(0, 10);
 }
 
-const json = <T>(res: GenerateContentResponse) => extractJsonObject<Partial<T>>(res.text, {});
+export const json = <T>(res: GenerateContentResponse) => extractJsonObject<Partial<T>>(res.text, {});
 
 export interface BrainDeps {
   now?: Date;
   transport?: Transport;
 }
 
-async function ask<T>(
+export async function ask<T>(
   db: DbClient,
   mode: keyof typeof MODES,
   prompt: { system: string; user: string },
@@ -291,7 +304,8 @@ export interface CommentRequest {
 async function eventText(db: DbClient, req: CommentRequest, row: MissionRowLite, c: FridayContext, now: Date): Promise<string | null> {
   const step = row.steps_json[req.stepIndex];
   if (!step) return null;
-  const card = describeStep(step);
+  // The closing line and same-mistake remarks come after the answer; the others before it.
+  const card = describeStep(step, req.trigger === 'same-mistake' || Boolean(row.results_json[req.stepIndex]));
   const hidden = `The card on screen is about "${card.title}".`;
   switch (req.trigger) {
     case 'same-mistake': {
@@ -317,8 +331,12 @@ async function eventText(db: DbClient, req: CommentRequest, row: MissionRowLite,
     case 'hesitation': {
       // The English meaning and the right answer are left out, so she cannot blurt them out.
       const clue =
-        step.kind === 'review' || step.kind === 'new'
-          ? `German word on screen: "${card.title}".${step.word.exampleDe && !step.word.fix ? ` German example: "${step.word.exampleDe}"` : ''}`
+        step.kind === 'review' && step.mode === 'produce'
+          ? `He has to type the German for "${step.word.english}". Never write the German word, any part of it, or its article.`
+          : step.kind === 'sentence'
+            ? `He is writing a sentence with "${card.title}". Suggest a situation to write about.`
+            : step.kind === 'review' || step.kind === 'new'
+              ? `German word on screen: "${card.title}".${step.word.exampleDe && !step.word.fix ? ` German example: "${step.word.exampleDe}"` : ''}`
           : step.kind === 'grammar-drill'
             ? `Grammar drill on "${step.topicTitle}": "${step.drill.promptDe}" Options: ${step.drill.options.join(', ')}.`
             : step.kind === 'exercise'
@@ -375,8 +393,12 @@ export async function comment(db: DbClient, req: CommentRequest, deps: BrainDeps
   if (!answer.ok) return { ai: false, lines: [], notice: await claimNotice(db, answer.reason, now) };
   const step = row.steps_json[req.stepIndex];
   // A hesitation nudge that blurts out the meaning is dropped: better silent than spoiled.
-  if (req.trigger === 'hesitation' && (step.kind === 'review' || step.kind === 'new') && givesAway(answer.value, step.word.english)) {
-    return { ai: false, lines: [] };
+  if (req.trigger === 'hesitation' && (step.kind === 'review' || step.kind === 'new')) {
+    const typedCard = step.kind === 'review' && step.mode === 'produce';
+    const spoils = typedCard
+      ? answer.value.toLowerCase().includes(step.word.german.toLowerCase())
+      : givesAway(answer.value, step.word.english);
+    if (spoils) return { ai: false, lines: [] };
   }
   return { ai: true, lines: [{ lang: 'en', text: answer.value }], model: answer.model };
 }
@@ -456,13 +478,13 @@ export async function chat(db: DbClient, req: ChatRequest, deps: BrainDeps = {})
 
 /* ---------- 3. Roleplay ---------- */
 
-const RIGHT_SCHEMA: Schema = {
+export const RIGHT_SCHEMA: Schema = {
   type: Type.ARRAY,
   items: { type: Type.STRING, enum: FIX_TYPES.filter((t) => t !== 'word choice') },
 };
-const RIGHT_RULE = `In "right", list the kinds of grammar (same names as "type") that this message clearly tested AND he got right, e.g. a correct dative after "mit" = "case". Be strict: only what is really in the message, never a kind you also corrected. Often the list is empty.`;
+export const RIGHT_RULE = `In "right", list the kinds of grammar (same names as "type") that this message clearly tested AND he got right, e.g. a correct dative after "mit" = "case". Be strict: only what is really in the message, never a kind you also corrected. Often the list is empty.`;
 
-const FIXES_SCHEMA: Schema = {
+export const FIXES_SCHEMA: Schema = {
   type: Type.ARRAY,
   items: {
     type: Type.OBJECT,
@@ -480,7 +502,7 @@ const FIXES_SCHEMA: Schema = {
   },
 };
 
-const FIX_RULES = `For each real mistake add one fix:
+export const FIX_RULES = `For each real mistake add one fix:
 - wrong: the exact words Dev wrote (copy them letter for letter), as short as possible
 - right: the corrected version of exactly those words
 - sentence: his whole sentence, fully corrected

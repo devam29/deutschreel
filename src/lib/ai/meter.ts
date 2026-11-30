@@ -23,6 +23,9 @@ export type AiMode =
   // grammar: the content review script, and judging a typed translation
   | 'grammar-review'
   | 'grammar-judge'
+  // words: checking Dev's own sentence, and a memory hook for a hard word
+  | 'sentence'
+  | 'hook'
   | 'voice';
 
 export type CapReason = 'monthly-cap' | 'daily-cap' | 'voice-cap';

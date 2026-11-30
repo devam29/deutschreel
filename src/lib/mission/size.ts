@@ -2,7 +2,9 @@
  * How big today's mission is. Dev picks the minutes in Me; everything follows from it:
  *   grammar     about 35 % of the time (30 % on days without a new lesson)
  *   listening   one item
- *   vocabulary  the rest: about 55 % of it reviews, then new words
+ *   sentences   two "write your own sentence" cards
+ *   vocabulary  the rest: yesterday's words and the due reviews first (up to 70 % of it),
+ *               new words only get the time that is left
  * Safe to import in the browser. Tested in tests/mission-size.test.ts.
  */
 
@@ -14,14 +16,18 @@ export const asDailyMinutes = (n: unknown): DailyMinutes =>
   DAILY_OPTIONS.includes(Number(n) as DailyMinutes) ? (Number(n) as DailyMinutes) : DEFAULT_MINUTES;
 
 /** Seconds per kind of card. */
-export const SECONDS = { review: 20, new: 45, repeat: 12, lesson: 90, exercise: 45, listen: 45 } as const;
+export const SECONDS = { review: 20, produce: 30, new: 45, repeat: 12, lesson: 90, exercise: 45, listen: 45, sentence: 45 } as const;
 /** A new word costs its first look plus two quick repeats. */
 export const NEW_WORD_SECONDS = SECONDS.new + 2 * SECONDS.repeat;
 
 export const GRAMMAR_SHARE = 0.35;
-export const REVIEW_SHARE_OF_VOCAB = 0.55;
+/** Reviews may use this much of the vocabulary time (yesterday's words may use more). */
+export const REVIEW_SHARE_OF_VOCAB = 0.7;
+/** A review costs this on average: about half are typed. */
+export const AVERAGE_REVIEW_SECONDS = (SECONDS.review + SECONDS.produce) / 2;
 export const MIN_REVIEW_DRILLS = 4;
-export const MIN_NEW_WORDS = 3;
+/** Sentence cards the time is set aside for. */
+export const SENTENCES_PLANNED = 2;
 
 const LIMITS: Record<DailyMinutes, { reviewDrills: number; newWords: number }> = {
   15: { reviewDrills: 8, newWords: 8 },
@@ -37,9 +43,9 @@ export interface MissionSize {
   introDrills: number;
   reviewDrills: number;
   grammarSeconds: number;
-  /** Most word reviews today. */
+  /** Most word reviews today (yesterday's words are always asked, even beyond this). */
   maxReviews: number;
-  /** New words, given how many reviews are really due. */
+  /** New words in the time left after this many word reviews. Can be 0 on a heavy day. */
   newWords: (reviews: number) => number;
 }
 
@@ -56,8 +62,8 @@ export function missionSize(minutes: number, hasLesson: boolean): MissionSize {
     LIMITS[m].reviewDrills
   );
   const grammarSeconds = lessonSeconds + reviewDrills * SECONDS.exercise;
-  const vocabSeconds = total - grammarSeconds - SECONDS.listen;
-  const maxReviews = Math.floor((vocabSeconds * REVIEW_SHARE_OF_VOCAB) / SECONDS.review);
+  const vocabSeconds = total - grammarSeconds - SECONDS.listen - SENTENCES_PLANNED * SECONDS.sentence;
+  const maxReviews = Math.floor((vocabSeconds * REVIEW_SHARE_OF_VOCAB) / AVERAGE_REVIEW_SECONDS);
   return {
     minutes: m,
     introDrills,
@@ -65,6 +71,6 @@ export function missionSize(minutes: number, hasLesson: boolean): MissionSize {
     grammarSeconds,
     maxReviews,
     newWords: (reviews) =>
-      clamp(Math.floor((vocabSeconds - reviews * SECONDS.review) / NEW_WORD_SECONDS), MIN_NEW_WORDS, LIMITS[m].newWords),
+      clamp(Math.floor((vocabSeconds - reviews * AVERAGE_REVIEW_SECONDS) / NEW_WORD_SECONDS), 0, LIMITS[m].newWords),
   };
 }

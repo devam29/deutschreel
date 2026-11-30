@@ -217,6 +217,9 @@ export async function ensureDbReady(): Promise<DbClient> {
       // Step 7, one time: old Grammar Lab progress and mistakes move to the new topics.
       const { migrateGrammar } = await import('@/lib/grammar/migrate');
       await migrateGrammar(db);
+      // Step 8, one time: words learned in the last days come back tomorrow, not in weeks.
+      const { pullRecentWords } = await import('@/lib/mission/migrate-recent');
+      await pullRecentWords(db);
       if (report) console.log(`[content] synced ${report.contentItems} items (version ${report.version}), progress matched ${report.matched}/${report.oldStudied}`);
     })();
   }

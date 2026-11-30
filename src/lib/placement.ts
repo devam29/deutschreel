@@ -285,7 +285,7 @@ export async function applyPlacement(db: DbClient, sub: PlacementSubmission, now
  */
 export async function fastTrackSpread(db: DbClient, itemIds: number[]): Promise<number> {
   if (itemIds.length === 0) return 0;
-  const ft = computeSm2Update(null, 5, 'fast_tracked');
+  const ft = computeSm2Update(null, 5, 'level_check');
   const days = itemIds.map((_, k) => 3 + (k % 26));
   const r = await db.query<{ item_id: number }>(
     `INSERT INTO user_memory_state (item_id, status, ease_factor, interval_days, repetitions, next_review_at, last_reviewed_at)

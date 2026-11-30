@@ -28,6 +28,10 @@ export interface LexiconRow {
   fix_type?: string;
   /** Stable id from content/vocab. */
   content_id?: string | null;
+  /** Kind of word ("noun", "verb" …). */
+  pos?: string;
+  /** From the memory state, for review cards. */
+  repetitions?: number;
 }
 
 export type SkipReason = keyof SkipCounts;
@@ -200,5 +204,6 @@ export function toWordCard(row: LexiconRow): WordCardData {
     exampleEn: exampleOk ? row.example_sentence_en.trim() : '',
     chNote: row.ch_note?.trim() || chNoteFor(row.german_text),
     level: row.cefr_level,
+    ...(row.pos ? { pos: row.pos } : {}),
   };
 }

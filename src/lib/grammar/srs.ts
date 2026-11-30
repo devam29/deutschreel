@@ -1,4 +1,4 @@
-import { daysBetween } from '@/lib/zurich-date';
+import { addDays, daysBetween } from '@/lib/zurich-date';
 import { GRAMMAR_LEVELS, type Drill, type GrammarLevel, type Topic } from './types';
 
 /*
@@ -43,11 +43,7 @@ export const SELF_TAUGHT_ANSWERS = 8;
 export const MAX_LESSON_WAIT_DAYS = 3;
 export const MAX_REVIEW_TOPICS = 4;
 
-export function addDays(day: string, n: number): string {
-  const d = new Date(`${day}T00:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + n);
-  return d.toISOString().slice(0, 10);
-}
+export { addDays };
 
 export function newMastery(mastery: number, correct: boolean, difficulty: number): number {
   const next = correct ? mastery + (100 - mastery) * (0.1 + 0.05 * difficulty) : mastery - mastery * (0.35 - 0.05 * difficulty);

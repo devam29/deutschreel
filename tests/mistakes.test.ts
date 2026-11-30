@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { writeCheck } from '../src/lib/friday/brain';
 import { activeCount, activeMistakes, recordMistake, recordRight } from '../src/lib/mistakes';
-import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
+import { acceptedFor, answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
 import { fakeGemini, reply } from './helpers/fake-gemini';
 import { addItem, addUnit, createTestDb, makeDue } from './helpers/test-db';
 
@@ -51,6 +51,8 @@ test('missions: spaced reviews rated right cool a word down; the card shows the 
   const unit = await addUnit(db, 'A1.1');
   const item = await addItem(db, unit);
   await makeDue(db, item, 5);
+  // Due relative to the test's fixed date, not to the day the test happens to run.
+  await db.query(`UPDATE user_memory_state SET next_review_at = $1`, [daysAgo(1).toISOString()]);
   for (let i = 0; i < 14; i++) await addItem(db, unit);
   for (let i = 0; i < 3; i++) await recordMistake(db, { itemId: item, type: 'vocab', label: 'x' }, daysAgo(2));
   await recordRight(db, { type: 'vocab', itemId: item }, daysAgo(1));
@@ -59,7 +61,10 @@ test('missions: spaced reviews rated right cool a word down; the card shows the 
   const row = await getOrCreateTodayMission(db, NOW);
   const card = async () => (await toClientMission(db, row, NOW)).steps[0];
   assert.equal((await card()).mistakeCount, 3);
-  await answerStep(db, { missionId: row.id, stepIndex: 0, answer: { kind: 'word', rating: 'good' } }, NOW);
+  // The word is hard (3 misses), so the card may ask Dev to type it.
+  const first = row.steps_json[0];
+  const typed = first.kind === 'review' ? { typed: acceptedFor(first.word)[0] } : {};
+  await answerStep(db, { missionId: row.id, stepIndex: 0, answer: { kind: 'word', rating: 'good', ...typed } }, NOW);
   assert.equal((await activeMistakes(db, NOW)).byItem.get(item), 0, 'third right answer in a row');
   await db.close();
 });

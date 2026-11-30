@@ -10,9 +10,10 @@ import {
   reschedule,
   soonGap,
 } from '../src/lib/mission/learning';
-import { answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
+import { acceptedFor, answerStep, getOrCreateTodayMission, toClientMission } from '../src/lib/mission/store';
 import type { MissionStep, StepAnswer, WordCardData } from '../src/lib/mission/types';
 import { addItem, addUnit, createTestDb } from './helpers/test-db';
+import { dueIn } from '../src/db/sm2';
 import type { DbClient } from '../src/db/client';
 
 const card = (itemId: number): WordCardData => ({
@@ -38,7 +39,10 @@ const memory = async (db: DbClient, itemId: number) =>
 
 /** Answers the current step: words with `rate(step)`, everything else correctly. */
 function answerFor(step: MissionStep, rating: 'again' | 'hard' | 'good' | 'easy' | 'know'): StepAnswer {
-  if (step.kind === 'review' || step.kind === 'new') return { kind: 'word', rating };
+  if (step.kind === 'review' || step.kind === 'new') {
+    const typed = step.kind === 'review' && step.mode === 'produce' ? { typed: acceptedFor(step.word)[0] } : {};
+    return { kind: 'word', rating, ...typed };
+  }
   if (step.kind === 'grammar-intro') return { kind: 'grammar-intro' };
   if (step.kind === 'grammar-drill') return { kind: 'choice', choiceIndex: step.drill.correctIndex };
   if (step.kind === 'lesson') return { kind: 'lesson' };
@@ -47,6 +51,7 @@ function answerFor(step: MissionStep, rating: 'again' | 'hard' | 'good' | 'easy'
       ? { kind: 'exercise', choice: step.drill.correct }
       : { kind: 'exercise', text: step.drill.answers[0] };
   }
+  if (step.kind === 'sentence') return { kind: 'sentence', skip: true };
   return { kind: 'choice', choiceIndex: step.options.findIndex((o) => o.isCorrect) };
 }
 
@@ -108,9 +113,9 @@ test('button labels: "this session" while learning, real days on graduation', ()
   const pNew = previewForStep(fresh(1) as never, null, 1);
   assert.equal(pNew.again, 'this session');
   assert.equal(pNew.good, 'this session');
-  assert.equal(pNew.easy, '21 days');
+  assert.equal(pNew.easy, '4 days');
   const p2 = previewForStep(s2 as never, learningState, 3);
-  assert.equal(p2.good, '3 days', 'graduating Good uses the real SM-2 interval');
+  assert.equal(p2.good, 'tomorrow', 'a new word graduates to the next day');
   assert.equal(p2.hard, 'this session');
   const mature = { status: 'mastered' as const, ease_factor: 2.5, interval_days: 30, repetitions: 5, mistake_count: 0 };
   const pOld = previewForStep(review(1) as never, mature, 1);
@@ -151,7 +156,7 @@ test('forgotten card repeats in the same mission, then graduates after 2 passes'
   assert.equal(seenAt.length, 2, 'came back twice in the same mission');
   assert.ok(seenAt[0] >= 4 && seenAt[0] <= 6, `first repeat after 3-5 cards (at ${seenAt[0]})`);
   const graduated = await memory(db, oldId);
-  assert.equal(graduated.interval_days, 3, 'graduated: normal SM-2 again (3 days)');
+  assert.equal(graduated.interval_days, 1, 'relearned: back tomorrow, then up the steps again');
   assert.ok(row.results_json[seenAt[1]]?.graduated);
   assert.equal(row.summary_json?.relearned, 1);
 
@@ -159,8 +164,8 @@ test('forgotten card repeats in the same mission, then graduates after 2 passes'
   const newIds = row.steps_json.filter((s) => s.kind === 'new').map((s) => (s.kind === 'new' ? s.word.itemId : 0));
   for (const id of newIds) {
     const m = await memory(db, id);
-    assert.equal(m.repetitions, 1, 'SM-2 applied once at graduation');
-    assert.equal(m.interval_days, 3);
+    assert.equal(m.repetitions, 1, 'scheduled once at graduation');
+    assert.equal(m.interval_days, 1);
   }
   assert.equal(row.summary_json?.wordsLearned, newIds.length);
   await db.close();
@@ -200,8 +205,7 @@ test('a new word never reached graduation stays "learning" and comes back tomorr
   const m = await memory(db, id);
   assert.equal(m.status, 'learning');
   assert.equal(m.repetitions, 0, 'no SM-2 progress yet');
-  const hours = (new Date(m.next_review_at).getTime() - Date.now()) / 3_600_000;
-  assert.ok(hours > 11 && hours < 13, 'due again in ~12 h if Dev stops now');
+  assert.equal(new Date(m.next_review_at).getTime(), dueIn(1).getTime(), 'due from the start of tomorrow if Dev stops now');
   await db.close();
 });
 

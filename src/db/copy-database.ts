@@ -27,6 +27,8 @@ export const TABLES = [
   'login_attempts',
   'grammar_topics_state',
   'grammar_answers',
+  'word_sentences',
+  'word_hooks',
 ] as const;
 
 const CHUNK = 400;
