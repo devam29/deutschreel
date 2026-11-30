@@ -5,7 +5,7 @@ import { pickLesson } from '@/lib/grammar/srs';
 import { drillHistory, loadStates, studiedWords, userLevel } from '@/lib/grammar/store';
 import { addDays, learningDate, learningDayStart } from '@/lib/zurich-date';
 import { forgotten, LEECH_AT } from '@/lib/friday/words';
-import { typeable } from '@/lib/words/typing';
+import { CLEAR_TO_TYPE, typeable } from '@/lib/words/typing';
 import type { EarCheckCard } from '@/types';
 import { grammarSteps, weaveGrammar } from './grammar-steps';
 import { LATER_GAP, planNewWordRepeats } from './learning';
@@ -372,7 +372,12 @@ export async function buildMission(db: DbClient, now: Date = new Date()): Promis
   const typed = chooseProduction(
     allReviews
       .filter((r) => r.source_pdf !== 'friday') // correction cards already ask for German
-      .map((r) => ({ itemId: r.id, repetitions: Number(r.repetitions ?? 0), typeable: typeable(r.german_text, r.pos) })),
+      .map((r) => ({
+        itemId: r.id,
+        repetitions: Number(r.repetitions ?? 0),
+        typeable: typeable(r.german_text, r.pos),
+        preferred: CLEAR_TO_TYPE.includes(r.pos ?? ''),
+      })),
     today
   );
   const accepted = await acceptedForms(db, allReviews.filter((r) => typed.has(r.id)));

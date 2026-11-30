@@ -26,7 +26,8 @@ export function typeable(german: string, pos?: string): boolean {
   return Boolean(g) && pos !== 'article' && !/[()/,;…]|\.\.|\s-|-\s|-$/.test(g) && g.split(/\s+/).length <= 3;
 }
 
-export const isNounForm = (german: string) => /^(der|die|das)\s+\S/.test(german.trim());
+/** Kinds of word whose English usually points to one German word: typed cards prefer them. */
+export const CLEAR_TO_TYPE = ['noun', 'verb', 'adjective'];
 
 function one(form: string, given: string[]): { ok: boolean; note: string; rank: number } {
   const want = words(form);

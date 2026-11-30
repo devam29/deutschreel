@@ -13,6 +13,8 @@ export interface ReviewCandidate {
   repetitions: number;
   /** Can this word be typed at all (see words/typing.ts)? */
   typeable: boolean;
+  /** Typed first: nouns, verbs, adjectives. ("but" or "from" fit several German words.) */
+  preferred?: boolean;
 }
 
 function hash(s: string): number {
@@ -28,7 +30,7 @@ export function chooseProduction(cards: ReviewCandidate[], seed: string): Set<nu
   const take = (list: ReviewCandidate[], n: number) =>
     list
       .filter((c) => c.typeable)
-      .sort((a, b) => hash(`${seed}:${a.itemId}`) - hash(`${seed}:${b.itemId}`))
+      .sort((a, b) => Number(Boolean(b.preferred)) - Number(Boolean(a.preferred)) || hash(`${seed}:${a.itemId}`) - hash(`${seed}:${b.itemId}`))
       .slice(0, n)
       .map((c) => c.itemId);
   // With only one or two fresh cards, still ask for one: recall starts at the first review.

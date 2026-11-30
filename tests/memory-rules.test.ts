@@ -137,6 +137,8 @@ test('at least half of the words seen twice are typed, and some first reviews to
     }
   }
   assert.equal(chooseProduction([{ itemId: 1, repetitions: 5, typeable: false }], 's').size, 0);
+  const mixed = Array.from({ length: 10 }, (_, i) => ({ itemId: i + 1, repetitions: 3, typeable: true, preferred: i >= 5 }));
+  assert.deepEqual([...chooseProduction(mixed, 's')].sort((a, b) => a - b), [6, 7, 8, 9, 10], 'nouns and verbs before "but" and "from"');
 });
 
 test('typed nouns: article and capital letter, umlaut spellings accepted with a note', () => {
