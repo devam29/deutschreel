@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import { useShortcuts } from '@/lib/ui/useShortcuts';
 import { Flame, ShieldCheck, Sparkles, Trophy } from 'lucide-react';
 import { FridayOrb } from '@/components/ui/FridayOrb';
 import { PressButton } from '@/components/ui/PressButton';
@@ -21,6 +23,8 @@ export function MissionComplete({
     if (fridayLine) onFridayShown?.();
   }, [fridayLine, onFridayShown]);
 
+  const router = useRouter();
+  useShortcuts({ escape: () => router.push('/'), enter: () => router.push('/') });
   const streakUp = summary.streakAfter > summary.streakBefore;
   return (
     <div className="flex dr-screen flex-col items-center gap-6 px-5 pt-14 pb-[calc(2.5rem+var(--safe-bottom))] text-center desk:mx-auto desk:max-w-[640px]">

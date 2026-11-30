@@ -79,10 +79,12 @@ export function FridayPanel({
       </div>
 
       {cardNote && (
-        <p className="mx-5 mt-4 rounded-[16px] border border-[color:var(--hindi-border)] bg-surface px-4 py-3 text-[14px] font-semibold leading-snug text-ink">
-          <span className="sr-only">Friday says: </span>
-          {cardNote}
-        </p>
+        <div className="border-b border-[color:var(--line)] px-5 py-4">
+          <p className="rounded-[16px] border border-[color:var(--hindi-border)] bg-surface px-4 py-3 text-[14px] font-semibold leading-snug text-ink">
+            <span className="sr-only">Friday says: </span>
+            {cardNote}
+          </p>
+        </div>
       )}
 
       <div aria-live="polite" className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-5 py-4">

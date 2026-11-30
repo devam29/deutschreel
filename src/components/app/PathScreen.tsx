@@ -16,7 +16,7 @@ export function PathScreen() {
       <div className="desk:grid desk:grid-cols-[minmax(0,440px)_minmax(0,1fr)] desk:items-start desk:gap-4 desk:px-3">
         <GrammarPath />
         <div className="min-w-0">
-          <h2 className="px-5 text-[20px] font-bold text-ink">Words</h2>
+          <h2 className="px-5 text-[20px] font-bold text-ink desk:px-3">Words</h2>
           <SyllabusMapView
             statsData={statsData}
             topics={CURRICULUM_TOPICS}

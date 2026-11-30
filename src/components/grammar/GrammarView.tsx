@@ -23,7 +23,7 @@ import { TopicList, topicHref } from './TopicList';
 
 function Header({ title, back, label }: { title: string; back: string; label: string }) {
   return (
-    <header className="sticky top-[var(--safe-top)] z-30 flex items-center gap-3 bg-[rgba(13,15,30,0.9)] px-4 py-3 backdrop-blur-md">
+    <header className="sticky top-[var(--safe-top)] z-30 flex items-center gap-3 bg-[rgba(13,15,30,0.9)] px-4 py-3 backdrop-blur-md desk:px-8 desk:pt-6">
       <Link
         href={back}
         aria-label={label}
@@ -81,9 +81,9 @@ function Overview() {
       {!data ? (
         <Waiting error={error} retry={() => void load()} />
       ) : (
-        <div className="flex flex-col gap-4 px-5 pb-8 desk:grid desk:grid-cols-2 desk:items-start desk:gap-x-8 desk:px-8">
+        <div className="flex flex-col gap-4 px-5 pb-8 desk:px-8 desk:pt-2">
           {here && (
-            <PressButton href={topicHref(here.id)} size="lg" fullWidth className="desk:col-span-2 desk:max-w-[520px]">
+            <PressButton href={topicHref(here.id)} size="lg" fullWidth className="desk:max-w-[520px]">
               Continue: {here.title.split(/[(:,]/)[0].trim()}
               <ChevronRight className="h-5 w-5" aria-hidden="true" />
             </PressButton>
@@ -103,7 +103,7 @@ function Overview() {
                     {started} of {topics.length} started
                   </span>
                 </summary>
-                <div className="pt-2">
+                <div className="pt-2 desk:[&>ul]:grid desk:[&>ul]:grid-cols-2 desk:[&>ul]:gap-3.5">
                   <TopicList topics={topics} hereId={data.hereId} />
                 </div>
               </details>
@@ -156,7 +156,7 @@ function Topic({ id, practising }: { id: string; practising: boolean }) {
           <Practice topic={topic} onProgress={onProgress} />
         </div>
       ) : (
-        <div className="flex flex-col gap-4 px-5 pb-8 desk:px-8">
+        <div className="flex flex-col gap-4 px-5 pb-8 desk:px-8 desk:pt-2">
           <div className="flex items-center gap-3">
             <MasteryRing topic={topic} size={64} />
             <p className="text-[14px] font-bold text-ink-2">

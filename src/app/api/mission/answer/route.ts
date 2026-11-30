@@ -23,6 +23,7 @@ export async function POST(req: NextRequest) {
     if (err instanceof MissionError) {
       return NextResponse.json({ error: err.message }, { status: err.status });
     }
+    console.error('[mission] answer failed', err);
     return NextResponse.json(
       { error: err instanceof Error ? err.message : 'Failed to save answer' },
       { status: 500 }

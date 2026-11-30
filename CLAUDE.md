@@ -62,8 +62,9 @@ Done:
 4. Vocabulary from the Goethe lists (A1, A2, Swiss; B1 still waiting)
 5. Friday v1
 6. Online (Vercel + Neon) + phone app (PWA)
+7. Grammar track: grammar as an equal pillar next to vocabulary
+8. Memory fix (next-day first review, morning check, typed recall, own sentences, hard words) + laptop layout
 
 Next:
-7. Grammar track: grammar as an equal pillar next to vocabulary
-8. Fun extras: bonus reels, stories, stats
+9. Fun extras: bonus reels, stories, stats
 - January 2027: B1 words
