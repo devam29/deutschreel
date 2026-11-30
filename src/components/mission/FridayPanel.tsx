@@ -38,7 +38,10 @@ export function FridayPanel({
   useEffect(() => {
     if (says) setEntries((e) => [...e, { id: uid(), who: 'friday' as const, lines: [{ lang: 'en' as const, text: says }] }].slice(-30));
   }, [says]);
-  useEffect(() => end.current?.scrollIntoView({ block: 'nearest' }), [entries.length, busy]);
+  // Braces matter: scrollIntoView can return a promise, which React would take for a clean-up function.
+  useEffect(() => {
+    end.current?.scrollIntoView({ block: 'nearest' });
+  }, [entries.length, busy]);
 
   const ask = async (message?: string) => {
     if (busy) return;
